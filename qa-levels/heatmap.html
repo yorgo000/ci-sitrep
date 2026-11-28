@@ -1578,7 +1578,7 @@ nav.sidebar { order: 2; width: 100%; flex: none; height: auto; position: static;
  <p><span class="font-mono font-bold text-purple-400">3. The Shakeout</span> <span class="text-gray-300">— the field consolidates; weak players and thin wrappers are squeezed out, and the rules recompose while it happens. (γ governs how concentrated the survivors are; δ governs how long the recomposition takes.)</span></p>
  <p><span class="font-mono font-bold text-emerald-400">4. Deployment</span> <span class="text-gray-300">— the rules have settled and the returns land in the P&L. (Projected — the dashed right half.)</span></p>
  </div>
- <p class="mt-2 text-[11.5px] text-gray-400">
+ <p id="bandCaveat" class="mt-2 text-[11.5px] text-gray-400">
  <span class="font-mono font-bold text-amber-300">WE ARE HERE BAND (45–50%, midpoint 48%)</span> — the author's judgment band for where the cycle stands today; the numbers are Yorgo's judgment, not the paper's (WP-03 publishes no band numbers). The paper's verbal verdict is "late frenzy, turning point beginning" (§II.8.1); shown as a band, never a point — the paper's rule (§II.2.5). Zone boundaries on the chart (22/50/68) are illustrative; WP-03 gives no numeric boundaries.
  </p>
  </div>
@@ -1765,20 +1765,20 @@ nav.sidebar { order: 2; width: 100%; flex: none; height: auto; position: static;
  <div class="pt-3 border-t border-gray-800">
  <div class="flex justify-between items-baseline mb-1">
  <label for="sliderPosition" class="text-xs font-semibold text-amber-300 flex items-center gap-1.5">
- <span>"WE ARE HERE" Evidence Band</span>
+ <span id="bandKnobLabel">"WE ARE HERE" Evidence Band</span>
  <span class="exec-tip">
  <span tabindex="0" class="cursor-help px-1.5 py-0.2 rounded bg-gray-800 border border-amber-500/40 font-mono text-[9.5px] text-amber-300">? Band Rule</span>
  <span class="exec-tip-bubble exec-tip-top">
- <strong class="text-amber-400 block mb-1">Judgment Band Rule — band, not a point (§II.2.5); the numbers are the author's judgment</strong>
+ <strong id="bandTipTitle" class="text-amber-400 block mb-1">Judgment Band Rule — band, not a point (§II.2.5); the numbers are the author's judgment</strong>
  <span class="block"><strong class="text-white">What it is:</strong> A 5-point evidence spread (±2.5%) rather than a false point estimate.</span>
- <span class="block mt-1"><strong class="text-white">What sets it (45–50%, midpoint 48%):</strong> The author's multi-indicator judgment placing the paper's verbal verdict — "late frenzy, turning point beginning" (§II.8.1) — on the curve; WP-03 publishes no band numbers. Never moves on a single parameter. For readiness by layer and gate, see the P&amp;L Heatmap.</span>
+ <span id="bandTipSets" class="block mt-1"><strong class="text-white">What sets it (45–50%, midpoint 48%):</strong> The author's multi-indicator judgment placing the paper's verbal verdict — "late frenzy, turning point beginning" (§II.8.1) — on the curve; WP-03 publishes no band numbers. Never moves on a single parameter. For readiness by layer and gate, see the P&amp;L Heatmap.</span>
  </span>
  </span>
  </label>
  <span id="valPosition" class="font-mono text-xs font-bold text-amber-300">45%–50% (Mid 48%)</span>
  </div>
  <input id="sliderPosition" class="amber-slider" type="range" min="5" max="95" value="48" />
- <p class="text-[11px] text-gray-400 mt-1">
+ <p id="bandKnobNote" class="text-[11px] text-gray-400 mt-1">
  Set by multi-indicator verdict (“late frenzy, turning point beginning”). Does not auto-shift on a single knob.
  </p>
  </div>
@@ -2717,6 +2717,7 @@ if (activeMatrixPreset === '2029_proj') {
  baselineType: 'railroads', // 'railroads' or 'pc'
  startYear: 2022.9, // Nov 2022 big-bang (provisional, Q22)
  presetKey: 'ci_current',
+ bandMode: 'ci', // Band label mode: 'ci' | 'railroads' | 'pc' | 'custom' (preset-aware; position drag -> custom)
  eraName: 'BIG-BANG NOV 2022 (PROVISIONAL) · FULL CYCLE 10–20+ YRS (WORKING ASSUMPTION)',
  presentationMode: false,
  hoverX: null
@@ -2759,6 +2760,59 @@ if (activeMatrixPreset === '2029_proj') {
  eraName: 'RAILROAD ERA BACKTEST (1829 BIG-BANG · TURNING POINT 1847–50)'
  }
  };
+
+ // Preset-aware band labelling (2026-11-28): the band reads "WE ARE HERE" only for
+ // the CI-current judgment; historical presets mark their turning point; a
+ // hand-dragged position is custom and claims neither.
+ function bandLabel() {
+ switch (state.bandMode) {
+ case 'railroads': return 'TURNING POINT 1847–50';
+ case 'pc': return 'TURNING POINT 2001–03';
+ case 'custom': return 'POSITION BAND (CUSTOM)';
+ default: return 'WE ARE HERE BAND';
+ }
+ }
+ function bandKnobLabel() {
+ switch (state.bandMode) {
+ case 'railroads': return 'Turning Point Band · 1847–50';
+ case 'pc': return 'Turning Point Band · 2001–03';
+ case 'custom': return 'Position Band (Custom)';
+ default: return '"WE ARE HERE" Evidence Band';
+ }
+ }
+ function bandKnobNote() {
+ switch (state.bandMode) {
+ case 'railroads': return 'Set by the railroads backtest (§II.10.3): turning point 1847–50. Drag to explore — the band becomes custom.';
+ case 'pc': return 'Set by the illustrative PC/web preset: turning point 2001–03. Drag to explore — the band becomes custom.';
+ case 'custom': return 'Set by hand. Pick a preset to restore its band.';
+ default: return 'Set by multi-indicator verdict (“late frenzy, turning point beginning”). Does not auto-shift on a single knob.';
+ }
+ }
+ function bandTipTitle() {
+ switch (state.bandMode) {
+ case 'railroads':
+ case 'pc': return 'Band Rule — band, not a point (§II.2.5); this preset marks a historical turning point';
+ case 'custom': return 'Band Rule — band, not a point (§II.2.5); this position is set by hand';
+ default: return "Judgment Band Rule — band, not a point (§II.2.5); the numbers are the author's judgment";
+ }
+ }
+ function bandTipSets() {
+ switch (state.bandMode) {
+ case 'railroads': return '<strong class="text-white">What sets it (1847–50):</strong> The railroads\' turning point in the §II.10.3 backtest — ~18–25% of the 1829–1869 window (Gladstone\'s Act / safety inspectorate era). A historical marker, not a judgment about today.';
+ case 'pc': return '<strong class="text-white">What sets it (2001–03):</strong> The PC/web turning point in the illustrative preset — ~95% of the 1982–2003 window (no paper knob table). A historical marker, not a judgment about today.';
+ case 'custom': return '<strong class="text-white">What sets it:</strong> Wherever you drag it — a custom position. It is neither the author\'s judgment band nor a historical turning point.';
+ default: return '<strong class="text-white">What sets it (45–50%, midpoint 48%):</strong> The author\'s multi-indicator judgment placing the paper\'s verbal verdict — "late frenzy, turning point beginning" (§II.8.1) — on the curve; WP-03 publishes no band numbers. Never moves on a single parameter. For readiness by layer and gate, see the P&amp;L Heatmap.';
+ }
+ }
+ function bandCaveat() {
+ const tail = ' Shown as a band, never a point — the paper\'s rule (§II.2.5). Zone boundaries on the chart (22/50/68) are illustrative; WP-03 gives no numeric boundaries.';
+ switch (state.bandMode) {
+ case 'railroads': return '<span class="font-mono font-bold text-amber-300">TURNING POINT BAND (1847–50)</span> — the railroads\' turning point in the §II.10.3 backtest (~18–25% of the 1829–1869 window; Gladstone\'s Act / safety inspectorate era).' + tail;
+ case 'pc': return '<span class="font-mono font-bold text-amber-300">TURNING POINT BAND (2001–03)</span> — the PC/web turning point in the illustrative preset (~95% of the 1982–2003 window; no paper knob table).' + tail;
+ case 'custom': return '<span class="font-mono font-bold text-amber-300">POSITION BAND (CUSTOM)</span> — set by hand; not the author\'s judgment band and not a historical turning point.' + tail;
+ default: return '<span class="font-mono font-bold text-amber-300">WE ARE HERE BAND (45–50%, midpoint 48%)</span> — the author\'s judgment band for where the cycle stands today; the numbers are Yorgo\'s judgment, not the paper\'s (WP-03 publishes no band numbers). The paper\'s verbal verdict is "late frenzy, turning point beginning" (§II.8.1); shown as a band, never a point — the paper\'s rule (§II.2.5). Zone boundaries on the chart (22/50/68) are illustrative; WP-03 gives no numeric boundaries.';
+ }
+ }
 
  // DOM References
  const sliderAlpha = document.getElementById('sliderAlpha');
@@ -2920,6 +2974,13 @@ if (activeMatrixPreset === '2029_proj') {
 
  document.getElementById('valPosition').textContent =
  `${bandLow}%–${bandHigh}% (Mid ${state.position}%)`;
+
+ // Preset-aware band labelling (knob label, note, tooltip, caveat)
+ document.getElementById('bandKnobLabel').textContent = bandKnobLabel();
+ document.getElementById('bandKnobNote').textContent = bandKnobNote();
+ document.getElementById('bandTipTitle').textContent = bandTipTitle();
+ document.getElementById('bandTipSets').innerHTML = bandTipSets();
+ document.getElementById('bandCaveat').innerHTML = bandCaveat();
 
  // Strip labels
  document.getElementById('stripAlphaComp').textContent = `${computeBuildPct}%`;
@@ -3322,7 +3383,7 @@ if (activeMatrixPreset === '2029_proj') {
  targetCtx.stroke();
 
  // "WE ARE HERE BAND" Badge Box
- const badgeText = `WE ARE HERE BAND: ${Math.floor(bandLowP)}–${Math.floor(bandHighP)}% (MID ${state.position.toFixed(0)}%)`;
+ const badgeText = `${bandLabel()}: ${Math.floor(bandLowP)}–${Math.floor(bandHighP)}% (MID ${state.position.toFixed(0)}%)`;
  targetCtx.font = '700 10px "JetBrains Mono", monospace';
  const badgeW = targetCtx.measureText(badgeText).width + 16;
  const badgeH = 22;
@@ -3559,6 +3620,7 @@ if (activeMatrixPreset === '2029_proj') {
  });
  sliderPosition.addEventListener('input', (e) => {
  state.position = parseFloat(e.target.value);
+ state.bandMode = 'custom'; // hand-dragged band claims neither "we are here" nor a turning point
  refreshAll();
  });
  }
@@ -3574,6 +3636,7 @@ if (activeMatrixPreset === '2029_proj') {
  const p = presets[key];
  if (!p) return;
  state.presetKey = key;
+ state.bandMode = key === 'railroads' ? 'railroads' : key === 'pc_internet' ? 'pc' : 'ci';
  state.alpha = p.alpha;
  state.alphaDist = p.alphaDist;
  state.beta = p.beta;
@@ -3738,6 +3801,7 @@ if (activeMatrixPreset === '2029_proj') {
  if (p.d !== undefined) { state.delta = p.d; sliderDelta.value = p.d; }
  if (p.g !== undefined) { state.gamma = p.g; sliderGamma.value = p.g; }
  if (p.pos !== undefined) { state.position = p.pos; sliderPosition.value = p.pos; }
+ if (p.pos !== undefined && (!presets[state.presetKey] || p.pos !== presets[state.presetKey].position)) state.bandMode = 'custom';
  if (p.base !== undefined) state.baselineType = p.base;
  }
 
