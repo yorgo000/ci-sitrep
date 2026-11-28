@@ -1,6 +1,6 @@
 {
- "as_of": "2026-11-22",
- "as_of_label": "Sunday, November 22, 2026",
+ "as_of": "2026-11-28",
+ "as_of_label": "Saturday, November 28, 2026",
  "bottom_line": [
   {
    "bullet": 1,
@@ -77,7 +77,7 @@
    "full": true,
    "label": "profitability gained from AI",
    "link": "#money",
-   "note": "No credible dollar figure exists yet",
+   "note": "No credible measured dollar figure exists yet",
    "sentiment": "neutral",
    "source": "CI SITREP money panel",
    "subject": "pnl",
@@ -592,7 +592,7 @@
      "kind": "bignote",
      "sentiment": "neutral",
      "subject": "pnl",
-     "text": "No credible dollar figure exists yet. The figures below are cost multipliers and rate ratios, not dollars.",
+     "text": "No credible measured dollar figure exists yet. The figures below are cost multipliers and rate ratios — and one vendor projection, labelled as such.",
      "tile": "note"
     },
     {
@@ -644,6 +644,21 @@
        "rating": "corroborated",
        "sentiment": "negative",
        "source": "UK CMA / DRCF",
+       "subject": "pnl",
+       "tile": "big-number"
+      },
+      {
+       "bullet": 3,
+       "date": "28 Nov 2026",
+       "display": "~$1.5B",
+       "kind": "stat",
+       "label": "vendor-projected 2026 savings from a bank-wide coding agent — unaudited",
+       "link": "#a-vendor-projects-15b-in-2026-savings-from-a-bank-wide",
+       "note": "Bank discloses only −30% technology vendor spending, year over year; realised savings not disclosed.",
+       "rating": "claimed",
+       "sentiment": "neutral",
+       "source": "Cognition / Citi",
+       "source_note": "vendor projection, unaudited",
        "subject": "pnl",
        "tile": "big-number"
       }
@@ -1429,6 +1444,13 @@
    "display": "948",
    "article_section": "§3.1",
    "reason": "Figure content is agent offensive output (CIC) while its evidencing article is a Certification §3.1 finding; signposted 'in §3.1' on the tile. Moved from the Certification panel to cic-evaluation 2026-11-28 (dashboard congruence audit); label corrected from exploits to flaws (1,169 exploits → 948 distinct flaws)."
+  },
+  {
+   "figure": "D51",
+   "link": "#a-vendor-projects-15b-in-2026-savings-from-a-bank-wide",
+   "display": "~$1.5B",
+   "article_section": "§2.9",
+   "reason": "Figure content is cost/benefit (PNL) while its evidencing article is a hype-vs-verified finding (CIC §2.9); signposted 'in §2.9' on the tile. Claimed-vs-measured pair: the vendor's unaudited ~$1.5B projection beside the bank-disclosed −30% technology vendor spending; added 2026-11-28 on Yorgo's approval."
   }
  ],
  "panel_homes": {
