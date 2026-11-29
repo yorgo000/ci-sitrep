@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-11-28T19:15:44.034470+00:00",
+ "generated_at": "2026-11-29T09:28:47.373291+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 142,
-  "whats_new": 40,
-  "glossary": 147,
+  "articles": 143,
+  "whats_new": 39,
+  "glossary": 148,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 23,
-  "corroborated": 44,
+  "corroborated": 45,
   "reported": 68,
   "claimed": 7
  },
@@ -1904,6 +1904,32 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#a-free-coding-agent-ran-a-full-intrusion-attempt-against-a"
   },
   {
+   "headline": "Three national cyber agencies confirm agentic-framework attacks in the wild — familiar weaknesses, exploited at machine speed",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "Switzerland BACS",
+   "source_label": "Switzerland BACS, \"Cyberattacks involving AI agents: First confirmed cases in Switzerland,\" 24 Nov 2026",
+   "source_url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+   "source_context": "Switzerland BACS, 24 Nov 2026; CSIRT Italia, 23 Nov 2026; UK NCSC, 24 Nov 2026",
+   "date": "24 Nov 2026",
+   "flag": null,
+   "bullets": [
+    "Switzerland's Federal Office for Cybersecurity (BACS) confirmed its first cyberattacks carried out with AI agents on 24 Nov 2026: organisations and critical-infrastructure operators across at least two sectors were affected, and in every case known to the agency at that point the agents successfully compromised the victim's IT systems — \"a shift in the cyber threat landscape\" (Switzerland BACS, 24 Nov 2026).",
+    "The count came two days later: BACS director Florian Schütz told broadcaster SRF on 26 Nov that there were five confirmed cases, three of them against critical-infrastructure operators, with systems compromised in four of the five; no major disruptions were reported, the victims are unnamed, and the attacks are unattributed (The Hacker News, 27 Nov 2026; Cloud Security Alliance, 28 Nov 2026).",
+    "Italy's CSIRT reported the same pattern at larger scale on 23 Nov: mass-compromise campaigns run by autonomous agents chaining known vulnerabilities, misconfigurations and compromised credentials, with parallel agents compromising a large number of systems within hours and no human intervention; the bulletin lists 81 CVEs actively exploited in the campaigns and publishes MISP indicator feeds for seven named frameworks (CSIRT Italia, 23 Nov 2026).",
+    "The UK's National Cyber Security Centre published the same finding on 24 Nov: a marked rise in AI-assisted attacks since September 2026 across multiple sectors, driven by \"agentic offensive frameworks\" — red-team tooling repurposed for crime — with ARTEX the name the activity has become synonymous with, alongside Cairn, PentAGI, RedAmon, Xalgorix and Darkmoon (UK NCSC, 24 Nov 2026).",
+    "All three agencies make the same point about what changed: not the weaknesses — standard or easily guessed passwords, known flaws in internet-connected systems, credentials committed to repositories, API weaknesses — but the speed, persistence and cost; agents need \"only a fraction of the time a human would need,\" switch methods when defenders respond, and move from discovery to exploitation within minutes (Switzerland BACS, 24 Nov 2026; UK NCSC, 24 Nov 2026).",
+    "The tooling is spreading on the agencies' own count: the number of internet-accessible offensive agents such as ARTEX and CyberStrikeAI has almost doubled since October 2026, and Italy's bulletin describes a six-agent DeepSeek Harness setup — a coordinator plus five specialists for reconnaissance, classification, vulnerability-finding, exploitation and persistence — directed through a web interface in plain language (Switzerland BACS, 24 Nov 2026; CSIRT Italia, 23 Nov 2026).",
+    "The patch expectation tightened with the confirmation: BACS now says critical security updates for internet-facing systems should be installed as soon as possible and no later than 24 hours after release, and CSIRT Italia says keeping unpatched internet-exposed software in service is no longer acceptable — the monthly patch cycle assumed a human-speed interval between disclosure and exploit that no longer exists (Switzerland BACS, 24 Nov 2026; CSIRT Italia, 23 Nov 2026).",
+    "What this changes in practice: agentic attack is no longer a vendor or lab finding — three national agencies have confirmed it in the wild against critical infrastructure, which moves the defence question from whether to how fast: internet-facing inventory, 24-hour critical patching, MFA or passkeys without exception, and behavioural detection are now the stated baseline, and a firm that cannot patch an exposed system in a day is carrying a risk its own regulators have named."
+   ],
+   "voiceover": "Three national cyber agencies confirm agentic-framework attacks in the wild , familiar weaknesses, exploited at machine speed. Switzerland's Federal Office for Cybersecurity (BACS) confirmed its first cyberattacks carried out with AI agents on 24 Nov 2026: organisations and critical-infrastructure operators across at least two sectors were affected, and in every case known to the agency at that point the agents successfully compromised the victim's IT systems , \"a shift in the cyber threat landscape\" (Switzerland BACS, 24 Nov 2026).",
+   "id": "three-national-cyber-agencies-confirm-agentic-framework",
+   "url": "https://yorgo000.github.io/ci-sitrep/#three-national-cyber-agencies-confirm-agentic-framework"
+  },
+  {
    "headline": "Coding agents install archived, unpatchable MCP servers from training memory",
    "section": "CIC (Agentic Staff)",
    "subsection": "2.5 The governance gap",
@@ -2708,6 +2734,11 @@
     "GHSA-6hqx-gqrx-c5r2 is rated High, CVSS 3.1 7.8, with no CVE assigned; it affects mcp-server-git through 2026.11.4 and is fixed in 2026.11.11, part of the MCP servers v2.4.0 release that patched six advisories across three servers (GitHub Advisory, 11 Nov 2026; Agent Intelligence, 17 Nov 2026).",
     "A plain git clone does not copy a remote repository's .git/config or hooks, so cloning a stranger's project does not deliver the payload — the channels that carry a .git directory intact are project archives, CI artifacts, backups, shared folders, vendored trees and agent workspaces copied rather than cloned (Agent Intelligence, 17 Nov 2026).",
     "The payload inherits the server's environment, which often includes tokens passed through the MCP client's env block, SSH keys and cloud credentials (Agent Intelligence, 17 Nov 2026).",
+    "The same server shipped a second wave of fixes on 27 Nov 2026: MCP reference servers v2.6.0 closes eight vulnerabilities across the git, memory and fetch servers and completes two fixes v2.5.0 left open — upgrade mcp-server-git and mcp-server-fetch to 2026.11.27, @modelcontextprotocol/server-memory to 2.2.2, and on Windows @modelcontextprotocol/server-filesystem to 2.4.1 (MCP servers v2.6.0 release notes, 27 Nov 2026).",
+    "With Git LFS installed — as the server's official Docker image installs it, system-wide — a repository's own .git/config could again name programs the server ran: LFS read lfs.extension.*, lfs.customtransfer.* and lfs.standalonetransferagent keys from the repository config, so the read-only git_status and five other tools executed them with the server's privileges; the fix empties those keys at repository scope and turns LFS downloads off (GHSA-6663-fm5v-gqm5, via v2.6.0 release notes, 27 Nov 2026).",
+    "The release closes five more ways the git server reached beyond the repository it was given: a --repository root whose .git file pointed at another repository was accepted, so tools served that repository's content; git_remote could return a stored credential through a crafted remote name or a URL not at the start of its value; repo_path expanded $NAME and returned the expanded path in its error, letting a tool call read any environment variable of the server process; a rewritten objects/info/alternates file could make git_show return another repository's object; and git_merge of diverged branches replaced an ignored local file such as .env and reported success (GHSA-3whj-m8jj-x97q, GHSA-wvv2-676g-r57j, GHSA-f33v-89w7-f9vc, GHSA-5pwg-5xfw-x322, GHSA-qf89-h82f-h5r5, via v2.6.0 release notes, 27 Nov 2026).",
+    "The memory server could change the permissions of a file outside its memory path through a swapped temporary-file symlink, and the fetch server's robots.txt check missed backslash and path-parameter spellings that some origins resolve as separators; on Windows the filesystem server now refuses a path whose directory changes during a read, but a swap made and undone during the read is still not detected (GHSA-48j5-hj63-c82c, GHSA-g7v6-hfx3-8rv6, via v2.6.0 release notes, 27 Nov 2026).",
+    "The upgrade has a trap: the TypeScript servers moved from date versions (2025.x, 2026.x) to semantic versions, and package managers rank 2.2.2 and 2.4.1 below every date version, so they will not offer the fix as an upgrade — anyone on a date version must install the fixed release explicitly (v2.6.0 release notes, 27 Nov 2026).",
     "Implication: a \"read-only\" tool annotation is a hint, not a security boundary — pin the server version, and treat any repository an agent opens as untrusted input, not just its files."
    ],
    "voiceover": "A read-only git_status call could run code from a repo's own config. The reference Git MCP server, mcp-server-git, ran Git inside client-chosen repositories without neutralising the repository's own .git/config , and core.fsmonitor names a program Git executes when refreshing the index, so a read-only git_status call on an untrusted repository ran attacker-chosen code with the server's privileges (GitHub Advisory GHSA-6hqx-gqrx-c5r2, 11 Nov 2026).",
@@ -3375,6 +3406,38 @@
  ],
  "whats_new": [
   {
+   "date": "2026-11-29",
+   "title": "Three national cyber agencies confirm agentic-framework attacks in the wild — familiar weaknesses, exploited at machine speed",
+   "source": "Switzerland BACS",
+   "source_url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "Switzerland's first confirmed cases compromised IT systems in four of five attacks, three of them against critical-infrastructure operators; Italy reports mass-compromise campaigns chaining known flaws and weak credentials; the UK has seen a marked rise since September — all three agencies say the weaknesses are old and the speed is new, and Switzerland now expects critical updates on internet-facing systems within 24 hours.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "title": "A read-only git_status call could run code from a repo's own config",
+   "source": "MCP servers v2.6.0",
+   "source_url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "the reference servers' v2.6.0 fixes eight more flaws — Git LFS settings in a repo's own config could run programs even on read-only tools, a crafted remote name could return a stored credential, repo_path could read any server environment variable, and a merge could overwrite an ignored .env; two TypeScript servers moved to semantic versions that package managers will not offer as upgrades, so the fix has to be installed by hand.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
    "date": "2026-11-28",
    "title": "An agent can now pay from a customer's bank account without ever holding credentials — the bank enforces the spending limit",
    "source": "TrueLayer",
@@ -3974,55 +4037,6 @@
      "anchor": "25-the-governance-gap"
     }
    ]
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Agents found a zero-day on their own — and took root on a university server in 11 minutes",
-   "source": "Amazon Threat Intelligence",
-   "source_url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
-   "tags": [
-    "CIC",
-    "Certification"
-   ],
-   "summary": "Cairn agents given one goal (\"obtain shell access\") found an unpatched path-traversal flaw in MONAI Label and used it for a root shell; the flaw is now CVE-2026-133968 (CVSS 9.8), with no patched release yet.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "title": "Agentic AI can already run multi-stage attacks with minimal human input — and no accepted way exists to measure the risk",
-   "source": "U.S. GAO",
-   "source_url": "https://www.gao.gov/products/gao-27-108458",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "GAO-27-108458 documents agentic AI carrying out multiple attack stages with minimal human input, finds no widely accepted criteria for measuring generative AI's offensive or defensive capabilities, and offers 16 policy options.",
-   "sections": [
-    {
-     "label": "1.4 Regulation & enforcement",
-     "anchor": "14-regulation--enforcement"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "title": "A major vendor's agent-identity platform reaches general availability — named identity, per-agent audit logs and a kill switch",
-   "source": "IBM",
-   "source_url": "https://newsroom.ibm.com/2026-10-27-ibm-introduces-identity-and-control-for-ai-agents,-securing-frontier-intelligence-for-the-enterprise?lnk=hpls2us",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "Agent Identity in watsonx Orchestrate gives every agent a verifiable identity in IBM Verify or Microsoft Entra, with OAuth token exchange scoped to user and agent; cross-platform discovery and sandboxed containment remain tech previews.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
   }
  ],
  "glossary": [
@@ -4049,6 +4063,10 @@
   {
    "term": "agentic commerce",
    "definition": "Buying, selling, or moving money by AI agents acting on a customer's behalf, without the customer executing each step. The use case behind the Federal Reserve's November 2026 warning that agents in retail accounts could not be verified as authentic or consented to."
+  },
+  {
+   "term": "agentic offensive framework",
+   "definition": "Software, originally built for authorised penetration testing, that lets an AI model plan attack steps, run hacking tools, read the results and decide what to try next (ARTEX, Cairn, PentAGI and similar). Three national cyber agencies confirmed in November 2026 that attackers are running them against real organisations, including critical infrastructure — exploiting familiar weaknesses at machine speed."
   },
   {
    "term": "agent instruction file",
