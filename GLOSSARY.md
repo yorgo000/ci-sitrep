@@ -29,6 +29,13 @@ on a customer's behalf, without the customer executing each step. The use
 case behind the Federal Reserve's November 2026 warning that agents in
 retail accounts could not be verified as authentic or consented to.
 
+**agentic offensive framework** — Software, originally built for authorised
+penetration testing, that lets an AI model plan attack steps, run hacking
+tools, read the results and decide what to try next (ARTEX, Cairn, PentAGI
+and similar). Three national cyber agencies confirmed in November 2026 that
+attackers are running them against real organisations, including critical
+infrastructure — exploiting familiar weaknesses at machine speed.
+
 **agent instruction file** — A file in a repository (AGENTS.md, CLAUDE.md,
 .cursor/rules, .github/copilot-instructions.md) that tells a coding agent how
 to behave in that project: conventions, test commands, project-specific
