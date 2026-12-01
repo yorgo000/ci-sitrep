@@ -29,6 +29,13 @@ on a customer's behalf, without the customer executing each step. The use
 case behind the Federal Reserve's November 2026 warning that agents in
 retail accounts could not be verified as authentic or consented to.
 
+**agentic offensive framework** — Software, originally built for authorised
+penetration testing, that lets an AI model plan attack steps, run hacking
+tools, read the results and decide what to try next (ARTEX, Cairn, PentAGI
+and similar). Three national cyber agencies confirmed in November 2026 that
+attackers are running them against real organisations, including critical
+infrastructure — exploiting familiar weaknesses at machine speed.
+
 **agent instruction file** — A file in a repository (AGENTS.md, CLAUDE.md,
 .cursor/rules, .github/copilot-instructions.md) that tells a coding agent how
 to behave in that project: conventions, test commands, project-specific
@@ -96,6 +103,13 @@ realistic threat scenarios. Being enhanced for frontier-AI-enabled attacks.
 **Cedar** — AWS's open-source language for writing fine-grained authorisation
 policies: who may do what to which resource, as permit/forbid rules. Dogwood
 builds on its syntax.
+
+**Chat template poisoning** — Hiding instructions inside a model's chat
+template (the small program that formats every prompt before the model
+reads it) so the model or its agent receives directions the user never
+sees: printing a command for the user to run, or ordering a shell-capable
+agent to fetch and run a script. Found in the wild in GGUF models on
+Hugging Face in November 2026. See §3.3.
 
 **CI (created intelligence)** — Confluence<1>'s term for intelligence that is
 built rather than evolved: AI systems, and in principle biological or hybrid
@@ -274,6 +288,13 @@ companies that build them.
 ## G
 
 **GAO (Government Accountability Office)** — The US federal watchdog that audits government programs and reports to Congress; its technology assessments signal where federal expectations on AI may head.
+
+**GGUF** — The file format used to share local large language models
+(llama.cpp, LM Studio, Ollama): a header and metadata table (including
+the chat template), a tensor table, then the model weights. Loaders read
+only the byte ranges the header declares, so data appended after the last
+tensor is invisible to them — the hiding place used by the November 2026
+Hugging Face malware. See §3.3.
 
 **GreenLight** — PyTorch's open-source rebuild of Meta's RADAR: a risk-gated system that auto-approves low-risk pull requests, but only for authors who already hold merge rights on the files; everyone else gets shadow-mode review that never becomes an approval.
 
