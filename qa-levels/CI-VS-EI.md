@@ -1,10 +1,10 @@
 # CI vs EI
 
-**As of Wednesday, November 18, 2026 · Version 1.1**
+**As of Monday, November 30, 2026 · Version 1.2**
 
 Every CI figure in the Landscape, set against its human equivalent — [EI, evolved intelligence](glossary.html#ei) — where one exists, and marked plainly where none does. A benchmark score on its own tells an executive nothing: 74.0 on one benchmark, 25.1% on another — good or bad? The answer only exists against the human baseline for the same task.
 
-A comparison counts only on the same task with the same metric, with the baseline population stated. A CI number from one study set against a human number from another is not a comparison. As of this edition: **3 complete pairs, 12 partial comparisons, 27 gaps**, across 42 classified items. Operations has no complete pair at all — every agent-reliability figure in the Landscape is measured against the task, never against a human doing the same task.
+A comparison counts only on the same task with the same metric, with the baseline population stated. A CI number from one study set against a human number from another is not a comparison. As of this edition: **3 complete pairs, 13 partial comparisons, 27 gaps**, across 43 classified items. Operations has no complete pair at all — every agent-reliability figure in the Landscape is measured against the task, never against a human doing the same task.
 
 The strongest pair: AI patches introduce **135** confirmed vulnerabilities against **12** for developers on the same issues (Sajadi, preprint). The largest gap: no benchmark in the Landscape measures a human reviewer against the same commits the agentic reviewers were tested on — so the 32.5–78.1% recall range has nothing to be judged against.
 
@@ -33,6 +33,7 @@ Two gaps carry a trap: SecureVibeBench and BugLedger build their tasks from case
 | Verification tax | Every +25% AI adoption cost **−1.5%** throughput and **−7.2%** delivery stability (2024) | Lower-adoption teams — correlational survey, compares adoption levels, not same-task performance | [Google DORA §1.2](index.html#ai-code-imposes-a-verification-tax-on-reviewers-google-dora) · 2024–2026 · ●●●○ Corroborated |
 | Audit time | Embedded-stack audit: **90 hours** | **9 months** (same team's prior audit) — but not a controlled benchmark: different target sets, and the AI run rediscovered only 40% of the flaws the human audit had disclosed | [Forescout §3.1](index.html#ai-cut-an-embedded-stack-audit-from-nine-months-to-90-hours) · 12 Nov 2026 · ●●○○ Reported |
 | Dose-response | Organisations at 81–100% AI-generated code ship vulnerable code at **3.4×** the rate of those at 1–20% | Organisations at 1–20% AI code — different organisations, not the same task | [SusVibes §4.5](index.html#a-post-hoc-review-lifts-working-and-secure-to-4756-at-25) · 2 Nov 2026 · vendor-commissioned · ●●○○ Reported |
+| PR acceptance | Agentic pull requests merged within 30 days: **32.7%** | Human pull requests: **84.4%** — same metric, different task mix (agentic pull requests are 2.6× larger and pointed at low-priority backlog) | [Chen & Stratton / LinearB §1.2](index.html#agents-raise-code-output-by-a-third-or-more-final-software) · Nov 2026 · vendor telemetry · ●●○○ Reported |
 
 ### Gaps
 
@@ -107,4 +108,5 @@ No complete pair yet. The composite the page exists to answer — total risk-adj
 
 - **v1.0 — 17 Nov 2026.** First edition: 3 complete pairs, 12 partial comparisons, 27 gaps, across 42 classified items. Baseline for movement.
 - **v1.1 — 18 Nov 2026.** Veracode error rate moved: ~45% → ~38% of AI code introduces a known flaw (security pass rate 55% → 62%, first movement in the series); still a gap — no human baseline published. Counts unchanged: 3 pairs / 12 partials / 27 gaps.
+- **v1.2 — 30 Nov 2026.** PR acceptance added as a Development partial (LinearB telemetry via §1.2): agentic pull requests merged within 30 days 32.7% against human 84.4% — same metric, different task mix. Counts: 3 pairs / 13 partials / 27 gaps, across 43 items.
 - When a figure moves, the change is logged here with the old and new values, and the pair's row is updated.
