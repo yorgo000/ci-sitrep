@@ -315,6 +315,13 @@
   .slim-bar .tools-btn svg { flex: none; }
   .slim-bar .tools-badge { font-weight: 400; font-size: 12px; opacity: 0.9; }
   .slim-bar .tools-badge[hidden] { display: none; }
+  /* Anchor landings (2026-11-30, Yorgo: a tile click landed
+     "nearby" — the bullet sat at the viewport's top edge, under
+     the slim bar): every id target in main carries a scroll
+     margin of the slim bar's height (~44px) plus a gap, so
+     scrollIntoView and native anchor jumps land the target
+     below the bar. QA adds the banner's visible height. */
+  main [id] { scroll-margin-top: calc(var(--qa-banner-h, 0px) + 56px); }
   #tools-scrim { position: fixed; inset: 0; background: rgba(26,26,26,0.45); z-index: 990; }
   .tools-drawer { position: fixed; top: 0; right: 0; width: min(420px, 92vw); height: 100vh; height: 100dvh; background: #faf6ef; border-left: 1px solid #ddd5c2; box-shadow: 0 8px 32px rgba(40,48,96,0.25); z-index: 1000; overflow-y: auto; transform: translateX(102%); transition: transform 200ms ease-out; padding: 14px 18px 32px; }
   .tools-drawer.open { transform: translateX(0); }
@@ -514,6 +521,11 @@
      settles into the wash. */
   details.landing-highlight, li.landing-highlight { background-color: #f6f0dd; box-shadow: inset 3px 0 0 #b3543f; animation: landing-pulse 1.4s ease-in-out 2; }
   @keyframes landing-pulse { 0%, 100% { background-color: #f6f0dd; } 50% { background-color: #e9dcb4; } }
+  /* Return marker (2026-11-30, Yorgo): coming Back to a page
+     marks the tile the reader clicked away from, in the same
+     wash + rust-bar language as the landing highlight, so the
+     eye finds it again. JS removes it after a few seconds. */
+  .tile.return-highlight, .cd-card.return-highlight { background-color: #f6f0dd; box-shadow: inset 3px 0 0 #b3543f; animation: landing-pulse 1.4s ease-in-out 2; }
   /* "Got it" (2026-11-23): the article-consumption button, first
      child of a changed article's body. Small and quiet — the same
      treatment as the filter panel's clear buttons — so it reads as
@@ -1233,7 +1245,7 @@
   nav.sidebar .hud-rail a { display: inline-flex; padding: 0; }
 
 </style>
-<script>try{if(/[?&]ignore-me=1/.test(location.search))localStorage.setItem('ci-sitrep-self-ignore','1');if(localStorage.getItem('ci-sitrep-self-ignore')==='1')window.goatcounter={no_onload:true};}catch(e){}</script><script data-goatcounter="https://ci-sitrep.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://ci-sitrep.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script type="speculationrules">
 {"prerender": [{"where": {"href_matches": "/*.html"}, "eagerness": "moderate"}], "prefetch": [{"urls": ["sitrep.html", "diff.html", "landscape.html", "instruments.html", "background.html"], "eagerness": "immediate"}]}
 </script>
@@ -2249,8 +2261,41 @@
       if (node.tagName === 'DETAILS' && !node.classList.contains('search-filter-panel')) node.open = true;
       node = node.parentElement;
     }
-    el.scrollIntoView();
     markLanding(el);
+    landOn(el, id);
+  }
+  // Deferred landing scroll (2026-11-30, Yorgo: a tile click
+  // landed "nearby", not on the bullet): the old immediate
+  // scrollIntoView ran before the minimap/filter passes and
+  // fonts settled layout, so growth above the target pushed it
+  // off. The scroll now waits two frames — after every
+  // synchronous init pass and, on the swap path, after swapTo
+  // completes — and a token lets a Back-restore claim the
+  // scroll instead (the restore bumps __ciLandingSeq,
+  // invalidating the pending landing). A one-time load
+  // corrective re-scrolls if fonts shifted layout and the
+  // reader has not scrolled away in the meantime.
+  function landOn(el, id) {
+    var token = (window.__ciLandingSeq = (window.__ciLandingSeq || 0) + 1);
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        if (window.__ciLandingSeq !== token) return;
+        el.scrollIntoView();
+        window.__ciLandedY = window.scrollY;
+        window.__ciLandedId = id;
+      });
+    });
+  }
+  if (!window.__ciLandingLoadGuard) {
+    window.__ciLandingLoadGuard = true;
+    window.addEventListener('load', function () {
+      var id = location.hash && location.hash.slice(1);
+      if (!id || window.__ciLandedId !== id) return;
+      if (typeof window.__ciLandedY !== 'number') return;
+      if (Math.abs(window.scrollY - window.__ciLandedY) > 4) return;
+      var el = document.getElementById(id);
+      if (el) el.scrollIntoView();
+    });
   }
   // Landing highlight (2026-11-25 Q4 verdict, Yorgo): a tile or
   // bottom-line click must let the reader identify the landed
@@ -3703,6 +3748,60 @@
   var cache = {};
   var lastPath = location.pathname;
   var navigating = false;
+  // Reader-place capture (2026-11-30, Yorgo: Back collapsed
+  // everything, so the tile he came from had to be hunted for
+  // again): leaving a page records scrollY, the open sections
+  // and <details> (by id), and the tile clicked away from. The
+  // state rides in history.state for the swap Back path and is
+  // mirrored to sessionStorage (per page URL) for a full-load
+  // Back. Capture reads the live DOM, so it runs at
+  // navigate-away / pagehide, after the init passes have given
+  // every heading and article its id.
+  var lastFromTile = null;
+  function navKey() {
+    return 'ci-sitrep-navstate:' + location.pathname + location.search;
+  }
+  function captureNavState(fromTile) {
+    var open = { sections: [], details: [] };
+    document.querySelectorAll('main h2[id], main h3[id], main h4[id], main h5[id], main h6[id]').forEach(function (h) {
+      if (!h.classList.contains('collapsed')) open.sections.push(h.id);
+    });
+    document.querySelectorAll('main details[id]').forEach(function (d) {
+      if (d.open) open.details.push(d.id);
+    });
+    return { ciSwap: true, scrollY: window.scrollY, open: open,
+             fromTile: fromTile || null };
+  }
+  function saveNavState(st) {
+    try { sessionStorage.setItem(navKey(), JSON.stringify(st)); }
+    catch (e) { /* storage unavailable: swap path still works */ }
+  }
+  function applyNavState(st) {
+    if (!st || !st.open) return;
+    (st.open.sections || []).forEach(function (id) {
+      var h = document.getElementById(id);
+      if (h && h.classList) h.classList.remove('collapsed');
+    });
+    (st.open.details || []).forEach(function (id) {
+      var d = document.getElementById(id);
+      if (d && d.tagName === 'DETAILS') d.open = true;
+    });
+  }
+  function markReturnTile(id) {
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (!el || !el.classList) return;
+    document.querySelectorAll('.return-highlight').forEach(function (n) {
+      n.classList.remove('return-highlight');
+    });
+    el.classList.add('return-highlight');
+    setTimeout(function () { el.classList.remove('return-highlight'); }, 3000);
+  }
+  function claimScroll() {
+    // Invalidate any pending hash-landing scroll (landOn in the
+    // page init): a Back-restore owns the scroll position.
+    window.__ciLandingSeq = (window.__ciLandingSeq || 0) + 1;
+  }
   // Fix round (2026-11-25, Yorgo: "somehow the 'loading' line has
   // disappeared"): the bar used to live only for the fetch duration
   // — 11ms on a warm-cache fetch, 0ms on a cache hit (created and
@@ -3757,7 +3856,7 @@
       el.remove();
     }
   }
-  function swapTo(url, html, restoreScroll) {
+  function swapTo(url, html, restoreScroll, restoreState) {
     var doc = new DOMParser().parseFromString(html, 'text/html');
     if (!doc.body || !doc.head) throw new Error('unparseable page');
     var sidebar = document.querySelector('nav.sidebar');
@@ -3770,22 +3869,35 @@
     window.__ciSwapNav = true;
     rerunScripts(doc);
     lastPath = new URL(url).pathname;
+    lastFromTile = null;
     var sb = document.querySelector('nav.sidebar');
     if (sb) sb.scrollTop = sidebarScroll;
+    if (restoreState) {
+      // Back-restore (2026-11-30): the init just collapsed
+      // everything; re-apply the reader's open sections/details
+      // BEFORE scrolling (opening changes layout height), and
+      // claim the scroll from any pending hash landing.
+      claimScroll();
+      applyNavState(restoreState);
+    }
     if (restoreScroll != null) window.scrollTo(0, restoreScroll);
     else if (!location.hash) window.scrollTo(0, 0);
-    // With a hash, the page init's expandForAnchor already landed
-    // on the target (it ran during rerunScripts, after the URL was
-    // pushed) — the same landing as a fresh load.
+    if (restoreState && restoreState.fromTile) markReturnTile(restoreState.fromTile);
+    // With a hash (and no restore), the page init's
+    // expandForAnchor lands on the target: its scroll is
+    // deferred two frames (landOn), so it runs after this swap
+    // completes and layout settles — the same landing as a
+    // fresh load.
   }
-  function navigate(url, push, restoreScroll) {
+  function navigate(url, push, restoreScroll, restoreState, fromTile) {
     if (navigating) return;
     navigating = true;
     ensureBar();
     if (push) {
+      var st = captureNavState(fromTile);
+      saveNavState(st);
       try {
-        history.replaceState(
-          { ciSwap: true, scrollY: window.scrollY }, '');
+        history.replaceState(st, '');
         history.pushState({ ciSwap: true, scrollY: 0 }, '', url);
       } catch (e) { /* history unavailable: swap anyway */ }
     }
@@ -3796,7 +3908,7 @@
       var wait = Math.max(0, MIN_MS - (Date.now() - barShownAt));
       setTimeout(function () {
         try {
-          swapTo(url, html, restoreScroll);
+          swapTo(url, html, restoreScroll, restoreState);
         } catch (e) {
           hideBar();
           navigating = false;
@@ -3850,21 +3962,63 @@
     if (a.hasAttribute('download')) return;
     var href = a.getAttribute('href') || '';
     if (!href || href.charAt(0) === '#') return;
+    var card = a.closest ? a.closest('.tile, .cd-card') : null;
+    lastFromTile = (card && card.id) ? card.id : null;
     var url = ciSwapTarget(a.href, location.href);
     if (!url) return;
     e.preventDefault();
-    navigate(url, true, null);
+    navigate(url, true, null, null, lastFromTile);
   }, true);
   window.addEventListener('popstate', function (e) {
     if (location.pathname === lastPath) return;
-    var restore = (e.state && typeof e.state.scrollY === 'number')
-      ? e.state.scrollY : 0;
-    navigate(location.href, false, restore);
+    var st = e.state || {};
+    var restore = (typeof st.scrollY === 'number') ? st.scrollY : 0;
+    navigate(location.href, false, restore, st.open ? st : null, null);
   });
   try {
     history.replaceState(
       { ciSwap: true, scrollY: window.scrollY }, '');
   } catch (e) { /* history unavailable */ }
+  window.addEventListener('pagehide', function () {
+    // Full unload (a non-swap link, reload, tab close): keep
+    // the reader's place for a full-load Back. lastFromTile is
+    // the last tile/card clicked on this page, if any.
+    saveNavState(captureNavState(lastFromTile));
+  });
+  // Full-load Back/Forward (2026-11-30): the browser restores
+  // scroll natively, but the init has collapsed everything, so
+  // the native position lands wrong. When this load is a
+  // back/forward navigation and this page's state was saved,
+  // re-apply it once the init has run (DOMContentLoaded),
+  // claim the scroll from any pending hash landing, and mark
+  // the tile the reader came from. A fresh direct visit never
+  // restores — the collapsed opening stands for new arrivals.
+  var navType = 'navigate';
+  try {
+    var navEntries = performance.getEntriesByType('navigation');
+    if (navEntries && navEntries[0] && navEntries[0].type) navType = navEntries[0].type;
+    else if (performance.navigation && performance.navigation.type === 2) navType = 'back_forward';
+  } catch (e) { /* performance unavailable */ }
+  if (navType === 'back_forward') {
+    var savedState = null;
+    try { savedState = JSON.parse(sessionStorage.getItem(navKey()) || 'null'); }
+    catch (e) { /* storage unavailable */ }
+    if (savedState && savedState.open) {
+      var restoreFullLoad = function () {
+        claimScroll();
+        applyNavState(savedState);
+        if (typeof savedState.scrollY === 'number') window.scrollTo(0, savedState.scrollY);
+        if (savedState.fromTile) markReturnTile(savedState.fromTile);
+        try { history.replaceState(savedState, ''); }
+        catch (e) { /* history unavailable */ }
+      };
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', restoreFullLoad);
+      } else {
+        restoreFullLoad();
+      }
+    }
+  }
 })();
 </script>
 
