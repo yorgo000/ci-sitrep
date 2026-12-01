@@ -315,6 +315,13 @@
   .slim-bar .tools-btn svg { flex: none; }
   .slim-bar .tools-badge { font-weight: 400; font-size: 12px; opacity: 0.9; }
   .slim-bar .tools-badge[hidden] { display: none; }
+  /* Anchor landings (2026-11-30, Yorgo: a tile click landed
+     "nearby" — the bullet sat at the viewport's top edge, under
+     the slim bar): every id target in main carries a scroll
+     margin of the slim bar's height (~44px) plus a gap, so
+     scrollIntoView and native anchor jumps land the target
+     below the bar. QA adds the banner's visible height. */
+  main [id] { scroll-margin-top: calc(var(--qa-banner-h, 0px) + 56px); }
   #tools-scrim { position: fixed; inset: 0; background: rgba(26,26,26,0.45); z-index: 990; }
   .tools-drawer { position: fixed; top: 0; right: 0; width: min(420px, 92vw); height: 100vh; height: 100dvh; background: #faf6ef; border-left: 1px solid #ddd5c2; box-shadow: 0 8px 32px rgba(40,48,96,0.25); z-index: 1000; overflow-y: auto; transform: translateX(102%); transition: transform 200ms ease-out; padding: 14px 18px 32px; }
   .tools-drawer.open { transform: translateX(0); }
@@ -514,6 +521,11 @@
      settles into the wash. */
   details.landing-highlight, li.landing-highlight { background-color: #f6f0dd; box-shadow: inset 3px 0 0 #b3543f; animation: landing-pulse 1.4s ease-in-out 2; }
   @keyframes landing-pulse { 0%, 100% { background-color: #f6f0dd; } 50% { background-color: #e9dcb4; } }
+  /* Return marker (2026-11-30, Yorgo): coming Back to a page
+     marks the tile the reader clicked away from, in the same
+     wash + rust-bar language as the landing highlight, so the
+     eye finds it again. JS removes it after a few seconds. */
+  .tile.return-highlight, .cd-card.return-highlight { background-color: #f6f0dd; box-shadow: inset 3px 0 0 #b3543f; animation: landing-pulse 1.4s ease-in-out 2; }
   /* "Got it" (2026-11-23): the article-consumption button, first
      child of a changed article's body. Small and quiet — the same
      treatment as the filter panel's clear buttons — so it reads as
@@ -1233,7 +1245,7 @@
   nav.sidebar .hud-rail a { display: inline-flex; padding: 0; }
 
 </style>
-<script>try{if(/[?&]ignore-me=1/.test(location.search))localStorage.setItem('ci-sitrep-self-ignore','1');if(localStorage.getItem('ci-sitrep-self-ignore')==='1')window.goatcounter={no_onload:true};}catch(e){}</script><script data-goatcounter="https://ci-sitrep.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://ci-sitrep.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script type="speculationrules">
 {"prerender": [{"where": {"href_matches": "/*.html"}, "eagerness": "moderate"}], "prefetch": [{"urls": ["sitrep.html", "diff.html", "landscape.html", "instruments.html", "background.html"], "eagerness": "immediate"}]}
 </script>
@@ -1311,7 +1323,7 @@
 <p>Every article carries a confidence rating — a dots score for how much confidence you can place in its finding. See the legend on the main page for what each level means.</p>
 <h3 id="about-how-this-is-made">How this is made</h3>
 <p>CI SITREP is a Right-Time Situational Awareness Tool, published by Confluence&lt;1&gt;. It exists so that we only need to monitor one SITREP — and now we're letting you in on it too.</p>
-<p>It takes a lot to put together. The report opened to the public on November 12, 2026; since then we have reviewed 983 sources and kept 100 of them — a 10.2% acceptance rate. Most of what we review doesn't clear the bar. The result is 150 findings, every one confidence-rated (47% Established or Corroborated), drawn from 346 source links, every one verified live. Before anything publishes, it passes 92 automated checks. The work is done by 6 CII's (AI agents) — research, editing, publishing — working under an editing team with 39 years of cumulative experience building critical systems for finance.</p>
+<p>It takes a lot to put together. The report opened to the public on November 12, 2026; since then we have reviewed 1041 sources and kept 107 of them — a 10.3% acceptance rate. Most of what we review doesn't clear the bar. The result is 150 findings, every one confidence-rated (47% Established or Corroborated), drawn from 346 source links, every one verified live. Before anything publishes, it passes 92 automated checks. The work is done by 6 CII's (AI agents) — research, editing, publishing — working under an editing team with 39 years of cumulative experience building critical systems for finance.</p>
 <p><strong>How we choose what to look at.</strong> There is no fixed list of sources to defend. The radar runs fresh every morning across the four sections — PNL, CIC (Agentic Staff), Codebase Certification, Code Sanitizing Pre-commit — and everything found is judged against one bar: would it change what our clients need to do? Vetting happens on the fly, at intake. Reader suggestions are open: write to ci-sitrep@confluence1.com.</p>
 <p><strong>What gets in.</strong> One bar: could this change how a firm building critical systems in finance should act — its offerings, its controls, its budget, its risk posture? Routine news, vendor marketing, and minor updates don't clear it. The scope is created intelligence in code and finance, US evidence first; UK, EU, and APAC items enter when they bear on US firms and are labelled with their jurisdiction. Every finding is confidence-rated, every source link is verified live before it publishes, and where the evidence is thin we say so rather than fill the gap. What we consider and leave out — with the reason — is listed on <a href="not-included.html">What didn't make it</a>.</p>
 <p><strong>What it is for.</strong> Advising the finance industry on critical technologies and building the critical systems that they depend on. It is designed to be useful to elite operators — people with profit-and-loss responsibility who need the information that sits behind the good calls - and nothing they don't need.</p>
@@ -1408,7 +1420,7 @@
 <hr />
 <h3 id="self-audit-source-review-funnel">Source review funnel</h3>
 <p>The daily watch reviews far more than it publishes. The bar for entry is whether a finding could change how a firm building critical systems in finance should act — routine news, vendor marketing, and minor updates do not qualify.</p>
-<p>Source-review tracking runs from November 12, 2026, when the report opened to the public. In that window the daily watch has reviewed <strong>983</strong> sources and added <strong>100</strong> new articles (updating <strong>32</strong> existing ones). That is a 10.2% acceptance rate — most of what is reviewed does not clear the bar for entry.</p>
+<p>Source-review tracking runs from November 12, 2026, when the report opened to the public. In that window the daily watch has reviewed <strong>1041</strong> sources and added <strong>107</strong> new articles (updating <strong>33</strong> existing ones). That is a 10.3% acceptance rate — most of what is reviewed does not clear the bar for entry.</p>
 <table>
 <thead>
 <tr>
@@ -1420,6 +1432,13 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>2026-11-30</td>
+<td>58</td>
+<td>7</td>
+<td>1</td>
+<td>7 added: Chen &amp; Stratton review-bottleneck study + LinearB telemetry (§1.2); McKinsey Global Banking Annual Review 2026 estimated returns (§1.2); FINRA ARTEX alert (§2.5); Wiz ARTEX-Harvester campaign (§2.5); Yang et al. allow-rule elicitation (§2.5); Convex marketplace skill classifier evasion (§3.3); Malspark malicious GGUF models (§3.3). 1 updated: LiteLLM CVE-2026-40217 KEV listing (due 2 Dec 2026). Fed/OCC/FDIC AI RFI re-checked 30 Nov via Federal Register API, still unpublished. CISA KEV latest additions 27 Nov, none AI-relevant in window. REJECTED +8. Glossary +2 (chat template poisoning, GGUF). CI vs EI v1.2: PR acceptance partial D28 (32.7% vs 84.4%). Census 143→150 articles / 39→42 feed / 176→183 rows. Verify 92 passed, 0 failures.</td>
+</tr>
 <tr>
 <td>2026-11-29</td>
 <td>54</td>
@@ -1468,13 +1487,6 @@
 <td>1</td>
 <td>1</td>
 <td>Morning catch-up (04:30-08:00 ET window + two 23 Nov items the main run missed): 1 new article - Anthropic Claude Ship (23 Nov, three agents take a PR through review, fixes and policy-based approval; Code Review GA, PR Steward + Claude Approvals beta; observe-only mode recommended; not available to Zero Data Retention/HIPAA/CMEK orgs) in §3.4.3 + §1.2.3 Layer C row + §3.4.3 intro. 1 article updated - Cairn/MONAI Label zero-day (CVE-2026-133968): 0.8.6 patch released 22 Nov, CISA KEV listing 23 Nov (federal agencies due 26 Nov); superseded 'no patched release yet' clause to ARCHIVE.md; §2.5 patch-window bullet updated. Glossary +5 (BOD, Claude Approvals, Claude Ship, KEV, PR Steward). Dashboard unchanged (no headline number moved); CI-vs-EI unchanged (no new human baseline). Verify: 55 pass, 0 fail; 11 warnings reviewed (10 verb-opener flags all pre-existing false positives; 23 curl link failures all pre-existing bot-protected/rate-limited incl. GitHub 429 on the Matt Goodrich link, new links 200 + browser-verified). Reviewed but below bar: DXC Frontier Code Assurance (24 Nov, managed service launch, no independent data); bank-liability secondaries (MacObserver/LinkedIn/Nexfinity/Winzheng rehashes of the 19 Nov article; PNC effective 19 Dec from a secondary aggregator, not added); Maze Code full launch (19 Nov, vendor launch, no independent data); Detectify Agentic Tooling (16 Nov, vendor launch); Pervaziv Cortex AI Repository Defense (18 Nov, vendor launch); Escape Continuous AI Pentesting (19 Nov, vendor launch); Diffreview (2 Nov, niche OSS tool); AutoGPT CVEs 24 Nov (niche framework vulns, pattern documented); ClawSecure skill audit (single skill, self-reported scanner); XHack pentesting guide (vendor guide); Capsule agentic-threat report (already below bar 23 Nov); Langflow MCP CVE-2026-105740 (niche); OpenAI 18 Nov email-forwarding misalignment report (lab incident, scripts never ran, pattern already documented); Check Point Black Hat agent-framework CVEs (Aug 2026 research, secondary blog with Codex marketing angle). No new reader mail. Fed AI RFI re-checked by main run 24 Nov (still unpublished).</td>
-</tr>
-<tr>
-<td>2026-11-24</td>
-<td>46</td>
-<td>3</td>
-<td>1</td>
-<td>3 new items: FrontierBreach benchmark (PromptArmor, 18 Nov - hidden instructions succeed 34.9% across 21 models, 45.5% via skills, 63.2% for code execution; finance 38.3%) in §3.6 + prose + Sources + See also (§3.4.3, §2.1); OX 'Plug and Pray' (23 Nov - 22% of flagged MCP servers prompt injection/tool poisoning, 83% of 834 unverifiable, 44% of 179 flagged Skills exfiltrate) in §2.1 + Sources + See also; Shirudo (Cisco+OpenAI, 23 Nov - signed eBPF shields, Codex demo vs Java4Shell) as §2.3 table row + Sources. Wells Fargo Section 15 took effect today: WWW dated item removed, §3.4.2 article tense updated, landing feed entry added (joins article via TechCrunch primary). 17 feed entries dated 16 Nov aged out. Glossary +3 (Agent Skill, Attack success rate, eBPF). Fed AI RFI re-checked (Federal Register API, 0 Fed AI docs Nov 2026) - still unpublished; §2.5 date updated to 24 Nov. Dashboard unchanged (no headline number moved); CI-vs-EI unchanged (no new human baseline). Verify: 55 pass, 0 fail; 11 warnings reviewed (10 verb-opener flags all pre-existing false positives; 23 curl link failures all pre-existing bot-protected/rate-limited, new links 200). Feed: 57/61 tagged (Shirudo row unfiltered, as with Devin/CodeCheck rows). Reviewed but below bar: Cequence Agentic AI Security Index (23 Nov, vendor telemetry on web agent traffic; agents-act trend already documented); AWS MCP bulletins 2026-184/185 (16 Nov, fixes shipped Jun/Jul, pattern documented); Kubeshark MCP CVE-2026-129235 (niche); Snyk Evo MCP Governance (9 Nov, vendor feature, no independent data); Uvik benchmark synthesis (2 Nov, secondary synthesis); A.S.E 2.0 dev.to secondary (already in report); OCC Bulletin 2026-54 secondaries (already a §3.4.2 article); bank-liability secondaries (already covered 19 Nov).</td>
 </tr>
 </tbody>
 </table>
@@ -2070,9 +2082,9 @@ have had to fix it.</p>
 <p>The tools built from this research — and the whitepapers behind them — live in <a href="instruments.html">Instruments</a>.</p>
 <h3 id="ci-vs-ei">CI vs EI</h3>
 <p class="full-page-link"><a href="ci-vs-ei.html">Full page &rarr;</a></p>
-<p><strong>As of Wednesday, November 18, 2026 · Version 1.1</strong></p>
+<p><strong>As of Monday, November 30, 2026 · Version 1.2</strong></p>
 <p>Every CI figure in the Landscape, set against its human equivalent — <a href="glossary.html#ei">EI, evolved intelligence</a> — where one exists, and marked plainly where none does. A benchmark score on its own tells an executive nothing: 74.0 on one benchmark, 25.1% on another — good or bad? The answer only exists against the human baseline for the same task.</p>
-<p>A comparison counts only on the same task with the same metric, with the baseline population stated. A CI number from one study set against a human number from another is not a comparison. As of this edition: <strong>3 complete pairs, 12 partial comparisons, 27 gaps</strong>, across 42 classified items. Operations has no complete pair at all — every agent-reliability figure in the Landscape is measured against the task, never against a human doing the same task.</p>
+<p>A comparison counts only on the same task with the same metric, with the baseline population stated. A CI number from one study set against a human number from another is not a comparison. As of this edition: <strong>3 complete pairs, 13 partial comparisons, 27 gaps</strong>, across 43 classified items. Operations has no complete pair at all — every agent-reliability figure in the Landscape is measured against the task, never against a human doing the same task.</p>
 <p>The strongest pair: AI patches introduce <strong>135</strong> confirmed vulnerabilities against <strong>12</strong> for developers on the same issues (Sajadi, preprint). The largest gap: no benchmark in the Landscape measures a human reviewer against the same commits the agentic reviewers were tested on — so the 32.5–78.1% recall range has nothing to be judged against.</p>
 <p>CI figures read in rust, human figures in navy — the same colours as SITREP. Every row links to the article in the Landscape that evidences it; the article's Source line takes you to the primary source. Rows are ordered: complete pairs first, then partial comparisons, then figures with no human baseline published.</p>
 <h5 id="ci-vs-ei-development">Development</h5>
@@ -2160,6 +2172,12 @@ have had to fix it.</p>
 <td>Organisations at 81–100% AI-generated code ship vulnerable code at <strong>3.4×</strong> the rate of those at 1–20%</td>
 <td>Organisations at 1–20% AI code — different organisations, not the same task</td>
 <td><a href="landscape.html#a-post-hoc-review-lifts-working-and-secure-to-4756-at-25">SusVibes §4.5</a> · 2 Nov 2026 · vendor-commissioned · ●●○○ Reported</td>
+</tr>
+<tr>
+<td>PR acceptance</td>
+<td>Agentic pull requests merged within 30 days: <strong>32.7%</strong></td>
+<td>Human pull requests: <strong>84.4%</strong> — same metric, different task mix (agentic pull requests are 2.6× larger and pointed at low-priority backlog)</td>
+<td><a href="landscape.html#agents-raise-code-output-by-a-third-or-more-final-software">Chen &amp; Stratton / LinearB §1.2</a> · Nov 2026 · vendor telemetry · ●●○○ Reported</td>
 </tr>
 </tbody>
 </table>
@@ -2430,6 +2448,7 @@ have had to fix it.</p>
 <ul>
 <li><strong>v1.0 — 17 Nov 2026.</strong> First edition: 3 complete pairs, 12 partial comparisons, 27 gaps, across 42 classified items. Baseline for movement.</li>
 <li><strong>v1.1 — 18 Nov 2026.</strong> Veracode error rate moved: ~45% → ~38% of AI code introduces a known flaw (security pass rate 55% → 62%, first movement in the series); still a gap — no human baseline published. Counts unchanged: 3 pairs / 12 partials / 27 gaps.</li>
+<li><strong>v1.2 — 30 Nov 2026.</strong> PR acceptance added as a Development partial (LinearB telemetry via §1.2): agentic pull requests merged within 30 days 32.7% against human 84.4% — same metric, different task mix. Counts: 3 pairs / 13 partials / 27 gaps, across 43 items.</li>
 <li>When a figure moves, the change is logged here with the old and new values, and the pair's row is updated.</li>
 </ul>
 <h3 id="theses">Foundational theses</h3>
@@ -3841,8 +3860,41 @@ have had to fix it.</p>
       if (node.tagName === 'DETAILS' && !node.classList.contains('search-filter-panel')) node.open = true;
       node = node.parentElement;
     }
-    el.scrollIntoView();
     markLanding(el);
+    landOn(el, id);
+  }
+  // Deferred landing scroll (2026-11-30, Yorgo: a tile click
+  // landed "nearby", not on the bullet): the old immediate
+  // scrollIntoView ran before the minimap/filter passes and
+  // fonts settled layout, so growth above the target pushed it
+  // off. The scroll now waits two frames — after every
+  // synchronous init pass and, on the swap path, after swapTo
+  // completes — and a token lets a Back-restore claim the
+  // scroll instead (the restore bumps __ciLandingSeq,
+  // invalidating the pending landing). A one-time load
+  // corrective re-scrolls if fonts shifted layout and the
+  // reader has not scrolled away in the meantime.
+  function landOn(el, id) {
+    var token = (window.__ciLandingSeq = (window.__ciLandingSeq || 0) + 1);
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        if (window.__ciLandingSeq !== token) return;
+        el.scrollIntoView();
+        window.__ciLandedY = window.scrollY;
+        window.__ciLandedId = id;
+      });
+    });
+  }
+  if (!window.__ciLandingLoadGuard) {
+    window.__ciLandingLoadGuard = true;
+    window.addEventListener('load', function () {
+      var id = location.hash && location.hash.slice(1);
+      if (!id || window.__ciLandedId !== id) return;
+      if (typeof window.__ciLandedY !== 'number') return;
+      if (Math.abs(window.scrollY - window.__ciLandedY) > 4) return;
+      var el = document.getElementById(id);
+      if (el) el.scrollIntoView();
+    });
   }
   // Landing highlight (2026-11-25 Q4 verdict, Yorgo): a tile or
   // bottom-line click must let the reader identify the landed
@@ -5295,6 +5347,60 @@ have had to fix it.</p>
   var cache = {};
   var lastPath = location.pathname;
   var navigating = false;
+  // Reader-place capture (2026-11-30, Yorgo: Back collapsed
+  // everything, so the tile he came from had to be hunted for
+  // again): leaving a page records scrollY, the open sections
+  // and <details> (by id), and the tile clicked away from. The
+  // state rides in history.state for the swap Back path and is
+  // mirrored to sessionStorage (per page URL) for a full-load
+  // Back. Capture reads the live DOM, so it runs at
+  // navigate-away / pagehide, after the init passes have given
+  // every heading and article its id.
+  var lastFromTile = null;
+  function navKey() {
+    return 'ci-sitrep-navstate:' + location.pathname + location.search;
+  }
+  function captureNavState(fromTile) {
+    var open = { sections: [], details: [] };
+    document.querySelectorAll('main h2[id], main h3[id], main h4[id], main h5[id], main h6[id]').forEach(function (h) {
+      if (!h.classList.contains('collapsed')) open.sections.push(h.id);
+    });
+    document.querySelectorAll('main details[id]').forEach(function (d) {
+      if (d.open) open.details.push(d.id);
+    });
+    return { ciSwap: true, scrollY: window.scrollY, open: open,
+             fromTile: fromTile || null };
+  }
+  function saveNavState(st) {
+    try { sessionStorage.setItem(navKey(), JSON.stringify(st)); }
+    catch (e) { /* storage unavailable: swap path still works */ }
+  }
+  function applyNavState(st) {
+    if (!st || !st.open) return;
+    (st.open.sections || []).forEach(function (id) {
+      var h = document.getElementById(id);
+      if (h && h.classList) h.classList.remove('collapsed');
+    });
+    (st.open.details || []).forEach(function (id) {
+      var d = document.getElementById(id);
+      if (d && d.tagName === 'DETAILS') d.open = true;
+    });
+  }
+  function markReturnTile(id) {
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (!el || !el.classList) return;
+    document.querySelectorAll('.return-highlight').forEach(function (n) {
+      n.classList.remove('return-highlight');
+    });
+    el.classList.add('return-highlight');
+    setTimeout(function () { el.classList.remove('return-highlight'); }, 3000);
+  }
+  function claimScroll() {
+    // Invalidate any pending hash-landing scroll (landOn in the
+    // page init): a Back-restore owns the scroll position.
+    window.__ciLandingSeq = (window.__ciLandingSeq || 0) + 1;
+  }
   // Fix round (2026-11-25, Yorgo: "somehow the 'loading' line has
   // disappeared"): the bar used to live only for the fetch duration
   // — 11ms on a warm-cache fetch, 0ms on a cache hit (created and
@@ -5349,7 +5455,7 @@ have had to fix it.</p>
       el.remove();
     }
   }
-  function swapTo(url, html, restoreScroll) {
+  function swapTo(url, html, restoreScroll, restoreState) {
     var doc = new DOMParser().parseFromString(html, 'text/html');
     if (!doc.body || !doc.head) throw new Error('unparseable page');
     var sidebar = document.querySelector('nav.sidebar');
@@ -5362,22 +5468,35 @@ have had to fix it.</p>
     window.__ciSwapNav = true;
     rerunScripts(doc);
     lastPath = new URL(url).pathname;
+    lastFromTile = null;
     var sb = document.querySelector('nav.sidebar');
     if (sb) sb.scrollTop = sidebarScroll;
+    if (restoreState) {
+      // Back-restore (2026-11-30): the init just collapsed
+      // everything; re-apply the reader's open sections/details
+      // BEFORE scrolling (opening changes layout height), and
+      // claim the scroll from any pending hash landing.
+      claimScroll();
+      applyNavState(restoreState);
+    }
     if (restoreScroll != null) window.scrollTo(0, restoreScroll);
     else if (!location.hash) window.scrollTo(0, 0);
-    // With a hash, the page init's expandForAnchor already landed
-    // on the target (it ran during rerunScripts, after the URL was
-    // pushed) — the same landing as a fresh load.
+    if (restoreState && restoreState.fromTile) markReturnTile(restoreState.fromTile);
+    // With a hash (and no restore), the page init's
+    // expandForAnchor lands on the target: its scroll is
+    // deferred two frames (landOn), so it runs after this swap
+    // completes and layout settles — the same landing as a
+    // fresh load.
   }
-  function navigate(url, push, restoreScroll) {
+  function navigate(url, push, restoreScroll, restoreState, fromTile) {
     if (navigating) return;
     navigating = true;
     ensureBar();
     if (push) {
+      var st = captureNavState(fromTile);
+      saveNavState(st);
       try {
-        history.replaceState(
-          { ciSwap: true, scrollY: window.scrollY }, '');
+        history.replaceState(st, '');
         history.pushState({ ciSwap: true, scrollY: 0 }, '', url);
       } catch (e) { /* history unavailable: swap anyway */ }
     }
@@ -5388,7 +5507,7 @@ have had to fix it.</p>
       var wait = Math.max(0, MIN_MS - (Date.now() - barShownAt));
       setTimeout(function () {
         try {
-          swapTo(url, html, restoreScroll);
+          swapTo(url, html, restoreScroll, restoreState);
         } catch (e) {
           hideBar();
           navigating = false;
@@ -5442,21 +5561,63 @@ have had to fix it.</p>
     if (a.hasAttribute('download')) return;
     var href = a.getAttribute('href') || '';
     if (!href || href.charAt(0) === '#') return;
+    var card = a.closest ? a.closest('.tile, .cd-card') : null;
+    lastFromTile = (card && card.id) ? card.id : null;
     var url = ciSwapTarget(a.href, location.href);
     if (!url) return;
     e.preventDefault();
-    navigate(url, true, null);
+    navigate(url, true, null, null, lastFromTile);
   }, true);
   window.addEventListener('popstate', function (e) {
     if (location.pathname === lastPath) return;
-    var restore = (e.state && typeof e.state.scrollY === 'number')
-      ? e.state.scrollY : 0;
-    navigate(location.href, false, restore);
+    var st = e.state || {};
+    var restore = (typeof st.scrollY === 'number') ? st.scrollY : 0;
+    navigate(location.href, false, restore, st.open ? st : null, null);
   });
   try {
     history.replaceState(
       { ciSwap: true, scrollY: window.scrollY }, '');
   } catch (e) { /* history unavailable */ }
+  window.addEventListener('pagehide', function () {
+    // Full unload (a non-swap link, reload, tab close): keep
+    // the reader's place for a full-load Back. lastFromTile is
+    // the last tile/card clicked on this page, if any.
+    saveNavState(captureNavState(lastFromTile));
+  });
+  // Full-load Back/Forward (2026-11-30): the browser restores
+  // scroll natively, but the init has collapsed everything, so
+  // the native position lands wrong. When this load is a
+  // back/forward navigation and this page's state was saved,
+  // re-apply it once the init has run (DOMContentLoaded),
+  // claim the scroll from any pending hash landing, and mark
+  // the tile the reader came from. A fresh direct visit never
+  // restores — the collapsed opening stands for new arrivals.
+  var navType = 'navigate';
+  try {
+    var navEntries = performance.getEntriesByType('navigation');
+    if (navEntries && navEntries[0] && navEntries[0].type) navType = navEntries[0].type;
+    else if (performance.navigation && performance.navigation.type === 2) navType = 'back_forward';
+  } catch (e) { /* performance unavailable */ }
+  if (navType === 'back_forward') {
+    var savedState = null;
+    try { savedState = JSON.parse(sessionStorage.getItem(navKey()) || 'null'); }
+    catch (e) { /* storage unavailable */ }
+    if (savedState && savedState.open) {
+      var restoreFullLoad = function () {
+        claimScroll();
+        applyNavState(savedState);
+        if (typeof savedState.scrollY === 'number') window.scrollTo(0, savedState.scrollY);
+        if (savedState.fromTile) markReturnTile(savedState.fromTile);
+        try { history.replaceState(savedState, ''); }
+        catch (e) { /* history unavailable */ }
+      };
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', restoreFullLoad);
+      } else {
+        restoreFullLoad();
+      }
+    }
+  }
 })();
 </script>
 
