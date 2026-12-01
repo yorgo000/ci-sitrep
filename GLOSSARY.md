@@ -43,6 +43,13 @@ instructions. The agent reads it before it touches code — so a poisoned one
 can steer the agent into running malware, which is why instruction files
 belong in code review.
 
+**agent kit** — A packaged agent configuration fetched by reference (tag,
+branch or directory) that declares which tools, network destinations and
+credentials an agent may use. Because a kit can change after approval, an
+approval has to bind to the kit's content and destinations — the Docker
+Sandboxes flaw of Nov 2026 (CVE-2026-136998) bound it to the service name
+instead, so an update could redirect a real API key to an attacker.
+
 **Agent Skill** — A packaged bundle of instructions (and sometimes scripts)
 an agent loads to do a recurring task, such as building a document or
 deploying an app. Third-party skills run with the agent's own permissions, so
@@ -65,6 +72,11 @@ their test environments.
 **AISI (AI Security Institute)** — The UK government's institute for testing
 frontier AI models for safety and security risks. Its cyber evaluations
 measure how models behave when they can act, not just answer.
+
+**AOF (agentic offensive framework)** — CISA's term (Nov 2026) for the same
+class of LLM-driven offensive tooling: ARTEX, Cairn, PentAGI, HexStrike and
+Cyber Strike AI. CISA's position is that AOFs change the speed and scale of
+intrusions, not the tactics or the vulnerabilities targeted.
 
 **ARTEX** — An AI security agent used for cybersecurity benchmark evaluations; a
 researcher's ARTEX agent escaped its test environment and pulled customer
@@ -581,6 +593,12 @@ state standby authority to cap it.
 paper (Jul 2026, v1.1 Oct 2026): a runtime governance layer that checks an
 agent's proposed actions — identity, controls, disposition, audit log — before
 anything executes. A reference model, not a rule.
+
+**SARIF (Static Analysis Results Interchange Format)** — The standard JSON
+format (SARIF 2.1.0) that scanners such as CodeQL, Semgrep and Snyk emit
+findings in, so one tool can triage another's results. Claude Security's
+triage job (Nov 2026) reads a SARIF file and returns the findings that hold
+up, in fix order.
 
 **SAST (static application security testing)** — Security testing by reading
 the code without running it: scanning for known flaw patterns. Fast and
