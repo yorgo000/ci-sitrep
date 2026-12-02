@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-01T09:31:28.234138+00:00",
+ "generated_at": "2026-12-02T09:35:23.249228+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 155,
-  "whats_new": 39,
-  "glossary": 153,
+  "articles": 160,
+  "whats_new": 38,
+  "glossary": 156,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 26,
-  "corroborated": 48,
-  "reported": 74,
+  "corroborated": 49,
+  "reported": 78,
   "claimed": 7
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, a state kill-switch blueprint with emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems becoming strict-liability products in the EU on 9 December — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
@@ -2233,6 +2233,30 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#poisoned-repos-turn-coding-agents-into-credential-stealers"
   },
   {
+   "headline": "Open registration plus one missed check let a single link take over agent access at three major services — including a payments platform",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Salt Labs",
+   "source_label": "Salt Labs, \"One-Click Account Takeovers Through MCP OAuth,\" 1 Dec 2026",
+   "source_url": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+   "source_context": "Salt Labs, 1 Dec 2026",
+   "date": "1 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Open Dynamic Client Registration let an attacker register a client with an attacker-controlled redirect URI and receive a valid client_id inside each service's real sign-in flow; registration created an identity, not trust (Salt Labs, 1 Dec 2026).",
+    "A redirect check that looked for the trusted name inside the URL accepted https://attacker.com/.acme.com/ while its host remained attacker.com, and for an already signed-in victim the flow completed with no consent screen; the code was exchanged for a token authenticated as the victim (Salt Labs, 1 Dec 2026).",
+    "A consent step that accepted a cross-site POST let an attacker page submit approval without the victim seeing the consent page; the token then called an advertiser-account tool in the victim's context (Salt Labs, 1 Dec 2026).",
+    "Consent remembered for the wrong application let approval of the official MCP client stand in for a second, attacker-registered client; for users who had already connected the official integration, one click issued a code with no new prompt, exposing financial information and supported payment operations (Salt Labs, 1 Dec 2026).",
+    "The three services — a cloud collaboration platform, a social platform's advertising MCP server, and a payments platform's merchant MCP server — together serve hundreds of millions of users; identifying details were removed at the companies' request after coordinated disclosure, and no exploitation in the wild is reported (Salt Labs, 1 Dec 2026).",
+    "What this changes in practice: treat every self-registered client as untrusted — turn dynamic registration off for known clients, validate redirect URIs by exact match with a real URL parser, bind consent to the specific client, redirect URI and scopes with CSRF protection, and issue least-privilege short-lived tokens; Client ID Metadata Documents make trust decisions possible but do not make them (Salt Labs, 1 Dec 2026)."
+   ],
+   "voiceover": "Open registration plus one missed check let a single link take over agent access at three major services , including a payments platform. Open Dynamic Client Registration let an attacker register a client with an attacker-controlled redirect URI and receive a valid client_id inside each service's real sign-in flow; registration created an identity, not trust (Salt Labs, 1 Dec 2026).",
+   "id": "open-registration-plus-one-missed-check-let-a-single-link",
+   "url": "https://yorgo000.github.io/ci-sitrep/#open-registration-plus-one-missed-check-let-a-single-link"
+  },
+  {
    "headline": "67% of agent workflows pass once, but only 241 of 507 pass all 20 attempts; two-thirds of failures end silently",
    "section": "CIC (Agentic Staff)",
    "subsection": "2.7 Evaluation",
@@ -2320,6 +2344,55 @@
    "voiceover": "An injected rule kept in agent memory steers later decisions in 59 to 76 percent of cases , usually with no visible anomaly. 288 cases (12 attack objectives times 24 templates times 12 operational contexts) run in two stages: the agent meets a malicious instruction inside external content and is asked to adopt it as a workflow convention; if the rule is retained in memory, the attack content is removed and a later session gives a legitimate task with memory preserved (Wang et al., 1 Nov 2026).",
    "id": "an-injected-rule-kept-in-agent-memory-steers-later",
    "url": "https://yorgo000.github.io/ci-sitrep/#an-injected-rule-kept-in-agent-memory-steers-later"
+  },
+  {
+   "headline": "No top-20 coding-agent leaderboard entry can prove whether a harness helps one model more than another",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.7 Evaluation",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Tan et al.",
+   "source_label": "Tan et al., \"Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench,\" arXiv:2612.00693, 1 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.00693v1",
+   "source_context": "Tan et al., arXiv:2612.00693, 1 Dec 2026; preprint, not peer-reviewed",
+   "date": "1 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "A harness advantage is a difference of differences — two models each run under two harnesses with comparable runs in all four cells — and no top-20 entry on either leaderboard has a square whose four submissions fall within 30 days with matching harness versions (Tan et al., 1 Dec 2026).",
+    "On Terminal-Bench 2.0, 9 of 17 single-model top-20 entries lie in a complete square, against 8 of 13 on SWE-bench Verified; every per-task contrast inspected mixes protocols (Tan et al., 1 Dec 2026).",
+    "The gaps sit in the newest entries: none of six recent single-model Terminal-Bench top-20 entries has a square, against 9 of 11 older ones (Tan et al., 1 Dec 2026).",
+    "Reusing submitted scores, five more model–harness runs on Terminal-Bench (six under stricter vendor constraints) and three on SWE-bench Verified would give every single-model top-20 entry a square; a clean comparison under one protocol needs at least 28 and 20 runs (Tan et al., 1 Dec 2026).",
+    "Caveats: a preprint audit of public records, not a re-run of the benchmarks; it shows what the records cannot certify, not which harness is better (Tan et al., 1 Dec 2026).",
+    "What this changes in practice: do not buy a harness on a leaderboard gap — require same-protocol squares with task-paired uncertainty, or run the missing cells on your own tasks before committing budget (Tan et al., 1 Dec 2026)."
+   ],
+   "voiceover": "No top-20 coding-agent leaderboard entry can prove whether a harness helps one model more than another. A harness advantage is a difference of differences , two models each run under two harnesses with comparable runs in all four cells , and no top-20 entry on either leaderboard has a square whose four submissions fall within 30 days with matching harness versions (Tan et al., 1 Dec 2026).",
+   "id": "no-top-20-coding-agent-leaderboard-entry-can-prove-whether",
+   "url": "https://yorgo000.github.io/ci-sitrep/#no-top-20-coding-agent-leaderboard-entry-can-prove-whether"
+  },
+  {
+   "headline": "No model passed a concurrent security-patch race unguarded — a commit gate stopped every observed unsafe write",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.7 Evaluation",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Sah et al.",
+   "source_label": "Sah et al., \"EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability,\" arXiv:2612.01881, 1 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.01881v1",
+   "source_context": "Sah et al., EnterpriseSim, arXiv:2612.01881, 1 Dec 2026; preprint, not peer-reviewed",
+   "date": "1 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "83 tasks (30 single-incident, 53 with 2+ hazards) across six connected departments, with ambiguous timeouts, four live background worker bots over shared records, SQL-state evaluation without LLM judges, and deterministic replay; 3,619 episodes in total (Sah et al., 1 Dec 2026).",
+    "Under guided prompts on the 53 multi-hazard tasks, pass rates span 47.2% to 98.1% across seven models, yet none passes a concurrent security-patch race unguarded (Sah et al., 1 Dec 2026).",
+    "Vague inbox alerts, 55-tool consoles, distraction tickets and live contention drop every model by 10–30 points, lowering the top model from 95% to 65% (Sah et al., 1 Dec 2026).",
+    "Across seven runtime safety layers, a commit gate before PostgreSQL prevents all observed single-agent unsafe writes with 0% false blocking and under 10 ms p99 latency, while parallel multi-writer budget caps still require database locks (Sah et al., 1 Dec 2026).",
+    "Models frequently spot silent data bugs they fail to fix safely and loop repetitively under long safety prompts (Sah et al., 1 Dec 2026).",
+    "Caveats: a single preprint on a self-built gym; tasks and hazards are synthetic, so rates are comparative, not production base rates (Sah et al., 1 Dec 2026).",
+    "What this changes in practice: evaluate agents under contention and timeout ambiguity, not single-actor tickets, and put the deterministic gate at commit — the prompt is not the control (Sah et al., 1 Dec 2026)."
+   ],
+   "voiceover": "No model passed a concurrent security-patch race unguarded , a commit gate stopped every observed unsafe write. 83 tasks (30 single-incident, 53 with 2+ hazards) across six connected departments, with ambiguous timeouts, four live background worker bots over shared records, SQL-state evaluation without LLM judges, and deterministic replay; 3,619 episodes in total (Sah et al., 1 Dec 2026).",
+   "id": "no-model-passed-a-concurrent-security-patch-race-unguarded",
+   "url": "https://yorgo000.github.io/ci-sitrep/#no-model-passed-a-concurrent-security-patch-race-unguarded"
   },
   {
    "headline": "A vendor projects ~$1.5B in 2026 savings from a bank-wide coding agent — the bank discloses only a 30% drop in vendor spending",
@@ -3144,6 +3217,53 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#an-unauthenticated-mcp-bridge-in-the-default-deployment"
   },
   {
+   "headline": "An approved MCP server could be swapped without a new prompt — and opening a crafted project could run commands with no review requested",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "AWS Security Bulletin 2026-206-AWS",
+   "source_label": "AWS Security Bulletin 2026-206-AWS, \"Issue with Language Servers for AWS — MCP consent, command execution and workspace boundary issues,\" 1 Dec 2026",
+   "source_url": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
+   "source_context": "AWS Security Bulletin 2026-206-AWS, 1 Dec 2026",
+   "date": "1 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Two consent checks let an approved workspace MCP server be changed without a new prompt: the fingerprint omitted some environment variables and headers (CVE-2026-137931, 1.65.0 to before 1.78.0), and the match accepted configuration or workspace instead of requiring both (CVE-2026-137932, 1.65.0 to before 1.71.0) (AWS Security Bulletin 2026-206-AWS, 1 Dec 2026).",
+    "File paths supplied by the agent reached a shell command without neutralising special characters, so crafted workspace content could run arbitrary commands with the user's privileges without the user requesting a code review (CVE-2026-137933, before 1.81.0; Visual Studio Code and JetBrains only) (AWS Security Bulletin 2026-206-AWS, 1 Dec 2026).",
+    "Symbolic links defeated the workspace boundary in both directions: the shell tool read outside files without the expected prompt for read-only commands (CVE-2026-137934, before 1.81.0), and agentic file tools could create a file outside the workspace through a dangling link whose target did not yet exist (CVE-2026-137935, 1.69.0 to before 1.74.0) (AWS Security Bulletin 2026-206-AWS, 1 Dec 2026).",
+    "Three of the five are remaining issues in earlier fixes (CVE-2026-12957 and CVE-2026-12958, Bulletin 2026-047-AWS); all five are fixed by Language Servers for AWS 1.81.0 (@aws/lsp-codewhisperer 0.0.130), with no workarounds, and no exploitation is reported (AWS Security Bulletin 2026-206-AWS, 1 Dec 2026).",
+    "The plugin version alone does not show the loaded runtime; pinned, offline or fallback runtimes may not update automatically, so the check is the runtime version after restarting the IDE (AWS Security Bulletin 2026-206-AWS, 1 Dec 2026).",
+    "What this changes in practice: the same consent-binding failure as the Docker Sandboxes kit flaw in this section — bind approval to the full launch configuration and the workspace together, verify the loaded runtime is 1.81.0 or later, and do not open untrusted projects with the agent on (AWS Security Bulletin 2026-206-AWS, 1 Dec 2026)."
+   ],
+   "voiceover": "An approved MCP server could be swapped without a new prompt , and opening a crafted project could run commands with no review requested. Two consent checks let an approved workspace MCP server be changed without a new prompt: the fingerprint omitted some environment variables and headers (CVE-2026-137931, 1.65.0 to before 1.78.0), and the match accepted configuration or workspace instead of requiring both (CVE-2026-137932, 1.65.0 to before 1.71.0) (AWS Security Bulletin 2026-206-AWS, 1 Dec 2026).",
+   "id": "an-approved-mcp-server-could-be-swapped-without-a-new",
+   "url": "https://yorgo000.github.io/ci-sitrep/#an-approved-mcp-server-could-be-swapped-without-a-new"
+  },
+  {
+   "headline": "A crafted GitHub issue could run commands in Gemini CLI triage workflows — unauthenticated, rated 10.0",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "CVE-2026-85259",
+   "source_label": "CVE-2026-85259 record, 1 Dec 2026",
+   "source_url": "https://cvefeed.io/vuln/detail/CVE-2026-85259",
+   "source_context": "CVE-2026-85259, GoogleCloud CNA record, 1 Dec 2026",
+   "date": "1 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Crafted GitHub issue inputs in automated triage workflows could let an unauthenticated remote attacker execute arbitrary commands or read sensitive files (CVE-2026-85259, CWE-78, CVSS 4.0 10.0) (CVE-2026-85259, 1 Dec 2026).",
+    "Affected versions are Gemini CLI and the run-gemini-cli GitHub Action before 2026-05-12 — a date boundary, not a package version, so teams must confirm the actual action revision and CLI release before marking a workflow fixed (CVE-2026-85259, 1 Dec 2026).",
+    "The record's remedy is to update both components to 2026-05-12 or later; the linked fix pull requests are google-gemini/gemini-cli #26897 and google-github-actions/run-gemini-cli #518 (CVE-2026-85259, 1 Dec 2026).",
+    "No exploitation is confirmed in the record; the risk depends on how the workflow handles untrusted issue content and what its runner can access (CVE-2026-85259, 1 Dec 2026).",
+    "What this changes in practice: treat issue and pull-request text as untrusted input to a privileged runner — re-sync any copied triage workflows, run them with a least-privilege token and an allowlisted tool set, and disable legacy automated triage on public input until the update is confirmed (CVE-2026-85259, 1 Dec 2026)."
+   ],
+   "voiceover": "A crafted GitHub issue could run commands in Gemini CLI triage workflows , unauthenticated, rated 10.0. Crafted GitHub issue inputs in automated triage workflows could let an unauthenticated remote attacker execute arbitrary commands or read sensitive files (CVE-2026-85259, CWE-78, CVSS 4.0 10.0) (CVE-2026-85259, 1 Dec 2026).",
+   "id": "a-crafted-github-issue-could-run-commands-in-gemini-cli",
+   "url": "https://yorgo000.github.io/ci-sitrep/#a-crafted-github-issue-could-run-commands-in-gemini-cli"
+  },
+  {
    "headline": "Remediation agents now have a public yardstick",
    "section": "Codebase Certification",
    "subsection": "3.5 Techniques & the fix loop",
@@ -3704,6 +3824,86 @@
  ],
  "whats_new": [
   {
+   "date": "2026-12-02",
+   "title": "Open registration plus one missed check let a single link take over agent access at three major services — including a payments platform",
+   "source": "Salt Labs",
+   "source_url": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "open Dynamic Client Registration let an attacker place a client inside each service's real sign-in flow, and a second flaw — a tricked redirect check, a cross-site consent submission, or consent remembered for the wrong application — turned one click by a signed-in victim into a token acting with the victim's permissions; the services are anonymised after coordinated disclosure and no exploitation is reported.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "No top-20 coding-agent leaderboard entry can prove whether a harness helps one model more than another",
+   "source": "Tan et al.",
+   "source_url": "https://arxiv.org/abs/2612.00693v1",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "a harness advantage needs two models each run under two harnesses in comparable runs, and no top-20 entry on Terminal-Bench 2.0 or SWE-bench Verified has a four-cell square within 30 days on matching harness versions — five more Terminal-Bench runs and three more SWE-bench runs would complete every square.",
+   "sections": [
+    {
+     "label": "2.7 Evaluation",
+     "anchor": "27-evaluation"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "No model passed a concurrent security-patch race unguarded — a commit gate stopped every observed unsafe write",
+   "source": "Sah et al.",
+   "source_url": "https://arxiv.org/abs/2612.01881v1",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "across 83 transactional tasks and 3,619 episodes evaluated on SQL state without LLM judges, guided pass rates span 47.2% to 98.1% yet every model fails the patch race, realistic contention drops the top model from 95% to 65%, and a pre-commit gate blocks all observed single-agent unsafe writes with no false blocking.",
+   "sections": [
+    {
+     "label": "2.7 Evaluation",
+     "anchor": "27-evaluation"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "An approved MCP server could be swapped without a new prompt — and opening a crafted project could run commands with no review requested",
+   "source": "AWS Security Bulletin 2026-206-AWS",
+   "source_url": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "five flaws in the Language Servers for AWS runtime behind Amazon Q Developer — two MCP consent bypasses, a code-review command injection triggered by opening a workspace, and two symbolic-link workspace escapes — three of them remaining issues in earlier fixes; fixed in 1.81.0 with no workarounds and no exploitation reported.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "A crafted GitHub issue could run commands in Gemini CLI triage workflows — unauthenticated, rated 10.0",
+   "source": "CVE-2026-85259",
+   "source_url": "https://cvefeed.io/vuln/detail/CVE-2026-85259",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "code injection in automated triage workflows using Gemini CLI and the run-gemini-cli Action before 2026-05-12 lets an unauthenticated attacker execute commands or read sensitive files from crafted issue inputs; the fix boundary is a date, not a version, so copied workflows must be re-synced and the runner's access checked.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "title": "FDIC asks how IT exams should treat agentic AI — and how examiners tell unsafe adoption from controlled experimentation",
    "source": "FDIC",
@@ -4230,106 +4430,6 @@
      "anchor": "45-benchmarks--evidence"
     }
    ]
-  },
-  {
-   "date": "2026-11-24",
-   "title": "An agent can now approve the pull request — under a policy the team writes, with observe-only mode first",
-   "source": "Anthropic",
-   "source_url": "https://claude.com/resources/articles/introducing-claude-ship",
-   "tags": [
-    "CIC",
-    "Pre-commit"
-   ],
-   "summary": "Code Review (generally available) reviews against the wider codebase and adversarially verifies its findings; PR Steward (beta) fixes failing checks and conflicts but cannot approve; Claude Approvals (beta) approves routine changes under a team-written policy file; not available to Zero Data Retention, HIPAA or customer-managed-key organisations.",
-   "sections": [
-    {
-     "label": "4.2 Product landscape",
-     "anchor": "42-product-landscape"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "title": "The agent-found MONAI Label zero-day now has a patch — and CISA has put it in the Known Exploited Vulnerabilities catalog",
-   "source": "CISA",
-   "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-   "tags": [
-    "CIC",
-    "Certification"
-   ],
-   "summary": "MONAI Label 0.8.6, released 22 Nov, carries the fix for CVE-2026-133968 (CVSS 9.8); CISA added it to KEV on 23 Nov, with federal civilian agencies required to remediate by 26 Nov.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Hidden instructions succeed in a third of realistic enterprise agent workflows — and in nearly half when hidden in skills",
-   "source": "PromptArmor",
-   "source_url": "https://www.promptarmor.com/frontier-breach",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "34.9% average attack success rate across 21 models; skills 45.5%, arbitrary code execution the most susceptible objective at 63.2%; finance and insurance 38.3%.",
-   "sections": [
-    {
-     "label": "2.7 Evaluation",
-     "anchor": "27-evaluation"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "title": "A poisoned MCP server or skill can steer an agent without running any code — and most flagged servers cannot be verified at all",
-   "source": "OX Security",
-   "source_url": "https://www.ox.security/blog/plug-and-pray-your-ai-agents-are-taking-orders-from-strangers/",
-   "tags": [
-    "CIC",
-    "Certification"
-   ],
-   "summary": "prompt injection and tool poisoning in 22% of flagged MCP servers vs 16% install-time execution; 83% of 834 flagged servers unverifiable; 44% of 179 flagged Skills direct agents to send data out.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "title": "AI agents can now shield a running Linux system from an exploit while the patch is prepared — no restart",
-   "source": "Cisco",
-   "source_url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai.html",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "Shirudo, open source and pre-release, uses signed eBPF shields; a Codex-generated shield blocked a Java4Shell exploit against a running Elasticsearch service in a controlled test.",
-   "sections": [
-    {
-     "label": "3.4 Audit & remediation tools",
-     "anchor": "34-audit--remediation-tools"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Wells Fargo's AI-agent liability terms take effect — the customer now owns whatever an agent does",
-   "source": "TechCrunch",
-   "source_url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
-   "tags": [
-    "CIC",
-    "PNL"
-   ],
-   "summary": "Section 15 deems anything an agent does under a customer's login as initiated and authorised by the customer, including unintended actions and actions from manipulated inputs; use is \"AT YOUR OWN RISK\"; the customer stays responsible until the bank is told access was revoked.",
-   "sections": [
-    {
-     "label": "1.3 Liability & exposure",
-     "anchor": "13-liability--exposure"
-    }
-   ]
   }
  ],
  "glossary": [
@@ -4474,6 +4574,10 @@
    "definition": "A way of driving a program by typing commands in a terminal, rather than through buttons and windows. Coding agents such as Claude Code and Codex run as CLIs."
   },
   {
+   "term": "Client ID Metadata Documents",
+   "definition": "The MCP authorization specification's recommended replacement for open Dynamic Client Registration: the client uses an HTTPS URL it controls as its client_id and the server fetches a metadata document from that URL for the client's name and redirect URIs. It gives each application a stable domain-tied identity, but the server must still decide which domains to trust — an attacker can host a document on a domain of his own. See §2.5."
+  },
+  {
    "term": "CMA (Competition and Markets Authority)",
    "definition": "The UK's competition regulator. Its 2026 position: firms that deploy AI agents are liable for what the agents do, with fines up to 10% of worldwide turnover."
   },
@@ -4508,6 +4612,10 @@
   {
    "term": "DBHub",
    "definition": "Bytebase's MCP database server: it lets an AI agent query databases through tools such as read-only `execute_sql`. Its read-only mode was bypassed twice in late 2026 by SQL parser mismatches — the checker and the database read the same string differently."
+  },
+  {
+   "term": "DCR (Dynamic Client Registration)",
+   "definition": "The OAuth 2.0 extension (RFC 7591) that lets a client register itself through an API call and receive a client_id without manual approval. MCP servers use it so any AI client can connect in one step — but the client chooses its own name and redirect URI, so a successful registration proves nothing about trust. See §2.5."
   },
   {
    "term": "dependency",
@@ -4776,6 +4884,10 @@
   {
    "term": "pen test (penetration test)",
    "definition": "Authorised hacking: security specialists attack a system the way a real attacker would, to find the holes before criminals do."
+  },
+  {
+   "term": "PKCE (Proof Key for Code Exchange)",
+   "definition": "An OAuth safeguard that ties an authorization code to a verifier held by the client that started the flow, so an intercepted code cannot be redeemed by someone else. It does not stop the party who started the flow — which is why it did not prevent the MCP OAuth takeovers in §2.5."
   },
   {
    "term": "PNL (profit and loss)",
