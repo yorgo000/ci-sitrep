@@ -164,6 +164,8 @@ approval decision, launched in beta in November 2026.
 commands in a terminal, rather than through buttons and windows. Coding agents
 such as Claude Code and Codex run as CLIs.
 
+**Client ID Metadata Documents** — The MCP authorization specification's recommended replacement for open Dynamic Client Registration: the client uses an HTTPS URL it controls as its client_id and the server fetches a metadata document from that URL for the client's name and redirect URIs. It gives each application a stable domain-tied identity, but the server must still decide which domains to trust — an attacker can host a document on a domain of his own. See §2.5.
+
 **CMA (Competition and Markets Authority)** — The UK's competition regulator.
 Its 2026 position: firms that deploy AI agents are liable for what the agents
 do, with fines up to 10% of worldwide turnover.
@@ -201,6 +203,8 @@ Complements SAST, which reads the code.
 databases through tools such as read-only `execute_sql`. Its read-only mode
 was bypassed twice in late 2026 by SQL parser mismatches — the checker and
 the database read the same string differently.
+
+**DCR (Dynamic Client Registration)** — The OAuth 2.0 extension (RFC 7591) that lets a client register itself through an API call and receive a client_id without manual approval. MCP servers use it so any AI client can connect in one step — but the client chooses its own name and redirect URI, so a successful registration proves nothing about trust. See §2.5.
 
 **dependency** — A piece of someone else's code your code relies on: a library
 or package pulled in to do a job (handle dates, talk to a database).
@@ -511,6 +515,8 @@ with the agent.
 **pen test (penetration test)** — Authorised hacking: security specialists
 attack a system the way a real attacker would, to find the holes before
 criminals do.
+
+**PKCE (Proof Key for Code Exchange)** — An OAuth safeguard that ties an authorization code to a verifier held by the client that started the flow, so an intercepted code cannot be redeemed by someone else. It does not stop the party who started the flow — which is why it did not prevent the MCP OAuth takeovers in §2.5.
 
 **PNL (profit and loss)** — The first section of CI SITREP: adoption,
 cost and liability — what AI code and agents mean for a firm's bottom
