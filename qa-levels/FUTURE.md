@@ -462,6 +462,35 @@ A pyramid showing how far up the seniority ladder CI has advanced "in your indus
 
 ---
 
+## F-30 — Revisit CI inside the report (nomenclature)
+
+**Status:** Parked — trigger-defined
+**Proposed:** 2026-12-03 (Yorgo)
+
+On 2026-12-03 the use of CI/CII/CIC was curtailed: reserved for the
+title + tagline, domain headings, Explainer, Theses / Backstage R&D,
+whitepapers WP-03/WP-04, the tools, the CI-vs-EI page, glossary
+definitions, and the brand; all other reader-facing prose uses AI /
+agent / agents (see RULES.md "Nomenclature" and
+nomenclature-2026-11-25.md, Revision 2026-12-03). This entry is the
+revisit trigger for reversing that curtailment.
+
+**Trigger (Yorgo, 2026-12-03):** reconsider CI inside only when the
+viral coefficient **K > 1.0** AND the viral cycle time **ct ≤ 1 week**
+— the rate of increase, not the follower count.
+
+**Notes / open questions:**
+- K and ct are **not currently instrumented**: GoatCounter gives
+  visitors/referrers only. Measuring K (invites/shares per user ×
+  conversion) and ct (time from exposure to onward share) needs
+  instrumentation that does not exist yet — flag only, do not build
+  without Yorgo's word.
+- Reversal would be another full sweep (the 2026-12-03 sweep is the
+  template; verify_levels.py's nomenclature checks would be inverted
+  or retired at that point).
+
+---
+
 ## Template for new features
 
 ```markdown
