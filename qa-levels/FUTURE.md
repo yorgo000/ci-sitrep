@@ -462,6 +462,50 @@ A pyramid showing how far up the seniority ladder CI has advanced "in your indus
 
 ---
 
+## F-28 — "Show your work": what gets in, and what didn't make it
+
+**Status:** Done — released to prod 2026-11-27
+**Proposed:** 2026-11-27 (Yorgo — "Ok, I like it, run with it")
+
+Selection transparency on two surfaces: the About page gains a "What
+gets in" section (the selection criteria), and a "What didn't make it"
+page (not-included.html) lists plausible candidates that were judged
+out, each with a reason from a closed five-reason taxonomy — Below the
+bar · Already covered · Superseded · Out of scope · Not yet. The
+ledger is REJECTED.md beside SYNTHESIZED.md; the daily watch appends
+new entries as it rejects candidates. Honesty line on the page: "This
+list starts 27 November 2026. Earlier decisions weren't recorded — we
+didn't keep them, so we won't reconstruct them."
+
+**Notes / open questions:**
+- Shipped 2026-11-27; the ledger accumulates from the watch runs.
+- Pairs with F-29 as the "show your work" surface.
+
+---
+
+## F-29 — Data-driven instruments with reader-facing provenance
+
+**Status:** Proposed
+**Proposed:** 2026-11-27 (Yorgo)
+
+Get to where the data we collect drives where the tools sit — the
+Diffusion Gauge's knobs and the P&L Heatmap's cells set by the
+evidence, not by hand — and show the reader the chain: for each
+knob/cell/parameter, why it sits where it sits, pointing to the
+articles carrying the underlying data. The engine half is the drafted
+recalibration proposal
+(files/daily-evidence-recalibration-proposal-2026-11-26.md: evidence
+rules per parameter/cell → daily pass proposes → Yorgo approves →
+dated, sourced change). F-29 adds the display layer: per-knob/per-cell
+provenance on the tool face linking into the report's evidence.
+
+**Notes / open questions:**
+- Size L, Priority P2. Not started.
+- Three decisions are Yorgo's: adopt the method? cadence (daily
+  propose / weekly batch / monthly review)? public changelog?
+
+---
+
 ## F-30 — Revisit CI inside the report (nomenclature)
 
 **Status:** Parked — trigger-defined
