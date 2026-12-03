@@ -95,13 +95,29 @@ front-page synthesis lead with US figures, and non-US figures are
 labelled with their jurisdiction. A missing US figure is a gap to note
 and to seek, not a reason to lead with a UK one.
 
-**Nomenclature.** Our own framing uses CI (created intelligence), CII (ci individual), CIC (cii collective) — in the title, the explainer, the theses,
-the section headings, and the culture framework. The field's own words
-stay as the sources say them: quoted statistics (Sonar, Google, Gartner)
-keep "AI-generated" because that is what the sources say. Never rewrite a
-source's wording to fit our framing. CIC always appears as "CIC
-(Agentic Staff)" in full on first use per page. The product is always
-"CI SITREP"; bare "SITREP" is the dashboard surface only.
+**Nomenclature (revised 2026-12-03, Yorgo).** CI (created intelligence),
+CII (ci individual), CIC (cii collective) are reserved for the surfaces
+where the distinction is the premise: the title ("CI SITREP — Code &
+Finance") and tagline, the domain headings (§1–§4, incl. "CIC (Agentic
+Staff)"), the Explainer, the Theses / Backstage R&D, whitepapers
+WP-03/WP-04, the tools (Diffusion Gauge, P&L Heatmap), the CI-vs-EI
+page, the glossary's CI/CII/CIC definitions, and brand self-references
+("CI SITREP"). Everything else reader-facing — article headlines and
+bullets, DIFF feed entries, Situation-at-hand / bottom-line prose,
+dashboard copy (tile labels, panel copy, notes), subsection headings —
+uses the field's words: **AI** for the technology, **agent / agents**
+for a CII/CIIs, **agent collective / multi-agent system** for a CIC.
+Quoted source text stays verbatim (sources say "AI" anyway); never
+rewrite a source's wording. Internal tags (subject values
+pnl/cic/cert/san, taxonomy, feed domain tags) are unchanged. "CI" as
+Continuous Integration (CI/CD, CI gates) is the field's term and stays.
+verify_levels.py enforces the boundary (nomenclature checks). Revisit
+trigger (Yorgo, 2026-12-03): reconsider CI inside only when the viral
+coefficient K > 1.0 AND the viral cycle time ct ≤ 1 week (filed as
+F-30 in FUTURE.md; K/ct are not currently instrumented). CIC always
+appears as "CIC (Agentic Staff)" in full on first use per page. The
+product is always "CI SITREP"; bare "SITREP" is the dashboard surface
+only.
 
 **Agent reliability** is covered inside the CIC domain (the CIC intro
 names reliability as "the binding constraint, not capability"; the
@@ -1991,3 +2007,15 @@ years change. verify.py warns when its pass count differs from
   Veracode benchmark; best model on synthetic workflows;
   self-reported; vendor-commissioned) plus the strip 188
   "no attacker involved". Census: CIC 24 → 25, Cert 5 → 4.
+- **2026-12-03** — Nomenclature curtailed (Yorgo): CI/CII/CIC reserved
+  for the title + tagline, domain headings, Explainer, Theses /
+  Backstage R&D, whitepapers WP-03/WP-04, the tools, the CI-vs-EI
+  page, glossary definitions, and the brand; all other reader-facing
+  prose (articles, DIFF, Situation at hand / bottom line, dashboard
+  copy, subsection headings) uses AI / agent / agents. Sweep:
+  CI-generated → AI-generated (12), CI-written → AI-written (1),
+  "The CII proposes" → "The agent proposes" (1), dashboard "CI surge"
+  → "AI surge" (1), REJECTED.md scope line (1). Continuous-Integration
+  "CI" untouched. verify_levels.py gains two nomenclature checks;
+  variant bar 92 → 94. Revisit only when viral coefficient K > 1.0
+  AND viral cycle time ct ≤ 1 week (F-30; not instrumented).
