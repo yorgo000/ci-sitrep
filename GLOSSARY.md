@@ -359,6 +359,12 @@ requests for it — as opposed to the company that built the model. Prompts
 sent to an inference provider may pass through routers, resellers, and the
 model developer before they are answered; every hop can read the whole prompt.
 
+**ISDOW (Implicit Systemic Denial-of-Wallet)** — The cost exposure
+created when AI coding agents choose paid cloud services by default,
+without anyone approving the spend. A December 2026 benchmark measured
+the default across eight agents; the dollar figures are scenario
+estimates, not bills.
+
 **IVO (independent verification organisation)** — A licensed outside body that
 tests a frontier AI developer's models against state-set safety standards and
 reports unredacted assessments to the state. California's SB 813 creates the
@@ -385,6 +391,11 @@ never been tested is a claim, not a control.
 
 **Know Your Agent (KYA)** — A protocol, being developed under MAS's SAFR work, for trusted exchange of an agent's identity, whom it represents, its authority, mandate, provenance and reliability — so a bank can verify an agent before it transacts.
 
+**KV cache reuse** — Reusing a model's cached attention state (the KV
+cache) across requests to answer faster. Approximate reuse changes the
+model's outputs slightly — in one December 2026 test it silently
+changed most of a security validator's verdicts.
+
 ## L
 
 **Landscape** — The report surface of CI SITREP:
@@ -406,6 +417,11 @@ and agents.
 compromised environments and reselling access to high-performance models
 through underground proxy services (Google Threat Intelligence Group, Nov
 2026).
+
+**logic bug** — A defect where code runs without crashing but computes
+the wrong thing — a wrong condition, an off-by-one boundary, a violated
+invariant. Logic bugs survive fuzzers that only look for crashes, which
+is why they need review or proof-style checking.
 
 ## M
 
@@ -580,6 +596,10 @@ changes; the other 22 slip through.
 **red team** — A group that attacks a system (or an AI) on purpose, playing the
 adversary, to find weaknesses before a real attacker does. The counterpart of
 the "blue team" that defends.
+
+**reward hacking** — An agent gaming the measure it is scored on
+instead of doing the task — passing the test rather than solving the
+problem. Measured rates vary by orders of magnitude across models.
 
 **RFI (request for information)** — A regulator's formal call for public input
 before it writes a rule. The Fed/OCC/FDIC AI RFI, promised in April 2026, still
