@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-03T09:33:24.218600+00:00",
+ "generated_at": "2026-12-03T12:59:25.353993+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 167,
-  "whats_new": 40,
+  "articles": 168,
+  "whats_new": 41,
   "glossary": 160,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 26,
-  "corroborated": 51,
+  "corroborated": 52,
   "reported": 83,
   "claimed": 7
  },
@@ -2332,6 +2332,33 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#one-sentence-on-a-scanned-page-made-an-artex-agent-run"
   },
   {
+   "headline": "An autonomous agent probed Perplexity for two weeks and got nothing — the same campaign took admin control at another firm through a live token in deleted git history",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "Perplexity",
+   "source_label": "Perplexity, \"How Perplexity defended against an autonomous AI attacker,\" 2 Dec 2026",
+   "source_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+   "source_context": "Perplexity, 2 Dec 2026",
+   "date": "2 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The campaign ran from late October to early November 2026 with one goal — cloud credentials able to invoke two frontier models through Amazon Bedrock — and peaked on 2 Nov at roughly 48,000 requests in 13 minutes across 28,000 guessed API routes, over 200 requests per second, followed by two further 15-minute sweeps the next day (Perplexity, 2 Dec 2026).",
+    "Every probe against Perplexity failed: outbound URL validation (hostnames resolved and private or link-local destinations blocked at connection time) and authorisation checks stopped the server-side request forgery (SSRF), object-storage, privilege-escalation and cross-tenant attempts, and no internal services, private customer data or platform secrets were reached in two weeks (Perplexity, 2 Dec 2026).",
+    "Object-storage guessing alone logged 3,681 failed lookups across more than 3,300 unique keys in 14 hours — .env.production, .aws/credentials, state.tfstate — with no private object opened (Perplexity, 2 Dec 2026).",
+    "Detection was itself agentic: Perplexity Computer flagged the 2 Nov sweeps, grouped more than 40 disposable accounts and roughly 290 proxy addresses into one campaign, and ran a dedicated monitoring workflow for more than five days, drafting hardening changes engineers shipped mid-campaign (Perplexity, 2 Dec 2026).",
+    "The harness was Cairn, an open-source penetration-testing framework already documented in this section: in the one fully preserved workspace, a worker agent created 276 follow-up tasks on its own — 277 in all, 263 completed, up to 14 in parallel over 19.5 hours — and 19 of 37 branches it had marked \"dead end\" were later reopened as starting points (Perplexity, 2 Dec 2026).",
+    "At a second company, the agent found a live customer OAuth credential in deleted git history — deleted from the code, still valid in the repository's history — took administrative control of that customer's workspace, ran code on managed compute, and obtained short-lived AWS credentials that lacked Bedrock permissions (Perplexity, 2 Dec 2026).",
+    "At a third, it logged into an exposed management API on a demo environment and deployed a persistent command runner that called back roughly 1,000 times in 15 hours, collecting password stores, Kubernetes secrets and EC2 role credentials; its attempts to invoke models through that firm's Bedrock proxy were rejected (Perplexity, 2 Dec 2026).",
+    "Limits, stated by the source: the recovered server was likely one part of a larger operation, the picture of the other two companies comes from the agent's own task notes (agents can misread responses or overstate partial access), recovered credentials were not tested against third-party systems, and neither campaign reached the Bedrock objective; both companies were notified on 4 Nov (Perplexity, 2 Dec 2026).",
+    "What this changes in practice: baseline controls already in place — connection-time outbound validation, authorisation checks — held against two weeks of machine-speed probing, while the two compromises came from hygiene failures (a live secret surviving in git history, an exposed demo management API); the source's own recommendation is to run autonomous agents against your own code and external surfaces to catch leaked secrets and exposed endpoints before an attacker's agent does (Perplexity, 2 Dec 2026)."
+   ],
+   "voiceover": "An autonomous agent probed Perplexity for two weeks and got nothing , the same campaign took admin control at another firm through a live token in deleted git history. The campaign ran from late October to early November 2026 with one goal , cloud credentials able to invoke two frontier models through Amazon Bedrock , and peaked on 2 Nov at roughly 48,000 requests in 13 minutes across 28,000 guessed API routes, over 200 requests per second, followed by two further 15-minute sweeps the next day (Perplexity, 2 Dec 2026).",
+   "id": "an-autonomous-agent-probed-perplexity-for-two-weeks-and-got",
+   "url": "https://yorgo000.github.io/ci-sitrep/#an-autonomous-agent-probed-perplexity-for-two-weeks-and-got"
+  },
+  {
    "headline": "67% of agent workflows pass once, but only 241 of 507 pass all 20 attempts; two-thirds of failures end silently",
    "section": "CIC (Agentic Staff)",
    "subsection": "2.7 Evaluation",
@@ -3995,6 +4022,22 @@
   }
  ],
  "whats_new": [
+  {
+   "date": "2026-12-03",
+   "title": "An autonomous agent probed Perplexity for two weeks and got nothing — the same campaign took admin control at another firm through a live token in deleted git history",
+   "source": "Perplexity",
+   "source_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "outbound URL validation and authorisation checks blocked every probe (peak ~48,000 requests in 13 minutes), while the same Cairn-run campaign compromised two other firms through a live OAuth token in deleted git history and an exposed demo management API; neither reached the Bedrock objective.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "title": "Coding agents pick commercial cloud backends by default — a scenario estimate puts the exposure at $240–$1,207 per developer per year",
