@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:59:25.353993+00:00",
+ "generated_at": "2026-12-03T19:03:42.044386+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
@@ -2587,7 +2587,7 @@
     "AI-assisted developers commit 3–4× faster.",
     "Monthly security findings rose ~10× (∼1,000 → 10,000+).",
     "Privilege-escalation paths +322%; architectural flaws +153%.",
-    "CVEs attributed to CI-generated code (Georgia Tech Vibe Security Radar): 6 in Jan 2026, 15 in Feb, 35 in Mar.",
+    "CVEs attributed to AI-generated code (Georgia Tech Vibe Security Radar): 6 in Jan 2026, 15 in Feb, 35 in Mar.",
     "Apiiro's own enterprise telemetry via CSA."
    ],
    "voiceover": "Volume compounds it. AI-assisted developers commit 3 to 4 times faster.",
