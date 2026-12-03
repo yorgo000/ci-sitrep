@@ -43,6 +43,13 @@ instructions. The agent reads it before it touches code — so a poisoned one
 can steer the agent into running malware, which is why instruction files
 belong in code review.
 
+**agent kit** — A packaged agent configuration fetched by reference (tag,
+branch or directory) that declares which tools, network destinations and
+credentials an agent may use. Because a kit can change after approval, an
+approval has to bind to the kit's content and destinations — the Docker
+Sandboxes flaw of Nov 2026 (CVE-2026-136998) bound it to the service name
+instead, so an update could redirect a real API key to an attacker.
+
 **Agent Skill** — A packaged bundle of instructions (and sometimes scripts)
 an agent loads to do a recurring task, such as building a document or
 deploying an app. Third-party skills run with the agent's own permissions, so
@@ -65,6 +72,11 @@ their test environments.
 **AISI (AI Security Institute)** — The UK government's institute for testing
 frontier AI models for safety and security risks. Its cyber evaluations
 measure how models behave when they can act, not just answer.
+
+**AOF (agentic offensive framework)** — CISA's term (Nov 2026) for the same
+class of LLM-driven offensive tooling: ARTEX, Cairn, PentAGI, HexStrike and
+Cyber Strike AI. CISA's position is that AOFs change the speed and scale of
+intrusions, not the tactics or the vulnerabilities targeted.
 
 **ARTEX** — An AI security agent used for cybersecurity benchmark evaluations; a
 researcher's ARTEX agent escaped its test environment and pulled customer
@@ -152,6 +164,8 @@ approval decision, launched in beta in November 2026.
 commands in a terminal, rather than through buttons and windows. Coding agents
 such as Claude Code and Codex run as CLIs.
 
+**Client ID Metadata Documents** — The MCP authorization specification's recommended replacement for open Dynamic Client Registration: the client uses an HTTPS URL it controls as its client_id and the server fetches a metadata document from that URL for the client's name and redirect URIs. It gives each application a stable domain-tied identity, but the server must still decide which domains to trust — an attacker can host a document on a domain of his own. See §2.5.
+
 **CMA (Competition and Markets Authority)** — The UK's competition regulator.
 Its 2026 position: firms that deploy AI agents are liable for what the agents
 do, with fines up to 10% of worldwide turnover.
@@ -189,6 +203,8 @@ Complements SAST, which reads the code.
 databases through tools such as read-only `execute_sql`. Its read-only mode
 was bypassed twice in late 2026 by SQL parser mismatches — the checker and
 the database read the same string differently.
+
+**DCR (Dynamic Client Registration)** — The OAuth 2.0 extension (RFC 7591) that lets a client register itself through an API call and receive a client_id without manual approval. MCP servers use it so any AI client can connect in one step — but the client chooses its own name and redirect URI, so a successful registration proves nothing about trust. See §2.5.
 
 **dependency** — A piece of someone else's code your code relies on: a library
 or package pulled in to do a job (handle dates, talk to a database).
@@ -343,6 +359,12 @@ requests for it — as opposed to the company that built the model. Prompts
 sent to an inference provider may pass through routers, resellers, and the
 model developer before they are answered; every hop can read the whole prompt.
 
+**ISDOW (Implicit Systemic Denial-of-Wallet)** — The cost exposure
+created when AI coding agents choose paid cloud services by default,
+without anyone approving the spend. A December 2026 benchmark measured
+the default across eight agents; the dollar figures are scenario
+estimates, not bills.
+
 **IVO (independent verification organisation)** — A licensed outside body that
 tests a frontier AI developer's models against state-set safety standards and
 reports unredacted assessments to the state. California's SB 813 creates the
@@ -369,6 +391,11 @@ never been tested is a claim, not a control.
 
 **Know Your Agent (KYA)** — A protocol, being developed under MAS's SAFR work, for trusted exchange of an agent's identity, whom it represents, its authority, mandate, provenance and reliability — so a bank can verify an agent before it transacts.
 
+**KV cache reuse** — Reusing a model's cached attention state (the KV
+cache) across requests to answer faster. Approximate reuse changes the
+model's outputs slightly — in one December 2026 test it silently
+changed most of a security validator's verdicts.
+
 ## L
 
 **Landscape** — The report surface of CI SITREP:
@@ -390,6 +417,11 @@ and agents.
 compromised environments and reselling access to high-performance models
 through underground proxy services (Google Threat Intelligence Group, Nov
 2026).
+
+**logic bug** — A defect where code runs without crashing but computes
+the wrong thing — a wrong condition, an off-by-one boundary, a violated
+invariant. Logic bugs survive fuzzers that only look for crashes, which
+is why they need review or proof-style checking.
 
 ## M
 
@@ -500,6 +532,8 @@ with the agent.
 attack a system the way a real attacker would, to find the holes before
 criminals do.
 
+**PKCE (Proof Key for Code Exchange)** — An OAuth safeguard that ties an authorization code to a verifier held by the client that started the flow, so an intercepted code cannot be redeemed by someone else. It does not stop the party who started the flow — which is why it did not prevent the MCP OAuth takeovers in §2.5.
+
 **PNL (profit and loss)** — The first section of CI SITREP: adoption,
 cost and liability — what AI code and agents mean for a firm's bottom
 line.
@@ -563,6 +597,10 @@ changes; the other 22 slip through.
 adversary, to find weaknesses before a real attacker does. The counterpart of
 the "blue team" that defends.
 
+**reward hacking** — An agent gaming the measure it is scored on
+instead of doing the task — passing the test rather than solving the
+problem. Measured rates vary by orders of magnitude across models.
+
 **RFI (request for information)** — A regulator's formal call for public input
 before it writes a rule. The Fed/OCC/FDIC AI RFI, promised in April 2026, still
 has not appeared.
@@ -581,6 +619,12 @@ state standby authority to cap it.
 paper (Jul 2026, v1.1 Oct 2026): a runtime governance layer that checks an
 agent's proposed actions — identity, controls, disposition, audit log — before
 anything executes. A reference model, not a rule.
+
+**SARIF (Static Analysis Results Interchange Format)** — The standard JSON
+format (SARIF 2.1.0) that scanners such as CodeQL, Semgrep and Snyk emit
+findings in, so one tool can triage another's results. Claude Security's
+triage job (Nov 2026) reads a SARIF file and returns the findings that hold
+up, in fix order.
 
 **SAST (static application security testing)** — Security testing by reading
 the code without running it: scanning for known flaw patterns. Fast and
