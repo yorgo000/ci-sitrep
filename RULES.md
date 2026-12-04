@@ -1302,6 +1302,33 @@ The Self-Audit page records the date of the last full manual link audit
 
 ## 6. Publishing
 
+**Deployment procedure (Yorgo, 2026-12-04).** Production is never
+changed without QA first. There is one QA: `qa/` in this repo
+(https://yorgo000.github.io/ci-sitrep/qa/), built by
+`_tools/build_qa.py` from the candidate production build.
+- **Structural / feature changes** (presentation, generators,
+  tools, anything beyond the data refresh): land on QA → the UAT
+  seats review and accept ("when they say it's good") → **Yorgo
+  says "go"** → only then is the production version replaced.
+- **Data refresh** (the twice-daily watch: new/updated articles,
+  DIFF entries, dashboard figures, glossary, rejected-candidates
+  ledger): land on QA → UAT acceptance pass (fact-checker: every
+  new/changed article's source URL verified live, rating sane;
+  content-manager: panel congruence + nomenclature; chief-editor
+  release call, logged in the run report) → publish to production.
+  No Yorgo "go" required. On any UAT FLAG: production is held, QA
+  keeps the candidate build, and Yorgo is notified with the flag.
+- **The UAT loop (Yorgo, 2026-12-04).** A UAT flag must come with
+  suggested solutions, not just the flag. The team chooses one
+  solution, builds it, and re-submits to QA for UAT acceptance.
+  If the loop runs **3 times** and UAT still refuses to accept,
+  escalate to Yorgo **urgently** (in chat, clearly marked urgent:
+  the flag, the solutions tried, why acceptance still fails).
+  Production stays held throughout the loop.
+- **Emergency:** Yorgo says **"override standard deployment
+  procedure"** — only then may production change without the QA →
+  UAT (→ "go") sequence.
+
 **Pre-release checklist.** Every release — content or presentation —
 passes every line before it pushes. A miss-log entry adds a line here:
 the checklist is revised after every miss, and the revision is part of
@@ -1325,8 +1352,11 @@ closing the miss.
    VM cannot check).
 7. Browser visual checks view WHOLE ROWS and sections, never an
    isolated tile.
-8. QA-first for presentation changes: land on QA, Yorgo reviews,
-   Chief Editor releases. Content-only watch runs publish directly.
+8. Deployment procedure (above): every change lands on QA first.
+   Data refresh publishes after the UAT acceptance pass;
+   structural/feature changes additionally wait for Yorgo's "go".
+   Emergency only on Yorgo's words "override standard deployment
+   procedure".
 9. Live check after pushing: the live site byte-identical to the
    build (Pages deploys lag; a stale edge is re-checked, not
    re-pushed).
@@ -1439,18 +1469,31 @@ years change. verify.py warns when its pass count differs from
    (§5). Do not push a failing build. Run verify.py under
    `TZ=America/New_York` — the freshness checks are ET-relative and
    the VM clock is UTC; under UTC, feed entries on their seventh day
-   fail a day early. (build_qa.py runs verify.py internally, so it
-   inherits the same requirement.)
-6. Push the changed files with the API helper
+   fail a day early. (build_qa.py runs verify_levels.py internally,
+   so it inherits the same requirement.)
+6. Build the QA mirror and push it first (deployment procedure
+   above): venv python `_tools/build_qa.py` (mirrors the freshly
+   built root into `qa/` with banner + noindex, analytics stripped;
+   aborts on a verify FAIL), then push the `qa/*` files. Run the
+   UAT acceptance pass on the QA build — fact-checker (every
+   new/changed article's source URL verified live, rating sane),
+   content-manager (panel congruence + nomenclature), chief-editor
+   release call — and log the sign-off in the run report. On any
+   FLAG, run the UAT loop (above): UAT suggests solutions, the
+   team builds one, re-submits to QA for acceptance; after 3
+   refused loops, escalate to Yorgo urgently. Production is held
+   throughout. Structural/feature changes additionally wait
+   for Yorgo's "go" before step 7.
+7. Push the changed production files with the API helper
    (`~/workspace/custom-connectors/custom.github/bin/github.py put`).
    Verify each put returns status 200 or 201. (SSH push is blocked by
    the VM egress proxy — HTTPS/API only.)
-7. Verify the live site reflects the change (curl the live page and
+8. Verify the live site reflects the change (curl the live page and
    check for the new content). GitHub Pages deployments lag — sometimes
    several minutes. If the live page is stale but the repo content is
    correct via raw.githubusercontent.com, wait and re-check rather than
    re-pushing.
-8. Append one row to `_tools/audit_log.csv` per run (date, distinct
+9. Append one row to `_tools/audit_log.csv` per run (date, distinct
    sources actually opened and evaluated, articles added, articles
    updated, notes). On a quiet day, log 0 added and 0 updated — the
    funnel needs the denominator. The audit page numbers are computed
@@ -2019,3 +2062,19 @@ years change. verify.py warns when its pass count differs from
   "CI" untouched. verify_levels.py gains two nomenclature checks;
   variant bar 92 → 94. Revisit only when viral coefficient K > 1.0
   AND viral cycle time ct ≤ 1 week (F-30; not instrumented).
+- **2026-12-04** — Deployment procedure + single QA (Yorgo): §6
+  gains the deployment procedure — production never changes
+  without QA first; structural/feature changes go QA → UAT
+  acceptance → Yorgo's "go" → prod; the twice-daily data refresh
+  goes QA → UAT acceptance → prod (no "go"); emergency only on
+  Yorgo's words "override standard deployment procedure". The
+  levels QA mirror moved from `qa-levels/` to the plain `qa/`
+  path (the old single-page qa/ mirror was retired 2026-11-28;
+  its builder `_tools/build_qa.py` was deleted and the levels
+  builder `build_qa_levels.py` renamed to `build_qa.py`).
+  rebuild-levels.sh now builds the QA mirror as part of every
+  rebuild; both watch crons push QA first and run the UAT
+  acceptance pass before publishing to prod. The UAT loop:
+  a flag must carry suggested solutions; the team builds one
+  and re-submits to QA; 3 refused loops → urgent escalation
+  to Yorgo.
