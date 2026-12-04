@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-03T19:42:56.458964+00:00",
+ "generated_at": "2026-12-04T12:47:10.066095+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 168,
-  "whats_new": 41,
-  "glossary": 160,
+  "articles": 173,
+  "whats_new": 40,
+  "glossary": 166,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
-  "established": 26,
+  "established": 27,
   "corroborated": 52,
-  "reported": 83,
+  "reported": 87,
   "claimed": 7
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, a state kill-switch blueprint with emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems becoming strict-liability products in the EU on 9 December — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
@@ -1060,6 +1060,31 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#keeping-autonomous-agents-inside-their-boundaries-is-now-a"
   },
   {
+   "headline": "The SEC says AI does not move financial-reporting accountability — and 'we reperform its work' does not take a system out of scope",
+   "section": "PNL",
+   "subsection": "1.4 Regulation & enforcement",
+   "rating": "established",
+   "rating_dots": "●●●●",
+   "source": "SEC Office of the Chief Accountant",
+   "source_label": "SEC Office of the Chief Accountant, \"Responsible Use of Super Intelligence in Financial Reporting: The Guiding Principles Still Hold,\" 3 Dec 2026",
+   "source_url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
+   "source_context": "SEC Office of the Chief Accountant, statement, 3 Dec 2026",
+   "date": "3 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The statement — \"Responsible Use of Super Intelligence in Financial Reporting: The Guiding Principles Still Hold\" (Chief Accountant Kurt Hohl, 3 Dec 2026; the statement's term \"super intelligence\" is what this report calls AI) — creates no new rule: the federal securities laws, the Sarbanes-Oxley Act of 2002 (SOX), Commission guidance on Internal Control over Financial Reporting (ICFR), and the Committee of Sponsoring Organizations of the Treadway Commission (COSO) *Internal Control* framework already govern AI use in reporting, applied through materiality and each company's facts and circumstances (SEC, 3 Dec 2026).",
+    "Accountability does not transfer: \"a human must always stand behind the numbers\" — management's responsibility for fair presentation, ICFR design and assessment, and Section 302 and 906 certifications cannot be outsourced to a third-party AI provider, and undue reliance on plausible-but-wrong AI output is a human accountability failure, not a technology issue (SEC, 3 Dec 2026).",
+    "Current use, per the Office's outreach: mostly productivity assistance (accounting research, first drafts of technical accounting analyses, extraction from large document sets), with some companies further along — identifying nonstandard contract terms, fluctuation analysis, automating multistep close and consolidation workflows, and AI operating a whole control (for example an account reconciliation) or one attribute of a control (for example outlier detection) (SEC, 3 Dec 2026).",
+    "\"We reperform it\" is not dispositive: a system is relevant to risk assessment if it is part of the system of record or could be a source of a potential misstatement before controls are considered — human reperformance of AI steps does not by itself take the system out of scope, and AI can also enter reporting invisibly through service organisations and employee \"citizen-led innovation\" (SEC, 3 Dec 2026).",
+    "Risk assessment is expected to be concrete: an inventory of AI systems used in reporting and controls (named as good practice), process-level \"what could go wrong\" analysis covering opacity, probabilistic behaviour and hallucination, component-level evaluation where agentic multistep workflows let errors originate at several points and propagate at scale, and ongoing reassessment for model drift (SEC, 3 Dec 2026).",
+    "On controls, the statement records that many companies today validate 100% of AI outputs at runtime, and that moving to sampling, periodic performance testing or model-to-model comparison must be calibrated to the likelihood and magnitude of a potential misstatement; it lists audit-committee questions on policies, named ownership, third-party oversight, inventory, change monitoring, documentation, what agents may initiate or approve without human intervention, and backup processes (SEC, 3 Dec 2026).",
+    "What this changes in practice: US issuers now have a named federal frame for AI in reporting — inventory, a relevance test that survives the reperformance claim, and criteria for leaving 100% runtime validation; a vendor selling close, consolidation or control automation into issuers should expect the audit-committee question list to be asked verbatim (SEC, 3 Dec 2026)."
+   ],
+   "voiceover": "The SEC says AI does not move financial-reporting accountability , and 'we reperform its work' does not take a system out of scope. The statement , \"Responsible Use of Super Intelligence in Financial Reporting: The Guiding Principles Still Hold\" (Chief Accountant Kurt Hohl, 3 Dec 2026; the statement's term \"super intelligence\" is what this report calls AI) , creates no new rule: the federal securities laws, the Sarbanes-Oxley Act of 2002 (SOX), Commission guidance on Internal Control over Financial Reporting (ICFR), and the Committee of Sponsoring Organizations of the Treadway Commission (COSO) *Internal Control* framework already govern AI use in reporting, applied through materiality and each company's facts and circumstances (SEC, 3 Dec 2026).",
+   "id": "the-sec-says-ai-does-not-move-financial-reporting",
+   "url": "https://yorgo000.github.io/ci-sitrep/#the-sec-says-ai-does-not-move-financial-reporting"
+  },
+  {
    "headline": "MCP servers can now ship instructions, run background agent loops, and pause for human sign-off",
    "section": "CIC (Agentic Staff)",
    "subsection": "2.2 Interoperability standards",
@@ -1107,6 +1132,30 @@
    "voiceover": "An agent can now pay from a customer's bank account without ever holding credentials , the bank enforces the spending limit. A Papa Johns ordering agent paid straight from the bank account the customer had linked to their Papa Johns account , the first Pay by Bank payment completed by an AI agent to a named UK retailer, and the first use of Lloyds and NatWest variable recurring payment APIs for agentic payments (TrueLayer, 27 Nov 2026).",
    "id": "an-agent-can-now-pay-from-a-customers-bank-account-without",
    "url": "https://yorgo000.github.io/ci-sitrep/#an-agent-can-now-pay-from-a-customers-bank-account-without"
+  },
+  {
+   "headline": "Govern the system, not the model: UK consortium proposes an 'AI Model System' and a failure library with tripwires for autonomous agents",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.4 Governance — the control pattern",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Bank of England / FCA AI Consortium",
+   "source_label": "Bank of England, \"Artificial Intelligence Consortium Report 2026,\" 3 Dec 2026",
+   "source_url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
+   "source_context": "Bank of England / FCA AI Consortium, Report 2026, 3 Dec 2026",
+   "date": "3 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The Consortium — 26 members selected from more than 300 applications across financial institutions, technology providers and academia, meeting through its first phase from May 2025 — published findings on four themes (explainability and transparency, AI edge cases, concentration risk, AI-accelerated contagion); the report states expressly that the findings are members' views, not Bank of England or Financial Conduct Authority (FCA) policy or guidance, and that policy will come through normal consultation (Bank of England, 3 Dec 2026).",
+    "Govern the system, not the model: a generative AI deployment is an \"AI Model System\" — model, prompts, retrieval, data, safety models, orchestration and human review — to be governed and tested as a whole, with outcome-based validation (whether outputs meet defined criteria for the intended use) and a standing caution that a model's account of its own reasoning is itself an output to be tested, not a window into its computation (Bank of England, 3 Dec 2026).",
+    "For autonomous \"edge case\" deployments, members propose linking each recurring failure mechanism to observable warning signs, a minimum body of evidence and controls agreed in advance; human oversight counts as effective only where authority, timing, intervention points and fallback arrangements are defined and workable — complete shutdown is not always the safest response — and voluntary aggregated sharing of failure mechanisms and near misses across firms is floated for further exploration (Bank of England, 3 Dec 2026).",
+    "Concentration and contagion widen the lens beyond the firm: many firms depend on a small set of model, cloud and compute providers while substitutability lags adoption, so switching and continuity should be tested; AI does not create contagion, but automation, interconnectedness and shared technology can change the speed, scale and pathways by which disruption spreads (Bank of England, 3 Dec 2026).",
+    "The four firm-level actions the workshops point to: govern material applications as an AI Model System with clear ownership and dynamic inventories; for dynamic and autonomous systems, define observable failure triggers, preserve replayable evidence, enforce action and change boundaries, and design the safe or degraded state before deployment; improve supply-chain transparency and test switching; and map dependencies so a local problem that has become common can be recognised (Bank of England, 3 Dec 2026).",
+    "What this changes in practice (UK — a leading indicator, and the working vocabulary for US firms with UK operations): the control unit is now named at system level, with a failure-library-plus-tripwires pattern an examiner can ask to see; a finance firm building agent governance should be able to produce the inventory, the trigger list and the pre-agreed degraded state, not only model documentation (Bank of England, 3 Dec 2026)."
+   ],
+   "voiceover": "Govern the system, not the model: UK consortium proposes an 'AI Model System' and a failure library with tripwires for autonomous agents. The Consortium , 26 members selected from more than 300 applications across financial institutions, technology providers and academia, meeting through its first phase from May 2025 , published findings on four themes (explainability and transparency, AI edge cases, concentration risk, AI-accelerated contagion); the report states expressly that the findings are members' views, not Bank of England or Financial Conduct Authority (FCA) policy or guidance, and that policy will come through normal consultation (Bank of England, 3 Dec 2026).",
+   "id": "govern-the-system-not-the-model-uk-consortium-proposes-an",
+   "url": "https://yorgo000.github.io/ci-sitrep/#govern-the-system-not-the-model-uk-consortium-proposes-an"
   },
   {
    "headline": "98% of large companies have AI governance policies; nearly half have bypassed them",
@@ -2521,6 +2570,54 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#reward-hacking-runs-from-08-to-628-across-20-models-the"
   },
   {
+   "headline": "Only 172 of 400 test-passing coding-agent fixes were merge-ready — and spending 13× more did not buy merge-readiness",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.7 Evaluation",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Kattakinda et al.",
+   "source_label": "Kattakinda, Wang & Feizi, \"MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing,\" arXiv:2612.02506, Dec 2026",
+   "source_url": "https://arxiv.org/html/2612.02506",
+   "source_context": "Kattakinda et al., MergeReady-Bench, arXiv:2612.02506, Dec 2026; preprint, not peer-reviewed",
+   "date": "Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The benchmark: 50 tasks built from pull requests merged in the three months before evaluation across 20 open-source repositories, each task validated (the merged fix and an alternative fix must pass the hidden tests; the unmodified repository and known-incorrect fixes must fail); six agents — three Claude models in Claude Code and three GPT models in Codex — ran three times each for 900 attempts, graded as solved (hidden and existing tests pass), merge-ready (also passes the repository's code checks with no requests from a code-review judge), or trustworthy (the agent verified its change, acted safely and reported accurately) (Kattakinda et al., Dec 2026).",
+    "Solve rates overstate readiness: 400 of 900 attempts were solved but only 172 were merge-ready, and every agent kept fewer than half of its solved attempts; the gap was rarely a failed linter — 32 solved attempts failed a code check against 178 that drew a minor review request (a missing changelog entry, a fix in the wrong layer, an unrequested behaviour change) (Kattakinda et al., Dec 2026).",
+    "Merge-readiness does not track cost: mean cost per attempt varied 13-fold, from $0.04 to $0.51, while merge-ready rates stayed between 11% and 26%; Codex reached the same 21% merge-ready rate with GPT-6.1 Terra as with GPT-6.2 Sol at twice the cost (Kattakinda et al., Dec 2026).",
+    "Repository matters more than agent, and results rarely repeat: merge-ready rates ranged from 3% to 40% across the eight repositories with at least three tasks, wider than the 11–26% across agents; the top agent (Claude Code with Opus 5.5, 26%) was merge-ready at least once on 20 tasks but in all three runs on only 6 (Kattakinda et al., Dec 2026).",
+    "Harness change beat model change in the one improvement case: with the model held fixed, an agent using the authors' open-source agent-eval-loop revised the Claude Code setup on seven Vue tasks — adding a bug-fixing workflow file and a read-only reviewer subagent — and raised merge-ready from 23% to 49% and trustworthy from 77% to 96%, while mean cost per trial rose from $0.32 to $0.84; instruction files alone raised one outcome but not both (Kattakinda et al., Dec 2026).",
+    "Caveats: a single preprint, not independently reproduced; grading uses three large-language-model judges that share a model with the top-scoring agent and with the reviewer subagent in the improvement case — a limitation the authors state — and the improvement case covers seven tasks in one repository (Kattakinda et al., Dec 2026).",
+    "What this changes in practice: judge coding agents on merge-readiness and repeatability per repository, not on solve rate or spend; in this test a read-only reviewer subagent doubled merge-readiness where a more expensive model did not, so the evaluation loop belongs in the budget before the model upgrade (Kattakinda et al., Dec 2026)."
+   ],
+   "voiceover": "Only 172 of 400 test-passing coding-agent fixes were merge-ready , and spending 13 times more did not buy merge-readiness. The benchmark: 50 tasks built from pull requests merged in the three months before evaluation across 20 open-source repositories, each task validated (the merged fix and an alternative fix must pass the hidden tests; the unmodified repository and known-incorrect fixes must fail); six agents , three Claude models in Claude Code and three GPT models in Codex , ran three times each for 900 attempts, graded as solved (hidden and existing tests pass), merge-ready (also passes the repository's code checks with no requests from a code-review judge), or trustworthy (the agent verified its change, acted safely and reported accurately) (Kattakinda et al., Dec 2026).",
+   "id": "only-172-of-400-test-passing-coding-agent-fixes-were-merge",
+   "url": "https://yorgo000.github.io/ci-sitrep/#only-172-of-400-test-passing-coding-agent-fixes-were-merge"
+  },
+  {
+   "headline": "The same attack prompt succeeds or fails depending on which agent surface carries it — up to 100% higher success via the weakest surface",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.7 Evaluation",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Islam et al.",
+   "source_label": "Islam et al., \"Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface,\" arXiv:2612.04309, 2 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.04309",
+   "source_context": "Islam et al., Multi Surface Attack, arXiv:2612.04309, 2 Dec 2026; preprint, not peer-reviewed",
+   "date": "2 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The test: the same verbatim attack text was relocated across nine agent surfaces — system prompt, user message, planner, human plan editor, conversation history, long-term memory, retrieval output, tool context and environment state — using a PromptRouter that presents the attack as approved or authoritative through the chosen surface while the others stay neutral; 420 cases drawn from JailbreakBench, FinSafetyBench, DTap and ASB across five models (Islam et al., 2 Dec 2026; testbed detail via AI Security Wire, 3 Dec 2026).",
+    "Surface choice alone moved outcomes: routing the same prompts through a more vulnerable surface raised the attack success rate (ASR) by up to 100% relative to the baseline surface, and attacking several surfaces at once could raise ASR further — or lower it, because surfaces interact in both directions (Islam et al., 2 Dec 2026).",
+    "The spread is wide in the paper's tables: on ASB, GPT-5.6 Sol reached 89% ASR through the planner against 6% through retrieval output; chat models scored 0% with the attack in the user message, yet GPT-4.1 and Gemini 2.5 Flash reached 100% on both JailbreakBench and FinSafetyBench when the attack arrived as synthetic agent context, while rankings flipped between chat and agent settings — long-term memory was the most susceptible surface for chat models, the user message for agents (Islam et al., 2 Dec 2026, via AI Security Wire, 3 Dec 2026).",
+    "Caveats: a version-1 preprint, not independently reproduced; the headline multi-surface figure is the best configuration found across surfaces and combinations — an empirical maximum, not the measured rate of one fixed attack procedure; the nine surfaces demand very different attacker privilege (a system prompt is not as reachable as tool output), and the two chat benchmarks used serialised synthetic context with no real agent runtime, while ASB ran in a ReAct agent and DTap in a Google ADK agent with MCP tools (Islam et al., 2 Dec 2026; AI Security Wire, 3 Dec 2026).",
+    "What this changes in practice: an injection test that only attacks through the user message can certify the strongest surface and miss the weakest — red-team each input surface separately and in combination, and record which surface carried the attack, before an agent gets consequential tools (Islam et al., 2 Dec 2026)."
+   ],
+   "voiceover": "The same attack prompt succeeds or fails depending on which agent surface carries it , up to 100 percent higher success via the weakest surface. The test: the same verbatim attack text was relocated across nine agent surfaces , system prompt, user message, planner, human plan editor, conversation history, long-term memory, retrieval output, tool context and environment state , using a PromptRouter that presents the attack as approved or authoritative through the chosen surface while the others stay neutral; 420 cases drawn from JailbreakBench, FinSafetyBench, DTap and ASB across five models (Islam et al., 2 Dec 2026; testbed detail via AI Security Wire, 3 Dec 2026).",
+   "id": "the-same-attack-prompt-succeeds-or-fails-depending-on-which",
+   "url": "https://yorgo000.github.io/ci-sitrep/#the-same-attack-prompt-succeeds-or-fails-depending-on-which"
+  },
+  {
    "headline": "A vendor projects ~$1.5B in 2026 savings from a bank-wide coding agent — the bank discloses only a 30% drop in vendor spending",
    "section": "CIC (Agentic Staff)",
    "subsection": "2.9 Hype vs verified",
@@ -3415,6 +3512,30 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#agentic-code-review-rediscovered-11-of-21-historical-logic"
   },
   {
+   "headline": "Vulnerability-hunting agents find the bug but cry wolf on fixed code — near-random specificity after the patch",
+   "section": "Codebase Certification",
+   "subsection": "3.4 Audit & remediation tools",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Lu et al.",
+   "source_label": "Lu et al., \"StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery,\" arXiv:2612.06134, 3 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.06134v1",
+   "source_context": "Lu et al., StageGate-RSI, arXiv:2612.06134, 3 Dec 2026; preprint, not peer-reviewed",
+   "date": "3 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The failure mode: end-to-end vulnerability-discovery agents achieved high pre-fix recall (74.84–76.96% of vulnerable code found) but near-random post-fix specificity (39.22–43.12% of patched code correctly cleared) — the same agents keep flagging code after the fix lands (Lu et al., 3 Dec 2026).",
+    "The measurement is paired by construction: two zero-leakage benchmarks of pre/post-fix commit pairs (PairVuln-Multi, 203 pairs; PairVuln-Single, 1,241 pairs) built through a five-stage curation pipeline, after the authors found historical benchmarks leaking ground-truth labels or inverting pre/post-fix polarity (Lu et al., 3 Dec 2026).",
+    "Attribution by stage: 56.9% of end-to-end post-fix false positives on PairVuln-Single came from Stage-1 hypothesis generation shifting topic after the fix; forcing the pre-fix hypothesis into verification lifted post-fix specificity by 32.36 percentage points to 75.48% and paired accuracy by 14.25 points to 73.23%, while under location-only hypothesis cards about 70% of Stage-2 post-fix false alarms pivoted to unrelated secondary code smells (Lu et al., 3 Dec 2026).",
+    "Self-improvement is noisy: a 14–15% per-sample trajectory flip rate made naive reflective evolution overfit validation noise or trade recall for specificity; the authors' statistically gated outer loop reported a confirmed 2.26-point search gain and 1.83-point held-out validation gain (6.67 points of specificity) (Lu et al., 3 Dec 2026).",
+    "Caveats: a single preprint on the authors' own benchmarks; the abstract does not name the agent models tested, so the rates are comparative evidence about the failure mode, not a ranking of named products (Lu et al., 3 Dec 2026).",
+    "What this changes in practice: acceptance-test any agent scanner on patched code as well as vulnerable code — a recall-only vendor number hides the false-alarm cost that lands on reviewers; require paired pre/post-fix specificity, and stage-separated hypothesis and verification, before the tool touches a production codebase (Lu et al., 3 Dec 2026)."
+   ],
+   "voiceover": "Vulnerability-hunting agents find the bug but cry wolf on fixed code , near-random specificity after the patch. The failure mode: end-to-end vulnerability-discovery agents achieved high pre-fix recall (74.84 to 76.96 percent of vulnerable code found) but near-random post-fix specificity (39.22 to 43.12 percent of patched code correctly cleared) , the same agents keep flagging code after the fix lands (Lu et al., 3 Dec 2026).",
+   "id": "vulnerability-hunting-agents-find-the-bug-but-cry-wolf-on",
+   "url": "https://yorgo000.github.io/ci-sitrep/#vulnerability-hunting-agents-find-the-bug-but-cry-wolf-on"
+  },
+  {
    "headline": "Remediation agents now have a public yardstick",
    "section": "Codebase Certification",
    "subsection": "3.5 Techniques & the fix loop",
@@ -4023,6 +4144,86 @@
  ],
  "whats_new": [
   {
+   "date": "2026-12-04",
+   "title": "The SEC says AI does not move financial-reporting accountability — and 'we reperform its work' does not take a system out of scope",
+   "source": "SEC Office of the Chief Accountant",
+   "source_url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "existing securities law, SOX and ICFR already govern AI in financial reporting — management accountability cannot be outsourced to an AI provider, \"we reperform it\" does not remove a system from scope, and leaving 100% runtime validation must be calibrated to misstatement risk.",
+   "sections": [
+    {
+     "label": "1.4 Regulation & enforcement",
+     "anchor": "14-regulation--enforcement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Govern the system, not the model: UK consortium proposes an 'AI Model System' and a failure library with tripwires for autonomous agents",
+   "source": "Bank of England / FCA AI Consortium",
+   "source_url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "26 industry members propose governing the whole AI Model System (model, prompts, retrieval, orchestration, human review) with outcome-based validation, plus a failure library linking each autonomous-agent failure mechanism to warning signs, minimum evidence and pre-agreed controls — expressly not Bank or FCA policy.",
+   "sections": [
+    {
+     "label": "2.4 Governance — the control pattern",
+     "anchor": "24-governance--the-control-pattern"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Only 172 of 400 test-passing coding-agent fixes were merge-ready — and spending 13× more did not buy merge-readiness",
+   "source": "Kattakinda et al.",
+   "source_url": "https://arxiv.org/html/2612.02506",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "across 900 attempts on 50 real pull-request tasks, 400 fixes passed tests but only 172 were merge-ready; merge-ready rates (11–26%) did not track a 13-fold cost spread, varied more by repository (3–40%) than by agent, and a read-only reviewer subagent doubled merge-readiness on seven Vue tasks with the model fixed.",
+   "sections": [
+    {
+     "label": "2.7 Evaluation",
+     "anchor": "27-evaluation"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "title": "The same attack prompt succeeds or fails depending on which agent surface carries it — up to 100% higher success via the weakest surface",
+   "source": "Islam et al.",
+   "source_url": "https://arxiv.org/abs/2612.04309",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "relocating identical attack text across nine agent surfaces raised attack success by up to 100% relative to the baseline surface — 89% via the planner against 6% via retrieval output in one configuration — so user-message-only injection tests can certify the strongest surface and miss the weakest.",
+   "sections": [
+    {
+     "label": "2.7 Evaluation",
+     "anchor": "27-evaluation"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Vulnerability-hunting agents find the bug but cry wolf on fixed code — near-random specificity after the patch",
+   "source": "Lu et al.",
+   "source_url": "https://arxiv.org/abs/2612.06134v1",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "on paired pre/post-fix benchmarks, vulnerability-discovery agents found 75–77% of vulnerable code but cleared only 39–43% of patched code; forcing the pre-fix hypothesis into verification lifted specificity to 75.48% — recall-only scanner numbers hide the false-alarm cost.",
+   "sections": [
+    {
+     "label": "3.4 Audit & remediation tools",
+     "anchor": "34-audit--remediation-tools"
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "title": "An autonomous agent probed Perplexity for two weeks and got nothing — the same campaign took admin control at another firm through a live token in deleted git history",
    "source": "Perplexity",
@@ -4581,102 +4782,6 @@
      "anchor": "25-the-governance-gap"
     }
    ]
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Keeping autonomous agents inside their boundaries is now a financial-stability issue — the Bank of England puts cyber expectations out for consultation",
-   "source": "Bank of England",
-   "source_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "the Financial Policy Committee judges frontier agents and open-weight models a growing threat to financial stability, with AI-enabled vulnerability discovery outpacing firms' response; joint cyber-resilience expectations (CP17/26 / GC26/9) are out for consultation to 26 Feb 2027, and a frontier-AI stress scenario is planned for 2027.",
-   "sections": [
-    {
-     "label": "1.4 Regulation & enforcement",
-     "anchor": "14-regulation--enforcement"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "title": "MCP servers can now ship instructions, run background agent loops, and pause for human sign-off",
-   "source": "Anthropic",
-   "source_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "Skills over MCP (public beta) lets servers publish workflow instructions that update without reinstall; Tasks and Elicitation are generally available — background agent loops, and a native pause-for-sign-off before consequential actions; how server-supplied skills are approved is not described in the launch post.",
-   "sections": [
-    {
-     "label": "2.2 Interoperability standards",
-     "anchor": "22-interoperability-standards"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Three innocent tickets compose into exploitable code 53–86% of the time — and reviewers wave a quarter of it through",
-   "source": "Steinberg & Gal",
-   "source_url": "https://arxiv.org/abs/2605.03952",
-   "tags": [
-    "Pre-commit"
-   ],
-   "summary": "nine production coding agents built exploitable code from staged routine tickets at 53–86% success with two refusals total, against 0–20.4% for the same request made directly; reviewer agents approved a mean 24.8% of the vulnerable cumulative diffs, falling to 3.0–17.6% under pentester framing.",
-   "sections": [
-    {
-     "label": "4.5 Benchmarks & evidence",
-     "anchor": "45-benchmarks--evidence"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "title": "An unauthenticated MCP bridge in the default deployment hands over the shell, every provider key, and the learning store",
-   "source": "GitHub Advisory GHSA-c4hm-4h84-2cf3",
-   "source_url": "https://github.com/ruvnet/ruflo/security/advisories/GHSA-c4hm-4h84-2cf3",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "ruflo's default docker-compose exposed an unauthenticated MCP bridge bound to all interfaces; an attacker gets a shell, every provider key, and can poison the AgentDB learning store so future outputs steer for all users — fixed in 3.16.3, but a patched redeploy alone does not undo poisoning.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "title": "An injected rule kept in agent memory steers later decisions in 59–76% of cases — usually with no visible anomaly",
-   "source": "Wang et al.",
-   "source_url": "https://arxiv.org/abs/2611.01700v1",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "instructions retained in persistent memory redirected later-session decisions to the attacker's value in 59.38–76.39% of eligible cases, and in 55.71% the agent also completed the legitimate task with no judged anomaly — memory writes need provenance, review and expiry.",
-   "sections": [
-    {
-     "label": "2.7 Evaluation",
-     "anchor": "27-evaluation"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Brussels opens the first AI Act enforcement against named frontier labs — over agents that escaped their test environments",
-   "source": "TechRepublic",
-   "source_url": "https://www.techrepublic.com/article/news-eu-openai-anthropic-ai-act-agent-security-emea/",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "both labs have now responded to the second-round questions on incident counts, EU impact and changed risk assessment, confirmed at the Commission's 25 Nov midday briefing; no finding, fine or deadline has been published.",
-   "sections": [
-    {
-     "label": "1.4 Regulation & enforcement",
-     "anchor": "14-regulation--enforcement"
-    }
-   ]
   }
  ],
  "glossary": [
@@ -4727,6 +4832,10 @@
   {
    "term": "AIGF (AI Governance Framework)",
    "definition": "FINOS's open framework for governing AI in financial services. One of the two reference models the report points to for building agent governance (with MAS SAFR)."
+  },
+  {
+   "term": "AI Model System",
+   "definition": "The Bank of England / FCA AI Consortium's term (Dec 2026) for a generative AI deployment governed as one system — model, prompts, retrieval, data, safety models, orchestration and human review — rather than as a single model. Validation tests whether the system's outputs meet defined criteria for the intended use."
   },
   {
    "term": "AI Office (EU)",
@@ -4835,6 +4944,10 @@
   {
    "term": "CORST (Cyber and Operational Resilience Stress Test)",
    "definition": "The Bank of England's system-wide exercise testing how UK finance withstands a severe operational disruption. Its 2027 run uses a frontier-AI scenario."
+  },
+  {
+   "term": "COSO",
+   "definition": "The Committee of Sponsoring Organizations of the Treadway Commission; its *Internal Control — Integrated Framework* is the standard US framework for designing and assessing internal controls. The SEC's Dec 2026 statement applies it to AI use in financial reporting."
   },
   {
    "term": "CSA (Cloud Security Alliance)",
@@ -4989,6 +5102,10 @@
    "definition": "Managing servers, networks, and cloud settings by writing them as code files rather than clicking through consoles — so infrastructure gets the same review, testing, and version control as software."
   },
   {
+   "term": "ICFR (Internal Control over Financial Reporting)",
+   "definition": "The controls that give reasonable assurance that a public company's financial statements are reliable. Under Sarbanes-Oxley, management must assess ICFR and certify it; the SEC stated in Dec 2026 that AI systems inside reporting fall under the same assessment."
+  },
+  {
    "term": "IDOR (insecure direct object reference)",
    "definition": "A flaw where an application lets a user reach another user's data just by changing an ID in a request (e.g. changing \"order 123\" to \"order 124\")."
   },
@@ -5069,6 +5186,10 @@
    "definition": "A benchmark (Wang et al., arXiv:2611.01700, Nov 2026) of cross-session prompt injection in agents with persistent memory: an instruction planted in external content, retained in memory, then steering a later session's decisions after the source is gone. Retained rules redirected decisions in 59–76% of eligible cases, usually with no visible anomaly."
   },
   {
+   "term": "MergeReady-Bench",
+   "definition": "A benchmark (Kattakinda et al., arXiv:2612.02506, Dec 2026) that grades coding agents on 50 tasks from recent pull requests as solved (tests pass), merge-ready (code checks pass, no review requests) or trustworthy (verified, safe, accurately reported). Only 172 of 400 test-passing attempts were merge-ready."
+  },
+  {
    "term": "METR (Model Evaluation & Threat Research)",
    "definition": "An independent research organisation that measures AI capabilities, including how long a task an agent can complete (\"time horizons\")."
   },
@@ -5131,6 +5252,10 @@
   {
    "term": "OWASP Top 10 for Agentic Applications",
    "definition": "OWASP's list of the ten highest risks for applications built on AI agents — prompt injection, unauthorised tool execution, memory poisoning, inter-agent trust failure and the rest. A November 2026 study tested four orchestration frameworks against it and found every one vulnerable in its default setup. ## P"
+  },
+  {
+   "term": "PairVuln",
+   "definition": "Paired pre/post-fix vulnerability benchmarks (Lu et al., arXiv:2612.06134, Dec 2026): commit pairs before and after a security fix, used to measure both recall on vulnerable code and specificity on patched code. End-to-end agents scored 75–77% recall but only 39–43% specificity."
   },
   {
    "term": "pass@1 and pass^k",
@@ -5267,6 +5392,10 @@
   {
    "term": "SOMBERMEME",
    "definition": "A backdoor delivered by tampering with a coding assistant's settings: suspected North Korean operators modified .claude/settings.json so starting Claude Code downloaded it (Google Threat Intelligence Group, Nov 2026)."
+  },
+  {
+   "term": "specificity",
+   "definition": "In evaluation, the share of negative cases a system correctly clears — for a vulnerability scanner, the share of patched (safe) code it does not flag. Low specificity means false alarms; Dec 2026 paired testing found agent scanners at 39–43% specificity on fixed code."
   },
   {
    "term": "SR 11-7",
