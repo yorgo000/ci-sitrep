@@ -172,6 +172,11 @@ such as Claude Code and Codex run as CLIs.
 Its 2026 position: firms that deploy AI agents are liable for what the agents
 do, with fines up to 10% of worldwide turnover.
 
+**Common Supervisory Action** — A coordinated examination run by ESMA with
+EU national regulators at the same time, under one framework, to test how
+firms meet existing rules. ESMA's 2027 action examines AI in investment
+services under MiFID II.
+
 **consultation paper (CP)** — A regulator's draft proposal published for public
 comment before it becomes final. FCA CP26/38 is the FCA's consultation paper on
 the Financial Crime Guide.
@@ -265,6 +270,10 @@ intelligence: one human, in the report's usage. The counterpart to CII.
 lab, with deep access to its models, training data and monitoring systems over
 an extended period. OpenAI's first phase (Nov 2026) put four outside groups
 inside the company — with scoped access and publication limits.
+
+**ESMA (European Securities and Markets Authority)** — The EU's financial
+markets regulator and supervisor. It coordinates national regulators and runs
+joint examinations (Common Supervisory Actions) of investment firms.
 
 **exploit_agent** — A multi-agent framework observed by Google's threat
 intelligence team (Nov 2026) that turns security patches into working exploits
@@ -463,6 +472,12 @@ turned a coding assistant into a delivery pipe (Nov 2026): it modified
 .claude/settings.json in internal repos so launching Claude Code downloaded
 the SOMBERMEME backdoor.
 
+**MiFID II (Markets in Financial Instruments Directive II)** — The EU
+rulebook for investment services: how firms advise, manage portfolios and
+deal for clients, including organisational, conduct and investor-protection
+requirements. ESMA's 2027 AI examination measures firms against it as it
+stands.
+
 **model risk** — The risk that a model is wrong, misused, or misunderstood —
 and the firm loses money or breaks the law because it relied on the model.
 Banks manage it under model-risk management (MRM) frameworks; generative and
@@ -598,6 +613,10 @@ respondent firm reports $1B–$10B in RAUM.
 **RBAC (role-based access control)** — Permissions by job, not by person: each
 role gets exactly the access its job needs, nothing more. Applies to agents as
 well as people.
+
+**RBI (Reserve Bank of India)** — India's central bank and banking regulator.
+Its December 2026 model-risk principles set expectations for AI models,
+including dedicated controls for tool-using agents.
 
 **recall** — In evaluation, the share of the target items a system catches. A
 review tool with 78% recall catches 78 of every 100 vulnerability-introducing
