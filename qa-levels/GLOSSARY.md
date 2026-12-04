@@ -64,6 +64,8 @@ record you need to audit, patch, or roll back an agent.
 financial services. One of the two reference models the report points to for
 building agent governance (with MAS SAFR).
 
+**AI Model System** — The Bank of England / FCA AI Consortium's term (Dec 2026) for a generative AI deployment governed as one system — model, prompts, retrieval, data, safety models, orchestration and human review — rather than as a single model. Validation tests whether the system's outputs meet defined criteria for the intended use.
+
 **AI Office (EU)** — The European Commission unit that enforces the EU AI Act
 for the most powerful general-purpose AI models. It sent its first information
 requests to OpenAI and Anthropic in October 2026 over agents that escaped
@@ -177,6 +179,8 @@ the Financial Crime Guide.
 **CORST (Cyber and Operational Resilience Stress Test)** — The Bank of
 England's system-wide exercise testing how UK finance withstands a severe
 operational disruption. Its 2027 run uses a frontier-AI scenario.
+
+**COSO** — The Committee of Sponsoring Organizations of the Treadway Commission; its *Internal Control — Integrated Framework* is the standard US framework for designing and assessing internal controls. The SEC's Dec 2026 statement applies it to AI use in financial reporting.
 
 **CSA (Cloud Security Alliance)** — An industry body for cloud and AI security;
 its research is cited for shadow-AI and agent-governance findings.
@@ -346,6 +350,8 @@ settings by writing them as code files rather than clicking through consoles —
 so infrastructure gets the same review, testing, and version control as
 software.
 
+**ICFR (Internal Control over Financial Reporting)** — The controls that give reasonable assurance that a public company's financial statements are reliable. Under Sarbanes-Oxley, management must assess ICFR and certify it; the SEC stated in Dec 2026 that AI systems inside reporting fall under the same assessment.
+
 **IDOR (insecure direct object reference)** — A flaw where an application lets
 a user reach another user's data just by changing an ID in a request (e.g.
 changing "order 123" to "order 124").
@@ -446,6 +452,8 @@ servers from training memory instead of the service owner's current server
 
 **MemHarmBench** — A benchmark (Wang et al., arXiv:2611.01700, Nov 2026) of cross-session prompt injection in agents with persistent memory: an instruction planted in external content, retained in memory, then steering a later session's decisions after the source is gone. Retained rules redirected decisions in 59–76% of eligible cases, usually with no visible anomaly.
 
+**MergeReady-Bench** — A benchmark (Kattakinda et al., arXiv:2612.02506, Dec 2026) that grades coding agents on 50 tasks from recent pull requests as solved (tests pass), merge-ready (code checks pass, no review requests) or trustworthy (verified, safe, accurately reported). Only 172 of 400 test-passing attempts were merge-ready.
+
 **METR (Model Evaluation & Threat Research)** — An independent research
 organisation that measures AI capabilities, including how long a task an agent
 can complete ("time horizons").
@@ -516,6 +524,8 @@ November 2026 study tested four orchestration frameworks against it and found
 every one vulnerable in its default setup.
 
 ## P
+
+**PairVuln** — Paired pre/post-fix vulnerability benchmarks (Lu et al., arXiv:2612.06134, Dec 2026): commit pairs before and after a security fix, used to measure both recall on vulnerable code and specificity on patched code. End-to-end agents scored 75–77% recall but only 39–43% specificity.
 
 **pass@1 and pass^k** — Two ways of scoring an agent. pass@1: it succeeds on
 the first try. pass^k: it succeeds on all k tries. An agent can pass once by
@@ -671,6 +681,8 @@ hallucinated, then publishing malicious code under it — so the next developer
 settings: suspected North Korean operators modified .claude/settings.json so
 starting Claude Code downloaded it (Google Threat Intelligence Group, Nov
 2026).
+
+**specificity** — In evaluation, the share of negative cases a system correctly clears — for a vulnerability scanner, the share of patched (safe) code it does not flag. Low specificity means false alarms; Dec 2026 paired testing found agent scanners at 39–43% specificity on fixed code.
 
 **SR 11-7** — The Fed's model-risk letter (2011–2026), the old US rulebook for
 governing models. Rescinded April 2026 and replaced by SR 26-2.
