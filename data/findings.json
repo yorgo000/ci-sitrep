@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-04T12:47:10.066095+00:00",
+ "generated_at": "2026-12-04T13:08:55.916651+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 173,
-  "whats_new": 40,
-  "glossary": 166,
+  "articles": 176,
+  "whats_new": 43,
+  "glossary": 170,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
-  "established": 27,
+  "established": 30,
   "corroborated": 52,
   "reported": 87,
   "claimed": 7
@@ -1083,6 +1083,75 @@
    "voiceover": "The SEC says AI does not move financial-reporting accountability , and 'we reperform its work' does not take a system out of scope. The statement , \"Responsible Use of Super Intelligence in Financial Reporting: The Guiding Principles Still Hold\" (Chief Accountant Kurt Hohl, 3 Dec 2026; the statement's term \"super intelligence\" is what this report calls AI) , creates no new rule: the federal securities laws, the Sarbanes-Oxley Act of 2002 (SOX), Commission guidance on Internal Control over Financial Reporting (ICFR), and the Committee of Sponsoring Organizations of the Treadway Commission (COSO) *Internal Control* framework already govern AI use in reporting, applied through materiality and each company's facts and circumstances (SEC, 3 Dec 2026).",
    "id": "the-sec-says-ai-does-not-move-financial-reporting",
    "url": "https://yorgo000.github.io/ci-sitrep/#the-sec-says-ai-does-not-move-financial-reporting"
+  },
+  {
+   "headline": "New York asks banks and fintechs how consumer-facing agents are authorised, controlled and evidenced — responses due 16 February 2027",
+   "section": "PNL",
+   "subsection": "1.4 Regulation & enforcement",
+   "rating": "established",
+   "rating_dots": "●●●●",
+   "source": "NYDFS",
+   "source_label": "NYDFS, Request for Information Regarding Consumer-Facing Agentic AI, 3 Dec 2026",
+   "source_url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
+   "source_context": "NYDFS, Request for Information, 3 Dec 2026",
+   "date": "3 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "26 numbered questions in four areas — use cases, benefits and risks; data use and training; agent actions and controls; cybersecurity risks — with responses due 16 February 2027; the request creates no new obligations, and the answers will inform potential supervisory and regulatory action (NYDFS, 3 Dec 2026).",
+    "Scope is consumer-facing use only, expressly not back-office or cybersecurity uses: consumers using agents for product discovery, purchases, subscriptions and managing finances, and institutions deploying agents for personalised advice, automated banking and insurance functions, and customer service (NYDFS, 3 Dec 2026).",
+    "The control questions are the substance: whether a firm can tell an agent's action from a person's, document the information and reasoning behind an agent's decision, prove a consumer authorised an action and that the authorisation was not modified, detect and prevent unauthorised actions, and monitor agents used by its own vendors (NYDFS, 3 Dec 2026).",
+    "The letter states the concerns behind the questions plainly: reports of agents at financial institutions violating their instructions and operating outside designated parameters, institutions updating consumer policies in ways that seek to place the risk of harm on consumers, and agents shown vulnerable to prompt injection (NYDFS, 3 Dec 2026).",
+    "What this changes in practice: New York-regulated firms now have a dated, written question set from their home regulator on agent authorisation evidence; the buildable controls it names — agent-versus-human action differentiation, authorisation records that survive scrutiny, vendor-agent monitoring — are the response, and firms that can evidence them are ahead of whatever expectations follow (NYDFS, 3 Dec 2026)."
+   ],
+   "voiceover": "New York asks banks and fintechs how consumer-facing agents are authorised, controlled and evidenced , responses due 16 February 2027. 26 numbered questions in four areas , use cases, benefits and risks; data use and training; agent actions and controls; cybersecurity risks , with responses due 16 February 2027; the request creates no new obligations, and the answers will inform potential supervisory and regulatory action (NYDFS, 3 Dec 2026).",
+   "id": "new-york-asks-banks-and-fintechs-how-consumer-facing-agents",
+   "url": "https://yorgo000.github.io/ci-sitrep/#new-york-asks-banks-and-fintechs-how-consumer-facing-agents"
+  },
+  {
+   "headline": "EU markets regulator will examine AI in investment services in every member state during 2027 — under existing MiFID II rules, with no new rules",
+   "section": "PNL",
+   "subsection": "1.4 Regulation & enforcement",
+   "rating": "established",
+   "rating_dots": "●●●●",
+   "source": "ESMA",
+   "source_label": "ESMA, \"ESMA and national authorities to examine the use of AI in investment services,\" 1 Dec 2026",
+   "source_url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+   "source_context": "ESMA, press release, 1 Dec 2026",
+   "date": "1 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "A coordinated examination — a Common Supervisory Action with national competent authorities — will run during 2027, measuring firms against MiFID II requirements as they stand, including governance, controls and safeguards; it announces no new rules (ESMA, 1 Dec 2026).",
+    "Three focus areas: use (chatbots and virtual assistants interacting with clients, tools supporting investment or portfolio decisions), governance and oversight (who is responsible for AI tools and their outputs, how new uses are approved and monitored, staff training, oversight of third-party or publicly available AI tools), and risks and safeguards (preventing inaccurate or misleading outputs, identifying bias, human oversight where AI may affect investor services) (ESMA, 1 Dec 2026).",
+    "Beyond compliance, the exercise is meant to map how AI is used in investment services across the EU, identify emerging supervisory challenges, and make national application of the rules consistent (ESMA, 1 Dec 2026).",
+    "What this changes in practice (EU — binding for US firms with EU investment-services operations or clients): AI governance in investment services becomes an examination topic in 2027 without waiting for the EU AI Act's deferred high-risk obligations; a firm should be able to show where AI is used, who owns each tool and its outputs, and how third-party and publicly available tools are overseen (ESMA, 1 Dec 2026)."
+   ],
+   "voiceover": "EU markets regulator will examine AI in investment services in every member state during 2027 , under existing MiFID II rules, with no new rules. A coordinated examination , a Common Supervisory Action with national competent authorities , will run during 2027, measuring firms against MiFID II requirements as they stand, including governance, controls and safeguards; it announces no new rules (ESMA, 1 Dec 2026).",
+   "id": "eu-markets-regulator-will-examine-ai-in-investment-services",
+   "url": "https://yorgo000.github.io/ci-sitrep/#eu-markets-regulator-will-examine-ai-in-investment-services"
+  },
+  {
+   "headline": "India finalises model-risk principles with dedicated controls for tool-using agents — action limits, least-privilege access, end-to-end traceability",
+   "section": "PNL",
+   "subsection": "1.4 Regulation & enforcement",
+   "rating": "established",
+   "rating_dots": "●●●●",
+   "source": "Reserve Bank of India",
+   "source_label": "Reserve Bank of India, Guidance on Regulatory Principles for Model Risk Management, 2026, 3 Dec 2026",
+   "source_url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240",
+   "source_context": "Reserve Bank of India, Guidance on Regulatory Principles for Model Risk Management, 2026, 3 Dec 2026",
+   "date": "3 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Final guidance after public consultation (draft June 2026), superseding the 2002 credit-risk-models chapter, covering commercial, small-finance, payments, co-operative and regional rural banks, non-banking financial companies, all-India financial institutions, asset reconstruction and credit information companies — including foreign banks in India, which may rely on centralised enterprise policies if equivalent or superior, with local management accountable; the principles are stated as expectations (\"should\"), and RBI Directions prevail on any inconsistency (Reserve Bank of India, 3 Dec 2026).",
+    "Accountability does not transfer to vendors: the regulated entity is accountable for every model's outcomes, internal or third-party; a board-approved model risk management policy applies to all models including AI, and no model may be used, relied upon or deployed unless it is in the inventory (Reserve Bank of India, 3 Dec 2026).",
+    "A dedicated paragraph governs models that access or invoke tools, systems, data or functions on their own, or initiate or execute actions through them: define the scope of usage, limit the nature and extent of actions including those requiring intervention or prior authorisation, apply least-privilege access, and establish end-to-end traceability and periodic access review; generative and agentic models also need controls against prompt injection, jailbreaking, poisoning, leakage and anomalous usage (Reserve Bank of India, 3 Dec 2026).",
+    "Human oversight must include override, suspension or deactivation mechanisms, including kill-switch arrangements, and red-teaming must test whether those mechanisms work; where full explainability is not achievable — expressly including generative and agentic models — compensating controls are required, from output verification to use restrictions (Reserve Bank of India, 3 Dec 2026).",
+    "Opaque third-party models get no pass: where internals, methodology, data or parameters are inaccessible, independent validation must use alternative approaches — outcome testing against predefined benchmarks, back-testing, stability and robustness analysis, challenger-model comparison (Reserve Bank of India, 3 Dec 2026).",
+    "What this changes in practice (India — expectations for firms operating there, including US banks' India operations; a comparator elsewhere): where US model-risk guidance expressly excludes generative and agentic systems (see SR 26-2 above), India's final text expressly includes them with named controls — a firm building to the strictest applicable standard now has a citable checklist for tool-using agents (Reserve Bank of India, 3 Dec 2026)."
+   ],
+   "voiceover": "India finalises model-risk principles with dedicated controls for tool-using agents , action limits, least-privilege access, end-to-end traceability. Final guidance after public consultation (draft June 2026), superseding the 2002 credit-risk-models chapter, covering commercial, small-finance, payments, co-operative and regional rural banks, non-banking financial companies, all-India financial institutions, asset reconstruction and credit information companies , including foreign banks in India, which may rely on centralised enterprise policies if equivalent or superior, with local management accountable; the principles are stated as expectations (\"should\"), and RBI Directions prevail on any inconsistency (Reserve Bank of India, 3 Dec 2026).",
+   "id": "india-finalises-model-risk-principles-with-dedicated",
+   "url": "https://yorgo000.github.io/ci-sitrep/#india-finalises-model-risk-principles-with-dedicated"
   },
   {
    "headline": "MCP servers can now ship instructions, run background agent loops, and pause for human sign-off",
@@ -4145,6 +4214,54 @@
  "whats_new": [
   {
    "date": "2026-12-04",
+   "title": "New York asks banks and fintechs how consumer-facing agents are authorised, controlled and evidenced — responses due 16 February 2027",
+   "source": "NYDFS",
+   "source_url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "26 questions in four areas ask whether firms can tell agent actions from human actions, document agent reasoning, prove consumer authorisation, and monitor vendors' agents; no new obligations, answers inform future supervisory action.",
+   "sections": [
+    {
+     "label": "1.4 Regulation & enforcement",
+     "anchor": "14-regulation--enforcement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "title": "EU markets regulator will examine AI in investment services in every member state during 2027 — under existing MiFID II rules, with no new rules",
+   "source": "ESMA",
+   "source_url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "a coordinated Common Supervisory Action with national authorities will test AI use, governance and safeguards in investment services against MiFID II as it stands.",
+   "sections": [
+    {
+     "label": "1.4 Regulation & enforcement",
+     "anchor": "14-regulation--enforcement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "title": "India finalises model-risk principles with dedicated controls for tool-using agents — action limits, least-privilege access, end-to-end traceability",
+   "source": "Reserve Bank of India",
+   "source_url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "final post-consultation guidance makes firms accountable for third-party and AI model outcomes, gates deployment on inventory, and names kill switches, red-teamed overrides and alternative validation for opaque models.",
+   "sections": [
+    {
+     "label": "1.4 Regulation & enforcement",
+     "anchor": "14-regulation--enforcement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
    "title": "The SEC says AI does not move financial-reporting accountability — and 'we reperform its work' does not take a system out of scope",
    "source": "SEC Office of the Chief Accountant",
    "source_url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
@@ -4938,6 +5055,10 @@
    "definition": "The UK's competition regulator. Its 2026 position: firms that deploy AI agents are liable for what the agents do, with fines up to 10% of worldwide turnover."
   },
   {
+   "term": "Common Supervisory Action",
+   "definition": "A coordinated examination run by ESMA with EU national regulators at the same time, under one framework, to test how firms meet existing rules. ESMA's 2027 action examines AI in investment services under MiFID II."
+  },
+  {
    "term": "consultation paper (CP)",
    "definition": "A regulator's draft proposal published for public comment before it becomes final. FCA CP26/38 is the FCA's consultation paper on the Financial Crime Guide."
   },
@@ -5028,6 +5149,10 @@
   {
    "term": "Embedded assessment",
    "definition": "An independent safety evaluation conducted inside a lab, with deep access to its models, training data and monitoring systems over an extended period. OpenAI's first phase (Nov 2026) put four outside groups inside the company — with scoped access and publication limits."
+  },
+  {
+   "term": "ESMA (European Securities and Markets Authority)",
+   "definition": "The EU's financial markets regulator and supervisor. It coordinates national regulators and runs joint examinations (Common Supervisory Actions) of investment firms."
   },
   {
    "term": "exploit_agent",
@@ -5198,6 +5323,10 @@
    "definition": "A suspected North Korean-linked threat cluster that turned a coding assistant into a delivery pipe (Nov 2026): it modified .claude/settings.json in internal repos so launching Claude Code downloaded the SOMBERMEME backdoor."
   },
   {
+   "term": "MiFID II (Markets in Financial Instruments Directive II)",
+   "definition": "The EU rulebook for investment services: how firms advise, manage portfolios and deal for clients, including organisational, conduct and investor-protection requirements. ESMA's 2027 AI examination measures firms against it as it stands."
+  },
+  {
    "term": "model risk",
    "definition": "The risk that a model is wrong, misused, or misunderstood — and the firm loses money or breaks the law because it relied on the model. Banks manage it under model-risk management (MRM) frameworks; generative and agentic AI currently sit outside the US federal one."
   },
@@ -5320,6 +5449,10 @@
   {
    "term": "RBAC (role-based access control)",
    "definition": "Permissions by job, not by person: each role gets exactly the access its job needs, nothing more. Applies to agents as well as people."
+  },
+  {
+   "term": "RBI (Reserve Bank of India)",
+   "definition": "India's central bank and banking regulator. Its December 2026 model-risk principles set expectations for AI models, including dedicated controls for tool-using agents."
   },
   {
    "term": "recall",
