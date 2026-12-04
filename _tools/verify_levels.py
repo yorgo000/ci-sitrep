@@ -162,7 +162,7 @@ def hud_group_children(tree, group):
 # --- Variant checks -------------------------------------------------------
 
 def check_census(md_path, pages, data):
-    """Census preserved: 167 articles / 40 feed / 63 figures / 8 strip /
+    """Census preserved: 176 articles / 43 feed / 63 figures / 8 strip /
     4 countdowns, plus the live domain-heading counts (panel figures per
     domain: PNL 14, CIC 25, Cert 4, San 10 — after the 2026-11-25
     redistribution the panel-home counts equal the by-content counts:
@@ -218,19 +218,34 @@ def check_census(md_path, pages, data):
     Daily watch 2026-12-03: articles 160→167 and feed 38→40 (7 new
     articles — PNL +1, CIC +3, Cert +1, San +2; feed +7 new 2026-12-03
     entries, −5 stale 2026-11-25 entries pruned); figures/strip/
-    countdowns unchanged (dashboard.json untouched)."""
+    countdowns unchanged (dashboard.json untouched).
+    Morning catch-up 2026-12-03: articles 167→168 and feed 40→41 (1 new
+    article — CIC +1, Perplexity/Cairn disclosure; feed +1 new
+    2026-12-03 entry, no prune); figures/strip/countdowns unchanged
+    (dashboard.json untouched).
+    Daily watch 2026-12-04: articles 168→173 and feed 41→40 (5 new
+    articles — PNL +1 SEC Chief Accountant statement, CIC +3 (BoE/FCA
+    AI Consortium, MergeReady-Bench, Multi Surface Attack), Cert +1
+    StageGate-RSI; feed +5 new 2026-12-04 entries, −6 stale
+    2026-11-26 entries pruned); figures/strip/countdowns unchanged
+    (dashboard.json untouched).
+    Morning catch-up 2026-12-04: articles 173→176 and feed 40→43 (3 new
+    articles — PNL +3 (NYDFS consumer-facing agentic AI RFI, ESMA Common
+    Supervisory Action, RBI model-risk principles); feed +3 new
+    2026-12-04 entries, no prune); figures/strip/countdowns unchanged
+    (dashboard.json untouched)."""
     problems = []
     land = pages["landscape"]
     diff = pages["diff"]
     sit = pages["sitrep"]
     n_art = len(re.findall(r"<details data-subject=", land))
-    if n_art != 167:
-        problems.append(f"articles: {n_art} (expected 167)")
+    if n_art != 176:
+        problems.append(f"articles: {n_art} (expected 176)")
     n_feed = sum(len(re.findall(r"<li[^>]*>", ul))
                  for ul in re.findall(r'<ul class="whats-new-feed">(.*?)</ul>',
                                       diff, re.DOTALL))
-    if n_feed != 40:
-        problems.append(f"feed entries: {n_feed} (expected 40)")
+    if n_feed != 43:
+        problems.append(f"feed entries: {n_feed} (expected 43)")
     n_fig = len(list(bd.iter_figures(data)))
     if n_fig != 63:
         problems.append(f"figures: {n_fig} (expected 63)")
@@ -261,7 +276,7 @@ def check_census(md_path, pages, data):
         fail("variant census preserved", "; ".join(problems))
     else:
         ok("variant census preserved",
-           "167 articles / 40 feed / 63 figures / 8 strip / 4 countdowns; "
+           "176 articles / 43 feed / 63 figures / 8 strip / 4 countdowns; "
            "71 sitrep tiles; domain headings PNL 14 / CIC 25 / Cert 4 / San 10")
 
 
@@ -332,9 +347,9 @@ def check_page_order(pages):
                if k in land]
     n_art = len(re.findall(r"<details data-subject=", land))
     if all(v != -1 for v in lpos.values()) and lpos["rep"] < lpos["embed"] \
-            and not labsent and n_art == 167 and 'id="archive"' not in land:
+            and not labsent and n_art == 176 and 'id="archive"' not in land:
         ok("landscape page order",
-           "Landscape < report-embed < 167 articles; no SITREP / DIFF / Archive")
+           "Landscape < report-embed < 176 articles; no SITREP / DIFF / Archive")
     else:
         fail("landscape page order",
              f"positions {lpos}; articles {n_art}; unexpected: {labsent}; "
@@ -449,7 +464,8 @@ def check_nav_levels(pages):
                     "sitrep.html#cert",
                     "sitrep.html#slice-san",
                     "sitrep.html#right-vs-wrong",
-                    "corrections.html", "not-included.html"]
+                    "corrections.html", "not-included.html",
+                    "quick-guide.html"]
     diff_group = ["diff.html#diff-pnl", "diff.html#diff-cic",
                   "diff.html#diff-cert", "diff.html#diff-san",
                   "diff.html#countdown",
@@ -525,15 +541,15 @@ def check_nav_levels(pages):
             bad.append(f"{name}: no HUD tree")
             continue
         got = hud_group_children(tree, "landscape")
-        if got is None or len(got) != 200:
-            bad.append(f"{name}: Landscape has {len(got) if got else 0} rows (expected 200)")
+        if got is None or len(got) != 209:
+            bad.append(f"{name}: Landscape has {len(got) if got else 0} rows (expected 209)")
             continue
         pos = [got.index(h) if h in got else -1 for h in land_sections]
         if any(p == -1 for p in pos) or pos != sorted(pos):
             bad.append(f"{name}: Landscape section order {pos}")
     if not bad:
         ok("nav: Landscape group links on every page",
-           "4 sections in order among 200 rows (sections + subsections + 167 articles)")
+           "4 sections in order among 209 rows (sections + subsections + 176 articles)")
     else:
         fail("nav: Landscape group links on every page", "; ".join(bad))
 
@@ -1227,15 +1243,16 @@ def check_xlinks_levels(pages):
 def check_toc_levels(pages):
     """HUD tree page-contents (HUD round, 2026-11-25): each main
     page's own group in the masthead HUD carries its page contents
-    as rows (the former page-top TOCs): sitrep 15 (2 + 12 + the
-    What-didn't-make-it row, F-28 2026-11-27), diff
-    5 (4 domains + watchlist), landscape 200 (4 sections + 29
-    subsections + 137 articles), background 11 (11 rows — the
+    as rows (the former page-top TOCs): sitrep 16 (2 + 12 + the
+    What-didn't-make-it row, F-28 2026-11-27, + the Quick Guide
+    row, 2026-12-04), diff
+    5 (4 domains + watchlist), landscape 209 (4 sections + 29
+    subsections + 176 articles), background 11 (11 rows — the
     page-H2 landing row was removed in the TOC cleanup,
     2026-11-25; the P&L Heatmap tool row joined 2026-11-26).
     DIFF's group carries the watchlist row; BACKGROUND's carries
     the R&D sub-group."""
-    expected = {"sitrep": 15, "diff": 6, "landscape": 200,
+    expected = {"sitrep": 16, "diff": 6, "landscape": 209,
                 "instruments": 4, "background": 7}
     problems = []
     for name, want in expected.items():
@@ -1251,7 +1268,7 @@ def check_toc_levels(pages):
         fail("per-page TOCs", "; ".join(problems))
     else:
         ok("per-page TOCs",
-           "in the HUD tree: sitrep 15 / diff 6 (incl. countdown + watchlist) / landscape 200 / instruments 4 / background 7 (incl. R&D)")
+           "in the HUD tree: sitrep 16 / diff 6 (incl. countdown + watchlist) / landscape 209 / instruments 4 / background 7 (incl. R&D)")
 
 
 def check_current_levels(pages):
@@ -1707,6 +1724,67 @@ def check_rejected_levels(pages):
            f"all {len(entries)} ledger entries on not-included.html")
 
 
+def check_nomenclature_levels(md, data):
+    """CI→AI nomenclature boundary (Yorgo, 2026-12-03): CI/CII/CIC are
+    reserved for the title + tagline, domain headings, the Explainer,
+    Theses/Backstage R&D, whitepapers, the tools, the CI-vs-EI page,
+    glossary definitions, and the brand. Evidence prose (articles,
+    DIFF, Situation at hand / bottom line, dashboard copy) uses AI /
+    agent / agents. Two results: SYNTHESIZED.md prose, dashboard.json
+    copy. "CI" as Continuous Integration (CI/CD, CI gates, CI
+    secrets…) is the field's term and is NOT flagged — the patterns
+    below only match created-intelligence usages, which Continuous
+    Integration never takes. Allowlisted lines: the explainer pointer
+    ("explains CI, CII, CIC"), the domain name "CIC (Agentic Staff)",
+    the [CIC] feed domain tags, the **CIC:** Situation-at-hand label,
+    and the #2-cic- TOC anchor."""
+    bad = []
+    ci_compound = re.compile(
+        r"CI-generated|CI-written|\bCI code\b|\bCI surge\b"
+        r"|created intelligence|ci individual|cii collective",
+        re.IGNORECASE)
+    cii_re = re.compile(r"\bCII\b")
+    cic_re = re.compile(r"\bCIC\b")
+    cic_allow = ("[CIC]", "CIC (Agentic Staff)", "**CIC:**",
+                 "explainer.html) explains", "#2-cic-")
+    for i, line in enumerate(md.splitlines(), 1):
+        if ci_compound.search(line):
+            bad.append(f"line {i}: created-intelligence compound")
+            continue
+        if cii_re.search(line) and "explainer.html) explains" not in line:
+            bad.append(f"line {i}: stray CII")
+            continue
+        if cic_re.search(line) and not any(a in line for a in cic_allow):
+            bad.append(f"line {i}: stray CIC")
+    if bad:
+        fail("nomenclature: SYNTHESIZED.md evidence prose uses AI",
+             "; ".join(bad[:8]))
+    else:
+        ok("nomenclature: SYNTHESIZED.md evidence prose uses AI",
+           "no CI-generated/CI-written/CII/CIC/created-intelligence "
+           "outside the allowlisted boundary surfaces")
+
+    def _strings(obj):
+        if isinstance(obj, str):
+            yield obj
+        elif isinstance(obj, dict):
+            for v in obj.values():
+                yield from _strings(v)
+        elif isinstance(obj, list):
+            for v in obj:
+                yield from _strings(v)
+
+    hits = [s for s in _strings(data)
+            if ci_compound.search(s) or cii_re.search(s)]
+    if hits:
+        fail("nomenclature: dashboard copy uses AI",
+             "; ".join(h[:70] + "…" for h in hits[:5]))
+    else:
+        ok("nomenclature: dashboard copy uses AI",
+           "no created-intelligence compounds or CII in dashboard.json "
+           "string values (CIC = domain name only)")
+
+
 def main():
     md_path = ROOT / "SYNTHESIZED.md"
     md = md_path.read_text()
@@ -1727,6 +1805,7 @@ def main():
     check_hierarchy_levels(pages)
     check_dashboard_sync_levels(pages, data)
     check_panel_congruence_levels(data)
+    check_nomenclature_levels(md, data)
     check_buttons_levels(pages)
     check_page_order(pages)
     check_nav_levels({n: pages[n] for n in NAV_PAGES})
