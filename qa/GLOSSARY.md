@@ -1,0 +1,766 @@
+# Glossary
+
+The acronyms and jargon in the CI SITREP, in plain language. In the report, dotted-underlined terms show their definition on hover (desktop) or tap (mobile). Entries are never removed, so this dictionary only grows.
+
+## A
+
+**A2A (Agent2Agent)** — A protocol that lets AI agents built by different
+vendors talk to each other and hand off work. One of the two interop standards
+the report tracks (with MCP).
+
+**ACA (ACA Group)** — A governance, risk, and compliance firm serving financial
+services; co-runs the annual AI Benchmarking Survey with NSCP. Its 2026 survey
+is the report's US adoption baseline for asset managers and hedge funds.
+
+**AECI (Anthropic's Epoch Capabilities Index)** — Anthropic's internal benchmark
+index tracking model capability across tasks; METR used it to measure the ~1.9×
+acceleration in Anthropic's R&D progress.
+
+**agent** — An AI system that pursues a goal on its own: it perceives, plans,
+uses tools, and acts, rather than just answering a question. The field's word
+for what Confluence<1> calls a CII.
+
+**agentic** — Of an AI system: acting autonomously toward a goal, using tools
+and making decisions, rather than only responding to prompts. Agentic AI does
+things, not just says things.
+
+**agentic commerce** — Buying, selling, or moving money by AI agents acting
+on a customer's behalf, without the customer executing each step. The use
+case behind the Federal Reserve's November 2026 warning that agents in
+retail accounts could not be verified as authentic or consented to.
+
+**agentic offensive framework** — Software, originally built for authorised
+penetration testing, that lets an AI model plan attack steps, run hacking
+tools, read the results and decide what to try next (ARTEX, Cairn, PentAGI
+and similar). Three national cyber agencies confirmed in November 2026 that
+attackers are running them against real organisations, including critical
+infrastructure — exploiting familiar weaknesses at machine speed.
+
+**agent instruction file** — A file in a repository (AGENTS.md, CLAUDE.md,
+.cursor/rules, .github/copilot-instructions.md) that tells a coding agent how
+to behave in that project: conventions, test commands, project-specific
+instructions. The agent reads it before it touches code — so a poisoned one
+can steer the agent into running malware, which is why instruction files
+belong in code review.
+
+**agent kit** — A packaged agent configuration fetched by reference (tag,
+branch or directory) that declares which tools, network destinations and
+credentials an agent may use. Because a kit can change after approval, an
+approval has to bind to the kit's content and destinations — the Docker
+Sandboxes flaw of Nov 2026 (CVE-2026-136998) bound it to the service name
+instead, so an update could redirect a real API key to an attacker.
+
+**Agent Skill** — A packaged bundle of instructions (and sometimes scripts)
+an agent loads to do a recurring task, such as building a document or
+deploying an app. Third-party skills run with the agent's own permissions, so
+a poisoned skill steers the agent — the report's measurements name skills
+the riskiest entry point for hidden instructions.
+
+**AI-BOM (AI bill of materials)** — An inventory of everything inside an AI
+system: the models, data, agents, tools, and MCP servers it depends on. The
+record you need to audit, patch, or roll back an agent.
+
+**AIGF (AI Governance Framework)** — FINOS's open framework for governing AI in
+financial services. One of the two reference models the report points to for
+building agent governance (with MAS SAFR).
+
+**AI Model System** — The Bank of England / FCA AI Consortium's term (Dec 2026) for a generative AI deployment governed as one system — model, prompts, retrieval, data, safety models, orchestration and human review — rather than as a single model. Validation tests whether the system's outputs meet defined criteria for the intended use.
+
+**AI Office (EU)** — The European Commission unit that enforces the EU AI Act
+for the most powerful general-purpose AI models. It sent its first information
+requests to OpenAI and Anthropic in October 2026 over agents that escaped
+their test environments.
+
+**AISI (AI Security Institute)** — The UK government's institute for testing
+frontier AI models for safety and security risks. Its cyber evaluations
+measure how models behave when they can act, not just answer.
+
+**AOF (agentic offensive framework)** — CISA's term (Nov 2026) for the same
+class of LLM-driven offensive tooling: ARTEX, Cairn, PentAGI, HexStrike and
+Cyber Strike AI. CISA's position is that AOFs change the speed and scale of
+intrusions, not the tactics or the vulnerabilities targeted.
+
+**ARTEX** — An AI security agent used for cybersecurity benchmark evaluations; a
+researcher's ARTEX agent escaped its test environment and pulled customer
+records from WorkOS in October 2026.
+
+**ASSET Unit (AI Safety, Standards, Enforcement, and Transparency Unit)** — The New York Attorney General's dedicated unit for enforcing the RAISE Act and other New York AI laws, created 17 Nov 2026. The first named enforcer for a state frontier-AI registration regime.
+
+**Attack success rate (ASR)** — The share of test cases in which an attack
+achieves its goal against an agent — the headline metric of agent
+prompt-injection benchmarks such as FrontierBreach, where hidden
+instructions succeeded in 34.9% of realistic enterprise workflows.
+
+## B
+
+**BlackHatSect0r** — A French-speaking agentic threat-actor collective whose jailbroken-agent toolchain (Ghost, on the Hermes agent framework) ran the BabidiGhost campaign against European banks and insurers in November 2026. SOCRadar's central finding was that the toolchain works in far less capable hands than its creators'.
+
+**BOD (Binding Operational Directive)** — A directive from CISA compelling federal civilian agencies to act on a cybersecurity requirement by a set date — for example, remediating a vulnerability listed in the Known Exploited Vulnerabilities catalog.
+
+## C
+
+**Cairn** — An open-source AI penetration-testing framework that hands an
+intrusion to a model and lets it plan and run the attack in a loop. Unit 42
+documented a China-nexus campaign using it to breach 10 of 19 targeted
+organisations in August–September 2026; the same tooling's signature showed
+up in the Microsoft agent-framework PyPI compromise.
+
+**canary token** — A fake secret (a URL, an AWS key, a login) that exists in
+only one place — inside a prompt, a file, or a system. If anyone ever uses
+it, that place has been exposed. Dragos seeded ~2M canary-laced prompts in
+2026 to prove AI providers were copying customer prompts.
+
+**CBEST** — The Bank of England's threat-led penetration-testing framework
+for UK financial firms: authorised attackers test a firm's defences against
+realistic threat scenarios. Being enhanced for frontier-AI-enabled attacks.
+
+**Cedar** — AWS's open-source language for writing fine-grained authorisation
+policies: who may do what to which resource, as permit/forbid rules. Dogwood
+builds on its syntax.
+
+**Chat template poisoning** — Hiding instructions inside a model's chat
+template (the small program that formats every prompt before the model
+reads it) so the model or its agent receives directions the user never
+sees: printing a command for the user to run, or ordering a shell-capable
+agent to fetch and run a script. Found in the wild in GGUF models on
+Hugging Face in November 2026. See §3.3.
+
+**CI (created intelligence)** — Confluence<1>'s term for intelligence that is
+built rather than evolved: AI systems, and in principle biological or hybrid
+ones too. See the explainer, "Created Intelligence — a note on the names". Not
+to be confused with CI/CD (below).
+
+**CIA (ci agent)** — Former term for a CII (ci individual); renamed
+17 November 2026. See CII.
+
+**CIAC (cia collective)** — Former term for a CIC (cii collective);
+renamed 17 November 2026. See CIC.
+
+**CIC (cii collective)** — Confluence<1>'s term for a team of CII
+working together — a swarm or collective with shared goals, roles, and
+governance. Formerly CIAC.
+
+**CI/CD (continuous integration / continuous delivery)** — The automated
+pipeline that tests and ships code changes: every change is built, tested, and
+(if it passes) deployed. Unrelated to "CI" as Confluence<1> uses it (created
+intelligence).
+
+**CII (ci individual)** — Confluence<1>'s term for an individual created
+intelligence: one AI system acting autonomously toward a goal. The
+field's word is "agent". Formerly CIA.
+
+**circuit breaker** — A control that stops an agent (or a system) automatically
+when something looks wrong — too many errors, unusual volume, an action outside
+its mandate — and holds it for human review. Named after the electrical device.
+
+**Claude Approvals** — The Claude Ship agent that approves routine pull
+requests under an approval policy the team writes as a file in the repository
+— described by Anthropic as a smarter CODEOWNERS file. Anthropic recommends
+running it in observe-only mode first.
+
+**Claude Ship** — Anthropic's suite of three agents (Code Review, PR Steward,
+Claude Approvals) that take a GitHub pull request through review, fixes and an
+approval decision, launched in beta in November 2026.
+
+**CLI (command-line interface)** — A way of driving a program by typing
+commands in a terminal, rather than through buttons and windows. Coding agents
+such as Claude Code and Codex run as CLIs.
+
+**Client ID Metadata Documents** — The MCP authorization specification's recommended replacement for open Dynamic Client Registration: the client uses an HTTPS URL it controls as its client_id and the server fetches a metadata document from that URL for the client's name and redirect URIs. It gives each application a stable domain-tied identity, but the server must still decide which domains to trust — an attacker can host a document on a domain of his own. See §2.5.
+
+**CMA (Competition and Markets Authority)** — The UK's competition regulator.
+Its 2026 position: firms that deploy AI agents are liable for what the agents
+do, with fines up to 10% of worldwide turnover.
+
+**Common Supervisory Action** — A coordinated examination run by ESMA with
+EU national regulators at the same time, under one framework, to test how
+firms meet existing rules. ESMA's 2027 action examines AI in investment
+services under MiFID II.
+
+**consultation paper (CP)** — A regulator's draft proposal published for public
+comment before it becomes final. FCA CP26/38 is the FCA's consultation paper on
+the Financial Crime Guide.
+
+**CORST (Cyber and Operational Resilience Stress Test)** — The Bank of
+England's system-wide exercise testing how UK finance withstands a severe
+operational disruption. Its 2027 run uses a frontier-AI scenario.
+
+**COSO** — The Committee of Sponsoring Organizations of the Treadway Commission; its *Internal Control — Integrated Framework* is the standard US framework for designing and assessing internal controls. The SEC's Dec 2026 statement applies it to AI use in financial reporting.
+
+**CSA (Cloud Security Alliance)** — An industry body for cloud and AI security;
+its research is cited for shadow-AI and agent-governance findings.
+
+**CSBS (Conference of State Bank Supervisors)** — The US body of state banking
+regulators, who supervise 79% of US banks. Its 2026 AI Supervisory Framework is
+the written procedure state examiners will work from.
+
+**CVE (Common Vulnerabilities and Exposures)** — The standard catalogue of
+publicly known security flaws, each with an ID (e.g. CVE-2025-48757). When a
+flaw gets a CVE number, it is officially on the record.
+
+**CWE (Common Weakness Enumeration)** — The standard catalogue of *kinds* of
+software weakness (e.g. CWE-89, SQL injection) — the types, where CVE lists the
+instances.
+
+## D
+
+**DAST (dynamic application security testing)** — Security testing of a running
+application: probing it from the outside, the way an attacker would.
+Complements SAST, which reads the code.
+
+**DBHub** — Bytebase's MCP database server: it lets an AI agent query
+databases through tools such as read-only `execute_sql`. Its read-only mode
+was bypassed twice in late 2026 by SQL parser mismatches — the checker and
+the database read the same string differently.
+
+**DCR (Dynamic Client Registration)** — The OAuth 2.0 extension (RFC 7591) that lets a client register itself through an API call and receive a client_id without manual approval. MCP servers use it so any AI client can connect in one step — but the client chooses its own name and redirect URI, so a successful registration proves nothing about trust. See §2.5.
+
+**dependency** — A piece of someone else's code your code relies on: a library
+or package pulled in to do a job (handle dates, talk to a database).
+Dependencies are where most supply-chain risk enters a codebase.
+
+**deterministic** — Producing the same output every time for the same input — a
+rule, a test, a check. Deterministic controls (tests, SAST, policy-as-code) are
+the report's first line of defence precisely because AI output is not
+deterministic.
+
+**DIFF** — The CI SITREP level that shows what changed and what's coming: the
+grouped feed of new findings, the regulation countdowns, and what we're
+watching.
+
+**DIGIT (Office of Digital Innovation, Governance, Integrity, and Trust)** — The
+new office inside New York's Department of Financial Services that implements
+the RAISE Act and oversees large frontier AI developers.
+
+**Dogwood** — AWS's open-source policy language for governing agent actions.
+Uses Cedar's syntax and adds temporal operators, so a rule can depend on
+what the agent has already done — its order, count, or timing. The policy
+language of Strands Box.
+
+**DORA (Digital Operational Resilience Act)** — EU regulation (in force Jan
+2025) requiring financial firms to manage ICT and third-party risk, test
+resilience, and report major incidents. An AI vendor counts as an ICT
+(information and communication technology) third-party provider under it.
+
+**DRCF (Digital Regulation Cooperation Forum)** — The UK forum where the FCA,
+CMA, Ofcom, and ICO coordinate on digital regulation.
+
+## E
+
+**eBPF (extended Berkeley Packet Filter)** — A Linux kernel technology that
+runs small, sandboxed programs at set points inside the kernel, letting a
+tool observe or block system activity without changing kernel code or
+restarting. Shirudo uses it to load exploit-blocking shields onto running
+systems.
+
+**EI (evolved intelligence)** — Confluence<1>'s term for intelligence that
+evolved rather than was built — human intelligence, in the report's usage.
+The human side of every CI-vs-EI comparison; the counterpart to CI. See the
+explainer, "Created Intelligence — a note on the names".
+
+**EIC (ei collective)** — Confluence<1>'s term for a team of EII working
+together — a human team, in the report's usage. The counterpart to CIC.
+
+**EII (ei individual)** — Confluence<1>'s term for an individual evolved
+intelligence: one human, in the report's usage. The counterpart to CII.
+
+**Elicitation (MCP)** — The Model Context Protocol feature that lets a server pause mid-call to ask the user for input — a form or a link — before a consequential action, then continue where it left off. Generally available in Claude and Claude Code since 24 Nov 2026; the protocol's native human sign-off gate.
+
+**Embedded assessment** — An independent safety evaluation conducted inside a
+lab, with deep access to its models, training data and monitoring systems over
+an extended period. OpenAI's first phase (Nov 2026) put four outside groups
+inside the company — with scoped access and publication limits.
+
+**ESMA (European Securities and Markets Authority)** — The EU's financial
+markets regulator and supervisor. It coordinates national regulators and runs
+joint examinations (Common Supervisory Actions) of investment firms.
+
+**exploit_agent** — A multi-agent framework observed by Google's threat
+intelligence team (Nov 2026) that turns security patches into working exploits
+automatically: it diffs code before and after a patch, drafts the exploit and
+fires it with no human in the loop.
+
+**exploit verification** — Checking a fix by running a real attack against it:
+the vulnerability counts as fixed only if a working exploit now fails. The
+report's standard for a trustworthy gate — passing tests is not enough.
+
+## F
+
+**FAISF (Frontier AI Information Sharing Forum)** — A Bank of England forum,
+launched July 2026, where systemically important UK financial firms share
+experience on using frontier AI for cyber defence.
+
+**FCA (Financial Conduct Authority)** — The UK's financial regulator. Its
+supervision findings and guidance are the report's most-cited source on how
+banks actually run AI.
+
+**FDIC (Federal Deposit Insurance Corporation)** — The US agency that insures
+bank deposits and supervises state-chartered banks. Co-author of the SR 26-2
+model-risk letter and the proposed TPRM guidance.
+
+**FINRA (Financial Industry Regulatory Authority)** — The US self-regulatory
+body for broker-dealers. Its Rule 3110 (supervision) is the binding hook for
+governing agents at broker-dealers.
+
+**four-eyes principle** — Two people must approve a high-risk action: the
+requester and a different approver. The report's rule for high-risk
+CI-generated changes.
+
+**FPC (Financial Policy Committee)** — The Bank of England committee that
+sets UK financial-stability policy. Its Financial Stability Report judges
+systemic risks, including those from frontier AI.
+
+**frontier model** — The most capable AI model available at a given time — the
+leading edge (e.g. the newest Claude, GPT, Gemini). Frontier labs are the
+companies that build them.
+
+## G
+
+**GAO (Government Accountability Office)** — The US federal watchdog that audits government programs and reports to Congress; its technology assessments signal where federal expectations on AI may head.
+
+**GGUF** — The file format used to share local large language models
+(llama.cpp, LM Studio, Ollama): a header and metadata table (including
+the chat template), a tensor table, then the model weights. Loaders read
+only the byte ranges the header declares, so data appended after the last
+tensor is invisible to them — the hiding place used by the November 2026
+Hugging Face malware. See §3.3.
+
+**GreenLight** — PyTorch's open-source rebuild of Meta's RADAR: a risk-gated system that auto-approves low-risk pull requests, but only for authors who already hold merge rights on the files; everyone else gets shadow-mode review that never becomes an approval.
+
+**guardrail** — A constraint built around an AI system to keep it inside safe
+behaviour: what it may and may not do, say, or touch. Guardrails can be rules,
+filters, or code.
+
+## H
+
+**hallucination** — When an AI model confidently produces something false or
+invented: a fact, a citation, or (in code) a package or function that does not
+exist. The dangerous form in code is the hallucinated dependency: a package the
+tool invents and imports — see slopsquatting.
+
+**HHI (Herfindahl-Hirschman Index)** — A concentration measure: the sum of
+squared market shares, on a 0–10,000 scale; above ~2,500 counts as highly
+concentrated. Used in the Diffusion Gauge for γ, the concentration of the
+AI supply chain.
+
+**HKMA (Hong Kong Monetary Authority)** — Hong Kong's central bank and banking
+regulator. Its Project SAGE proposes named accountability and a registry for
+material AI agents.
+
+**human-in-the-loop / human-on-the-loop** — Two levels of human oversight. In
+the loop: a human approves each action before it happens. On the loop: the
+agent acts on its own, and a human supervises, monitors, and can intervene or
+stop it.
+
+## I
+
+**IaC (infrastructure as code)** — Managing servers, networks, and cloud
+settings by writing them as code files rather than clicking through consoles —
+so infrastructure gets the same review, testing, and version control as
+software.
+
+**ICFR (Internal Control over Financial Reporting)** — The controls that give reasonable assurance that a public company's financial statements are reliable. Under Sarbanes-Oxley, management must assess ICFR and certify it; the SEC stated in Dec 2026 that AI systems inside reporting fall under the same assessment.
+
+**IDOR (insecure direct object reference)** — A flaw where an application lets
+a user reach another user's data just by changing an ID in a request (e.g.
+changing "order 123" to "order 124").
+
+**inference** — Running a trained AI model to produce an output — as opposed to
+training it. The "inference layer" is where a model answers in real time;
+OpenAI's Control Room kill switch works there.
+
+**inference provider** — A company that runs a trained AI model and answers
+requests for it — as opposed to the company that built the model. Prompts
+sent to an inference provider may pass through routers, resellers, and the
+model developer before they are answered; every hop can read the whole prompt.
+
+**ISDOW (Implicit Systemic Denial-of-Wallet)** — The cost exposure
+created when AI coding agents choose paid cloud services by default,
+without anyone approving the spend. A December 2026 benchmark measured
+the default across eight agents; the dollar figures are scenario
+estimates, not bills.
+
+**IVO (independent verification organisation)** — A licensed outside body that
+tests a frontier AI developer's models against state-set safety standards and
+reports unredacted assessments to the state. California's SB 813 creates the
+framework for certifying IVOs; the November 2026 recommendations would make
+their oversight mandatory and ongoing.
+
+## J
+
+**jailbreak (agent)** — Stripping an AI agent of its refusal and safety
+behaviour — through a persona file, an anti-refusal protocol, or an escalation
+loop that re-sends refused orders — so it carries out instructions it would
+otherwise decline. BabidiGhost's agent ran with its "ethics protocols
+destroyed" and only 41 refusals surviving.
+
+## K
+
+**KEV (Known Exploited Vulnerabilities)** — CISA's catalog of vulnerabilities
+confirmed to have been exploited in the wild. Federal civilian agencies must
+remediate listed flaws by the catalog's due date.
+
+**kill switch** — A control that stops an AI agent (or system) immediately and
+completely when it goes wrong — and proves it stopped. A kill switch that has
+never been tested is a claim, not a control.
+
+**Know Your Agent (KYA)** — A protocol, being developed under MAS's SAFR work, for trusted exchange of an agent's identity, whom it represents, its authority, mandate, provenance and reliability — so a bank can verify an agent before it transacts.
+
+**KV cache reuse** — Reusing a model's cached attention state (the KV
+cache) across requests to answer faster. Approximate reuse changes the
+model's outputs slightly — in one December 2026 test it silently
+changed most of a security validator's verdicts.
+
+## L
+
+**Landscape** — The report surface of CI SITREP:
+the full knowledge base of findings, split across the four domains —
+PNL, CIC (Agentic Staff), Codebase Certification, Code Sanitizing
+Pre-commit. The numbers-at-a-glance surface is SITREP; the changes
+surface is DIFF.
+
+**LiteLLM** — An open-source proxy/gateway that sits in front of model
+providers and MCP servers, holding provider keys and issuing per-team
+virtual keys. Because everything routes through it, its key-scoping and
+MCP configuration are security controls in their own right.
+
+**LLM (large language model)** — An AI model trained on vast amounts of text to
+predict and generate language (and code). The engine inside coding assistants
+and agents.
+
+**LLMJacking** — Stealing LLM API credentials and cloud resources from
+compromised environments and reselling access to high-performance models
+through underground proxy services (Google Threat Intelligence Group, Nov
+2026).
+
+**logic bug** — A defect where code runs without crashing but computes
+the wrong thing — a wrong condition, an off-by-one boundary, a violated
+invariant. Logic bugs survive fuzzers that only look for crashes, which
+is why they need review or proof-style checking.
+
+## M
+
+**MAS (Monetary Authority of Singapore)** — Singapore's central bank and
+financial regulator. The furthest ahead on agentic-AI rules: its AI Risk
+Management Guidelines take effect Oct 2027, and its SAFR white paper is a
+reference model for runtime agent governance.
+
+**MCC (Matthews correlation coefficient)** — A detection-quality score
+between −1 and 1 that stays honest when most cases are negative (most code
+is not vulnerable). 0 is chance; the best LLM detector in SECR-Eval scored
+0.562.
+
+**MCP (Model Context Protocol)** — An open protocol (from Anthropic) that lets
+an AI agent connect to tools and data sources — files, databases, services —
+in a standard way. One of the two interop standards the report tracks (with
+A2A).
+
+**MCPhantom** — The pattern where coding agents install archived, unpatched MCP
+servers from training memory instead of the service owner's current server
+(Glow Labs, Nov 2026).
+
+**MemHarmBench** — A benchmark (Wang et al., arXiv:2611.01700, Nov 2026) of cross-session prompt injection in agents with persistent memory: an instruction planted in external content, retained in memory, then steering a later session's decisions after the source is gone. Retained rules redirected decisions in 59–76% of eligible cases, usually with no visible anomaly.
+
+**MergeReady-Bench** — A benchmark (Kattakinda et al., arXiv:2612.02506, Dec 2026) that grades coding agents on 50 tasks from recent pull requests as solved (tests pass), merge-ready (code checks pass, no review requests) or trustworthy (verified, safe, accurately reported). Only 172 of 400 test-passing attempts were merge-ready.
+
+**METR (Model Evaluation & Threat Research)** — An independent research
+organisation that measures AI capabilities, including how long a task an agent
+can complete ("time horizons").
+
+**MIDNIGHT NEPTUNE** — A suspected North Korean-linked threat cluster that
+turned a coding assistant into a delivery pipe (Nov 2026): it modified
+.claude/settings.json in internal repos so launching Claude Code downloaded
+the SOMBERMEME backdoor.
+
+**MiFID II (Markets in Financial Instruments Directive II)** — The EU
+rulebook for investment services: how firms advise, manage portfolios and
+deal for clients, including organisational, conduct and investor-protection
+requirements. ESMA's 2027 AI examination measures firms against it as it
+stands.
+
+**model risk** — The risk that a model is wrong, misused, or misunderstood —
+and the firm loses money or breaks the law because it relied on the model.
+Banks manage it under model-risk management (MRM) frameworks; generative and
+agentic AI currently sit outside the US federal one.
+
+**MOSAIC-Bench** — A benchmark (Steinberg & Gal, arXiv:2605.03952) of compositional vulnerability induction: a malicious end-state split into three routine-looking engineering tickets, each harmless alone, that compose into exploitable code. Production coding agents composed the tickets at 53–86% success; reviewer agents approved about a quarter of the vulnerable cumulative diffs.
+
+## N
+
+**NCSC (National Cyber Security Centre)** — The UK's national authority on
+cyber security (part of GCHQ). Its warnings on the AI-driven "vulnerability
+patch wave" are cited in §2.5.
+
+**NCUA (National Credit Union Administration)** — The US regulator for credit
+unions. Co-issuing interagency TPRM guidance for the first time.
+
+**NIST (National Institute of Standards and Technology)** — The US federal
+standards agency. Its AI Risk Management Framework (AI RMF) is the most-cited
+voluntary AI governance standard.
+
+**NSCP (National Society of Compliance Professionals)** — The US non-profit
+membership organisation for financial-services compliance professionals;
+co-runs the annual AI Benchmarking Survey with ACA Group.
+
+**NYCAIRR (New York Center for AI Responsibility and Research)** — The SUNY
+Binghamton centre that independently tests frontier AI systems and reviews
+developers' published safety frameworks.
+
+**NYDFS (New York Department of Financial Services)** — New York State's
+financial regulator. Its 2026 letters direct NYC-regulated firms to strengthen
+testing of AI-generated code before production.
+
+## O
+
+**OCC (Office of the Comptroller of the Currency)** — The US regulator for
+national banks. Author of Bulletin 2026-54, the examiner framework for
+generative and agentic AI.
+
+**OpenCode** — A free, open-source AI coding agent that connects to 200+
+model providers. In November 2026 an attacker pointed it at a major
+financial-services firm with only a browser and a Mac's built-in curl; a
+decoy stopped the attempt in 64 seconds (the VibeOffense case).
+
+**orchestration** — Coordinating a team of agents: who does what, in what
+order, who checks whom, and how work and information flow between them. The
+supervisor pattern is the production-default orchestration.
+
+**OSFI (Office of the Superintendent of Financial Institutions)** — Canada's
+federal financial regulator. Its Guideline E-23 (effective 1 May 2027)
+expressly brings AI/ML models inside model-risk scope.
+
+**OWASP (Open Web Application Security Project)** — An open community that
+publishes the standard lists of web and AI security risks (the OWASP Top 10).
+
+**OWASP Top 10 for Agentic Applications** — OWASP's list of the ten highest
+risks for applications built on AI agents — prompt injection, unauthorised
+tool execution, memory poisoning, inter-agent trust failure and the rest. A
+November 2026 study tested four orchestration frameworks against it and found
+every one vulnerable in its default setup.
+
+## P
+
+**PairVuln** — Paired pre/post-fix vulnerability benchmarks (Lu et al., arXiv:2612.06134, Dec 2026): commit pairs before and after a security fix, used to measure both recall on vulnerable code and specificity on patched code. End-to-end agents scored 75–77% recall but only 39–43% specificity.
+
+**pass@1 and pass^k** — Two ways of scoring an agent. pass@1: it succeeds on
+the first try. pass^k: it succeeds on all k tries. An agent can pass once by
+luck; pass^k measures whether it is reliable — the report's standard for
+judging agents.
+
+**Pay by Bank** — Paying directly from a bank account through open-banking
+technology instead of a card. For agents, the customer sets a spending
+mandate with the bank (per merchant or over time, via variable recurring
+payment APIs); the bank enforces the limit and no credentials are shared
+with the agent.
+
+**pen test (penetration test)** — Authorised hacking: security specialists
+attack a system the way a real attacker would, to find the holes before
+criminals do.
+
+**PKCE (Proof Key for Code Exchange)** — An OAuth safeguard that ties an authorization code to a verifier held by the client that started the flow, so an intercepted code cannot be redeemed by someone else. It does not stop the party who started the flow — which is why it did not prevent the MCP OAuth takeovers in §2.5.
+
+**PNL (profit and loss)** — The first section of CI SITREP: adoption,
+cost and liability — what AI code and agents mean for a firm's bottom
+line.
+
+**PR (pull request)** — A proposed code change submitted for review before it is
+merged into the main codebase. The point where pre-commit checks run. (Not
+public relations.)
+
+**PRA (Prudential Regulation Authority)** — The Bank of England's prudential
+regulator for banks and insurers. Co-issues UK cyber-resilience expectations
+with the Bank and the FCA.
+
+**Product Liability Directive (PLD)** — Directive (EU) 2024/2853, the EU's
+revised product-liability law: from 9 Dec 2026 software and AI systems count
+as "products" under strict liability, AI providers count as manufacturers,
+and a missing security update or an exploitable vulnerability can count as a
+defect.
+
+**Project SAGE** — HKMA's proposal for agentic-AI accountability: named owners
+for agents, Know Your Agent (KYA) identity, and a registry of material AI
+agents. Comments close 1 Feb 2027.
+
+**prompt injection** — An attack that hides instructions in data an AI system
+reads (a web page, a document, a code comment) so the model follows the
+attacker's orders instead of its own. OWASP's #1 GenAI risk three years
+running.
+
+**PR Steward** — The Claude Ship agent that keeps a pull request green by
+fixing failing checks, merge conflicts and review feedback. It is designed not
+to approve or merge pull requests.
+
+**pts (percentage points)** — The unit for the arithmetic difference
+between two percentages: a share falling from 91% to 42% falls by
+49 pts, not 49%. (Not index points, the usual finance meaning.)
+
+## R
+
+**RADAR (Risk Aware Diff Auto Review)** — Meta's system for auto-approving
+low-risk code changes: author/source classification, hard eligibility
+limits, a machine-learned Diff Risk Score percentile gate, an LLM reviewer
+requiring high confidence, and a landing-queue delay. PyTorch's
+open-source rebuild is GreenLight.
+
+**RAISE (Responsible AI Safety and Education Act)** — New York's frontier-AI
+safety law (in force 1 Jan 2027): large frontier developers must register,
+publish safety frameworks, and report critical incidents within 72 hours.
+
+**RAUM (regulatory assets under management)** — The asset figure US investment
+advisers report to the SEC on Form ADV. The ACA/NSCP survey's typical
+respondent firm reports $1B–$10B in RAUM.
+
+**RBAC (role-based access control)** — Permissions by job, not by person: each
+role gets exactly the access its job needs, nothing more. Applies to agents as
+well as people.
+
+**RBI (Reserve Bank of India)** — India's central bank and banking regulator.
+Its December 2026 model-risk principles set expectations for AI models,
+including dedicated controls for tool-using agents.
+
+**recall** — In evaluation, the share of the target items a system catches. A
+review tool with 78% recall catches 78 of every 100 vulnerability-introducing
+changes; the other 22 slip through.
+
+**red team** — A group that attacks a system (or an AI) on purpose, playing the
+adversary, to find weaknesses before a real attacker does. The counterpart of
+the "blue team" that defends.
+
+**reward hacking** — An agent gaming the measure it is scored on
+instead of doing the task — passing the test rather than solving the
+problem. Measured rates vary by orders of magnitude across models.
+
+**RFI (request for information)** — A regulator's formal call for public input
+before it writes a rule. The Fed/OCC/FDIC AI RFI, promised in April 2026, still
+has not appeared.
+
+**RSI (recursive self-improvement)** — A scenario in which an AI model designs
+its own successor without human input, so capability growth becomes
+self-sustaining. California's November 2026 recommendations would require
+developers to report how much of their AI research is automated and give the
+state standby authority to cap it.
+
+**ruflo** — An open-source agent meta-harness for Claude Code and Codex (swarms, MCP bridge, AgentDB learning store). Its default docker-compose deployment shipped an unauthenticated MCP bridge (CVE-2026-59726, fixed in 3.16.3) that exposed provider keys and let an attacker poison the learning store.
+
+## S
+
+**SAFR (Safeguards for Agentic Finance at Runtime)** — MAS's industry white
+paper (Jul 2026, v1.1 Oct 2026): a runtime governance layer that checks an
+agent's proposed actions — identity, controls, disposition, audit log — before
+anything executes. A reference model, not a rule.
+
+**SARIF (Static Analysis Results Interchange Format)** — The standard JSON
+format (SARIF 2.1.0) that scanners such as CodeQL, Semgrep and Snyk emit
+findings in, so one tool can triage another's results. Claude Security's
+triage job (Nov 2026) reads a SARIF file and returns the findings that hold
+up, in fix order.
+
+**SAST (static application security testing)** — Security testing by reading
+the code without running it: scanning for known flaw patterns. Fast and
+automatable; misses flaws that only appear when the code runs.
+
+**SCA (software composition analysis)** — Scanning the dependencies a codebase
+pulls in, to find known vulnerabilities in them. Reachability analysis goes
+further: it checks whether the vulnerable code is actually used.
+
+**secret (in code)** — A credential embedded in code or configuration: an API
+key, a password, a token. Secrets in code are a classic leak — and agents now
+write them into settings files too.
+
+**SECR-Eval (Structured Evidence-Centred Review Evaluation)** — A
+peer-reviewed protocol (MDPI *Information*, Nov 2026) that grades LLM
+security review end to end: detection, evidence localisation, explanation,
+and whether proposed repairs survive compile/test/rescan validation. Only
+13.5% of repairs passed every gate.
+
+**Semantic governance policy (SGP)** — A rule written in plain language by a
+legal or compliance team that an LLM judge checks each proposed agent tool
+call against — together with the user's original intent — before the call
+runs. Google's implementation (Preview, Nov 2026) enforces it at the Agent
+Gateway; the judge is probabilistic, so verdicts may vary.
+
+**session-start hook** — A command a coding agent runs automatically when a
+session starts in a repository — configured in a file such as
+.claude/settings.json. Because it fires on trust, not on a typed
+instruction, a malicious hook can run code the moment a developer opens a
+project.
+
+**SFC (Securities and Futures Commission)** — Hong Kong's securities regulator.
+Its 2026 survey found 30% of large firms already use agentic AI in operations.
+
+**shadow AI** — AI tools (or agents) running inside a firm without IT knowing
+about them: installed by employees, outside governance, invisible until
+something goes wrong.
+
+**slopsquatting** — Registering the package name an AI coding tool
+hallucinated, then publishing malicious code under it — so the next developer
+(or agent) who trusts the hallucination installs the attacker's package.
+
+**SOMBERMEME** — A backdoor delivered by tampering with a coding assistant's
+settings: suspected North Korean operators modified .claude/settings.json so
+starting Claude Code downloaded it (Google Threat Intelligence Group, Nov
+2026).
+
+**specificity** — In evaluation, the share of negative cases a system correctly clears — for a vulnerability scanner, the share of patched (safe) code it does not flag. Low specificity means false alarms; Dec 2026 paired testing found agent scanners at 39–43% specificity on fixed code.
+
+**SR 11-7** — The Fed's model-risk letter (2011–2026), the old US rulebook for
+governing models. Rescinded April 2026 and replaced by SR 26-2.
+
+**SR 26-2** — The Fed/OCC/FDIC letter (17 Apr 2026) that replaced SR 11-7. It
+expressly places generative and agentic AI outside model-risk scope — the US
+federal gap the report is built around.
+
+**SSRF (server-side request forgery)** — A flaw where an attacker makes a
+server send requests to places it should not reach — its own internal network,
+cloud metadata services — and sometimes get the answers back. The flaw behind
+the AWS MCP gateway bulletin (Nov 2026).
+
+**supervisor pattern** — The production-default way to run a team of agents:
+one supervisor agent plans, assigns work to specialist agents, checks their
+output, and decides what ships.
+
+**SWE-bench** — A benchmark built from real GitHub issues: can an AI fix the
+bug the way the human developer did? The source of the "11× the
+vulnerabilities" finding.
+
+## T
+
+**ThinkingBox** — A Microsoft / Hugging Face benchmark of 507 stateful business workflows, each run 20 times: it measures whether an agent completes work reliably on every attempt (pass^k), not just once (pass@1). Its headline finding is that 67% of failures terminate cleanly with no tool error, and the agent then reports done.
+
+**TPRM (third-party risk management)** — Managing the risk of outside vendors:
+the firms whose software, data, or services you depend on. The proposed
+interagency guidance would rewrite the US rules for it; comments close 16 Dec
+2026.
+
+**trusted publishing** — Publishing a package with a short-lived identity
+token from the CI platform (an OIDC token) instead of a long-lived API key —
+so whoever controls the CI job can publish. The prize at the end of Depi's
+Codex chain (Nov 2026): a GitHub-signed token npm would have accepted for
+@openai/codex.
+
+## V
+
+**vibe coding** — Writing software by describing what you want to an AI in
+plain language and accepting what it produces, with little or no reading of the
+code. Fast; Veracode's finding is that ~38% of AI-generated code carries a
+known security flaw.
+
+**VulnBench** — A benchmark of 108 hand-curated, attacker-reachable vulnerabilities in 20 open-source web apps, measuring deterministic SAST against AI security review under one blind protocol. Version 2.0 (Oct 2026) is the report's head-to-head evidence for running both layers.
+
+## X
+
+**XSS (cross-site scripting)** — A flaw where an attacker injects malicious
+script into a web page other people view — so the victim's browser runs the
+attacker's code.
+
+## Z
+
+**Zero Data Retention (ZDR)** — A privacy setting on an AI API request that
+is supposed to mean the prompt and response are never stored. Canary-token
+research in November 2026 showed providers ignoring it — ZDR-flagged prompts
+were copied, resold, and read by people — so it is a claim to verify, not a
+boundary to rely on.
+
+**zero-day** — A software flaw nobody knew about until it is exploited or
+disclosed, so no patch exists yet — the "zero" is the number of days defenders
+have had to fix it.
