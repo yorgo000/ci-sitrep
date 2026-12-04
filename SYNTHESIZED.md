@@ -14,6 +14,8 @@
 
 What gets in, and what the confidence dots mean: [Self-Audit](audit.html) and the [Confidence rating scale](#confidence-rating-scale).
 
+Want the full visual tour? See the [Quick Guide](quick-guide.html) — the workflows and every piece of the screen, with screenshots.
+
 </details>
 
 ## Situation at hand
