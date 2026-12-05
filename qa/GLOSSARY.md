@@ -440,6 +440,13 @@ is why they need review or proof-style checking.
 
 ## M
 
+**MadPot** — Amazon Web Services' global honeypot network: tens of
+thousands of decoy sensors that mimic commonly targeted software and
+record attack attempts. Its December 2026 findings put exploit attempts
+against known AI-software flaws up about 800% between Q1 and Q3 2026,
+with a median 107 minutes for an AI-targeted exploit to reach a new
+sensor.
+
 **MAS (Monetary Authority of Singapore)** — Singapore's central bank and
 financial regulator. The furthest ahead on agentic-AI rules: its AI Risk
 Management Guidelines take effect Oct 2027, and its SAFR white paper is a
@@ -528,6 +535,13 @@ supervisor pattern is the production-default orchestration.
 **OSFI (Office of the Superintendent of Financial Institutions)** — Canada's
 federal financial regulator. Its Guideline E-23 (effective 1 May 2027)
 expressly brings AI/ML models inside model-risk scope.
+
+**over-reach (MCP)** — A tool call an MCP gateway permits whose backend
+then returns or changes objects outside the least-privilege grant
+(Nguyen Tran Thanh Lam, OverReach, arXiv:2612.04826, Dec 2026). The
+gateway judges the call by name and arguments; the backend resolves
+related objects the policy never saw. The fix the study supports is
+enforcing the grant where objects are resolved, not only at the gateway.
 
 **OWASP (Open Web Application Security Project)** — An open community that
 publishes the standard lists of web and AI security risks (the OWASP Top 10).
