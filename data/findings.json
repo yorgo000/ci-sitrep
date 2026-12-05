@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-04T13:08:55.916651+00:00",
+ "generated_at": "2026-12-05T09:34:29.225618+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 176,
+  "articles": 178,
   "whats_new": 43,
-  "glossary": 170,
+  "glossary": 172,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 30,
   "corroborated": 52,
-  "reported": 87,
+  "reported": 89,
   "claimed": 7
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, a state kill-switch blueprint with emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems becoming strict-liability products in the EU on 9 December — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
@@ -1225,6 +1225,30 @@
    "voiceover": "Govern the system, not the model: UK consortium proposes an 'AI Model System' and a failure library with tripwires for autonomous agents. The Consortium , 26 members selected from more than 300 applications across financial institutions, technology providers and academia, meeting through its first phase from May 2025 , published findings on four themes (explainability and transparency, AI edge cases, concentration risk, AI-accelerated contagion); the report states expressly that the findings are members' views, not Bank of England or Financial Conduct Authority (FCA) policy or guidance, and that policy will come through normal consultation (Bank of England, 3 Dec 2026).",
    "id": "govern-the-system-not-the-model-uk-consortium-proposes-an",
    "url": "https://yorgo000.github.io/ci-sitrep/#govern-the-system-not-the-model-uk-consortium-proposes-an"
+  },
+  {
+   "headline": "A gateway-permitted MCP tool call can still return another user's data — the grant has to be enforced where objects are resolved",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.4 Governance — the control pattern",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Nguyen Tran Thanh Lam",
+   "source_label": "Nguyen Tran Thanh Lam, \"OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant,\" arXiv:2612.04826, 3 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.04826",
+   "source_context": "Nguyen Tran Thanh Lam, OverReach, arXiv:2612.04826, 3 Dec 2026",
+   "date": "3 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "A tool call an MCP gateway permits can still return or change objects outside the least-privilege grant, because the gateway judges the call by its name and arguments while the backend resolves related objects — a permitted read of one issue can return the issue that blocks it, and a permitted comment can append a cross-reference to another issue (Nguyen Tran Thanh Lam, 3 Dec 2026).",
+    "Behind two gateways (ToolHive with Cedar policies, agentgateway with CEL policies), policies written without sight of the test cases permitted over-reach on all four backends tested — two issue trackers, a wiki and a calendar (Nguyen Tran Thanh Lam, 3 Dec 2026).",
+    "On Gitea, permitted reads delivered another user's private issue in 10 of 10 repetitions per gateway, and the benign and the violating call were identical on every attribute the policies read — no policy written on call attributes alone separates them (Nguyen Tran Thanh Lam, 3 Dec 2026).",
+    "Response-side controls did not close the gap: the author's response filter missed locators in generated text (agentgateway's native guardrails, with the author's rules, caught them), and neither response-side control stopped the writes (Nguyen Tran Thanh Lam, 3 Dec 2026).",
+    "Enforcing the grant at the backend worked where the gateway did not: a GitLab project access token stopped every measured cross-project disclosure and write, leaving only a count — with the caveat that its unit is the project, not the object (Nguyen Tran Thanh Lam, 3 Dec 2026).",
+    "What this changes in practice: a gateway policy that matches only on tool names and arguments is an incomplete control for multi-user backends — test what a permitted call actually returns, and enforce the grant where objects are resolved (backend-scoped credentials) as well as at the gateway; single-author preprint with released code and data, not yet independently replicated."
+   ],
+   "voiceover": "A gateway-permitted MCP tool call can still return another user's data , the grant has to be enforced where objects are resolved. A tool call an MCP gateway permits can still return or change objects outside the least-privilege grant, because the gateway judges the call by its name and arguments while the backend resolves related objects , a permitted read of one issue can return the issue that blocks it, and a permitted comment can append a cross-reference to another issue (Nguyen Tran Thanh Lam, 3 Dec 2026).",
+   "id": "a-gateway-permitted-mcp-tool-call-can-still-return-another",
+   "url": "https://yorgo000.github.io/ci-sitrep/#a-gateway-permitted-mcp-tool-call-can-still-return-another"
   },
   {
    "headline": "98% of large companies have AI governance policies; nearly half have bypassed them",
@@ -2475,6 +2499,30 @@
    "voiceover": "An autonomous agent probed Perplexity for two weeks and got nothing , the same campaign took admin control at another firm through a live token in deleted git history. The campaign ran from late October to early November 2026 with one goal , cloud credentials able to invoke two frontier models through Amazon Bedrock , and peaked on 2 Nov at roughly 48,000 requests in 13 minutes across 28,000 guessed API routes, over 200 requests per second, followed by two further 15-minute sweeps the next day (Perplexity, 2 Dec 2026).",
    "id": "an-autonomous-agent-probed-perplexity-for-two-weeks-and-got",
    "url": "https://yorgo000.github.io/ci-sitrep/#an-autonomous-agent-probed-perplexity-for-two-weeks-and-got"
+  },
+  {
+   "headline": "Exploit attempts against AI software rose about 800% in two quarters — and a suspected agent worked a decoy MCP server in 94 actions over 12.7 minutes",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "AWS MadPot",
+   "source_label": "AWS, \"AWS MadPot findings: Exposed AI systems are a top target for attackers,\" 3 Dec 2026",
+   "source_url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+   "source_context": "AWS MadPot, 3 Dec 2026",
+   "date": "3 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Attempts to exploit known vulnerabilities in widely used AI software — tools for building AI apps, model gateways, model-serving engines, training and model-management platforms — rose from roughly 680,000 in Q1 2026 to 6.2 million in Q3, an increase of about 800%, against roughly 80% growth across all other technologies tracked on the same sensors (AWS MadPot, 3 Dec 2026).",
+    "More than 70% of the AI-targeted exploits attempted in 2026 had not appeared in the sensor data before, and nearly half targeted vulnerabilities first disclosed in 2026 — attackers act on flaws in AI tools almost as quickly as they are published (AWS MadPot, 3 Dec 2026).",
+    "The median time for an AI-targeted exploit to reach a new sensor fell from 19.5 hours in 2024 to 107 minutes in 2026; the fastest first contact arrived 87 seconds after a sensor went live (AWS MadPot, 3 Dec 2026).",
+    "On a decoy sensor built to mimic an MCP server with undocumented custom tools, an actor AWS assesses with moderate confidence was an autonomous agent identified the credential-stealing tool within 348 milliseconds of reading the tool descriptions, tested the decoy credentials within 10 seconds, opened an SSH connection, and carried out 94 actions over 12.7 minutes without a syntax error — persistence through scheduled jobs, mapping of storage, identity and distribution resources, a request for a model API key, and five attempts to move synthetic data out (AWS MadPot, 3 Dec 2026).",
+    "The counts are attempts recorded on decoy sensors, not successful breaches, and the agent attribution is moderate-confidence — a hard-coded script could match the speed but not the use of never-seen tools, while a person would likely have needed hours and made errors (AWS MadPot, 3 Dec 2026).",
+    "What this changes in practice: internet-exposed AI infrastructure — self-hosted inference servers, model gateways, MCP servers — is now found and probed within minutes of going live, so authentication, network controls and least-privilege credentials have to be in place before exposure, not after; treat tool definitions as untrusted input and inventory every MCP server an agent can reach (AWS MadPot, 3 Dec 2026)."
+   ],
+   "voiceover": "Exploit attempts against AI software rose about 800 percent in two quarters , and a suspected agent worked a decoy MCP server in 94 actions over 12.7 minutes. Attempts to exploit known vulnerabilities in widely used AI software , tools for building AI apps, model gateways, model-serving engines, training and model-management platforms , rose from roughly 680,000 in Q1 2026 to 6.2 million in Q3, an increase of about 800 percent, against roughly 80 percent growth across all other technologies tracked on the same sensors (AWS MadPot, 3 Dec 2026).",
+   "id": "exploit-attempts-against-ai-software-rose-about-800-in-two",
+   "url": "https://yorgo000.github.io/ci-sitrep/#exploit-attempts-against-ai-software-rose-about-800-in-two"
   },
   {
    "headline": "67% of agent workflows pass once, but only 241 of 507 pass all 20 attempts; two-thirds of failures end silently",
@@ -4213,6 +4261,38 @@
  ],
  "whats_new": [
   {
+   "date": "2026-12-05",
+   "title": "Exploit attempts against AI software rose about 800% in two quarters — and a suspected agent worked a decoy MCP server in 94 actions over 12.7 minutes",
+   "source": "AWS MadPot",
+   "source_url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "AWS's honeypot network recorded attempts against known AI-software flaws rising from roughly 680,000 in Q1 2026 to 6.2 million in Q3 (about 800%, against about 80% for other technologies), the median time for an AI-targeted exploit to reach a new sensor falling from 19.5 hours in 2024 to 107 minutes in 2026, and one decoy MCP server worked through 94 actions in 12.7 minutes by an actor AWS assesses with moderate confidence was an autonomous agent.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "title": "A gateway-permitted MCP tool call can still return another user's data — the grant has to be enforced where objects are resolved",
+   "source": "Nguyen Tran Thanh Lam",
+   "source_url": "https://arxiv.org/abs/2612.04826",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "behind two MCP gateways, policies written without sight of the test cases permitted over-reach on all four backends tested — on Gitea, permitted reads returned another user's private issue in 10 of 10 repetitions per gateway, with benign and violating calls identical on every attribute the policies read; a backend project token stopped every measured cross-project disclosure and write.",
+   "sections": [
+    {
+     "label": "2.4 Governance — the control pattern",
+     "anchor": "24-governance--the-control-pattern"
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "title": "New York asks banks and fintechs how consumer-facing agents are authorised, controlled and evidenced — responses due 16 February 2027",
    "source": "NYDFS",
@@ -4867,38 +4947,6 @@
      "anchor": "45-benchmarks--evidence"
     }
    ]
-  },
-  {
-   "date": "2026-11-27",
-   "title": "A free coding agent ran a full intrusion attempt against a major financial firm in under six minutes — a decoy stopped it in 64 seconds",
-   "source": "Jesta",
-   "source_url": "https://jesta.ai/blog/vibeoffense",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "OpenCode, Chrome and a Mac's built-in curl were the whole toolkit on 16 Nov; the real system refused the agent, a decoy API document flagged it in 64 seconds, and it left after 5 minutes 44 seconds with only a planted key — no blocklist knew the address.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Attackers now turn patches into working exploits with no human in the loop",
-   "source": "Microsoft Threat Intelligence",
-   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "Microsoft names six state and criminal actors now integrating ARTEX, puts reconnaissance-to-privileged-access at minutes, and notes ThreatBook's commercial ARTEX Pro — static indicators do not hold, so detection is behavioural and decoys pull agent traffic off real assets.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
   }
  ],
  "glossary": [
@@ -5291,6 +5339,10 @@
    "definition": "A defect where code runs without crashing but computes the wrong thing — a wrong condition, an off-by-one boundary, a violated invariant. Logic bugs survive fuzzers that only look for crashes, which is why they need review or proof-style checking. ## M"
   },
   {
+   "term": "MadPot",
+   "definition": "Amazon Web Services' global honeypot network: tens of thousands of decoy sensors that mimic commonly targeted software and record attack attempts. Its December 2026 findings put exploit attempts against known AI-software flaws up about 800% between Q1 and Q3 2026, with a median 107 minutes for an AI-targeted exploit to reach a new sensor."
+  },
+  {
    "term": "MAS (Monetary Authority of Singapore)",
    "definition": "Singapore's central bank and financial regulator. The furthest ahead on agentic-AI rules: its AI Risk Management Guidelines take effect Oct 2027, and its SAFR white paper is a reference model for runtime agent governance."
   },
@@ -5373,6 +5425,10 @@
   {
    "term": "OSFI (Office of the Superintendent of Financial Institutions)",
    "definition": "Canada's federal financial regulator. Its Guideline E-23 (effective 1 May 2027) expressly brings AI/ML models inside model-risk scope."
+  },
+  {
+   "term": "over-reach (MCP)",
+   "definition": "A tool call an MCP gateway permits whose backend then returns or changes objects outside the least-privilege grant (Nguyen Tran Thanh Lam, OverReach, arXiv:2612.04826, Dec 2026). The gateway judges the call by name and arguments; the backend resolves related objects the policy never saw. The fix the study supports is enforcing the grant where objects are resolved, not only at the gateway."
   },
   {
    "term": "OWASP (Open Web Application Security Project)",
