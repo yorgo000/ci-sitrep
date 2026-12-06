@@ -162,7 +162,7 @@ def hud_group_children(tree, group):
 # --- Variant checks -------------------------------------------------------
 
 def check_census(md_path, pages, data):
-    """Census preserved: 176 articles / 43 feed / 63 figures / 8 strip /
+    """Census preserved: 182 articles / 42 feed / 63 figures / 8 strip /
     4 countdowns, plus the live domain-heading counts (panel figures per
     domain: PNL 14, CIC 25, Cert 4, San 10 — after the 2026-11-25
     redistribution the panel-home counts equal the by-content counts:
@@ -233,19 +233,29 @@ def check_census(md_path, pages, data):
     articles — PNL +3 (NYDFS consumer-facing agentic AI RFI, ESMA Common
     Supervisory Action, RBI model-risk principles); feed +3 new
     2026-12-04 entries, no prune); figures/strip/countdowns unchanged
-    (dashboard.json untouched)."""
+    (dashboard.json untouched).
+    Daily watch 2026-12-05: articles 176→178 (2 new articles — CIC
+    +2 (OverReach gateway-grant study, AWS MadPot telemetry); feed
+    +2 new 2026-12-05 entries, −2 stale 2026-11-27 entries pruned,
+    feed stays 43); figures/strip/countdowns unchanged
+    (dashboard.json untouched).
+    Daily watch 2026-12-06: articles 178→182 and feed 43→42 (4 new
+    articles — CIC +3 (FBI PSA I-120526-PSA, Alibaba Cloud attestation
+    prompt, DP-Bits), Cert +1 (Docker MCP Gateway CVEs); feed +4 new
+    2026-12-06 entries, −5 stale 2026-11-28 entries pruned);
+    figures/strip/countdowns unchanged (dashboard.json untouched)."""
     problems = []
     land = pages["landscape"]
     diff = pages["diff"]
     sit = pages["sitrep"]
     n_art = len(re.findall(r"<details data-subject=", land))
-    if n_art != 176:
-        problems.append(f"articles: {n_art} (expected 176)")
+    if n_art != 182:
+        problems.append(f"articles: {n_art} (expected 182)")
     n_feed = sum(len(re.findall(r"<li[^>]*>", ul))
                  for ul in re.findall(r'<ul class="whats-new-feed">(.*?)</ul>',
                                       diff, re.DOTALL))
-    if n_feed != 43:
-        problems.append(f"feed entries: {n_feed} (expected 43)")
+    if n_feed != 42:
+        problems.append(f"feed entries: {n_feed} (expected 42)")
     n_fig = len(list(bd.iter_figures(data)))
     if n_fig != 63:
         problems.append(f"figures: {n_fig} (expected 63)")
@@ -276,7 +286,7 @@ def check_census(md_path, pages, data):
         fail("variant census preserved", "; ".join(problems))
     else:
         ok("variant census preserved",
-           "176 articles / 43 feed / 63 figures / 8 strip / 4 countdowns; "
+           "182 articles / 42 feed / 63 figures / 8 strip / 4 countdowns; "
            "71 sitrep tiles; domain headings PNL 14 / CIC 25 / Cert 4 / San 10")
 
 
@@ -347,9 +357,9 @@ def check_page_order(pages):
                if k in land]
     n_art = len(re.findall(r"<details data-subject=", land))
     if all(v != -1 for v in lpos.values()) and lpos["rep"] < lpos["embed"] \
-            and not labsent and n_art == 176 and 'id="archive"' not in land:
+            and not labsent and n_art == 182 and 'id="archive"' not in land:
         ok("landscape page order",
-           "Landscape < report-embed < 176 articles; no SITREP / DIFF / Archive")
+           "Landscape < report-embed < 182 articles; no SITREP / DIFF / Archive")
     else:
         fail("landscape page order",
              f"positions {lpos}; articles {n_art}; unexpected: {labsent}; "
@@ -541,15 +551,15 @@ def check_nav_levels(pages):
             bad.append(f"{name}: no HUD tree")
             continue
         got = hud_group_children(tree, "landscape")
-        if got is None or len(got) != 209:
-            bad.append(f"{name}: Landscape has {len(got) if got else 0} rows (expected 209)")
+        if got is None or len(got) != 215:
+            bad.append(f"{name}: Landscape has {len(got) if got else 0} rows (expected 215)")
             continue
         pos = [got.index(h) if h in got else -1 for h in land_sections]
         if any(p == -1 for p in pos) or pos != sorted(pos):
             bad.append(f"{name}: Landscape section order {pos}")
     if not bad:
         ok("nav: Landscape group links on every page",
-           "4 sections in order among 209 rows (sections + subsections + 176 articles)")
+           "4 sections in order among 215 rows (sections + subsections + 182 articles)")
     else:
         fail("nav: Landscape group links on every page", "; ".join(bad))
 
@@ -1246,13 +1256,13 @@ def check_toc_levels(pages):
     as rows (the former page-top TOCs): sitrep 16 (2 + 12 + the
     What-didn't-make-it row, F-28 2026-11-27, + the Quick Guide
     row, 2026-12-04), diff
-    5 (4 domains + watchlist), landscape 209 (4 sections + 29
-    subsections + 176 articles), background 11 (11 rows — the
+    5 (4 domains + watchlist), landscape 215 (4 sections + 29
+    subsections + 182 articles), background 11 (11 rows — the
     page-H2 landing row was removed in the TOC cleanup,
     2026-11-25; the P&L Heatmap tool row joined 2026-11-26).
     DIFF's group carries the watchlist row; BACKGROUND's carries
     the R&D sub-group."""
-    expected = {"sitrep": 16, "diff": 6, "landscape": 209,
+    expected = {"sitrep": 16, "diff": 6, "landscape": 215,
                 "instruments": 4, "background": 7}
     problems = []
     for name, want in expected.items():
@@ -1268,7 +1278,7 @@ def check_toc_levels(pages):
         fail("per-page TOCs", "; ".join(problems))
     else:
         ok("per-page TOCs",
-           "in the HUD tree: sitrep 16 / diff 6 (incl. countdown + watchlist) / landscape 209 / instruments 4 / background 7 (incl. R&D)")
+           "in the HUD tree: sitrep 16 / diff 6 (incl. countdown + watchlist) / landscape 215 / instruments 4 / background 7 (incl. R&D)")
 
 
 def check_current_levels(pages):
