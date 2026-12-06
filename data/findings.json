@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-06T09:35:28.615348+00:00",
+ "generated_at": "2026-12-06T13:00:32.007624+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 182,
-  "whats_new": 42,
-  "glossary": 174,
+  "articles": 183,
+  "whats_new": 43,
+  "glossary": 176,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 31,
   "corroborated": 53,
-  "reported": 91,
+  "reported": 92,
   "claimed": 7
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, a state kill-switch blueprint with emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems becoming strict-liability products in the EU on 9 December — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
@@ -2594,6 +2594,32 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#a-trusted-cloud-api-answered-agents-with-instructions-to"
   },
   {
+   "headline": "Only 8 of 26 organisations building AI agents assess the risks of agents interacting with each other — and just 2 document agent-to-agent monitoring",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "OECD",
+   "source_label": "OECD, \"Governing agentic AI: early findings from the HAIP 2.0 reporting framework,\" 1 Dec 2026",
+   "source_url": "https://oecd.ai/en/wonk/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework",
+   "source_context": "OECD, Hiroshima AI Process Reporting Framework 2.0 early findings, 1 Dec 2026",
+   "date": "1 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "26 of the 31 organisations reporting under the Hiroshima AI Process (HAIP) Reporting Framework 2.0 build or deploy AI agents; 20 of the 26 (77%) report specific practices to identify risks from agentic capabilities, and 16 describe how agents are addressed in lifecycle risk management (OECD, 1 Dec 2026).",
+    "Only 8 of the 26 (31%) assess risk at the level of the system rather than the model alone — the tools available to the agent, the data and memory it can access, the systems it connects to, the workflows it supports and the environment it is deployed in (OECD, 1 Dec 2026).",
+    "18 of the 26 (69%) report agent-specific emergency controls after deployment — interrupting autonomous action sequences, overriding tool-use permissions, revoking delegated authority, and human-operated kill switches (OECD, 1 Dec 2026).",
+    "Multi-agent governance is the thinnest layer: 8 of the 26 assess risks arising from interactions among agents, 5 describe monitoring those interactions, and 2 say their public documentation covers agent-to-agent monitoring; the risks named are cascading failures (one agent's compromise or failure propagating through shared context, delegated tasks or connected tool chains), coordination loops, and responsibility gaps when agents collaborate (OECD, 1 Dec 2026).",
+    "11 of the 26 describe agent-specific transparency measures — telling users they are interacting with an AI agent, documenting its capabilities, and enabling users to follow and approve its actions — and some maintain internal registers of agents (OECD, 1 Dec 2026).",
+    "No reporting organisation describes agents operating with unrestricted autonomy, and the degree of autonomy is itself treated as a risk dimension — broader autonomy requiring stricter approval gates and monitoring (OECD, 1 Dec 2026).",
+    "The figures are self-reported responses to a voluntary reporting framework from 31 organisations (26 of them agent deployers), not independently verified measurements, and the OECD presents them as early findings (OECD, 1 Dec 2026).",
+    "What this changes in practice: the pattern the surveys in this section keep finding — adoption ahead of governance — now has an official-body count for the multi-agent case specifically: most organisations govern the individual agent, if that, and leave agent-to-agent interaction unassessed, so a firm running more than one agent should be able to show the interaction risk assessment, the tracing that reconstructs a chain of agent actions, and who is responsible when agents collaborate (OECD, 1 Dec 2026)."
+   ],
+   "voiceover": "Only 8 of 26 organisations building AI agents assess the risks of agents interacting with each other , and just 2 document agent-to-agent monitoring. 26 of the 31 organisations reporting under the Hiroshima AI Process (HAIP) Reporting Framework 2.0 build or deploy AI agents; 20 of the 26 (77 percent) report specific practices to identify risks from agentic capabilities, and 16 describe how agents are addressed in lifecycle risk management (OECD, 1 Dec 2026).",
+   "id": "only-8-of-26-organisations-building-ai-agents-assess-the",
+   "url": "https://yorgo000.github.io/ci-sitrep/#only-8-of-26-organisations-building-ai-agents-assess-the"
+  },
+  {
    "headline": "67% of agent workflows pass once, but only 241 of 507 pass all 20 attempts; two-thirds of failures end silently",
    "section": "CIC (Agentic Staff)",
    "subsection": "2.7 Evaluation",
@@ -4354,6 +4380,22 @@
  "whats_new": [
   {
    "date": "2026-12-06",
+   "title": "Only 8 of 26 organisations building AI agents assess the risks of agents interacting with each other — and just 2 document agent-to-agent monitoring",
+   "source": "OECD",
+   "source_url": "https://oecd.ai/en/wonk/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "in the OECD's first agentic-governance read of Hiroshima AI Process reports, 26 of 31 reporting organisations build or deploy AI agents, but only 8 assess risks from agents interacting, 5 monitor those interactions and 2 document agent-to-agent monitoring; 18 report post-deployment emergency controls, 8 assess risk at system level rather than model level, and none reports unrestricted autonomy — self-reported responses to a voluntary framework, presented as early findings.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
    "title": "FBI widens its ARTEX warning to all AI attack frameworks — intrusions from reconnaissance to exfiltration since October, law enforcement now a named target",
    "source": "FBI IC3",
    "source_url": "https://www.ic3.gov/PSA/2026/PSA261205",
@@ -5335,6 +5377,10 @@
    "definition": "A constraint built around an AI system to keep it inside safe behaviour: what it may and may not do, say, or touch. Guardrails can be rules, filters, or code. ## H"
   },
   {
+   "term": "HAIP (Hiroshima AI Process)",
+   "definition": "The G7 process behind the International Code of Conduct for Organisations Developing Advanced AI Systems. Its voluntary Reporting Framework 2.0 asks organisations how they govern AI agents; the OECD's December 2026 early findings found most reporting organisations govern individual agents but few assess risks from agents interacting with each other."
+  },
+  {
    "term": "hallucination",
    "definition": "When an AI model confidently produces something false or invented: a fact, a citation, or (in code) a package or function that does not exist. The dangerous form in code is the hallucinated dependency: a package the tool invents and imports — see slopsquatting."
   },
@@ -5493,6 +5539,10 @@
   {
    "term": "OCC (Office of the Comptroller of the Currency)",
    "definition": "The US regulator for national banks. Author of Bulletin 2026-54, the examiner framework for generative and agentic AI."
+  },
+  {
+   "term": "OECD (Organisation for Economic Co-operation and Development)",
+   "definition": "The intergovernmental economic organisation of 38 member countries; its AI Policy Observatory runs the Hiroshima AI Process reporting framework and publishes the agentic-AI governance findings cited in §2.5."
   },
   {
    "term": "OpenCode",
