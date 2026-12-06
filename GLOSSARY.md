@@ -242,6 +242,12 @@ language of Strands Box.
 resilience, and report major incidents. An AI vendor counts as an ICT
 (information and communication technology) third-party provider under it.
 
+**DP-Bits** — A research protocol (Lukas & Bakr, Dec 2026) that gives each
+source of untrusted data a budget in bits: a planner agent asks a reader
+model multiple-choice questions, and an answer that surprises the planner
+costs the source more bits, provably bounding how much the data can steer
+the plan. See §2.4.
+
 **DRCF (Digital Regulation Cooperation Forum)** — The UK forum where the FCA,
 CMA, Ofcom, and ICO coordinate on digital regulation.
 
@@ -728,6 +734,12 @@ federal gap the report is built around.
 server send requests to places it should not reach — its own internal network,
 cloud metadata services — and sometimes get the answers back. The flaw behind
 the AWS MCP gateway bulletin (Nov 2026).
+
+**Super Intelligence (SI)** — The FBI's term in its 5 Dec 2026 announcement
+(PSA I-120526-PSA) for the AI capability attackers weaponise to run
+largely automated intrusions; the OCC uses the same term for AI including
+agentic systems (Bulletin 2026-54). The report's own word for the
+technology is AI. See §2.5.
 
 **supervisor pattern** — The production-default way to run a team of agents:
 one supervisor agent plans, assigns work to specialist agents, checks their
