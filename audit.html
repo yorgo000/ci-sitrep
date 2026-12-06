@@ -751,7 +751,7 @@
 <hr />
 <h2 id="source-review-funnel">Source review funnel</h2>
 <p>The daily watch reviews far more than it publishes. The bar for entry is whether a finding could change how a firm building critical systems in finance should act — routine news, vendor marketing, and minor updates do not qualify.</p>
-<p>Source-review tracking runs from November 12, 2026, when the report opened to the public. In that window the daily watch has reviewed <strong>1226</strong> sources and added <strong>139</strong> new articles (updating <strong>33</strong> existing ones). That is a 11.3% acceptance rate — most of what is reviewed does not clear the bar for entry.</p>
+<p>Source-review tracking runs from November 12, 2026, when the report opened to the public. In that window the daily watch has reviewed <strong>1231</strong> sources and added <strong>140</strong> new articles (updating <strong>33</strong> existing ones). That is a 11.4% acceptance rate — most of what is reviewed does not clear the bar for entry.</p>
 <table>
 <thead>
 <tr>
@@ -763,6 +763,13 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>2026-12-06</td>
+<td>5</td>
+<td>1</td>
+<td>0</td>
+<td>Morning catch-up: morning window (04:30-08:00 ET) quiet — no material publication landed in-window (Fed/OCC/FDIC AI RFI still unpublished; CISA KEV no additions since 4 Dec, catalog v2026.12.04, Dec 4 additions non-AI and already noted). One missed official-body publication picked up: OECD HAIP Reporting Framework 2.0 early findings on governing agentic AI (1 Dec, Reported) in 2.5 — 26 of 31 reporting organisations build/deploy agents, only 8 of 26 assess multi-agent interaction risks, 5 monitor them, 2 document agent-to-agent monitoring; 18 report post-deployment emergency controls, 8 assess at system level, none reports unrestricted autonomy; self-reported, small-sample. DIFF: +1 new 2026-12-06 entry, no prune (2026-11-29 entries still in window). Glossary +2 (HAIP, OECD). Dashboard, Situation at hand, What we're watching and CI vs EI unchanged (no figure moved, macro picture unchanged, no new human baseline). REJECTED.md: no entries (in-window scan surfaced no near-miss judgment calls; Dec 4 CVE batch already judged by main runs). Census 182-&gt;183 articles / feed 42-&gt;43 / landscape HUD 215-&gt;216 (verify_levels.py census baselines updated in staging). Verify 94/0, 20 warnings reviewed (19 verb-opener flags all pre-existing, none on new bullets; 35 curl link failures all known bot-protected, new OECD link curl-200 and browser-opened). Render-check 6/6 (runs/20261206-075831-sitrep). UAT acceptance: fact-checker, content-manager, chief-editor all accept, no loops. No new reader mail (inbox: only the two previously triaged messages). Sources opened in full: OECD.AI HAIP 2.0 findings post (primary), CISA KEV alert page, Fortera Labs model-risk analysis, aib.vote OECD summary, minutesofai OECD item.</td>
+</tr>
 <tr>
 <td>2026-12-06</td>
 <td>9</td>
@@ -811,13 +818,6 @@
 <td>5</td>
 <td>0</td>
 <td>5 new articles: Salt Labs MCP OAuth one-click account takeovers (1 Dec, Reported; open DCR + redirect/CSRF/consent-reuse flaws at three anonymised major services incl. payments, coordinated disclosure, no exploitation reported) in §2.5; Tan et al. leaderboard audit (arXiv:2612.00693, 1 Dec, Reported; no top-20 Terminal-Bench 2.0 / SWE-bench Verified entry has a complete 2x2 harness square within 30 days on matching versions) in §2.7; Sah et al. EnterpriseSim (arXiv:2612.01881, 1 Dec, Reported; 83 tasks, 3,619 episodes, 0/7 models pass concurrent patch race unguarded, commit gate blocks all observed unsafe writes) in §2.7; AWS Security Bulletin 2026-206-AWS Amazon Q Developer (1 Dec, Corroborated; five CVEs incl. two MCP consent bypasses and workspace-open code injection, fixed 1.81.0) in §3.3; Gemini CLI CVE-2026-85259 (1 Dec, Reported; CVSS 10.0 code injection in triage workflows before 2026-05-12, date-boundary fix) in §3.3. DIFF: 5 new entries dated 2 Dec; 6 stale 24 Nov entries pruned. REJECTED.md (F-28): 3 entries recorded (Transatlantic framework claim Not yet, Code Slop Below the bar, four niche MCP CVEs Below the bar). Glossary +3 (Client ID Metadata Documents, DCR, PKCE). What we're watching +1 (MCP authorization DCR to Client ID Metadata Documents). Dashboard unchanged (no headline number moved); CI-vs-EI unchanged (no new human baseline); Situation at hand unchanged (new items reinforce the governance-gap thesis, no macro shift). Census constants updated 155-&gt;160 articles / 39-&gt;38 feed / 188-&gt;193 rows (both verify_levels copies). Verify: 92 pass, 0 fail; 19 warnings reviewed (18 verb-opener flags incl. 1 new false positive, finding-first with source at end; 30 curl link failures all known bot-protected, all new links browser-opened live today and passed curl). Design-editor review: pass - content-only change, new articles follow §2.5/§2.7/§3.3 patterns, no presentation change. Sources reviewed counts distinct sources opened in full (Salt Labs, AWS bulletin, CVEfeed record, GitHub PR #26897, three arXiv abstracts, Axis tracker, Blogza claim, safet2ship summary, Upwind summary).</td>
-</tr>
-<tr>
-<td>2026-12-01</td>
-<td>71</td>
-<td>5</td>
-<td>0</td>
-<td>5 new articles: FDIC IT-examination RFI (27 Nov, Established; 25 questions, comments close 15 Jan 2027; not the promised model-risk AI RFI, still unpublished) in §1.4 + WWW dated item + open question; CISA agentic offensive frameworks alert (30 Nov, Established; numerous US incidents across FCEB/SLTT/critical infrastructure) in §2.5; Docker Sandboxes CVE-2026-136998 (Endor Labs 30 Nov, Corroborated; consent binding keyed to service not destination, fixed v0.55.0) in §3.3; TrojanPony malicious skills campaign (AIR 26 Nov, Corroborated; 487 repos, three PASS audits, one token into 20 repos; missed by 26-30 Nov runs) in §3.3; Claude Security GitHub Action (Anthropic 30 Nov, Reported; merge-blocking CI scan, draft/Dependabot PRs pass unscanned, no accuracy data) in §4.2 + Layer C table row. In-place: model-risk AI RFI re-checked 1 Dec (still unpublished); CISA KEV 30 Nov additions (Rejetto HFS, TYPO3) non-AI, out of scope. DIFF: 8 entries from 23 Nov aged out; 5 new dated 1 Dec. REJECTED.md (F-28): 8 entries recorded (MergeLock, HOL Guard, SkillForgeBench, PropensityBench, StudioX 9/9, four 30 Nov MCP CVEs, bank-liability synthesis, sandbox synthesis). Glossary +3 (AOF, agent kit, SARIF). Dashboard unchanged (no headline number moved); CI-vs-EI unchanged (no new human baseline); Situation at hand unchanged (new items reinforce, do not change, the macro picture). Census constants updated 150-&gt;155 articles / 42-&gt;39 feed / 183-&gt;188 rows (both verify_levels copies). Verify: 92 pass, 0 fail; 19 warnings reviewed (18 verb-opener flags all pre-existing false positives, none in new articles; 28 curl link failures all known bot-protected, all new links browser-opened live today). Design-editor review: pass - content-only change, new articles follow FINRA/NYDFS, §3.3 incident and GreenLight patterns, no presentation change. Sources reviewed counts distinct sources opened or read in search results across the four domain sweeps plus the RFI and KEV re-checks.</td>
 </tr>
 </tbody>
 </table>
