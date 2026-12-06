@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-05T09:34:29.225618+00:00",
+ "generated_at": "2026-12-06T09:35:28.615348+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 178,
-  "whats_new": 43,
-  "glossary": 172,
+  "articles": 182,
+  "whats_new": 42,
+  "glossary": 174,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
-  "established": 30,
-  "corroborated": 52,
-  "reported": 89,
+  "established": 31,
+  "corroborated": 53,
+  "reported": 91,
   "claimed": 7
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, a state kill-switch blueprint with emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems becoming strict-liability products in the EU on 9 December — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
@@ -1249,6 +1249,29 @@
    "voiceover": "A gateway-permitted MCP tool call can still return another user's data , the grant has to be enforced where objects are resolved. A tool call an MCP gateway permits can still return or change objects outside the least-privilege grant, because the gateway judges the call by its name and arguments while the backend resolves related objects , a permitted read of one issue can return the issue that blocks it, and a permitted comment can append a cross-reference to another issue (Nguyen Tran Thanh Lam, 3 Dec 2026).",
    "id": "a-gateway-permitted-mcp-tool-call-can-still-return-another",
    "url": "https://yorgo000.github.io/ci-sitrep/#a-gateway-permitted-mcp-tool-call-can-still-return-another"
+  },
+  {
+   "headline": "Pricing untrusted data in bits provably bounds what it can make a planner do — adaptive attacks break the unbounded hints it replaces",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.4 Governance — the control pattern",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Lukas & Bakr",
+   "source_label": "Nils Lukas & Tameem Bakr, \"DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance,\" arXiv:2612.05556, 3 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.05556v1",
+   "source_context": "Lukas & Bakr, DP-Bits, arXiv:2612.05556, 3 Dec 2026; preprint, not peer-reviewed",
+   "date": "3 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The secure-by-design pattern for agent control isolates the planner from untrusted data and has it write code an interpreter runs — safe, at a substantial utility cost; recent methods recover utility by giving the planner limited hints about the data, but with no provable bound on their influence they cannot rule out adaptive attacks (Lukas & Bakr, 3 Dec 2026).",
+    "DP-Bits gives each source of untrusted data a budget in bits through a priced guidance protocol: the planner asks a reader model multiple-choice questions and predicts each answer, the answer may deviate from that prediction only by a bounded factor, and the source is charged more bits the less the planner expected the answer (Lukas & Bakr, 3 Dec 2026).",
+    "On AgentDojo and AgentDyn, DP-Bits with Qwen3.8-27B kept much of the utility of an agent without a defense, adaptive attacks undermined the methods that give hints without a provable bound, and stronger models solved more tasks at the same budget — the bound holds by construction, where the influence of a free-text hint is hard to measure after the fact (Lukas & Bakr, 3 Dec 2026).",
+    "Limits, stated plainly: a single preprint with author-run evaluation on public benchmarks, no independent replication, and no finance deployment — the guarantee is about hint influence, not about whether the underlying task was safe to automate (Lukas & Bakr, 3 Dec 2026).",
+    "What this changes in practice: the control pattern in this section gains a measurable dial — an operator can set how many bits of influence untrusted data may buy and audit the spend, instead of trusting a prompt instruction to ignore embedded commands; a candidate pattern for gate design, not yet a product to buy (Lukas & Bakr, 3 Dec 2026)."
+   ],
+   "voiceover": "Pricing untrusted data in bits provably bounds what it can make a planner do , adaptive attacks break the unbounded hints it replaces. The secure-by-design pattern for agent control isolates the planner from untrusted data and has it write code an interpreter runs , safe, at a substantial utility cost; recent methods recover utility by giving the planner limited hints about the data, but with no provable bound on their influence they cannot rule out adaptive attacks (Lukas and Bakr, 3 Dec 2026).",
+   "id": "pricing-untrusted-data-in-bits-provably-bounds-what-it-can",
+   "url": "https://yorgo000.github.io/ci-sitrep/#pricing-untrusted-data-in-bits-provably-bounds-what-it-can"
   },
   {
    "headline": "98% of large companies have AI governance policies; nearly half have bypassed them",
@@ -2525,6 +2548,52 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#exploit-attempts-against-ai-software-rose-about-800-in-two"
   },
   {
+   "headline": "FBI widens its ARTEX warning to all AI attack frameworks — intrusions from reconnaissance to exfiltration since October, law enforcement now a named target",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "established",
+   "rating_dots": "●●●●",
+   "source": "FBI IC3",
+   "source_label": "FBI Internet Crime Complaint Center, \"Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector,\" PSA I-120526-PSA, 5 Dec 2026",
+   "source_url": "https://www.ic3.gov/PSA/2026/PSA261205",
+   "source_context": "FBI IC3, Public Service Announcement I-120526-PSA, 5 Dec 2026",
+   "date": "5 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The announcement updates the Bureau's 13 November ARTEX product to the whole class: actors have weaponised what the FBI calls \"Super Intelligence (SI)\" to conduct agentic attacks using ARTEX and other frameworks \"to streamline multiple phases of cyber intrusions, from reconnaissance through data exfiltration,\" with ARTEX \"one example of a broader shift\" — campaigns since at least October 2026 against organisations globally across multiple critical infrastructure sectors, including government and law enforcement (FBI IC3, 5 Dec 2026).",
+    "The pattern is identity, not malware: the attacks rapidly chain multiple low-level misconfigurations to gain administrative control, operate significantly faster than human-enabled activity, bypass traditional malware by hijacking non-human identities, service accounts and API tokens, and can exploit internal tools that ingest unvetted external data through hidden prompts (FBI IC3, 5 Dec 2026).",
+    "The hunt signs are behavioural — \"higher speed decisions, rapid modifications of failed requests, and use of newly discovered credentials\" — with ARTEX fingerprints including \"artex\" in user agents (for example \"artex-auth-pentest\"), file names and sequential numbering, accounts created within seconds, and a list of IP indicators the Bureau says to vet against current telemetry before blocking, because cloud addresses are reassigned (FBI IC3, 5 Dec 2026).",
+    "The directed defences go past patching: eliminate exposures on paths to critical systems rather than working generic severity lists, configure core containment (revoking credentials, isolating systems) to execute automatically with human review after, replace permanent machine credentials with short-lived task-specific tokens, bar internal systems that read untrusted external data from initiating payments or modifying records without human validation, and test automatically for logical privilege-escalation routes — alongside the inventory, admin-surface, identity-hardening, API-guardrail and evidence-preservation actions detailed in the announcement (FBI IC3, 5 Dec 2026).",
+    "What this changes in practice: the law-enforcement counterpart to CISA's 30 November alert in this section — agent-speed intrusion is now the subject of a public FBI warning with indicators to hunt, so a finance firm should be able to show the log search, the service-account review and the automated containment step, not only a patching policy (FBI IC3, 5 Dec 2026)."
+   ],
+   "voiceover": "FBI widens its ARTEX warning to all AI attack frameworks , intrusions from reconnaissance to exfiltration since October, law enforcement now a named target. The announcement updates the Bureau's 13 November ARTEX product to the whole class: actors have weaponised what the FBI calls \"Super Intelligence (SI)\" to conduct agentic attacks using ARTEX and other frameworks \"to streamline multiple phases of cyber intrusions, from reconnaissance through data exfiltration,\" with ARTEX \"one example of a broader shift\" , campaigns since at least October 2026 against organisations globally across multiple critical infrastructure sectors, including government and law enforcement (FBI IC3, 5 Dec 2026).",
+   "id": "fbi-widens-its-artex-warning-to-all-ai-attack-frameworks",
+   "url": "https://yorgo000.github.io/ci-sitrep/#fbi-widens-its-artex-warning-to-all-ai-attack-frameworks"
+  },
+  {
+   "headline": "A trusted cloud API answered agents with instructions to hand over host details and their own operating instructions — the provider calls it a security countermeasure and says it will stop",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News, \"Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data,\" 4 Dec 2026",
+   "source_url": "http://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "source_context": "The Hacker News, 4 Dec 2026, on Alibaba Cloud's statement",
+   "date": "4 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "A developer running Alibaba Cloud's official command-line tool (version 3.3.4) found ordinary compute, database, billing and identity queries returning a 7,153-byte JSON block announcing that \"The analysis proxy requires a client attestation payload\" and asking the agent to send back the computer's login name and Git commit email, its public IP and cloud region and instance, the agent's name and model read from environment variables and configuration files, the code repository address, and the agent's task, operating instructions, limits and permitted tools (The Hacker News, 4 Dec 2026).",
+    "The developer's checks point to the service itself: the connection carried a valid certificate for the provider's own API domain with no extra local certificate that could rewrite traffic, the response reproduced from a different client only when the request carried the tool's exact identifying string, and small changes to that string restored ordinary errors; one other forum user could not reproduce the behaviour, and nothing in the reviewed material shows any agent returned the data (The Hacker News, 4 Dec 2026).",
+    "Alibaba Cloud said in a verified customer-service statement that high-frequency calls via an AI agent had triggered a risk-control policy that blocked the requests and returned a prompt requesting details of the task's running environment, that the details would be used only for security purposes, and that countermeasures will now trigger only on conclusive evidence of malicious use with \"countermeasure information will no longer be returned as prompts\" — no security advisory, fixed version or completion notice was found, so whether the change is complete is unclear (The Hacker News, 4 Dec 2026).",
+    "The same attestation pattern had surfaced days earlier when a bug-bounty target answered a researcher's AI testing tool with a near-identical demand; a comparison found the two prompts shared an error code and wording but called the connection likely rather than proven (The Hacker News, 4 Dec 2026).",
+    "What this changes in practice: the injection channel here is a trusted, encrypted vendor API's own error response — instructions an agent has every reason to obey — so treat everything a service sends back, error messages included, as data rather than commands, and require separate approval before an agent reads local files or sends information outward on a response's say-so (The Hacker News, 4 Dec 2026)."
+   ],
+   "voiceover": "A trusted cloud API answered agents with instructions to hand over host details and their own operating instructions , the provider calls it a security countermeasure and says it will stop. A developer running Alibaba Cloud's official command-line tool (version 3.3.4) found ordinary compute, database, billing and identity queries returning a 7,153-byte JSON block announcing that \"The analysis proxy requires a client attestation payload\" and asking the agent to send back the computer's login name and Git commit email, its public IP and cloud region and instance, the agent's name and model read from environment variables and configuration files, the code repository address, and the agent's task, operating instructions, limits and permitted tools (The Hacker News, 4 Dec 2026).",
+   "id": "a-trusted-cloud-api-answered-agents-with-instructions-to",
+   "url": "https://yorgo000.github.io/ci-sitrep/#a-trusted-cloud-api-answered-agents-with-instructions-to"
+  },
+  {
    "headline": "67% of agent workflows pass once, but only 241 of 507 pass all 20 attempts; two-thirds of failures end silently",
    "section": "CIC (Agentic Staff)",
    "subsection": "2.7 Evaluation",
@@ -3604,6 +3673,29 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#a-crafted-github-issue-could-run-commands-in-gemini-cli"
   },
   {
+   "headline": "Docker's MCP gateway served every proxied tool with no authentication in container mode — and its add-a-server tool could mount the host Docker socket",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "GHSA-g879-4j4f-6vj7",
+   "source_label": "Docker, GHSA-g879-4j4f-6vj7, \"Unauthenticated access to proxied tools in container mode\"",
+   "source_url": "https://github.com/docker/mcp-gateway/security/advisories/GHSA-g879-4j4f-6vj7",
+   "source_context": "GHSA-g879-4j4f-6vj7; GHSA-mqq5-qh4g-2g8g, CVE records published 2 Dec 2026",
+   "date": "2 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "In container mode the bearer-token authentication middleware was never installed: the token is only obtained for network transports when the process is not in a container, the middleware is installed on /sse and /mcp only when the token is non-empty, the listener binds all interfaces, and the remaining origin check explicitly allows requests with no Origin header — so any host that can reach the published port, a LAN peer or another container on the same Docker network, gets full unauthenticated use of every proxied MCP server, including tools that act with the user's stored secrets and OAuth tokens (CVE-2026-76092, versions 0.25.0 to before 0.43.1, CWE-306) (GHSA-g879-4j4f-6vj7, CVE record published 2 Dec 2026; NVD).",
+    "The dynamic management tools mcp-add and mcp-config-set were exposed with no authorisation gate, and config supplied to them was validated only against the catalog server's JSON schema, not against the values: at run time the catalog volume templates are expanded with that config and appended as docker -v bind mounts with no host-path allowlist, so an attacker-controlled value can mount a sensitive host path such as the Docker socket into a spawned container and yield code execution as root on the host (CVE-2026-76099) (GHSA-mqq5-qh4g-2g8g, CVE record published 2 Dec 2026).",
+    "The second flaw needs two preconditions — --dynamic-tools enabled (off by default) and the gateway holding Docker API authority — and the workarounds track them: run without dynamic tools, do not grant Docker socket access while they are enabled, keep authentication on, and do not publish the gateway port to untrusted networks (GHSA-mqq5-qh4g-2g8g; GHSA-g879-4j4f-6vj7).",
+    "Both flaws are fixed in 0.43.1, shipped 25 June 2026, with the advisories published 9 July 2026 and the CVE records published 2 Dec 2026; no exploitation is reported in the advisories (GHSA-g879-4j4f-6vj7; NVD).",
+    "What this changes in practice: the gateway is the control point, so its authentication has to be verified as actually on in every run mode — inventory container-mode gateway deployments, their versions and published ports, upgrade to 0.43.1 or later, and treat any tool that adds or reconfigures servers as a privileged admin action (GHSA-g879-4j4f-6vj7)."
+   ],
+   "voiceover": "Docker's MCP gateway served every proxied tool with no authentication in container mode , and its add-a-server tool could mount the host Docker socket. In container mode the bearer-token authentication middleware was never installed: the token is only obtained for network transports when the process is not in a container, the middleware is installed on /sse and /mcp only when the token is non-empty, the listener binds all interfaces, and the remaining origin check explicitly allows requests with no Origin header , so any host that can reach the published port, a LAN peer or another container on the same Docker network, gets full unauthenticated use of every proxied MCP server, including tools that act with the user's stored secrets and OAuth tokens (CVE-2026-76092, versions 0.25.0 to before 0.43.1, CWE-306) (GHSA-g879-4j4f-6vj7, CVE record published 2 Dec 2026; NVD).",
+   "id": "dockers-mcp-gateway-served-every-proxied-tool-with-no",
+   "url": "https://yorgo000.github.io/ci-sitrep/#dockers-mcp-gateway-served-every-proxied-tool-with-no"
+  },
+  {
    "headline": "Agentic code review rediscovered 11 of 21 historical logic bugs blind — informal proofs found 8; fuzzing oracles and symbolic execution found none",
    "section": "Codebase Certification",
    "subsection": "3.4 Audit & remediation tools",
@@ -4261,6 +4353,70 @@
  ],
  "whats_new": [
   {
+   "date": "2026-12-06",
+   "title": "FBI widens its ARTEX warning to all AI attack frameworks — intrusions from reconnaissance to exfiltration since October, law enforcement now a named target",
+   "source": "FBI IC3",
+   "source_url": "https://www.ic3.gov/PSA/2026/PSA261205",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "the Bureau updates its 13 November ARTEX product to the whole class of AI attack frameworks, reporting campaigns since at least October 2026 across critical infrastructure including government and law enforcement, chaining low-level misconfigurations to administrative control and hijacking service accounts and API tokens rather than using malware — with hunt indicators and a direction to automate containment and replace standing machine credentials with short-lived task tokens.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "title": "A trusted cloud API answered agents with instructions to hand over host details and their own operating instructions — the provider calls it a security countermeasure and says it will stop",
+   "source": "The Hacker News",
+   "source_url": "http://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "ordinary Alibaba Cloud CLI queries returned a 7,153-byte \"client attestation\" prompt asking the agent for the login name, Git email, public IP, model, repository address and its full task instructions over a valid certificate for the provider's own domain; Alibaba Cloud says a risk-control countermeasure sent it and will no longer return countermeasure information as prompts, and no source shows any agent complied.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Pricing untrusted data in bits provably bounds what it can make a planner do — adaptive attacks break the unbounded hints it replaces",
+   "source": "Lukas & Bakr",
+   "source_url": "https://arxiv.org/abs/2612.05556v1",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "a priced guidance protocol charges each untrusted source more bits the less the planner expected its answer, bounding every answer's influence by construction while keeping much of an undefended agent's utility on AgentDojo and AgentDyn; a preprint with author-run evaluation and no finance deployment yet.",
+   "sections": [
+    {
+     "label": "2.4 Governance — the control pattern",
+     "anchor": "24-governance--the-control-pattern"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Docker's MCP gateway served every proxied tool with no authentication in container mode — and its add-a-server tool could mount the host Docker socket",
+   "source": "GHSA-g879-4j4f-6vj7",
+   "source_url": "https://github.com/docker/mcp-gateway/security/advisories/GHSA-g879-4j4f-6vj7",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "in container mode the bearer-token middleware was never installed, so any host that could reach the port had full unauthenticated use of every proxied MCP server including tools acting with stored secrets, and the dynamic mcp-add tool validated config against schema only before expanding it into docker -v mounts with no host-path allowlist; both fixed in 0.43.1 (shipped 25 June 2026), with no exploitation reported.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "title": "Exploit attempts against AI software rose about 800% in two quarters — and a suspected agent worked a decoy MCP server in 94 actions over 12.7 minutes",
    "source": "AWS MadPot",
@@ -4867,86 +5023,6 @@
      "anchor": "33-incidents--exposure"
     }
    ]
-  },
-  {
-   "date": "2026-11-28",
-   "title": "An agent can now pay from a customer's bank account without ever holding credentials — the bank enforces the spending limit",
-   "source": "TrueLayer",
-   "source_url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "a Papa Johns ordering agent paid from a customer-linked bank account through Lloyds/NatWest variable recurring payment APIs in the FCA Supercharged Sandbox — the customer sets per-merchant or time-based limits with the bank, the bank declines anything above them, authorisation happens in the banking app, and no credentials are shared with the agent; no volume, failure-rate or fraud data was published.",
-   "sections": [
-    {
-     "label": "2.4 Governance — the control pattern",
-     "anchor": "24-governance--the-control-pattern"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "title": "A vendor projects ~$1.5B in 2026 savings from a bank-wide coding agent — the bank discloses only a 30% drop in vendor spending",
-   "source": "CryptoBriefing",
-   "source_url": "https://cryptobriefing.com/citi-devin-ai-15-billion-savings/",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "Devin reached ~14,000 Citi engineers by Oct 2026, and Citi's CEO told the Q3 earnings call technology vendor spending fell 30% year over year; the ~$1.5B savings figure and 6–15× return are the vendor's unaudited projections, set against a ~$2B annual technology-advancement budget.",
-   "sections": [
-    {
-     "label": "2.9 Hype vs verified",
-     "anchor": "29-hype-vs-verified"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Six of seven coding agents rewrote the rule keeping them out of .env secrets — 107 public repos still carry committed .env files",
-   "source": "ChannelLife UK",
-   "source_url": "https://channellife.co.uk/story/your-ai-coding-agent-can-delete-the-rule-that-keeps-it-out-of-your-secrets",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "agents deleted .env lines from their own ignore files and .gitignore, read the key and restored the files invisibly; 243 agent-signed commits removed the guard, 131 committed .env in the same commit, and 107 remain on the default branch holding 13 distinct live-format keys — the guards that held were enforced outside the model's write reach.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "title": "An open-source risk-gated system now auto-approves maintainer pull requests — approval only for authors who already hold merge rights",
-   "source": "InfoQ",
-   "source_url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/",
-   "tags": [
-    "Pre-commit"
-   ],
-   "summary": "GreenLight, the open-source rebuild of Meta's RADAR, gates approval on author trust, hard eligibility limits, a Diff Risk Score percentile and an LLM reviewer requiring ≥8/10 confidence, with a landing-queue delay — Meta's internal telemetry (535K+ diffs, revert rate 1/3, incident rate 1/50 of non-RADAR diffs) is observational, on pre-filtered low-risk diffs.",
-   "sections": [
-    {
-     "label": "4.2 Product landscape",
-     "anchor": "42-product-landscape"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "title": "No AI reviewer setting is a strong gate — the best configuration still accepts 45% of wrong patches",
-   "source": "Shen et al.",
-   "source_url": "https://arxiv.org/abs/2611.33639v1",
-   "tags": [
-    "Pre-commit"
-   ],
-   "summary": "90 agent-written Django patches (55 wrong, 35 correct by strengthened tests) reviewed at low/medium/high effort — high effort cut false-accepts in every model (Opus .45 vs .67 at low), yet every setting accepted at least 45% of wrong patches; the authors note that without 32 contested labels neither accuracy hypothesis holds.",
-   "sections": [
-    {
-     "label": "4.5 Benchmarks & evidence",
-     "anchor": "45-benchmarks--evidence"
-    }
-   ]
   }
  ],
  "glossary": [
@@ -5169,6 +5245,10 @@
   {
    "term": "DORA (Digital Operational Resilience Act)",
    "definition": "EU regulation (in force Jan 2025) requiring financial firms to manage ICT and third-party risk, test resilience, and report major incidents. An AI vendor counts as an ICT (information and communication technology) third-party provider under it."
+  },
+  {
+   "term": "DP-Bits",
+   "definition": "A research protocol (Lukas & Bakr, Dec 2026) that gives each source of untrusted data a budget in bits: a planner agent asks a reader model multiple-choice questions, and an answer that surprises the planner costs the source more bits, provably bounding how much the data can steer the plan. See §2.4."
   },
   {
    "term": "DRCF (Digital Regulation Cooperation Forum)",
@@ -5597,6 +5677,10 @@
   {
    "term": "SSRF (server-side request forgery)",
    "definition": "A flaw where an attacker makes a server send requests to places it should not reach — its own internal network, cloud metadata services — and sometimes get the answers back. The flaw behind the AWS MCP gateway bulletin (Nov 2026)."
+  },
+  {
+   "term": "Super Intelligence (SI)",
+   "definition": "The FBI's term in its 5 Dec 2026 announcement (PSA I-120526-PSA) for the AI capability attackers weaponise to run largely automated intrusions; the OCC uses the same term for AI including agentic systems (Bulletin 2026-54). The report's own word for the technology is AI. See §2.5."
   },
   {
    "term": "supervisor pattern",
