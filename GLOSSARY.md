@@ -339,6 +339,13 @@ filters, or code.
 
 ## H
 
+**HAIP (Hiroshima AI Process)** — The G7 process behind the International
+Code of Conduct for Organisations Developing Advanced AI Systems. Its
+voluntary Reporting Framework 2.0 asks organisations how they govern AI
+agents; the OECD's December 2026 early findings found most reporting
+organisations govern individual agents but few assess risks from agents
+interacting with each other.
+
 **hallucination** — When an AI model confidently produces something false or
 invented: a fact, a citation, or (in code) a package or function that does not
 exist. The dangerous form in code is the hallucinated dependency: a package the
@@ -528,6 +535,11 @@ testing of AI-generated code before production.
 **OCC (Office of the Comptroller of the Currency)** — The US regulator for
 national banks. Author of Bulletin 2026-54, the examiner framework for
 generative and agentic AI.
+
+**OECD (Organisation for Economic Co-operation and Development)** — The
+intergovernmental economic organisation of 38 member countries; its AI
+Policy Observatory runs the Hiroshima AI Process reporting framework and
+publishes the agentic-AI governance findings cited in §2.5.
 
 **OpenCode** — A free, open-source AI coding agent that connects to 200+
 model providers. In November 2026 an attacker pointed it at a major
