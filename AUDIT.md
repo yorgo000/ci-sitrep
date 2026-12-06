@@ -10,12 +10,12 @@ A self-audit of this report: how comprehensive it is, how vetted, how solid. Eve
 
 | Measure | Value |
 |---|---|
-| Articles | 182 |
-| Source links (article + subsection) | 379 |
-| Total external links (incl. inline prose links) | 1149 |
-| Unique source URLs | 372 |
+| Articles | 183 |
+| Source links (article + subsection) | 380 |
+| Total external links (incl. inline prose links) | 1160 |
+| Unique source URLs | 373 |
 | Sections | 4 top-level · 29 subsections · 3 sub-subsections |
-| Items in DIFF | 42 |
+| Items in DIFF | 43 |
 | Superseded entries in the archive | 21 |
 | Opened to the public | November 12, 2026 |
 
@@ -29,7 +29,7 @@ Every article carries a dots rating for how much confidence a reader can place i
 |---|---|---|---|
 | ●●●● Established | Peer-reviewed and independently confirmed, or a primary regulatory/government document | 31 | 17% |
 | ●●●○ Corroborated | Peer-reviewed single study, or a credible primary source confirmed by independent reporting | 53 | 29% |
-| ●●○○ Reported | Single credible source, not yet independently verified | 91 | 50% |
+| ●●○○ Reported | Single credible source, not yet independently verified | 92 | 50% |
 | ●○○○ Claimed | Vendor claim without disclosed methodology, or a single uncorroborated report | 7 | 4% |
 
 **46% of articles are Established or Corroborated.** The rest are directional — worth knowing, not yet a basis for a major commitment. When a rating is in doubt, the lower level is assigned.
@@ -61,7 +61,7 @@ Every source link on the site is a live link to the source — verified, not ass
 
 - **Last full link audit:** 2026-11-12. All 94 unique URLs then live were verified (86 returned HTTP 200; 7 confirmed in a real browser after automated checks failed on bot protection; 1 truncated URL found and fixed).
 - **New links:** every new source link is verified live (HTTP 200 or browser render) before publishing. Truncated or guessed URLs are never published.
-- **Current unique URLs:** 372 (includes 7 authoritative reference URLs added for inline prose links on 2026-11-12).
+- **Current unique URLs:** 373 (includes 7 authoritative reference URLs added for inline prose links on 2026-11-12).
 
 ---
 
