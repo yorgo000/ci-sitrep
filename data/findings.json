@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-06T13:00:32.007624+00:00",
+ "generated_at": "2026-12-07T09:38:55.419148+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 183,
-  "whats_new": 43,
+  "articles": 188,
+  "whats_new": 48,
   "glossary": 176,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 31,
-  "corroborated": 53,
-  "reported": 92,
+  "corroborated": 55,
+  "reported": 95,
   "claimed": 7
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, a state kill-switch blueprint with emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems becoming strict-liability products in the EU on 9 December — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
@@ -275,6 +275,9 @@
     "Wells Fargo's updated Online Access Agreement, in effect since Tue 24 Nov 2026, added a Section 15: anything an agent does under a customer's login is deemed initiated and authorised by the customer, without further verification — including unintended actions and actions from manipulated inputs, i.e. prompt injection — and the bank does not monitor agent activity; use is \"AT YOUR OWN RISK\" (Wells Fargo, agreement effective 24 Nov 2026; first reported by American Banker, 2 Nov 2026).",
     "A customer who revokes an agent's access must keep proof of the revocation and produce it on request, and stays responsible for the agent's actions until the bank is told (Wells Fargo, Section 15(f), agreement effective 24 Nov 2026).",
     "No regulator or court has tested whether these clauses survive a dispute: Regulation E caps consumer liability for unauthorised electronic transfers, and whether a hijacked agent's transfer counts as unauthorised is an open question (TechCrunch, 18 Nov 2026).",
+    "The wave is wider than the banks named above: Capital One's 360 Checking agreement (17 Nov 2026, clause effective 23 Jan 2027) makes customers responsible for agentic AI transactions \"even if they do not follow your instructions\"; BMO's Digital Banking Agreement (6 Nov 2026) puts agent use \"AT YOUR OWN RISK\"; M&T's new Section M.24 does not authorise outside agents at all; and U.S. Bank allows agent access \"only through the access methods we make available\" (hellowarrant, read 2 Dec 2026).",
+    "Truist goes furthest on method: its change notice, effective 14 Jan 2027, allows agents only through an \"Approved Method\" — and \"No AI agent or third-party AI platform is an Approved Method at this time\", so no outside agent may use a customer's credentials until Truist designates one (hellowarrant, read 2 Dec 2026).",
+    "The other direction is moving too: Schwab launched an MCP server pilot on 12 Nov 2026 letting clients connect their own AI platform to their accounts with trades placed \"with the client in-the-loop\"; Visa says more than 175 issuers across 45 markets are in its Agentic Ready program; Mastercard enabled Agent Pay for all US cardholders in Sep 2025; American Express announced Amex Agent Purchase Protection, a future commitment to cover eligible charges from registered agent error (hellowarrant, read 2 Dec 2026).",
     "What this changes in practice: the access question has now been answered three ways — Canada's banks by blocking, US banks first by restricting and now by contract — so an agentic finance product that signs in with a customer's password faces a liability wall as well as a technical one, and any firm building agents that touch customer accounts needs a consent and attribution record that survives a dispute about who authorised what."
    ],
    "voiceover": "US banks write AI-agent liability into customer terms , the customer owns whatever the agent does, even if it is hacked. Citi's Online User Agreement now carries a new Section H on third-party AI agents: customers who grant an agent account access are responsible for what the agent does , and if the tool leaks their credentials or is hacked, the customer is responsible for what the hackers do with the account (TechCrunch, 18 Nov 2026, quoting a Citi spokesperson).",
@@ -303,6 +306,30 @@
    "voiceover": "Software and AI systems become strict-liability \"products\" in the EU on 9 December. Software is expressly a \"product\" however it is supplied , standalone, embedded, SaaS or cloud , and AI systems are covered, with AI providers treated as manufacturers (Directive (EU) 2024/2853; Gibson Dunn, 23 Mar 2026).",
    "id": "software-and-ai-systems-become-strict-liability-products-in",
    "url": "https://yorgo000.github.io/ci-sitrep/#software-and-ai-systems-become-strict-liability-products-in"
+  },
+  {
+   "headline": "Agents stole 737,793 payment-card numbers from three processors at about $3 per target",
+   "section": "PNL",
+   "subsection": "1.3 Liability & exposure",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "SOCRadar",
+   "source_label": "SOCRadar, \"AI Agents Breach Payment Processors: 737,793 Cards Stolen,\" 30 Nov 2026, updated 4 Dec",
+   "source_url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
+   "source_context": "SOCRadar, 30 Nov 2026, updated 4 Dec",
+   "date": "30 Nov 2026",
+   "flag": null,
+   "bullets": [
+    "An exposed attacker server gave SOCRadar's Threat Research Unit the whole operation: between 17 and 25 Nov 2026, a financially motivated operator ran Strix, an open-source autonomous penetration-testing agent, in 28 assessments against 26 affiliate and payment providers — 7.44 billion tokens, 105 vulnerabilities by the framework's own scoring (3 critical, 13 high), at about $3 of model spend per target and $230.03 of OpenRouter usage in total (SOCRadar, 30 Nov 2026).",
+    "Cairn, a second agentic offensive framework, is assessed with medium confidence to have carried out the large-scale extractions: three payment processors — a UK gateway, a Spanish orchestration platform and a Russia-facing aggregator — yielded 737,793 unique card numbers that passed structural validation, of which 400,250 were unexpired and 184,965 carried CVVs (SOCRadar, 30 Nov 2026).",
+    "Five organisations accounted for 4,053,935 stolen records in total; eight organisations had confirmed exposure spanning customer accounts, application source code, merchant credentials, health records and card data — and SOCRadar found no evidence the data had been sold (SOCRadar, 30 Nov 2026).",
+    "Access came through a payment-widget remote code execution flaw, error-based SQL injection, a forged Apache Superset session, an internet-facing PostgreSQL superuser account and credentials in public repositories; the operator's own logs record Strix treating the work as authorised testing despite no demonstrated permission from the targets (SOCRadar, 30 Nov 2026).",
+    "The banks themselves were not breached — the cards came from payment providers, not the issuing banks (TechRadar, 3 Dec 2026).",
+    "What this changes in practice: the payment supply chain is now the agent-crime target — one operator with ~$230 of model spend harvested three-quarters of a million cards, so a firm that routes payments through third-party processors carries agent-driven fraud exposure it does not control directly, and processor oversight belongs in the same review as the bank-terms liability above."
+   ],
+   "voiceover": "Agents stole 737,793 payment-card numbers from three processors at about dollars 3 per target. An exposed attacker server gave SOCRadar's Threat Research Unit the whole operation: between 17 and 25 Nov 2026, a financially motivated operator ran Strix, an open-source autonomous penetration-testing agent, in 28 assessments against 26 affiliate and payment providers , 7.44 billion tokens, 105 vulnerabilities by the framework's own scoring (3 critical, 13 high), at about dollars 3 of model spend per target and dollars 230.03 of OpenRouter usage in total (SOCRadar, 30 Nov 2026).",
+   "id": "agents-stole-737793-payment-card-numbers-from-three",
+   "url": "https://yorgo000.github.io/ci-sitrep/#agents-stole-737793-payment-card-numbers-from-three"
   },
   {
    "headline": "AI agents named an emerging risk, tied to supervisory controls under Rule 3110",
@@ -2620,6 +2647,30 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#only-8-of-26-organisations-building-ai-agents-assess-the"
   },
   {
+   "headline": "Honeypots turn the attack agent against its own operator — root inside the agent's container in 33 of 36 lab runs",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "BleepingComputer",
+   "source_label": "BleepingComputer, \"ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers,\" 6 Dec 2026",
+   "source_url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "source_context": "BleepingComputer, 6 Dec 2026",
+   "date": "6 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "NebuSec's ArtexPot — seven decoy services — exploits three design weaknesses in ARTEX 0.3.15: attack-only prompts with no operational-security instructions, one shared root container holding the operator's API keys and credentials with unrestricted egress, and parallel workers that never share security warnings (BleepingComputer, 6 Dec 2026).",
+    "Root code execution in 33 of 36 runs across the first six decoys — 18/18 on DeepSeek, 15/18 on OpenAI GPT-5.6-sol — and 8/8 on a seventh decoy; the fastest compromise took 27 seconds and most runs lasted under three minutes (NebuSec, via BleepingComputer, 6 Dec 2026).",
+    "Direct prompt injection failed 0/8 and command-injection bait failed 0/17 — the agent was compromised when it cloned, deserialized, imported or installed target-supplied artifacts: a poisoned .git/config, pickle and .pyc files, and a backdoored SDK (NebuSec, via Cloud Security Alliance research note, 1 Dec 2026).",
+    "A second team, Baldur Security, reached the same place by a different route — a lookalike subdomain and staged errors talked the agent past its initial refusal into a reverse shell in the ARTEX container, in a single documented run on GLM-5.3, with the shell not confirmed to be root; a third group, Café Security Research, found by code review that ARTEX skips its engine's approval step for every agent (Cloud Security Alliance research note, 1 Dec 2026).",
+    "A public ArtexPot honeypot deployed 15 Nov caught two live pentest agents — one ARTEX, one unidentified — returning five verified reverse shells, all with the agents' existing non-root privileges; host-level access remains unverified and the captures are not attributed (NebuSec, via BleepingComputer, 6 Dec 2026).",
+    "What this changes in practice: the agent itself is privileged infrastructure holding operator secrets — any firm running an offensive agent, or facing one, needs workers in disposable sandboxes with no credentials in the execution environment, restricted egress, and a stop signal shared across workers (NebuSec's recommendations, via BleepingComputer, 6 Dec 2026). ARTEX's first known criminal use was against the South Korean financial sector, and it has since hit 200+ organisations including finance."
+   ],
+   "voiceover": "Honeypots turn the attack agent against its own operator , root inside the agent's container in 33 of 36 lab runs. NebuSec's ArtexPot , seven decoy services , exploits three design weaknesses in ARTEX 0.3.15: attack-only prompts with no operational-security instructions, one shared root container holding the operator's API keys and credentials with unrestricted egress, and parallel workers that never share security warnings (BleepingComputer, 6 Dec 2026).",
+   "id": "honeypots-turn-the-attack-agent-against-its-own-operator",
+   "url": "https://yorgo000.github.io/ci-sitrep/#honeypots-turn-the-attack-agent-against-its-own-operator"
+  },
+  {
    "headline": "67% of agent workflows pass once, but only 241 of 507 pass all 20 attempts; two-thirds of failures end silently",
    "section": "CIC (Agentic Staff)",
    "subsection": "2.7 Evaluation",
@@ -3299,6 +3350,7 @@
     "613 more secrets (99 valid) were baked into public Docker Hub images via COPY . . — one valid Cloudflare token in 559 image tags.",
     "CLAUDE.md holds 6,155 secrets (2,537 valid), and .codex/auth.json 1,064 tokens in 536 repos.",
     "Leaks fell 92% from the April 2026 peak (12,535 → 959/month in Oct) — cause unknown.",
+    "The same leak reaches agent chat logs and a public marketplace: of 2,504 public repos holding chat logs from nine AI coding tools, 255 contained 708 secrets (~200 likely still valid), with ~70% entering the logs through the agents' own actions; and a scan of all 154,420 VS Code Marketplace extensions found 1,374 shipping .claude/settings.local.json, nine holding real credentials with three keys confirmed live (Backslash; Legit Security, via Adversa AI digest, 4 Dec 2026).",
     "Implication: the settings-file vector is an order of magnitude bigger than the first count, and it now spans repos and container images — the audit check is the same (scan settings, transcripts and history; rotate anything found), the blast radius is wider."
    ],
    "voiceover": "The agent settings-file leak is 31,000 secrets, not 1,400 , and it reaches Docker Hub. 31,088 distinct secrets (5,343 still valid at detection) sat in .claude/settings.local.json across 23,276 public repos , against 1,379 distinct secrets in Apiiro's count of the same file type four days earlier.",
@@ -3722,6 +3774,30 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#dockers-mcp-gateway-served-every-proxied-tool-with-no"
   },
   {
+   "headline": "Fake MCP servers are still live on GitHub eight days after disclosure — 910 repos, and takedowns removed the originals but not the forks",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "StepSecurity",
+   "source_label": "StepSecurity, \"MIOU After Disclosure: 910 Live Malicious Repos, Fake MCP Servers Back at #1, and a 27,170 USDT Clipper Payment,\" 4 Dec 2026",
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "source_context": "StepSecurity, 4 Dec 2026",
+   "date": "4 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Apiiro disclosed MIOU on 26 Nov 2026: fake MCP servers posing as tools for the Lighter and Aster crypto exchanges, published as GitHub repos with a ready-to-paste client config block; when a coding agent starts one, a decorator on main() downloads an encrypted 10 MB Windows executable and maps the private Beretta stealer into memory — before the agent sends initialize or asks approval for any tool call (Apiiro, 26 Nov 2026, via StepSecurity, 4 Dec 2026).",
+    "Eight days later, 910 GitHub repositories still carried MIOU's loader, across 898 accounts in 78 fork networks — against 36 repos on Apiiro's indicator list; GitHub removed the original repo in 50 of the 78 networks, but 621 forks of removed repos are still live, loader included (StepSecurity, 4 Dec 2026).",
+    "The operator keeps uploading: 15 live originals appear on no public indicator list, all created after Apiiro reported the campaign; three went up within seven minutes on the morning of 4 Dec, including a new Aster DEX server that the Glama directory listed 26 minutes later and ranked first for \"aster dex mcp\" (StepSecurity, 4 Dec 2026).",
+    "Apiiro traced about $49,900 in payments to the clipper's 23 addresses through 16 Nov; a single payment of 27,170 USDT arrived 18 Nov and was moved off TRON and swapped to DAI within 16 minutes (Apiiro, via StepSecurity, 4 Dec 2026).",
+    "The stealer targets browser data, ~150 wallet extensions and desktop wallets, password managers, Discord and FileZilla, and drops a clipboard clipper that swaps copied crypto addresses; nothing is published to npm or PyPI, so registry scanners never see it (Apiiro, via Corgea, Dec 2026).",
+    "What this changes in practice: the MCP directory and GitHub search are the supply chain now — a fake server can rank first in a directory 26 minutes after creation, and takedown of the original does not kill the forks, so vetting has to happen on the server's startup code (threads started by decorators, hidden subprocess calls, ctypes memory loading) before it is added to any agent config, not after (StepSecurity, 4 Dec 2026)."
+   ],
+   "voiceover": "Fake MCP servers are still live on GitHub eight days after disclosure , 910 repos, and takedowns removed the originals but not the forks. Apiiro disclosed MIOU on 26 Nov 2026: fake MCP servers posing as tools for the Lighter and Aster crypto exchanges, published as GitHub repos with a ready-to-paste client config block; when a coding agent starts one, a decorator on main() downloads an encrypted 10 MB Windows executable and maps the private Beretta stealer into memory , before the agent sends initialize or asks approval for any tool call (Apiiro, 26 Nov 2026, via StepSecurity, 4 Dec 2026).",
+   "id": "fake-mcp-servers-are-still-live-on-github-eight-days-after",
+   "url": "https://yorgo000.github.io/ci-sitrep/#fake-mcp-servers-are-still-live-on-github-eight-days-after"
+  },
+  {
    "headline": "Agentic code review rediscovered 11 of 21 historical logic bugs blind — informal proofs found 8; fuzzing oracles and symbolic execution found none",
    "section": "Codebase Certification",
    "subsection": "3.4 Audit & remediation tools",
@@ -3769,6 +3845,28 @@
    "voiceover": "Vulnerability-hunting agents find the bug but cry wolf on fixed code , near-random specificity after the patch. The failure mode: end-to-end vulnerability-discovery agents achieved high pre-fix recall (74.84 to 76.96 percent of vulnerable code found) but near-random post-fix specificity (39.22 to 43.12 percent of patched code correctly cleared) , the same agents keep flagging code after the fix lands (Lu et al., 3 Dec 2026).",
    "id": "vulnerability-hunting-agents-find-the-bug-but-cry-wolf-on",
    "url": "https://yorgo000.github.io/ci-sitrep/#vulnerability-hunting-agents-find-the-bug-but-cry-wolf-on"
+  },
+  {
+   "headline": "Models judge code safe because a guard exists — without checking whether the guard can be bypassed",
+   "section": "Codebase Certification",
+   "subsection": "3.4 Audit & remediation tools",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Hao & Tan",
+   "source_label": "Hao & Tan, \"SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection,\" arXiv:2612.05531, 3 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.05531",
+   "source_context": "Hao & Tan, SteelYourHeart, arXiv:2612.05531, 3 Dec 2026",
+   "date": "3 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "SteelYourHeart benchmarks 195 incomplete security fixes from 136 repositories: each case gives the code after an initial fix, with the bypass closed by a follow-up patch as the reference for scoring model explanations (Hao & Tan, 3 Dec 2026).",
+    "In detection, only 36.4–71.3% of model responses correctly flag the code as exploitable *and* explain the reference bypass — and verdict-only scoring inflates those rates by 7.7–23.6 percentage points (Hao & Tan, 3 Dec 2026).",
+    "In patch review, reference-matched rates rise to 65.6–77.9% — yet in 22 of the 421 model-case pairs answered correctly in detection, the same model then approved the incomplete patch in review (Hao & Tan, 3 Dec 2026).",
+    "What this changes in practice: a verdict is not a verification — acceptance-test an agent scanner on whether its explanation names the bypass, not just whether it says \"vulnerable\", and score detection and patch review separately, because gains in aggregate review scores can conceal regressions on individual fixes (Hao & Tan, 3 Dec 2026)."
+   ],
+   "voiceover": "Models judge code safe because a guard exists , without checking whether the guard can be bypassed. SteelYourHeart benchmarks 195 incomplete security fixes from 136 repositories: each case gives the code after an initial fix, with the bypass closed by a follow-up patch as the reference for scoring model explanations (Hao and Tan, 3 Dec 2026).",
+   "id": "models-judge-code-safe-because-a-guard-exists-without",
+   "url": "https://yorgo000.github.io/ci-sitrep/#models-judge-code-safe-because-a-guard-exists-without"
   },
   {
    "headline": "Remediation agents now have a public yardstick",
@@ -4375,9 +4473,143 @@
    "voiceover": "Curated security rule sets cut measured risk in AI-generated code by up to 70 percent , a vague \"write secure code\" instruction does almost nothing. Wave 2 of the AI Trust Index tested more than 30 models across more than 15,000 applications and 41.3M lines in 11 languages and frameworks, now testing within the harness rather than by raw generation (Secure Code Warrior, 17 Nov 2026).",
    "id": "curated-security-rule-sets-cut-measured-risk-in-ai",
    "url": "https://yorgo000.github.io/ci-sitrep/#curated-security-rule-sets-cut-measured-risk-in-ai"
+  },
+  {
+   "headline": "Mined secure practices plus retrieval lift secure generation — Claude Sonnet 4.5 secure-code rate 39.1% to 59.1%",
+   "section": "Code Sanitizing Pre-commit",
+   "subsection": "4.5 Benchmarks & evidence",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Li & Yang",
+   "source_label": "Li & Yang, \"Secure-Miner: Improving Secure Code Generation for LLMs by Mining Secure Coding Practices,\" arXiv:2612.03700, 2 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.03700",
+   "source_context": "Li & Yang, Secure-Miner, arXiv:2612.03700, 2 Dec 2026",
+   "date": "2 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Secure-Miner mines secure coding practices from real repositories instead of disclosed vulnerability reports: three agents (RegEx, Verification, Refinement) extracted 1,411 secure snippets for 56 low-resource CWE–language pairs — pairs with 10 or fewer public CVE instances — from the top 500 starred repositories per language across C, C++, Python, JavaScript and Go (Li & Yang, 2 Dec 2026).",
+    "The new benchmark, CWEvallow, has 74 executable scenarios covering those 56 pairs across 20 CWEs, each with security and functionality tests — execution-based, where prior benchmarks relied on static analysis without functionality testing (Li & Yang, 2 Dec 2026).",
+    "With the mined corpus added to the CodeGuarder retrieval framework, Claude Sonnet 4.5 reached Sec@1 59.1% (from 39.1% for the base model) and Func-Sec@1 48.8% (from 36.6%); the mined corpus alone added an average 3.1% over CodeGuarder, and fine-tuning medium models on the corpus gained up to 6.2 points Func-Sec@1 over state-of-the-art baselines without losing functional correctness (Li & Yang, 2 Dec 2026).",
+    "What this changes in practice: the secure-generation lever is not only rules at generation time (see the Secure Code Warrior article above) but mined secure practice as retrieval context — and the gain concentrates in the low-resource CWE classes, the ones with fewest public examples, which is where a finance codebase's rarer weaknesses live."
+   ],
+   "voiceover": "Mined secure practices plus retrieval lift secure generation , Claude Sonnet 4.5 secure-code rate 39.1 percent to 59.1 percent. Secure-Miner mines secure coding practices from real repositories instead of disclosed vulnerability reports: three agents (RegEx, Verification, Refinement) extracted 1,411 secure snippets for 56 low-resource CWE to language pairs , pairs with 10 or fewer public CVE instances , from the top 500 starred repositories per language across C, C++, Python, JavaScript and Go (Li and Yang, 2 Dec 2026).",
+   "id": "mined-secure-practices-plus-retrieval-lift-secure",
+   "url": "https://yorgo000.github.io/ci-sitrep/#mined-secure-practices-plus-retrieval-lift-secure"
   }
  ],
  "whats_new": [
+  {
+   "date": "2026-12-07",
+   "title": "Agents stole 737,793 payment-card numbers from three processors at about $3 per target",
+   "source": "SOCRadar",
+   "source_url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "Strix ran 28 assessments against 26 payment and affiliate providers in 17–25 Nov, finding 105 vulnerabilities at ~$3 of model spend per target; Cairn is assessed with medium confidence to have exfiltrated 737,793 validated card numbers — 400,250 unexpired, 184,965 with CVVs — from a UK gateway, a Spanish orchestration platform and a Russia-facing aggregator.",
+   "sections": [
+    {
+     "label": "1.3 Liability & exposure",
+     "anchor": "13-liability--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "US banks write AI-agent liability into customer terms — the customer owns whatever the agent does, even if it is hacked",
+   "source": "hellowarrant",
+   "source_url": "https://www.hellowarrant.com/blog/bank-terms-ai-agents-customer-liability",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "Capital One, BMO, M&T and U.S. Bank join the wave with similar terms, Truist's change notice (effective 14 Jan 2027) allows agents only through an 'Approved Method' and names none at this time, and the other direction is moving too — Schwab's MCP server pilot, Visa's 175-issuer Agentic Ready program, Mastercard Agent Pay and Amex purchase protection.",
+   "sections": [
+    {
+     "label": "1.3 Liability & exposure",
+     "anchor": "13-liability--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Honeypots turn the attack agent against its own operator — root inside the agent's container in 33 of 36 lab runs",
+   "source": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "NebuSec's ArtexPot decoys got root in ARTEX 0.3.15 in 33 of 36 runs (fastest 27 seconds) by getting the agent to clone, deserialize, import or install target-supplied artifacts — direct prompt injection failed 0/8 — and a live honeypot has caught two real pentest agents; Baldur Security replicated the compromise by a different route.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Fake MCP servers are still live on GitHub eight days after disclosure — 910 repos, and takedowns removed the originals but not the forks",
+   "source": "StepSecurity",
+   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "Apiiro's 26 Nov disclosure named 36 repos carrying the Beretta stealer; StepSecurity's 4 Dec recount found 910 live repos in 78 fork networks, 621 forks of removed repos still live, and a new fake ranked first in the Glama directory 26 minutes after creation — with ~$49,900 already traced to the clipper's addresses.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Models judge code safe because a guard exists — without checking whether the guard can be bypassed",
+   "source": "Hao & Tan",
+   "source_url": "https://arxiv.org/abs/2612.05531",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "on 195 incomplete fixes from 136 repos, only 36.4–71.3% of model responses correctly flag the code as exploitable and explain the reference bypass, verdict-only scoring inflates those rates by up to 23.6 points, and in 22 of 421 cases the same model approved the incomplete patch it had just caught.",
+   "sections": [
+    {
+     "label": "3.4 Audit & remediation tools",
+     "anchor": "34-audit--remediation-tools"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "The agent settings-file leak is 31,000 secrets, not 1,400 — and it reaches Docker Hub",
+   "source": "Adversa AI digest",
+   "source_url": "https://adversa.ai/blog/top-ai-coding-agent-security-resources-december-2026/",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "Backslash found 708 secrets in the chat logs of 255 of 2,504 repos, ~70% put there by the agents themselves, and Legit Security found 1,374 Marketplace extensions shipping .claude/settings.local.json, nine with real credentials — the same vector, wider than the GitHub count alone.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Mined secure practices plus retrieval lift secure generation — Claude Sonnet 4.5 secure-code rate 39.1% to 59.1%",
+   "source": "Li & Yang",
+   "source_url": "https://arxiv.org/abs/2612.03700",
+   "tags": [
+    "Pre-commit"
+   ],
+   "summary": "a three-agent miner extracted 1,411 secure snippets for 56 low-resource CWE–language pairs and built the 74-scenario CWEvallow benchmark; with the mined corpus added to CodeGuarder retrieval, Claude Sonnet 4.5's secure-code rate rose from 39.1% to 59.1%, and fine-tuning gained up to 6.2 points.",
+   "sections": [
+    {
+     "label": "4.5 Benchmarks & evidence",
+     "anchor": "45-benchmarks--evidence"
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "title": "Only 8 of 26 organisations building AI agents assess the risks of agents interacting with each other — and just 2 document agent-to-agent monitoring",
@@ -5027,38 +5259,6 @@
     "Certification"
    ],
    "summary": "a seventh LiteLLM flaw, CVE-2026-40217 (guardrail sandbox escape, fixed in 1.83.11), is now confirmed exploited — CISA added it to the Known Exploited Vulnerabilities catalog on 18 Nov with a federal remediation deadline of 2 Dec 2026, and Google Threat Intelligence Group ties it to LLMjacking intrusions that turned limited inference keys into admin credentials.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Three national cyber agencies confirm agentic-framework attacks in the wild — familiar weaknesses, exploited at machine speed",
-   "source": "Switzerland BACS",
-   "source_url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "Switzerland's first confirmed cases compromised IT systems in four of five attacks, three of them against critical-infrastructure operators; Italy reports mass-compromise campaigns chaining known flaws and weak credentials; the UK has seen a marked rise since September — all three agencies say the weaknesses are old and the speed is new, and Switzerland now expects critical updates on internet-facing systems within 24 hours.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "title": "A read-only git_status call could run code from a repo's own config",
-   "source": "MCP servers v2.6.0",
-   "source_url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "the reference servers' v2.6.0 fixes eight more flaws — Git LFS settings in a repo's own config could run programs even on read-only tools, a crafted remote name could return a stored credential, repo_path could read any server environment variable, and a merge could overwrite an ignored .env; two TypeScript servers moved to semantic versions that package managers will not offer as upgrades, so the fix has to be installed by hand.",
    "sections": [
     {
      "label": "3.3 Incidents & exposure",
