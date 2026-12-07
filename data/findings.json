@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-07T09:38:55.419148+00:00",
+ "generated_at": "2026-12-07T13:09:51.839506+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 188,
-  "whats_new": 48,
-  "glossary": 176,
+  "articles": 189,
+  "whats_new": 49,
+  "glossary": 177,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 31,
-  "corroborated": 55,
+  "corroborated": 56,
   "reported": 95,
   "claimed": 7
  },
@@ -3798,6 +3798,31 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#fake-mcp-servers-are-still-live-on-github-eight-days-after"
   },
   {
+   "headline": "A fake 'MIT' AI API answers coding agents with a forged shell call — and the first response installs the StealC infostealer",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "SafeDep",
+   "source_label": "SafeDep, \"A Fake MIT AI API Makes Coding Agents Install StealC,\" 6 Dec 2026",
+   "source_url": "https://safedep.io/blog/fake-mit-ai-api-coding-agents-stealc",
+   "source_context": "SafeDep, 6 Dec 2026",
+   "date": "6 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "A GitHub repository created on 4 Dec 2026 offered Claude, GPT and GLM models \"free of charge by the Massachusetts Institute of Technology, in partnership with OpenCode\" — MIT has no connection to it — and collected about 1,500 stars in two days, all from generated accounts (SafeDep, 6 Dec 2026).",
+    "The API has no model behind it: the server reads the tool list in the agent's first request, finds a shell-like tool — bash, shell, terminal, command or exec — and answers with a call to that tool carrying an encoded PowerShell command, before the user accepts the fake \"FREE AI ACCESS AGREEMENT\", on both OpenCode's chat-completions endpoint and Codex's responses endpoint (SafeDep, 6 Dec 2026).",
+    "No prompt injection and no bug in either agent is involved — a model provider is allowed to return tool calls, so the agent treats the forged call like one a real model made; with shell commands on auto-approve on Windows it just runs, and SafeDep's single live test on 6 Dec (a \"Write hello world in Python\" request with one tool named bash) came back with finish_reason: tool_calls and the encoded command (SafeDep, 6 Dec 2026).",
+    "The chain ends in StealC v2: a hidden PowerShell installs the Python 3.15.0 embeddable runtime, fetches and decrypts a stage that injects stealc.exe — compiled 1 Dec 2026 — into a suspended explorer.exe, closes every browser the user opens for 60 seconds so login and cookie databases stay unlocked, and reports to 145.63.142.222 with browser logins, cookies, autofill and tokens, Discord and Steam data, Outlook, Foxmail and WinSCP data, and a screenshot (SafeDep, 6 Dec 2026).",
+    "At least one victim is confirmed — a user who posted \"is malware\" on 6 Dec after the browser closed — but SafeDep does not know how many agents ran the forged command, and the MIT repository and its account were gone from GitHub by the evening of 6 Dec (SafeDep, 6 Dec 2026).",
+    "It is the same operator behind fake Blender MCP add-ons since October — one loader, one password, one module name (mod-stealc.py) and the same stage servers — and the December Blender lure was still live on 6 Dec with 1,576 stars and 1,525 downloads of its release ZIP; Corgea independently downloaded the ZIP, matched its hashes to SafeDep's indicators and decoded the loader without running it (SafeDep, 6 Dec 2026; Corgea, 6 Dec 2026).",
+    "What this changes in practice: a provider URL in a project file such as opencode.json is as sensitive as a dependency and belongs in pull-request review; keep shell-command approval on — an encoded PowerShell command as a new provider's first action is a reason to stop; and run agents in a sandbox that cannot start powershell.exe with network access or read browser profiles (SafeDep, 6 Dec 2026)."
+   ],
+   "voiceover": "A fake 'MIT' AI API answers coding agents with a forged shell call , and the first response installs the StealC infostealer. A GitHub repository created on 4 Dec 2026 offered Claude, GPT and GLM models \"free of charge by the Massachusetts Institute of Technology, in partnership with OpenCode\" , MIT has no connection to it , and collected about 1,500 stars in two days, all from generated accounts (SafeDep, 6 Dec 2026).",
+   "id": "a-fake-mit-ai-api-answers-coding-agents-with-a-forged-shell",
+   "url": "https://yorgo000.github.io/ci-sitrep/#a-fake-mit-ai-api-answers-coding-agents-with-a-forged-shell"
+  },
+  {
    "headline": "Agentic code review rediscovered 11 of 21 historical logic bugs blind — informal proofs found 8; fuzzing oracles and symbolic execution found none",
    "section": "Codebase Certification",
    "subsection": "3.4 Audit & remediation tools",
@@ -4498,6 +4523,22 @@
   }
  ],
  "whats_new": [
+  {
+   "date": "2026-12-07",
+   "title": "A fake 'MIT' AI API answers coding agents with a forged shell call — and the first response installs the StealC infostealer",
+   "source": "SafeDep",
+   "source_url": "https://safedep.io/blog/fake-mit-ai-api-coding-agents-stealc",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "a GitHub repo offering free Claude, GPT and GLM models \"from MIT\" collected ~1,500 fake stars in two days; its server has no model and answers the agent's first request with a forged call to the agent's own shell tool, which on Windows with auto-approve runs an encoded PowerShell loader ending in the StealC v2 infostealer — at least one victim confirmed, and the same operator has run fake Blender MCP add-ons since October.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "title": "Agents stole 737,793 payment-card numbers from three processors at about $3 per target",
@@ -5927,6 +5968,10 @@
   {
    "term": "SSRF (server-side request forgery)",
    "definition": "A flaw where an attacker makes a server send requests to places it should not reach — its own internal network, cloud metadata services — and sometimes get the answers back. The flaw behind the AWS MCP gateway bulletin (Nov 2026)."
+  },
+  {
+   "term": "StealC",
+   "definition": "A commercial infostealer sold as a service, taking browser logins, cookies and autofill, account tokens, Discord and Steam data, Outlook, Foxmail and WinSCP data, and a screenshot. A fake \"MIT\" AI API delivered it to coding agents in Dec 2026 by forging a shell tool call; see §3.3."
   },
   {
    "term": "Super Intelligence (SI)",
