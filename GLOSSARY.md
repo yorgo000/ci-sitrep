@@ -747,6 +747,12 @@ server send requests to places it should not reach — its own internal network,
 cloud metadata services — and sometimes get the answers back. The flaw behind
 the AWS MCP gateway bulletin (Nov 2026).
 
+**StealC** — A commercial infostealer sold as a service, taking browser
+logins, cookies and autofill, account tokens, Discord and Steam data,
+Outlook, Foxmail and WinSCP data, and a screenshot. A fake "MIT" AI API
+delivered it to coding agents in Dec 2026 by forging a shell tool call; see
+§3.3.
+
 **Super Intelligence (SI)** — The FBI's term in its 5 Dec 2026 announcement
 (PSA I-120526-PSA) for the AI capability attackers weaponise to run
 largely automated intrusions; the OCC uses the same term for AI including
