@@ -579,7 +579,8 @@
   nav.sidebar .hud-rail a { display: inline-flex; padding: 0; }
 
 </style>
-<script>try{if(/[?&]ignore-me=1/.test(location.search))localStorage.setItem('ci-sitrep-self-ignore','1');if(localStorage.getItem('ci-sitrep-self-ignore')==='1')window.goatcounter={no_onload:true};}catch(e){}</script><script type="speculationrules">
+<script>try{if(/[?&]ignore-me=1/.test(location.search))localStorage.setItem('ci-sitrep-self-ignore','1');if(localStorage.getItem('ci-sitrep-self-ignore')==='1')window.goatcounter={no_onload:true};}catch(e){}</script><script data-goatcounter="https://ci-sitrep.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="speculationrules">
 {"prerender": [{"where": {"href_matches": "/*.html"}, "eagerness": "moderate"}], "prefetch": [{"urls": ["sitrep.html", "diff.html", "landscape.html", "instruments.html", "background.html"], "eagerness": "immediate"}]}
 </script>
 <link rel="prefetch" href="sitrep.html">
@@ -587,16 +588,8 @@
 <link rel="prefetch" href="landscape.html">
 <link rel="prefetch" href="instruments.html">
 <link rel="prefetch" href="background.html">
-<meta name="robots" content="noindex, nofollow">
-<style>/* QA banner offset: fixed overlays start below the in-flow QA banner while it is visible (--qa-banner-h, set by the banner script; 0 once scrolled past). QA-only. */
-.tools-drawer{top:var(--qa-banner-h,0px);height:calc(100vh - var(--qa-banner-h,0px));height:calc(100dvh - var(--qa-banner-h,0px))}
-@media (max-width:900px){nav.sidebar{top:var(--qa-banner-h,0px);height:calc(100vh - var(--qa-banner-h,0px));height:calc(100dvh - var(--qa-banner-h,0px))}}
-</style>
 </head>
 <body>
-<div id="qa-banner" style="position:static;background:#b3543f;color:#fff;font:600 15px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center">QA &mdash; review copy, not the live report &middot; <a href="../index.html" style="color:#fff;text-decoration:underline">live report &rarr;</a></div>
-<script>(function(){var b=document.getElementById("qa-banner");if(!b)return;var q=false;function s(){q=false;document.documentElement.style.setProperty("--qa-banner-h",Math.max(0,b.getBoundingClientRect().bottom)+"px");}function r(){if(!q){q=true;requestAnimationFrame(s);}}s();window.addEventListener("scroll",r,{passive:true});window.addEventListener("resize",r);window.addEventListener("load",r);})();</script>
-
 <div class="layout">
   <nav class="sidebar">
     <div class="masthead">
@@ -675,7 +668,7 @@
 <p>Every article carries a confidence rating — a dots score for how much confidence you can place in its finding. See the legend on the main page for what each level means.</p>
 <h2 id="how-this-is-made">How this is made</h2>
 <p>CI SITREP is a Right-Time Situational Awareness Tool, published by Confluence&lt;1&gt;. It exists so that we only need to monitor one SITREP — and now we're letting you in on it too.</p>
-<p>It takes a lot to put together. The report opened to the public on November 12, 2026; since then we have reviewed 1231 sources and kept 140 of them — a 11.4% acceptance rate. Most of what we review doesn't clear the bar. The result is 188 findings, every one confidence-rated (46% Established or Corroborated), drawn from 385 source links, every one verified live. Before anything publishes, it passes 94 automated checks. The work is done by 6 CII's (AI agents) — research, editing, publishing — working under an editing team with 39 years of cumulative experience building critical systems for finance.</p>
+<p>It takes a lot to put together. The report opened to the public on November 12, 2026; since then we have reviewed 1243 sources and kept 145 of them — a 11.7% acceptance rate. Most of what we review doesn't clear the bar. The result is 188 findings, every one confidence-rated (46% Established or Corroborated), drawn from 385 source links, every one verified live. Before anything publishes, it passes 94 automated checks. The work is done by 6 CII's (AI agents) — research, editing, publishing — working under an editing team with 39 years of cumulative experience building critical systems for finance.</p>
 <p><strong>How we choose what to look at.</strong> There is no fixed list of sources to defend. The radar runs fresh every morning across the four sections — PNL, CIC (Agentic Staff), Codebase Certification, Code Sanitizing Pre-commit — and everything found is judged against one bar: would it change what our clients need to do? Vetting happens on the fly, at intake. Reader suggestions are open: write to ci-sitrep@confluence1.com.</p>
 <p><strong>What gets in.</strong> One bar: could this change how a firm building critical systems in finance should act — its offerings, its controls, its budget, its risk posture? Routine news, vendor marketing, and minor updates don't clear it. The scope is created intelligence in code and finance, US evidence first; UK, EU, and APAC items enter when they bear on US firms and are labelled with their jurisdiction. Every finding is confidence-rated, every source link is verified live before it publishes, and where the evidence is thin we say so rather than fill the gap. What we consider and leave out — with the reason — is listed on <a href="not-included.html">What didn't make it</a>.</p>
 <p><strong>What it is for.</strong> Advising the finance industry on critical technologies and building the critical systems that they depend on. It is designed to be useful to elite operators — people with profit-and-loss responsibility who need the information that sits behind the good calls - and nothing they don't need.</p>
