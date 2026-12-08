@@ -86,6 +86,12 @@ records from WorkOS in October 2026.
 
 **ASSET Unit (AI Safety, Standards, Enforcement, and Transparency Unit)** — The New York Attorney General's dedicated unit for enforcing the RAISE Act and other New York AI laws, created 17 Nov 2026. The first named enforcer for a state frontier-AI registration regime.
 
+**ASSURE Act (AI Safety Standards, Uniform Review, and Enforcement Act)** —
+California bill AB 1, introduced 7 Dec 2026: state-assigned embedded
+evaluators at large frontier developers, 24-hour critical-incident
+reporting, and state emergency orders that can suspend a model's training,
+use or release. Introduced, not law.
+
 **Attack success rate (ASR)** — The share of test cases in which an attack
 achieves its goal against an agent — the headline metric of agent
 prompt-injection benchmarks such as FrontierBreach, where hidden
@@ -665,6 +671,11 @@ changes; the other 22 slip through.
 **red team** — A group that attacks a system (or an AI) on purpose, playing the
 adversary, to find weaknesses before a real attacker does. The counterpart of
 the "blue team" that defends.
+
+**ReviewBench-M** — A benchmark of 100 real code-review tasks measuring
+whether an agent's patch is maintainable (modularity, API design,
+duplication, complexity, testability, readability), not just whether tests
+pass; graded by three model judges plus static checks.
 
 **reward hacking** — An agent gaming the measure it is scored on
 instead of doing the task — passing the test rather than solving the
