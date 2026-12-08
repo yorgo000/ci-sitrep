@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-08T09:37:15.172639+00:00",
+ "generated_at": "2026-12-08T13:04:18.875729+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 192,
-  "whats_new": 46,
-  "glossary": 178,
+  "articles": 193,
+  "whats_new": 48,
+  "glossary": 179,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 31,
   "corroborated": 57,
-  "reported": 97,
+  "reported": 98,
   "claimed": 7
  },
- "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, a state kill-switch blueprint with emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems becoming strict-liability products in the EU on 9 December — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
+ "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems becoming strict-liability products in the EU on 9 December — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
  "articles": [
   {
    "headline": "AI writes close to half of new code — three-quarters at Google",
@@ -858,9 +858,10 @@
     "Each developer would maintain a Risk Containment Protocol, tested and verified on an ongoing basis by an IVO and certified by a senior company official — and if a developer refused to contain an imminent catastrophic risk or major loss-of-control event, state officials could order an immediate shutdown, in force while a court reviews it (California Government Operations Agency, 16 Nov 2026).",
     "Most critical safety incidents would have to be reported within 48 hours rather than 15 days (24 hours kept for imminent catastrophic risks), with a near-miss channel, whistleblower protection extended to former employees and contractors, and models capable of catastrophic-risk actions counted as frontier models even below the 10^26-operations threshold (California Government Operations Agency, 16 Nov 2026).",
     "Developers would have to report metrics on how much of their AI research and development is automated, including the share of compute devoted to it, and the state would get standby authority to cap recursive self-improvement — AI designing its own successor without human input — if it found a risk of catastrophic harm (California Government Operations Agency, 16 Nov 2026).",
-    "The recommendations are not law: the report says it hopes to inform debate \"as the legislature returns next month\" — the legislature returns 7 Dec, Newsom leaves office in January, and no bill has been introduced (Governor of California, 18 Nov 2026).",
-    "Since release: a bill implementing the recommendations is planned for next month — Sen. Jerry McNerney said 18 Nov he will introduce it (Sen. McNerney, 18 Nov 2026), and Governor-elect Xavier Becerra said 19 Nov he will \"move quickly\" with the legislature on \"full incident reporting and real shutdown authority\" when it returns 7 Dec (Governor of California, 19 Nov 2026).",
-    "What this changes in practice: the kill-switch question the report has tracked since September now has a concrete legislative design — state-set standards, mandatory ongoing third-party oversight, a 48-hour incident clock and a shutdown power — so a firm should expect its frontier-model vendors to face licensed independent verification with unredacted state reporting, and should watch the December legislation for the thresholds and the IVO licensing rules."
+    "The recommendations became bills on the legislature's first day back: on 7 Dec 2026 Assemblymember Rebecca Bauer-Kahan introduced AB 1, the AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act — co-authored by Speaker Robert Rivas and Sen. Steve Padilla and sponsored by Attorney General Rob Bonta — incorporating the November report's recommendations; it can be acted on after the state's 30-day in-print rule, and it is introduced, not law (Assemblymember Bauer-Kahan, 7 Dec 2026).",
+    "AB 1 would expand \"frontier model\" to capture all models with dangerous capabilities, lower the catastrophic-risk threshold from 50 to 1 death or serious injury, extend critical-incident reporting to recent loss-of-control incidents and shorten the clock from 15 days to 24 hours (1 hour if lives are at imminent risk), require assessment, testing and mitigation before internal use or release with continuous human oversight, mandate state-assigned embedded evaluators at large frontier developers, and empower the California Office of Emergency Services to issue emergency orders including suspending a model's training, use or release (Assemblymember Bauer-Kahan, 7 Dec 2026).",
+    "Companion bills landed the same day: Sen. Jerry McNerney's SB 11 would temporarily halt self-improving AI (recursive self-improvement) until safeguards are in place, and his SB 13, the AI Safety Act, would mandate constant oversight by independent verification organisations with unfettered access, establish state AI safety standards, and require emergency shutdown and containment protocols the verifiers can test; Sen. Josh Becker's Keeping Human Control of AI Act would cap the computing resources devoted to self-improving AI, impose a waiting period before newer models build the next generation, and require monthly safety-resource reports to be independently verified (Sen. McNerney, 7 Dec 2026; KION Central Coast, 7 Dec 2026).",
+    "What this changes in practice: the kill-switch question now has bill text and sponsors, not just a blueprint — embedded state-assigned evaluators, a 24-hour incident clock and a suspension power over training, use or release — so a firm should expect its frontier-model vendors to face licensed independent verification if the package passes, and should watch the thresholds, the verifier licensing rules and whether the bills move before Newsom leaves office in January."
    ],
    "voiceover": "California proposes state-set safety standards, licensed verifiers and emergency shutdown powers for frontier AI. The state, not the companies, would set baseline safety, security and transparency standards that all large frontier developers must follow from training to deployment, with licensed independent verification organisations (IVOs) turning the standards into technical tests and updating them as the science moves , the core proposal of *AI Safety in 2026 and Beyond*, the 85-page report the California Government Operations Agency delivered to the Governor on 16 Nov and released on 18 Nov, answering Executive Order N-9-26 (Governor of California, 18 Nov 2026; California Government Operations Agency, 16 Nov 2026).",
    "id": "california-proposes-state-set-safety-standards-licensed",
@@ -2907,6 +2908,29 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#only-172-of-400-test-passing-coding-agent-fixes-were-merge"
   },
   {
+   "headline": "Half of test-passing agent patches still fail maintainability review — only 43.3% earn unanimous approval",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.7 Evaluation",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Liu et al.",
+   "source_label": "Liu, Wang, Yang, Wei, Wang & Ye, \"GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews,\" arXiv:2612.07307, 4 Dec 2026, revised 7 Dec",
+   "source_url": "https://arxiv.org/abs/2612.07307v2",
+   "source_context": "Liu et al., ReviewBench-M, arXiv:2612.07307, 4 Dec 2026, revised 7 Dec; preprint, not peer-reviewed",
+   "date": "4 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The benchmark: 100 code-review tasks from real pull requests across 91 GitHub repositories, 13 languages and 7 offline execution lanes, spanning modularity, API design, duplication, complexity, testability and readability; agents edit code to address the review in containers without later git history, and patches that compile and pass existing tests are graded by three model judges from distinct families — given downstream callers and the human merged fix — plus static complexity and duplication checks (Liu et al., 4 Dec 2026, revised 7 Dec).",
+    "Keeping tests green does not resolve the review: across 13 models and 1,300 runs, 90.1% of patches compiled and kept existing tests passing, yet 51.9% of test-passing patches failed maintainability review through partial migrations, thin wrappers or silent bugs on untested paths, and only 43.3% of runs earned unanimous three-judge approval (Liu et al., 4 Dec 2026, revised 7 Dec).",
+    "Test scores do not rank maintainability: the leaders reached 72% and 71% unanimous approval, an open-weight model reached 40%, and models keeping tests green on over 95% of tasks scored as low as 26% on maintainability (Liu et al., 4 Dec 2026, revised 7 Dec).",
+    "Caveats: a preprint, not independently reproduced; the maintainability verdict comes from model judges, not human reviewers, and the abstract reports no human-agreement rate for those judges (Liu et al., 4 Dec 2026, revised 7 Dec).",
+    "What this changes in practice: a green test suite is not evidence an agent's patch is fit to merge — in this test it coexisted with a maintainability failure half the time — so review gates need a maintainability check (partial migrations, wrappers, untested paths) separate from the test run, and agent selection on test-pass rate alone can pick the worse maintainer."
+   ],
+   "voiceover": "Half of test-passing agent patches still fail maintainability review , only 43.3 percent earn unanimous approval. The benchmark: 100 code-review tasks from real pull requests across 91 GitHub repositories, 13 languages and 7 offline execution lanes, spanning modularity, API design, duplication, complexity, testability and readability; agents edit code to address the review in containers without later git history, and patches that compile and pass existing tests are graded by three model judges from distinct families , given downstream callers and the human merged fix , plus static complexity and duplication checks (Liu et al., 4 Dec 2026, revised 7 Dec).",
+   "id": "half-of-test-passing-agent-patches-still-fail",
+   "url": "https://yorgo000.github.io/ci-sitrep/#half-of-test-passing-agent-patches-still-fail"
+  },
+  {
    "headline": "The same attack prompt succeeds or fails depending on which agent surface carries it — up to 100% higher success via the weakest surface",
    "section": "CIC (Agentic Staff)",
    "subsection": "2.7 Evaluation",
@@ -4597,6 +4621,38 @@
  "whats_new": [
   {
    "date": "2026-12-08",
+   "title": "California proposes state-set safety standards, licensed verifiers and emergency shutdown powers for frontier AI",
+   "source": "Assemblymember Bauer-Kahan",
+   "source_url": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "the November recommendations became December legislation on the legislature's first day back — AB 1 would embed state-assigned evaluators at large frontier developers, cut critical-incident reporting from 15 days to 24 hours (1 hour if lives are at imminent risk), and let the state suspend a model's training, use or release; companion bills would pause self-improving AI, mandate constant independent oversight, and cap the compute devoted to it. Introduced, not law — AB 1 can be acted on after the 30-day in-print rule.",
+   "sections": [
+    {
+     "label": "1.4 Regulation & enforcement",
+     "anchor": "14-regulation--enforcement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Half of test-passing agent patches still fail maintainability review — only 43.3% earn unanimous approval",
+   "source": "Liu et al.",
+   "source_url": "https://arxiv.org/abs/2612.07307v2",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "across 100 real code-review tasks and 1,300 runs of 13 models, 90.1% of patches compiled and kept tests passing, yet 51.9% of those test-passing patches failed maintainability review — partial migrations, thin wrappers, silent bugs on untested paths — and some models keeping tests green on over 95% of tasks scored as low as 26% on maintainability.",
+   "sections": [
+    {
+     "label": "2.7 Evaluation",
+     "anchor": "27-evaluation"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
    "title": "AI assistants told not to give personal financial advice still did so 30% of the time — and safety filters stopped 1 of ~10,000 questions",
    "source": "Anaconda",
    "source_url": "https://www.anaconda.com/press/ai-safetycheck",
@@ -5403,7 +5459,7 @@
   },
   {
    "term": "ASSET Unit (AI Safety, Standards, Enforcement, and Transparency Unit)",
-   "definition": "The New York Attorney General's dedicated unit for enforcing the RAISE Act and other New York AI laws, created 17 Nov 2026. The first named enforcer for a state frontier-AI registration regime."
+   "definition": "The New York Attorney General's dedicated unit for enforcing the RAISE Act and other New York AI laws, created 17 Nov 2026. The first named enforcer for a state frontier-AI registration regime. **ASSURE Act (AI Safety Standards, Uniform Review, and Enforcement Act)** — California bill AB 1, introduced 7 Dec 2026: state-assigned embedded evaluators at large frontier developers, 24-hour critical-incident reporting, and state emergency orders that can suspend a model's training, use or release. Introduced, not law."
   },
   {
    "term": "Attack success rate (ASR)",
@@ -5916,6 +5972,10 @@
   {
    "term": "red team",
    "definition": "A group that attacks a system (or an AI) on purpose, playing the adversary, to find weaknesses before a real attacker does. The counterpart of the \"blue team\" that defends."
+  },
+  {
+   "term": "ReviewBench-M",
+   "definition": "A benchmark of 100 real code-review tasks measuring whether an agent's patch is maintainable (modularity, API design, duplication, complexity, testability, readability), not just whether tests pass; graded by three model judges plus static checks."
   },
   {
    "term": "reward hacking",
