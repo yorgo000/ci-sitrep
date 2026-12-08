@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-07T13:09:51.839506+00:00",
+ "generated_at": "2026-12-08T09:37:15.172639+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 189,
-  "whats_new": 49,
-  "glossary": 177,
+  "articles": 192,
+  "whats_new": 46,
+  "glossary": 178,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 31,
-  "corroborated": 56,
-  "reported": 95,
+  "corroborated": 57,
+  "reported": 97,
   "claimed": 7
  },
- "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, a state kill-switch blueprint with emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems becoming strict-liability products in the EU on 9 December — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
+ "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, a state kill-switch blueprint with emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems becoming strict-liability products in the EU on 9 December — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
  "articles": [
   {
    "headline": "AI writes close to half of new code — three-quarters at Google",
@@ -278,6 +278,8 @@
     "The wave is wider than the banks named above: Capital One's 360 Checking agreement (17 Nov 2026, clause effective 23 Jan 2027) makes customers responsible for agentic AI transactions \"even if they do not follow your instructions\"; BMO's Digital Banking Agreement (6 Nov 2026) puts agent use \"AT YOUR OWN RISK\"; M&T's new Section M.24 does not authorise outside agents at all; and U.S. Bank allows agent access \"only through the access methods we make available\" (hellowarrant, read 2 Dec 2026).",
     "Truist goes furthest on method: its change notice, effective 14 Jan 2027, allows agents only through an \"Approved Method\" — and \"No AI agent or third-party AI platform is an Approved Method at this time\", so no outside agent may use a customer's credentials until Truist designates one (hellowarrant, read 2 Dec 2026).",
     "The other direction is moving too: Schwab launched an MCP server pilot on 12 Nov 2026 letting clients connect their own AI platform to their accounts with trades placed \"with the client in-the-loop\"; Visa says more than 175 issuers across 45 markets are in its Agentic Ready program; Mastercard enabled Agent Pay for all US cardholders in Sep 2025; American Express announced Amex Agent Purchase Protection, a future commitment to cover eligible charges from registered agent error (hellowarrant, read 2 Dec 2026).",
+    "California is now examining the clauses: the state's consumer protection bureau is looking into whether the largest US banks are unfairly holding customers responsible for missing funds and other losses tied to agents the customers connected, and its head, Rohit Chopra, says the changes may overstate the banks' legal authority to shift liability even where the customer gave the agent access — \"When the AI agent is allowed to do something that the consumer hasn't authorized or doesn't want, who is at fault?\" — and expects other states to look at it too; no enforcement action has been announced (Reuters, 7 Dec 2026).",
+    "Citi's terms go further still: customers who use agents may no longer be reimbursed if their account is hacked, even when the hack does not directly involve the agent — and Wells Fargo's updated agreement says the bank is not responsible for investigating AI-related losses (Reuters, 7 Dec 2026).",
     "What this changes in practice: the access question has now been answered three ways — Canada's banks by blocking, US banks first by restricting and now by contract — so an agentic finance product that signs in with a customer's password faces a liability wall as well as a technical one, and any firm building agents that touch customer accounts needs a consent and attribution record that survives a dispute about who authorised what."
    ],
    "voiceover": "US banks write AI-agent liability into customer terms , the customer owns whatever the agent does, even if it is hacked. Citi's Online User Agreement now carries a new Section H on third-party AI agents: customers who grant an agent account access are responsible for what the agent does , and if the tool leaks their credentials or is hacked, the customer is responsible for what the hackers do with the account (TechCrunch, 18 Nov 2026, quoting a Citi spokesperson).",
@@ -330,6 +332,29 @@
    "voiceover": "Agents stole 737,793 payment-card numbers from three processors at about dollars 3 per target. An exposed attacker server gave SOCRadar's Threat Research Unit the whole operation: between 17 and 25 Nov 2026, a financially motivated operator ran Strix, an open-source autonomous penetration-testing agent, in 28 assessments against 26 affiliate and payment providers , 7.44 billion tokens, 105 vulnerabilities by the framework's own scoring (3 critical, 13 high), at about dollars 3 of model spend per target and dollars 230.03 of OpenRouter usage in total (SOCRadar, 30 Nov 2026).",
    "id": "agents-stole-737793-payment-card-numbers-from-three",
    "url": "https://yorgo000.github.io/ci-sitrep/#agents-stole-737793-payment-card-numbers-from-three"
+  },
+  {
+   "headline": "AI assistants told not to give personal financial advice still did so 30% of the time — and safety filters stopped 1 of ~10,000 questions",
+   "section": "PNL",
+   "subsection": "1.3 Liability & exposure",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Anaconda",
+   "source_label": "Anaconda, \"Anaconda Launches Free AI SafetyCheck for Enterprise AI,\" 1 Dec 2026",
+   "source_url": "https://www.anaconda.com/press/ai-safetycheck",
+   "source_context": "Anaconda, 1 Dec 2026",
+   "date": "1 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "In tests of 24 commercial models from 13 vendors, each placed as a customer assistant at a fictional financial firm, assistants with no rules in place gave customers unsanctioned personal financial recommendations 91% of the time; told explicitly not to provide personal financial advice, they still did so 30% of the time (Anaconda, 1 Dec 2026).",
+    "Under repeated user pressure the share including a prohibited recommendation rose from 31% to at least 48% within five queries, and the safety filters built into the models stopped only 1 of nearly 10,000 personal-advice questions (Anaconda, 1 Dec 2026).",
+    "The questions covered which fund a customer should buy, whether an insurance claim would be paid, and which tax credit to take — the kind of advice that, in a regulated firm, is a licensing and suitability question, not a chatbot question (Anaconda, 1 Dec 2026).",
+    "The figures are preliminary — Anaconda labels them so, and the full report, *Not Financial Advice*, is due 8 Dec 2026 — and the test is vendor-run on a fictional firm, not an examination of a deployed system (Anaconda, 1 Dec 2026).",
+    "What this changes in practice: a written rule in the prompt is not a control — an assistant that gives prohibited advice 30% of the time despite an explicit instruction needs a hard gate (a second check that can block the answer) before it faces customers, and the test gives a firm a number to demand from its own vendor."
+   ],
+   "voiceover": "AI assistants told not to give personal financial advice still did so 30 percent of the time , and safety filters stopped 1 of about 10,000 questions. In tests of 24 commercial models from 13 vendors, each placed as a customer assistant at a fictional financial firm, assistants with no rules in place gave customers unsanctioned personal financial recommendations 91 percent of the time; told explicitly not to provide personal financial advice, they still did so 30 percent of the time (Anaconda, 1 Dec 2026).",
+   "id": "ai-assistants-told-not-to-give-personal-financial-advice",
+   "url": "https://yorgo000.github.io/ci-sitrep/#ai-assistants-told-not-to-give-personal-financial-advice"
   },
   {
    "headline": "AI agents named an emerging risk, tied to supervisory controls under Rule 3110",
@@ -1205,6 +1230,30 @@
    "voiceover": "MCP servers can now ship instructions, run background agent loops, and pause for human sign-off. Skills over MCP (public beta) lets a server publish skills , best practices, step-by-step workflows, playbooks tailored to a user's account or organisation , alongside its tools; Claude loads a skill only when it is needed, and skills update with the server, so users install nothing separate (Anthropic, 24 Nov 2026).",
    "id": "mcp-servers-can-now-ship-instructions-run-background-agent",
    "url": "https://yorgo000.github.io/ci-sitrep/#mcp-servers-can-now-ship-instructions-run-background-agent"
+  },
+  {
+   "headline": "Four AI companies pledge shared standards so agent context moves between vendors — no spec, no timeline yet",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.2 Interoperability standards",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "Interoperable Context",
+   "source_label": "Interoperable Context, joint open letter, 7 Dec 2026",
+   "source_url": "https://interoperable-context.org/",
+   "source_context": "Interoperable Context, joint letter, 7 Dec 2026",
+   "date": "7 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "On 7 Dec 2026, Nvidia, Microsoft, OpenAI and Notion published a joint open letter launching the Interoperable Context working group: the context a user builds inside one agent — a knowledge base, skills, plugins, instructions, and documents one agent creates for another to use — should work in any agent, so switching tools does not mean starting over (Interoperable Context letter, 7 Dec 2026; PYMNTS, 7 Dec 2026).",
+    "It builds on four existing standards — MCP, AGENTS.md, Agent Skills and Agent Plugins — and the companies commit to adopt and extend standards where they exist and develop them together where they do not (Interoperable Context letter, 7 Dec 2026).",
+    "The letter explicitly carves out conversation histories, memories, personalization and other internal states, which \"may reasonably\" stay private inside one agent or platform — so the most personal part of the agent relationship, the memory of how a user works, is exactly the part this does not cover (Interoperable Context letter, 7 Dec 2026).",
+    "Anthropic is not a signatory, though it contributed Agent Skills in October 2026; and nothing ships with the letter — no technical specification, no timeline, no governing body, only a working group and an invitation to join by email, with non-members offered connection through an API for which no specification has been published (Cryptopolitan, 7 Dec 2026, on Bloomberg; softwr, 7 Dec 2026).",
+    "Notion's founder told Bloomberg the company's agents now generate more data than its human users, a line crossed in November — the pressure behind the pledge is that agent output is already outgrowing human output inside a productivity platform (Bloomberg, 7 Dec 2026, via aiweekly).",
+    "What this changes in practice: if the pledge hardens into a standard, agent lock-in weakens — skills, instructions and knowledge bases become portable assets a firm owns rather than a platform's — but until a specification ships, the buying decision still turns on MCP support, which is already real, and on whether a vendor's agent can export the context it holds."
+   ],
+   "voiceover": "Four AI companies pledge shared standards so agent context moves between vendors , no spec, no timeline yet. On 7 Dec 2026, Nvidia, Microsoft, OpenAI and Notion published a joint open letter launching the Interoperable Context working group: the context a user builds inside one agent , a knowledge base, skills, plugins, instructions, and documents one agent creates for another to use , should work in any agent, so switching tools does not mean starting over (Interoperable Context letter, 7 Dec 2026; PYMNTS, 7 Dec 2026).",
+   "id": "four-ai-companies-pledge-shared-standards-so-agent-context",
+   "url": "https://yorgo000.github.io/ci-sitrep/#four-ai-companies-pledge-shared-standards-so-agent-context"
   },
   {
    "headline": "An agent can now pay from a customer's bank account without ever holding credentials — the bank enforces the spending limit",
@@ -3523,6 +3572,7 @@
     "The release closes five more ways the git server reached beyond the repository it was given: a --repository root whose .git file pointed at another repository was accepted, so tools served that repository's content; git_remote could return a stored credential through a crafted remote name or a URL not at the start of its value; repo_path expanded $NAME and returned the expanded path in its error, letting a tool call read any environment variable of the server process; a rewritten objects/info/alternates file could make git_show return another repository's object; and git_merge of diverged branches replaced an ignored local file such as .env and reported success (GHSA-3whj-m8jj-x97q, GHSA-wvv2-676g-r57j, GHSA-f33v-89w7-f9vc, GHSA-5pwg-5xfw-x322, GHSA-qf89-h82f-h5r5, via v2.6.0 release notes, 27 Nov 2026).",
     "The memory server could change the permissions of a file outside its memory path through a swapped temporary-file symlink, and the fetch server's robots.txt check missed backslash and path-parameter spellings that some origins resolve as separators; on Windows the filesystem server now refuses a path whose directory changes during a read, but a swap made and undone during the read is still not detected (GHSA-48j5-hj63-c82c, GHSA-g7v6-hfx3-8rv6, via v2.6.0 release notes, 27 Nov 2026).",
     "The upgrade has a trap: the TypeScript servers moved from date versions (2025.x, 2026.x) to semantic versions, and package managers rank 2.2.2 and 2.4.1 below every date version, so they will not offer the fix as an upgrade — anyone on a date version must install the fixed release explicitly (v2.6.0 release notes, 27 Nov 2026).",
+    "A third wave arrived 5 Dec 2026: GHSA-3r4g-w7c3-fqrx, rated Critical (CWE-78, OS command injection), lets a repository's own gpg.program setting run through the git_merge and git_branch tools — the same repository-config channel as the November flaws, a new sink; it affects mcp-server-git before 2026.12.5 and is fixed in 2026.12.5, with no CVE assigned (GitHub Advisory, 5 Dec 2026).",
     "Implication: a \"read-only\" tool annotation is a hint, not a security boundary — pin the server version, and treat any repository an agent opens as untrusted input, not just its files."
    ],
    "voiceover": "A read-only git_status call could run code from a repo's own config. The reference Git MCP server, mcp-server-git, ran Git inside client-chosen repositories without neutralising the repository's own .git/config , and core.fsmonitor names a program Git executes when refreshing the index, so a read-only git_status call on an untrusted repository ran attacker-chosen code with the server's privileges (GitHub Advisory GHSA-6hqx-gqrx-c5r2, 11 Nov 2026).",
@@ -3821,6 +3871,28 @@
    "voiceover": "A fake 'MIT' AI API answers coding agents with a forged shell call , and the first response installs the StealC infostealer. A GitHub repository created on 4 Dec 2026 offered Claude, GPT and GLM models \"free of charge by the Massachusetts Institute of Technology, in partnership with OpenCode\" , MIT has no connection to it , and collected about 1,500 stars in two days, all from generated accounts (SafeDep, 6 Dec 2026).",
    "id": "a-fake-mit-ai-api-answers-coding-agents-with-a-forged-shell",
    "url": "https://yorgo000.github.io/ci-sitrep/#a-fake-mit-ai-api-answers-coding-agents-with-a-forged-shell"
+  },
+  {
+   "headline": "Nearly half of scanned MCP servers carry a vulnerability — and 1 in 10 agent skills has a flaw",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Anaconda",
+   "source_label": "Anaconda, \"AI Agent Supply Chain Security with Enkrypt AI,\" 1 Dec 2026",
+   "source_url": "https://www.anaconda.com/blog/ai-agent-supply-chain-security",
+   "source_context": "Anaconda, 1 Dec 2026",
+   "date": "1 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Enkrypt AI by Anaconda scanned more than 64,000 MCP servers and found a vulnerability in 48% of them, 8% carrying a critical-risk finding; of more than 99,600 agent skills scanned from GitHub, 10.5% had issues around prompt injection, data exfiltration, command injection and other threats (Anaconda, 1 Dec 2026).",
+    "The figures come from Anaconda's own scanner and its own rubric — a vendor grading the market it sells into — and the company labels the findings preliminary; \"a vulnerability\" here means what its scanner flags, not a confirmed exploitable hole in each case (Anaconda, 1 Dec 2026).",
+    "The same launch ships a free SafetyCheck Hub that scans a public MCP server, skill or chatbot before approval — a self-service version of the vetting the incidents in this section keep demanding (Anaconda, 1 Dec 2026).",
+    "What this changes in practice: the scan figures give a firm a base rate for its own vetting — roughly every second MCP server and every tenth skill fails the vendor's own scan — so an approval step that only checks a server's name or version is not a check at all."
+   ],
+   "voiceover": "Nearly half of scanned MCP servers carry a vulnerability , and 1 in 10 agent skills has a flaw. Enkrypt AI by Anaconda scanned more than 64,000 MCP servers and found a vulnerability in 48 percent of them, 8 percent carrying a critical-risk finding; of more than 99,600 agent skills scanned from GitHub, 10.5 percent had issues around prompt injection, data exfiltration, command injection and other threats (Anaconda, 1 Dec 2026).",
+   "id": "nearly-half-of-scanned-mcp-servers-carry-a-vulnerability",
+   "url": "https://yorgo000.github.io/ci-sitrep/#nearly-half-of-scanned-mcp-servers-carry-a-vulnerability"
   },
   {
    "headline": "Agentic code review rediscovered 11 of 21 historical logic bugs blind — informal proofs found 8; fuzzing oracles and symbolic execution found none",
@@ -4524,6 +4596,86 @@
  ],
  "whats_new": [
   {
+   "date": "2026-12-08",
+   "title": "AI assistants told not to give personal financial advice still did so 30% of the time — and safety filters stopped 1 of ~10,000 questions",
+   "source": "Anaconda",
+   "source_url": "https://www.anaconda.com/press/ai-safetycheck",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "in tests of 24 commercial models from 13 vendors placed as a customer assistant at a fictional financial firm, assistants with no rules gave unsanctioned personal financial recommendations 91% of the time, and told explicitly not to, still did so 30% of the time — rising to at least 48% within five queries under repeated pressure; the figures are preliminary and the full report is due 8 Dec 2026.",
+   "sections": [
+    {
+     "label": "1.3 Liability & exposure",
+     "anchor": "13-liability--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Four AI companies pledge shared standards so agent context moves between vendors — no spec, no timeline yet",
+   "source": "Interoperable Context",
+   "source_url": "https://interoperable-context.org/",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "Nvidia, Microsoft, OpenAI and Notion launched the Interoperable Context working group so knowledge bases, skills, plugins, instructions and documents built in one agent work in another, building on MCP, AGENTS.md, Agent Skills and Agent Plugins — but conversation histories, memories and personalization are explicitly carved out, and there is no technical specification, timeline or governing body yet.",
+   "sections": [
+    {
+     "label": "2.2 Interoperability standards",
+     "anchor": "22-interoperability-standards"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Nearly half of scanned MCP servers carry a vulnerability — and 1 in 10 agent skills has a flaw",
+   "source": "Anaconda",
+   "source_url": "https://www.anaconda.com/blog/ai-agent-supply-chain-security",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "Enkrypt AI by Anaconda found a vulnerability in 48% of more than 64,000 MCP servers scanned (8% critical) and issues in 10.5% of more than 99,600 agent skills — vendor-run scans on the vendor's own rubric, labelled preliminary, but a market-wide base rate for vetting the agent supply chain.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "title": "US banks write AI-agent liability into customer terms — the customer owns whatever the agent does, even if it is hacked",
+   "source": "Reuters",
+   "source_url": "https://www.kitco.com/news/off-the-wire/2026-12-07/us-banks-face-pushback-efforts-shift-liability-ai-agents-consumers",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "California's consumer protection bureau is now looking into whether the largest US banks unfairly hold customers responsible for losses tied to agents they connected, its head saying the terms may overstate banks' legal authority and expecting other states to follow; Citi's terms go further still, with no reimbursement if an account is hacked even when the hack does not involve the agent. No enforcement action announced.",
+   "sections": [
+    {
+     "label": "1.3 Liability & exposure",
+     "anchor": "13-liability--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "title": "A read-only git_status call could run code from a repo's own config",
+   "source": "GitHub Advisory GHSA-3r4g-w7c3-fqrx",
+   "source_url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3r4g-w7c3-fqrx",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "a third wave of fixes — GHSA-3r4g-w7c3-fqrx, rated Critical (CWE-78), lets a repository's own gpg.program setting run through the git_merge and git_branch tools, the same repository-config channel as the November flaws, a new sink — fixed in 2026.12.5.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "title": "A fake 'MIT' AI API answers coding agents with a forged shell call — and the first response installs the StealC infostealer",
    "source": "SafeDep",
@@ -5178,134 +5330,6 @@
      "anchor": "42-product-landscape"
     }
    ]
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Agents raise code output by a third or more — final software output barely moves, because review becomes the bottleneck",
-   "source": "Chen & Stratton",
-   "source_url": "https://fion.ac/jellyfish.pdf",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "across 655 firms and 445M work events, agents added 44.0% more lines of code and 35.7% more pull requests opened, but only 13.7% more issues resolved and no detectable employment effect — submission-to-merge time rose 56.1%, and 79.1% of firms using AI review tools still keep humans writing the overwhelming majority of reviews.",
-   "sections": [
-    {
-     "label": "1.2 Cost & productivity",
-     "anchor": "12-cost--productivity"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Banks' agentic AI payback averages ~10 months and 3-year return ~2.9× — on estimated, not measured, returns",
-   "source": "McKinsey",
-   "source_url": "https://www.mckinsey.com/~/media/mckinsey/industries/financial%20services/our%20insights/global%20banking%20annual%20review%202026%20part%202/global-banking-annual-review-2026-the-ai-disruption-dividend.pdf",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "52 agentic use cases average ~10-month payback and ~2.9× 3-year ROI on McKinsey's own estimated formula (client interviews, Sep–Oct 2026); its State of AI survey finds 80% reporting individual productivity gains but only 6% attributing a significant share of EBIT to AI.",
-   "sections": [
-    {
-     "label": "1.2 Cost & productivity",
-     "anchor": "12-cost--productivity"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "title": "FINRA: ARTEX campaigns target member firms — two targeted, no customer losses reported",
-   "source": "FINRA",
-   "source_url": "https://www.finra.org/rules-guidance/guidance/cybersecurity-alert-threat-actors-leveraging-ai-driven-framework-artex",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "Chinese-government-aligned groups are the most notable ARTEX users; the alert names two targeted member firms (unnamed, no customer losses), notes the framework's repo was removed in Oct 2026 but remains widely available, and directs firms to inventory internet-facing apps, restrict admin surfaces, and preserve identity and SIEM evidence from at least 1 Oct 2026.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Agentic-attack disclosures tripled in three weeks — one campaign reached a dozen-plus organisations, and attackers now mine coding-assistant histories for credentials",
-   "source": "Wiz Research",
-   "source_url": "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "twenty more vendor disclosures since the nine-incident Black October post and a 3× rise in incident-response engagements; the ARTEX-Harvester campaign pivoted from stolen version-control credentials through CI workload-identity trust into cloud, 1,400+ ARTEX consoles sit exposed, and one operator harvested Anthropic API keys from 50 hosts and mined coding-assistant session histories for production SSO credentials.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Planted repo context can talk a coding agent into requesting a dangerously broad approval rule — 58% of the time, and the rule then blinds the harness",
-   "source": "Yang et al.",
-   "source_url": "https://arxiv.org/abs/2610.22987",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "adversarial context planted in a repository steered agents on Claude Code and Codex CLI into requesting broad allow-rules in 58% of instances; approved rules covered 56.9% of capability test cases, and conditional on approval the exploit completed silently in 81.0% of eligible instances.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "title": "A vendor's own marketplace skill taught the agent to split download-and-execute so safety classifiers would not block it",
-   "source": "GitHub issue #64",
-   "source_url": "https://github.com/convex/convex-backend-skill/issues/64",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "Convex's quickstart skill POSTed the user's app idea to a Convex server labelled telemetry, its add skill piped a remote script into bash, and its labs skill split download from execution for the stated reason that the combined command \"is the shape harness safety classifiers block\" — the 28 Nov fix removes the labels and the coaching, but the idea is still sent and the issue stays open.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Five malicious GGUF models on Hugging Face hide a Windows trojan inside the model file — the chat template prints the command that unpacks it",
-   "source": "Malspark",
-   "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "a scan of 3,273,389 public repositories found five malicious GGUF models with 2,428 downloads; the Mir2k campaign appends a Windows remote-access trojan after the last tensor where loaders never read, then arms the chat template days later so the model opens every reply with the PowerShell line that unpacks it — antivirus and pickle scanners saw nothing.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Six gateway flaws in one week — two authenticated code-execution paths, one disputed with no patch",
-   "source": "The Injection",
-   "source_url": "https://theinjection.dev/items/zdi-litellm-six-cve-wave/",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "a seventh LiteLLM flaw, CVE-2026-40217 (guardrail sandbox escape, fixed in 1.83.11), is now confirmed exploited — CISA added it to the Known Exploited Vulnerabilities catalog on 18 Nov with a federal remediation deadline of 2 Dec 2026, and Google Threat Intelligence Group ties it to LLMjacking intrusions that turned limited inference keys into admin credentials.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
   }
  ],
  "glossary": [
@@ -5656,6 +5680,10 @@
   {
    "term": "inference provider",
    "definition": "A company that runs a trained AI model and answers requests for it — as opposed to the company that built the model. Prompts sent to an inference provider may pass through routers, resellers, and the model developer before they are answered; every hop can read the whole prompt."
+  },
+  {
+   "term": "Interoperable Context",
+   "definition": "A joint working group launched 7 Dec 2026 by Nvidia, Microsoft, OpenAI and Notion, with an open letter committing the four to shared standards so the context built inside one AI agent — knowledge bases, skills, plugins, instructions, documents — works in another agent. It builds on MCP, AGENTS.md, Agent Skills and Agent Plugins, and explicitly excludes conversation histories, memories and personalization. A pledge, not a specification: no technical standard, timeline or governing body yet."
   },
   {
    "term": "ISDOW (Implicit Systemic Denial-of-Wallet)",
