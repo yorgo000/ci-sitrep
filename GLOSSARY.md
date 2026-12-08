@@ -387,6 +387,14 @@ requests for it — as opposed to the company that built the model. Prompts
 sent to an inference provider may pass through routers, resellers, and the
 model developer before they are answered; every hop can read the whole prompt.
 
+**Interoperable Context** — A joint working group launched 7 Dec 2026 by
+Nvidia, Microsoft, OpenAI and Notion, with an open letter committing the
+four to shared standards so the context built inside one AI agent — knowledge
+bases, skills, plugins, instructions, documents — works in another agent.
+It builds on MCP, AGENTS.md, Agent Skills and Agent Plugins, and explicitly
+excludes conversation histories, memories and personalization. A pledge, not
+a specification: no technical standard, timeline or governing body yet.
+
 **ISDOW (Implicit Systemic Denial-of-Wallet)** — The cost exposure
 created when AI coding agents choose paid cloud services by default,
 without anyone approving the spend. A December 2026 benchmark measured
