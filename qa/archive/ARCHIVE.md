@@ -117,3 +117,8 @@ The original version of the report (9 November 2026, plus the 10 and 11 November
 
 - **Old text (§3.4.2, California article, and What we're watching):** "not publicly released as of 17 Nov".
 - **Superseded by:** still not publicly released as of 18 Nov; the Fed/OCC/FDIC AI request for information has still not appeared — both re-checked 18 Nov 2026. Current entry lives in [SYNTHESIZED.md §3.4.2](../SYNTHESIZED.md#342-regulation).
+
+### 2026-12-08 — California kill-switch recommendations "no bill has been introduced" (superseded)
+
+- **Old text (§1.4, California article):** "The recommendations are not law: the report says it hopes to inform debate 'as the legislature returns next month' — the legislature returns 7 Dec, Newsom leaves office in January, and no bill has been introduced (Governor of California, 18 Nov 2026). Since release: a bill implementing the recommendations is planned for next month — Sen. Jerry McNerney said 18 Nov he will introduce it, and Governor-elect Xavier Becerra said 19 Nov he will 'move quickly' with the legislature on 'full incident reporting and real shutdown authority' when it returns 7 Dec."
+- **Superseded by:** the bills were introduced 7 Dec 2026 — AB 1 (ASSURE Act, Bauer-Kahan), SB 11 and SB 13 (McNerney), and the Keeping Human Control of AI Act (Becker) — still introduced, not law. Current entry lives in [SYNTHESIZED.md §1.4](../SYNTHESIZED.md#14-regulation--enforcement).
