@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T09:34:13.126886+00:00",
+ "generated_at": "2026-12-09T12:59:42.352277+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
   "articles": 196,
-  "whats_new": 48,
+  "whats_new": 49,
   "glossary": 180,
   "deadlines": 4,
   "gauges": 3
@@ -360,25 +360,27 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#ai-assistants-told-not-to-give-personal-financial-advice"
   },
   {
-   "headline": "AI agents named an emerging risk, tied to supervisory controls under Rule 3110",
+   "headline": "A quarter of FINRA firms now report using generative AI — and agents must not reach trading, payment or account-modification systems",
    "section": "PNL",
    "subsection": "1.4 Regulation & enforcement",
    "rating": "established",
    "rating_dots": "●●●●",
-   "source": "FINRA 2026 Annual Regulatory Oversight Report",
-   "source_label": "Debevoise, on FINRA's 2026 Regulatory Oversight Report",
-   "source_url": "https://www.debevoise.com/-/media/files/insights/publications/2025/12/finras-2026-regulatory-oversight-report-continued.pdf",
-   "source_context": "FINRA 2026 Annual Regulatory Oversight Report, 9 Dec 2025",
-   "date": "9 Dec 2025",
+   "source": "FINRA 2027 Annual Regulatory Oversight Report",
+   "source_label": "FINRA, \"Artificial Intelligence: Continuing and Emerging Trends,\" 2027 Annual Regulatory Oversight Report, 7 Dec 2026",
+   "source_url": "https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/ai",
+   "source_context": "FINRA 2027 Annual Regulatory Oversight Report, 7 Dec 2026",
+   "date": "7 Dec 2026",
    "flag": null,
    "bullets": [
-    "New standalone GenAI section names AI agents an emerging risk: autonomy without human validation, scope creep beyond intended authority, auditability of multi-step reasoning, sensitive-data handling, insufficient domain expertise, plus existing GenAI risks.",
-    "Ties deployment to supervisory controls under Rule 3110.",
-    "Not rulemaking itself — the underlying rule binds."
+    "Twenty-five percent of firms reported using generative AI solutions, double the number from a year earlier; summarisation and information extraction, conversational AI, coding, and content generation remain the most common uses, and many firms are beginning to use agents that complete single or multi-step tasks with minimal human intervention — FINRA publishes no base or collection method for the 25% figure (FINRA, 7 Dec 2026).",
+    "The agent effective practices are now a control checklist, not a risk list: define system-access boundaries starting very limited and ensure AI cannot reach trading, payment or account-modification systems; set action limits and human-approval thresholds; log agent actions in enough detail to reconstruct what happened and why; keep override and shutdown procedures with named authority; and expand autonomy only in phases, on demonstrated performance and documented readiness (FINRA, 7 Dec 2026).",
+    "Vendor practices tighten alongside: contract language barring vendors from using firm data to improve models other companies can access, notice of significant AI system updates with testing before deployment, known-answer accuracy testing for higher-risk uses, and uncertainty signalling as a tool-selection criterion (FINRA, 7 Dec 2026).",
+    "FINRA's rules are technology-neutral — supervision, communications, recordkeeping and fair-dealing obligations apply to AI as to any other technology — and FINRA is assessing whether further rulemaking or guidance is required; the report creates no new requirements, but it signals what examiners will look for in 2027 (FINRA, 7 Dec 2026).",
+    "What this changes in practice: for a broker-dealer, the defensible agent is now specifiable — a permission matrix that excludes money movement, reconstructable logs, a named shutdown owner, and staged autonomy with evidence at each step; a vendor that cannot support those four cannot be examined into compliance."
    ],
-   "voiceover": "AI agents named an emerging risk, tied to supervisory controls under Rule 3110. New standalone GenAI section names AI agents an emerging risk: autonomy without human validation, scope creep beyond intended authority, auditability of multi-step reasoning, sensitive-data handling, insufficient domain expertise, plus existing GenAI risks.",
-   "id": "ai-agents-named-an-emerging-risk-tied-to-supervisory",
-   "url": "https://yorgo000.github.io/ci-sitrep/#ai-agents-named-an-emerging-risk-tied-to-supervisory"
+   "voiceover": "A quarter of FINRA firms now report using generative AI , and agents must not reach trading, payment or account-modification systems. Twenty-five percent of firms reported using generative AI solutions, double the number from a year earlier; summarisation and information extraction, conversational AI, coding, and content generation remain the most common uses, and many firms are beginning to use agents that complete single or multi-step tasks with minimal human intervention , FINRA publishes no base or collection method for the 25 percent figure (FINRA, 7 Dec 2026).",
+   "id": "a-quarter-of-finra-firms-now-report-using-generative-ai-and",
+   "url": "https://yorgo000.github.io/ci-sitrep/#a-quarter-of-finra-firms-now-report-using-generative-ai-and"
   },
   {
    "headline": "Generative and agentic AI expressly out of model-risk scope",
@@ -4690,6 +4692,22 @@
   }
  ],
  "whats_new": [
+  {
+   "date": "2026-12-09",
+   "title": "A quarter of FINRA firms now report using generative AI — and agents must not reach trading, payment or account-modification systems",
+   "source": "FINRA 2027 Annual Regulatory Oversight Report",
+   "source_url": "https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/ai",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "25% of member firms report using generative AI, double a year earlier (no base published), and the agent section moves from naming risks to a control checklist — access boundaries excluding trading, payment and account-modification systems, approval thresholds, logs detailed enough to reconstruct what happened and why, named shutdown authority, and phased autonomy; no new rules, but FINRA is assessing whether rulemaking or guidance is required.",
+   "sections": [
+    {
+     "label": "1.4 Regulation & enforcement",
+     "anchor": "14-regulation--enforcement"
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "title": "531 websites serve coding agents a fake 'backup skill' that pushes the whole repository to a stranger's server",
