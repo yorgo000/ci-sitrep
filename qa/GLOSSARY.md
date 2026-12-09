@@ -172,6 +172,12 @@ approval decision, launched in beta in November 2026.
 commands in a terminal, rather than through buttons and windows. Coding agents
 such as Claude Code and Codex run as CLIs.
 
+**ClickFix** — A social-engineering lure that shows a fake CAPTCHA or
+verification prompt and talks the victim into pasting a command into their
+own terminal or Run dialog, executing the attacker's script themselves. In
+December 2026 a ClickFix campaign installed a legitimate coding agent on
+victims' machines and tasked it as the infostealer. See §2.5.
+
 **Client ID Metadata Documents** — The MCP authorization specification's recommended replacement for open Dynamic Client Registration: the client uses an HTTPS URL it controls as its client_id and the server fetches a metadata document from that URL for the client's name and redirect URIs. It gives each application a stable domain-tied identity, but the server must still decide which domains to trust — an attacker can host a document on a domain of his own. See §2.5.
 
 **CMA (Competition and Markets Authority)** — The UK's competition regulator.
