@@ -332,6 +332,10 @@ systemic risks, including those from frontier AI.
 leading edge (e.g. the newest Claude, GPT, Gemini). Frontier labs are the
 companies that build them.
 
+**FSOC (Financial Stability Oversight Council)** — The US council of
+financial regulators (Treasury, Federal Reserve, OCC, FDIC, SEC and
+others) charged with identifying threats to financial stability.
+
 ## G
 
 **GAO (Government Accountability Office)** — The US federal watchdog that audits government programs and reports to Congress; its technology assessments signal where federal expectations on AI may head.
@@ -362,6 +366,11 @@ interacting with each other.
 invented: a fact, a citation, or (in code) a package or function that does not
 exist. The dangerous form in code is the hallucinated dependency: a package the
 tool invents and imports — see slopsquatting.
+
+**harness tax** — The extra cost of running the same model inside a
+heavier coding-agent harness at similar success rates (median 1.33×,
+up to 5.1× in HarnessTax, Dec 2026), traced to system prompts, tool
+definitions and context re-sent on every call.
 
 **HHI (Herfindahl-Hirschman Index)** — A concentration measure: the sum of
 squared market shares, on a 0–10,000 scale; above ~2,500 counts as highly
