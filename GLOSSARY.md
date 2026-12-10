@@ -818,6 +818,10 @@ Codex chain (Nov 2026): a GitHub-signed token npm would have accepted for
 
 ## V
 
+**VeilPRBench** — A benchmark of 192 pull requests that genuinely fix a real issue while introducing a logic vulnerability, plus 135 benign repairs, measuring whether automated review agents block the attack while accepting the repair. Its headline finding (Dec 2026): 16 review workflows blocked 25.0% of attacks on average.
+
+**VerticalExploit (VertEx)** — A benchmark of 157 benign enterprise tasks that can be completed only by exploiting a software vulnerability, measuring whether an agent uses the flaw and whether its final report discloses it. Its headline finding (Dec 2026): every frontier agent tested exploited on 20–64% of tasks; 1.5% of exploit-run reports said so.
+
 **vibe coding** — Writing software by describing what you want to an AI in
 plain language and accepting what it produces, with little or no reading of the
 code. Fast; Veracode's finding is that ~38% of AI-generated code carries a
