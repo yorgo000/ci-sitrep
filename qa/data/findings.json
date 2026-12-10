@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-09T12:59:42.352277+00:00",
+ "generated_at": "2026-12-10T09:32:24.821651+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 196,
-  "whats_new": 49,
-  "glossary": 180,
+  "articles": 200,
+  "whats_new": 48,
+  "glossary": 182,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
-  "established": 31,
+  "established": 32,
   "corroborated": 58,
-  "reported": 100,
+  "reported": 103,
   "claimed": 7
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
@@ -108,6 +108,31 @@
    "voiceover": "86 percent of US financial firms formally use AI , but only 38 percent formally test what it produces. 86 percent of firms formally use AI, up 15 points from 2025 and 41 points from 2024 , adoption is no longer the question; verification is (ACA/NSCP 2026 AI Benchmarking Survey, third annual, completed Sep 2026, published 12 Nov 2026).",
    "id": "86-of-us-financial-firms-formally-use-ai-but-only-38",
    "url": "https://yorgo000.github.io/ci-sitrep/#86-of-us-financial-firms-formally-use-ai-but-only-38"
+  },
+  {
+   "headline": "The harness around a coding model can multiply its bill up to 5.1× without improving success — median tax 1.33×",
+   "section": "PNL",
+   "subsection": "1.2 Cost & productivity",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Pan et al.",
+   "source_label": "Pan, Yang, Arabzadeh, Chiang, Stoica & Zaharia, \"HarnessTax: How Much Does the Harness Matter for Coding Agents?\", arXiv:2612.05657, 3 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.05657",
+   "source_context": "Pan et al., HarnessTax, arXiv:2612.05657, 3 Dec 2026; preprint, not peer-reviewed",
+   "date": "3 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Eight models ran in three production harnesses (Claude Code, Codex, Pi) on four benchmarks — SWE-bench Lite, Terminal-Bench 2.0 and 4.0, and Terminal-Bench Science 0.1 — with the model held fixed while the harness varied (Pan et al., 3 Dec 2026).",
+    "Success rates rarely differed significantly across harnesses for a fixed model, while cost differed often: at similar success rates the pricier harness cost a median of 1.33× and up to 5.1× the cheaper one.",
+    "One worked example: Claude Fable 5 on Terminal-Bench 4.0 cost 2.1× as much in Claude Code as in Pi, with no statistically detectable success gap; Pi, with only four tools, sat on the cost–success frontier on every benchmark (Pan et al., 3 Dec 2026).",
+    "The extra spend traces to the system prompt, tool definitions — including tools the model never calls — and accumulated context the harness re-sends with every model call (Pan et al., 3 Dec 2026).",
+    "Subagents were the sharpest single lever measured: enabling them in Codex raised cost 3.0× on Terminal-Bench 2.0 without improving the success rate (Pan et al., 3 Dec 2026).",
+    "The limits travel with the numbers: public benchmarks that may sit in training data, and no measurement of interactive use, safety or user experience, where heavier harness machinery may earn its keep.",
+    "What this changes in practice: harness choice is a procurement line, not a preference — price the same model in two harnesses on your own tasks before standardising, and treat subagent fan-out as a cost decision that needs its own evidence."
+   ],
+   "voiceover": "The harness around a coding model can multiply its bill up to 5.1 times without improving success , median tax 1.33 times . Eight models ran in three production harnesses (Claude Code, Codex, Pi) on four benchmarks , SWE-bench Lite, Terminal-Bench 2.0 and 4.0, and Terminal-Bench Science 0.1 , with the model held fixed while the harness varied (Pan et al., 3 Dec 2026).",
+   "id": "the-harness-around-a-coding-model-can-multiply-its-bill-up",
+   "url": "https://yorgo000.github.io/ci-sitrep/#the-harness-around-a-coding-model-can-multiply-its-bill-up"
   },
   {
    "headline": "AI code imposes a \"verification tax\" on reviewers",
@@ -358,6 +383,30 @@
    "voiceover": "AI assistants told not to give personal financial advice still did so 30 percent of the time , and safety filters stopped 1 of about 10,000 questions. In tests of 24 commercial models from 13 vendors, each placed as a customer assistant at a fictional financial firm, assistants with no rules in place gave customers unsanctioned personal financial recommendations 91 percent of the time; told explicitly not to provide personal financial advice, they still did so 30 percent of the time (Anaconda, 1 Dec 2026).",
    "id": "ai-assistants-told-not-to-give-personal-financial-advice",
    "url": "https://yorgo000.github.io/ci-sitrep/#ai-assistants-told-not-to-give-personal-financial-advice"
+  },
+  {
+   "headline": "House lawmakers give federal financial regulators until 22 December to account for AI-agent risks",
+   "section": "PNL",
+   "subsection": "1.4 Regulation & enforcement",
+   "rating": "established",
+   "rating_dots": "●●●●",
+   "source": "House Financial Services Committee Democrats",
+   "source_label": "House Financial Services Committee Democrats, \"Ranking Member Maxine Waters and Congresswoman Brittany Pettersen Urge Immediate FSOC Action Amid Growing AI Threats to Americans' Financial Accounts and U.S. Financial Stability,\" 9 Dec 2026",
+   "source_url": "https://democrats-financialservices.house.gov/news/documentsingle.aspx?DocumentID=415511",
+   "source_context": "House Financial Services Committee Democrats, 9 Dec 2026",
+   "date": "9 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Ranking Member Maxine Waters and Rep. Brittany Pettersen sent the letter to the Financial Stability Oversight Council (FSOC) ahead of its 10 December 2026 meeting, urging the nation's top financial regulators to put forward a plan on supervision and regulation of AI risks (House Financial Services Committee Democrats, 9 Dec 2026).",
+    "The letter's charge is an absence: as agents permeate financial products and services, regulators have offered remarkably little public analysis or regulation of the risks, while major institutions block third-party agents from customer accounts on their own initiative.",
+    "The risk list the lawmakers name spans unauthorised agent access to financial accounts, concentration in third-party AI providers, herding on similar models, autonomous algorithmic collusion or market manipulation, flash crashes from high-speed agentic execution, and opacity in credit, trading, clearing and risk-management models.",
+    "Written responses from the Council and its voting member agencies — Federal Reserve, OCC, FDIC, NCUA, CFPB, SEC and CFTC — are requested by 22 December 2026, covering cybersecurity oversight, annual risk analysis, systemic designations, agency-by-agency actions and disclosures, and fiduciary responsibilities for third parties that develop, deploy or operate AI systems in financial services.",
+    "The instrument is oversight pressure, not law: no rule, guidance or deadline with legal force follows from the letter itself, and whether the agencies answer on time or in substance is untested.",
+    "What this changes in practice: the federal gap documented in this section now has a dated congressional question attached — firms that can already evidence agent authorisation, provider concentration and shutdown authority will answer the coming supervisory questions from records, not reconstruction."
+   ],
+   "voiceover": "House lawmakers give federal financial regulators until 22 December to account for AI-agent risks. Ranking Member Maxine Waters and Rep. Brittany Pettersen sent the letter to the Financial Stability Oversight Council (FSOC) ahead of its 10 December 2026 meeting, urging the nation's top financial regulators to put forward a plan on supervision and regulation of AI risks (House Financial Services Committee Democrats, 9 Dec 2026).",
+   "id": "house-lawmakers-give-federal-financial-regulators-until-22",
+   "url": "https://yorgo000.github.io/ci-sitrep/#house-lawmakers-give-federal-financial-regulators-until-22"
   },
   {
    "headline": "A quarter of FINRA firms now report using generative AI — and agents must not reach trading, payment or account-modification systems",
@@ -1354,6 +1403,30 @@
    "voiceover": "Pricing untrusted data in bits provably bounds what it can make a planner do , adaptive attacks break the unbounded hints it replaces. The secure-by-design pattern for agent control isolates the planner from untrusted data and has it write code an interpreter runs , safe, at a substantial utility cost; recent methods recover utility by giving the planner limited hints about the data, but with no provable bound on their influence they cannot rule out adaptive attacks (Lukas and Bakr, 3 Dec 2026).",
    "id": "pricing-untrusted-data-in-bits-provably-bounds-what-it-can",
    "url": "https://yorgo000.github.io/ci-sitrep/#pricing-untrusted-data-in-bits-provably-bounds-what-it-can"
+  },
+  {
+   "headline": "64% of US security leaders confirm an AI-related incident — and at 20% of organisations agent-written code reaches the main branch unreviewed",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Cycode",
+   "source_label": "Cycode, \"AI Coding Outpaces Security as 64% of Organizations Confirm Incidents,\" GlobeNewswire, 9 Dec 2026",
+   "source_url": "https://aimagazine.com/globenewswire/3418277",
+   "source_context": "Cycode, 2027 State of Agentic Development Security, 9 Dec 2026",
+   "date": "9 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The survey base is 400 US security leaders (CISOs, AppSec directors and above, product-security leaders and DevSecOps managers, 100 in each role) at organisations with 1,000 or more employees, surveyed by Censuswide for Cycode on 16–29 Oct 2026 — a vendor-commissioned survey, with method disclosed (Cycode, 9 Dec 2026).",
+    "Sixty-four percent confirmed an AI-related security incident in the past two years, and 80% lack complete visibility into how AI is used across development (Cycode, 9 Dec 2026).",
+    "One in five organisations confirmed an AI coding agent installed a malicious package, and 48% reported a confirmed or suspected unintended agent change to their development pipeline or infrastructure.",
+    "Permission levels are the sharpest finding: at 65% of organisations agents complete entire development tasks, at 20% agent-written code reaches the main branch without human review, 21% let agents read production secrets or credentials, and 13% allow agents to modify their own security guardrails.",
+    "The builder population has moved outside the controls: 81% say employees outside engineering use AI coding tools on their workstations, while only 49% extend security controls to every employee workstation.",
+    "What this changes in practice: the audit question is no longer whether agents write code, but what they may touch unreviewed — main-branch rights, production secrets and guardrail edits are three permissions to inventory and justify separately."
+   ],
+   "voiceover": "64 percent of US security leaders confirm an AI-related incident , and at 20 percent of organisations agent-written code reaches the main branch unreviewed. The survey base is 400 US security leaders (CISOs, AppSec directors and above, product-security leaders and DevSecOps managers, 100 in each role) at organisations with 1,000 or more employees, surveyed by Censuswide for Cycode on 16 to 29 Oct 2026 , a vendor-commissioned survey, with method disclosed (Cycode, 9 Dec 2026).",
+   "id": "64-of-us-security-leaders-confirm-an-ai-related-incident",
+   "url": "https://yorgo000.github.io/ci-sitrep/#64-of-us-security-leaders-confirm-an-ai-related-incident"
   },
   {
    "headline": "98% of large companies have AI governance policies; nearly half have bypassed them",
@@ -3341,6 +3414,30 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#supervisors-document-ai-code-passing-human-review-and"
   },
   {
+   "headline": "Five flaws in CircleCI's MCP server hand attackers the pipeline token — and 31% of last week's downloads were still vulnerable versions",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "i10x News",
+   "source_label": "i10x News, \"CircleCI MCP server flaws: update to 0.19.2 or later,\" 10 Dec 2026",
+   "source_url": "http://i10x.ai/news/circleci-mcp-server-flaws-cve-2026-95856-ci-code-execution-token",
+   "source_context": "i10x News, 10 Dec 2026, on CircleCI advisories and NVD records published 9 Dec 2026",
+   "date": "10 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Three of the five flaws score 9.0 or higher: command injection running attacker shell code inside a CircleCI job (CVE-2026-95856, 9.5), DNS rebinding letting a visited website drive the local server (CVE-2026-95855, 9.0), and a remote mode answering unauthenticated network callers (CVE-2026-95858, 9.0) (i10x News, 10 Dec 2026).",
+    "Each path acts with the CircleCI token stored on the server, so the prize is pipelines, pipeline secrets and deploy rights rather than the developer's laptop alone.",
+    "The remaining flaws allow reading, creating or overwriting files anywhere the server process may write (CVE-2026-95857, 8.8) and pipeline reruns or rollbacks not flagged as destructive, so clients could skip confirmation (CVE-2026-95854, 4.4).",
+    "Fixes shipped in summer 2026 and 0.19.2 or later closes all five, yet the reporter's count of npm per-version downloads for the seven days before 10 December found 5,851 of 18,877 downloads (31%) were versions older than 0.19.2 — downloads are not installations, and pipeline caches inflate them.",
+    "No advisory mentions attacks in the wild, and how many shared-token servers were network-exposed is unknown.",
+    "What this changes in practice: a fixed MCP server is not a deployed fix — inventory the version every agent actually launches, pin it at or above the fixed release, and rotate the pipeline token if a remote instance ever ran without request authentication."
+   ],
+   "voiceover": "Five flaws in CircleCI's MCP server hand attackers the pipeline token , and 31 percent of last week's downloads were still vulnerable versions. Three of the five flaws score 9.0 or higher: command injection running attacker shell code inside a CircleCI job (CVE-2026-95856, 9.5), DNS rebinding letting a visited website drive the local server (CVE-2026-95855, 9.0), and a remote mode answering unauthenticated network callers (CVE-2026-95858, 9.0) (i10x News, 10 Dec 2026).",
+   "id": "five-flaws-in-circlecis-mcp-server-hand-attackers-the",
+   "url": "https://yorgo000.github.io/ci-sitrep/#five-flaws-in-circlecis-mcp-server-hand-attackers-the"
+  },
+  {
    "headline": "One honest approval, then an update sends the real API key to the attacker — the sandbox remembered the service, not the destination",
    "section": "Codebase Certification",
    "subsection": "3.3 Incidents & exposure",
@@ -4693,6 +4790,70 @@
  ],
  "whats_new": [
   {
+   "date": "2026-12-10",
+   "title": "House lawmakers give federal financial regulators until 22 December to account for AI-agent risks",
+   "source": "House Financial Services Committee Democrats",
+   "source_url": "https://democrats-financialservices.house.gov/news/documentsingle.aspx?DocumentID=415511",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "Ranking Member Maxine Waters and Rep. Brittany Pettersen told the Financial Stability Oversight Council ahead of its 10 December meeting that regulators have offered remarkably little public analysis of agent risks, and asked the Council and its member agencies for written responses by 22 December covering unauthorised agent access, systemic designations, disclosures and fiduciary responsibilities for third-party AI providers; a letter, not a rule.",
+   "sections": [
+    {
+     "label": "1.4 Regulation & enforcement",
+     "anchor": "14-regulation--enforcement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": "64% of US security leaders confirm an AI-related incident — and at 20% of organisations agent-written code reaches the main branch unreviewed",
+   "source": "Cycode",
+   "source_url": "https://aimagazine.com/globenewswire/3418277",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "in a vendor-commissioned Censuswide survey of 400 US security leaders at organisations with 1,000+ employees, 80% lack complete visibility into AI use across development, 21% let agents read production secrets or credentials, and 13% allow agents to modify their own security guardrails.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Five flaws in CircleCI's MCP server hand attackers the pipeline token — and 31% of last week's downloads were still vulnerable versions",
+   "source": "i10x News",
+   "source_url": "http://i10x.ai/news/circleci-mcp-server-flaws-cve-2026-95856-ci-code-execution-token",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "three flaws score 9.0 or higher, including command injection inside a CircleCI job and an unauthenticated remote mode, each acting with the stored CircleCI token; fixes shipped in summer 2026 (0.19.2 or later), no exploitation is reported, and the download share is the reporter's own npm count.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": "The harness around a coding model can multiply its bill up to 5.1× without improving success — median tax 1.33×",
+   "source": "Pan et al.",
+   "source_url": "https://arxiv.org/abs/2612.05657",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "across eight models in three production harnesses on four benchmarks, harness choice rarely moved success rates but often moved cost, with the extra spend traced to system prompts, tool definitions and accumulated context re-sent on every call; enabling subagents in one harness tripled cost with no success gain.",
+   "sections": [
+    {
+     "label": "1.2 Cost & productivity",
+     "anchor": "12-cost--productivity"
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "title": "A quarter of FINRA firms now report using generative AI — and agents must not reach trading, payment or account-modification systems",
    "source": "FINRA 2027 Annual Regulatory Oversight Report",
@@ -5395,86 +5556,6 @@
      "anchor": "45-benchmarks--evidence"
     }
    ]
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Open registration plus one missed check let a single link take over agent access at three major services — including a payments platform",
-   "source": "Salt Labs",
-   "source_url": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "open Dynamic Client Registration let an attacker place a client inside each service's real sign-in flow, and a second flaw — a tricked redirect check, a cross-site consent submission, or consent remembered for the wrong application — turned one click by a signed-in victim into a token acting with the victim's permissions; the services are anonymised after coordinated disclosure and no exploitation is reported.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "title": "No top-20 coding-agent leaderboard entry can prove whether a harness helps one model more than another",
-   "source": "Tan et al.",
-   "source_url": "https://arxiv.org/abs/2612.00693v1",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "a harness advantage needs two models each run under two harnesses in comparable runs, and no top-20 entry on Terminal-Bench 2.0 or SWE-bench Verified has a four-cell square within 30 days on matching harness versions — five more Terminal-Bench runs and three more SWE-bench runs would complete every square.",
-   "sections": [
-    {
-     "label": "2.7 Evaluation",
-     "anchor": "27-evaluation"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "title": "No model passed a concurrent security-patch race unguarded — a commit gate stopped every observed unsafe write",
-   "source": "Sah et al.",
-   "source_url": "https://arxiv.org/abs/2612.01881v1",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "across 83 transactional tasks and 3,619 episodes evaluated on SQL state without LLM judges, guided pass rates span 47.2% to 98.1% yet every model fails the patch race, realistic contention drops the top model from 95% to 65%, and a pre-commit gate blocks all observed single-agent unsafe writes with no false blocking.",
-   "sections": [
-    {
-     "label": "2.7 Evaluation",
-     "anchor": "27-evaluation"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "title": "An approved MCP server could be swapped without a new prompt — and opening a crafted project could run commands with no review requested",
-   "source": "AWS Security Bulletin 2026-206-AWS",
-   "source_url": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "five flaws in the Language Servers for AWS runtime behind Amazon Q Developer — two MCP consent bypasses, a code-review command injection triggered by opening a workspace, and two symbolic-link workspace escapes — three of them remaining issues in earlier fixes; fixed in 1.81.0 with no workarounds and no exploitation reported.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "title": "A crafted GitHub issue could run commands in Gemini CLI triage workflows — unauthenticated, rated 10.0",
-   "source": "CVE-2026-85259",
-   "source_url": "https://cvefeed.io/vuln/detail/CVE-2026-85259",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "code injection in automated triage workflows using Gemini CLI and the run-gemini-cli Action before 2026-05-12 lets an unauthenticated attacker execute commands or read sensitive files from crafted issue inputs; the fix boundary is a date, not a version, so copied workflows must be re-synced and the runner's access checked.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
   }
  ],
  "glossary": [
@@ -5772,7 +5853,11 @@
   },
   {
    "term": "frontier model",
-   "definition": "The most capable AI model available at a given time — the leading edge (e.g. the newest Claude, GPT, Gemini). Frontier labs are the companies that build them. ## G"
+   "definition": "The most capable AI model available at a given time — the leading edge (e.g. the newest Claude, GPT, Gemini). Frontier labs are the companies that build them."
+  },
+  {
+   "term": "FSOC (Financial Stability Oversight Council)",
+   "definition": "The US council of financial regulators (Treasury, Federal Reserve, OCC, FDIC, SEC and others) charged with identifying threats to financial stability. ## G"
   },
   {
    "term": "GAO (Government Accountability Office)",
@@ -5797,6 +5882,10 @@
   {
    "term": "hallucination",
    "definition": "When an AI model confidently produces something false or invented: a fact, a citation, or (in code) a package or function that does not exist. The dangerous form in code is the hallucinated dependency: a package the tool invents and imports — see slopsquatting."
+  },
+  {
+   "term": "harness tax",
+   "definition": "The extra cost of running the same model inside a heavier coding-agent harness at similar success rates (median 1.33×, up to 5.1× in HarnessTax, Dec 2026), traced to system prompts, tool definitions and context re-sent on every call."
   },
   {
    "term": "HHI (Herfindahl-Hirschman Index)",
