@@ -608,6 +608,12 @@ the first try. pass^k: it succeeds on all k tries. An agent can pass once by
 luck; pass^k measures whether it is reliable — the report's standard for
 judging agents.
 
+**Patchless window** — The interval between a security fix being committed in
+public and the advisory announcing it: attackers can read the commit and work
+out the vulnerability while the scanners defenders rely on wait for the
+advisory and stay silent. For recent high-severity fixes the window is almost
+always open (PatchlessBench, arXiv:2612.13924, Dec 2026). See §3.4.
+
 **Pay by Bank** — Paying directly from a bank account through open-banking
 technology instead of a card. For agents, the customer sets a spending
 mandate with the bank (per merchant or over time, via variable recurring
@@ -623,6 +629,13 @@ criminals do.
 **PNL (profit and loss)** — The first section of CI SITREP: adoption,
 cost and liability — what AI code and agents mean for a firm's bottom
 line.
+
+**Post-quantum cryptography (PQC)** — Encryption designed to resist a future
+quantum computer, which could break today's RSA and elliptic-curve methods.
+Hybrid key exchange (e.g. X25519MLKEM768) pairs a classical method with a
+quantum-resistant one; runtimes such as Node.js and Go now enable hybrid
+groups by default, and coding agents have been measured replacing those
+defaults with classical-only lists. See §4.1.
 
 **PR (pull request)** — A proposed code change submitted for review before it is
 merged into the main codebase. The point where pre-commit checks run. (Not
