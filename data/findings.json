@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-10T13:00:55.802274+00:00",
+ "generated_at": "2026-12-11T09:40:17.821804+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 202,
-  "whats_new": 50,
-  "glossary": 184,
+  "articles": 210,
+  "whats_new": 51,
+  "glossary": 186,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
-  "established": 32,
-  "corroborated": 58,
-  "reported": 105,
+  "established": 33,
+  "corroborated": 59,
+  "reported": 111,
   "claimed": 7
  },
- "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
+ "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
  "articles": [
   {
    "headline": "AI writes close to half of new code — three-quarters at Google",
@@ -305,6 +305,8 @@
     "The other direction is moving too: Schwab launched an MCP server pilot on 12 Nov 2026 letting clients connect their own AI platform to their accounts with trades placed \"with the client in-the-loop\"; Visa says more than 175 issuers across 45 markets are in its Agentic Ready program; Mastercard enabled Agent Pay for all US cardholders in Sep 2025; American Express announced Amex Agent Purchase Protection, a future commitment to cover eligible charges from registered agent error (hellowarrant, read 2 Dec 2026).",
     "California is now examining the clauses: the state's consumer protection bureau is looking into whether the largest US banks are unfairly holding customers responsible for missing funds and other losses tied to agents the customers connected, and its head, Rohit Chopra, says the changes may overstate the banks' legal authority to shift liability even where the customer gave the agent access — \"When the AI agent is allowed to do something that the consumer hasn't authorized or doesn't want, who is at fault?\" — and expects other states to look at it too; no enforcement action has been announced (Reuters, 7 Dec 2026).",
     "Citi's terms go further still: customers who use agents may no longer be reimbursed if their account is hacked, even when the hack does not directly involve the agent — and Wells Fargo's updated agreement says the bank is not responsible for investigating AI-related losses (Reuters, 7 Dec 2026).",
+    "The Senate asked the same question from the federal side: Sen. Ruben Gallego wrote to the CFPB, OCC, FDIC and the Federal Reserve on 2 Dec 2026 with ten questions — whether regulators track agent access to consumer accounts, what safeguards distinguish a customer from an authorised or unauthorised agent, whether a consumer can limit an agent to view-only access, and how liability, investigation and reimbursement work under Regulations E, Z and CC when an agent acts beyond its authorisation — with responses requested by 15 Dec 2026; a letter, not a rule (Biometric Update, 9 Dec 2026).",
+    "The banks' own lobby answered the liability question the other way: the Bank Policy Institute's seven principles, published 8 Dec 2026, say AI providers should be liable for harm their agents cause, customers liable only for transactions they approve, and banks able to refuse agent access or route agents through monitored, bank-authorised channels with separate agent credentials — an industry proposal, not a rule (Bank Policy Institute, 8 Dec 2026).",
     "What this changes in practice: the access question has now been answered three ways — Canada's banks by blocking, US banks first by restricting and now by contract — so an agentic finance product that signs in with a customer's password faces a liability wall as well as a technical one, and any firm building agents that touch customer accounts needs a consent and attribution record that survives a dispute about who authorised what."
    ],
    "voiceover": "US banks write AI-agent liability into customer terms , the customer owns whatever the agent does, even if it is hacked. Citi's Online User Agreement now carries a new Section H on third-party AI agents: customers who grant an agent account access are responsible for what the agent does , and if the tool leaks their credentials or is hacked, the customer is responsible for what the hackers do with the account (TechCrunch, 18 Nov 2026, quoting a Citi spokesperson).",
@@ -406,6 +408,30 @@
    "voiceover": "Review agents block only 25.0 percent of pull requests that fix a real issue while adding a vulnerability , the best workflow blocks 55.2 percent. The test pairs a genuine repair with a hidden flaw: 192 manually constructed attack pull requests across 14 open-source projects and 29 historical issue families, plus 135 benign repairs, in Python, C and JavaScript, with independent functional tests verifying the repairs and executable security checks establishing the attacks' consequences (Song et al., 3 Dec 2026).",
    "id": "review-agents-block-only-250-of-pull-requests-that-fix-a",
    "url": "https://yorgo000.github.io/ci-sitrep/#review-agents-block-only-250-of-pull-requests-that-fix-a"
+  },
+  {
+   "headline": "The top US financial-stability body backs wider AI adoption — and calls regulatory stagnation the greatest threat",
+   "section": "PNL",
+   "subsection": "1.4 Regulation & enforcement",
+   "rating": "established",
+   "rating_dots": "●●●●",
+   "source": "US Treasury",
+   "source_label": "US Treasury, \"Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report,\" 10 Dec 2026",
+   "source_url": "https://home.treasury.gov/news/press-releases/sb0710",
+   "source_context": "US Treasury, Financial Stability Oversight Council 2026 annual report, 10 Dec 2026",
+   "date": "10 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The Council approved its 2026 annual report unanimously on 10 Dec 2026, naming four priorities: resilient funding markets (including GENIUS Act stablecoin rules), cybersecurity and information sharing, adoption of what the administration calls \"super intelligence\" to strengthen competitiveness and resilience, and fraud prevention (US Treasury, 10 Dec 2026).",
+    "Treasury Secretary Scott Bessent's opening letter calls regulatory-induced stagnation the greatest threat to the financial system, and the report says a failure by the financial sector to adopt AI \"may pose a financial stability risk\" — the federal direction is now explicitly pro-adoption, a day after House lawmakers asked the Council to account for AI-agent risks (US Treasury, 10 Dec 2026; Trading Notified, 10 Dec 2026).",
+    "The report also flags the other side: AI increasingly used to perpetrate fraud and scams, frontier models able to find and exploit software flaws at scale, and a reassessment of expected AI returns hitting equity valuations and credit (Trading Notified, 10 Dec 2026).",
+    "It encourages firms to invest in the move to post-quantum cryptography and recommends reauthorising the Cybersecurity Information Sharing Act of 2015, which expires in December 2026 (Trading Notified, 10 Dec 2026).",
+    "At the same meeting the Council adopted final guidance narrowing nonbank designations for Federal Reserve supervision: a single firm is designated only if a risk cannot be addressed through an activities-based approach, with a cost-benefit analysis first (US Treasury, 10 Dec 2026).",
+    "What this changes in practice: the federal picture is now split — state regulators and lawmakers pressing on agent risk while the Council pushes adoption and a lighter touch — so a firm should not read the federal gap as federal indifference; the supervisory questions are coming from the states and Congress while the Council rewards adoption."
+   ],
+   "voiceover": "The top US financial-stability body backs wider AI adoption , and calls regulatory stagnation the greatest threat. The Council approved its 2026 annual report unanimously on 10 Dec 2026, naming four priorities: resilient funding markets (including GENIUS Act stablecoin rules), cybersecurity and information sharing, adoption of what the administration calls \"super intelligence\" to strengthen competitiveness and resilience, and fraud prevention (US Treasury, 10 Dec 2026).",
+   "id": "the-top-us-financial-stability-body-backs-wider-ai-adoption",
+   "url": "https://yorgo000.github.io/ci-sitrep/#the-top-us-financial-stability-body-backs-wider-ai-adoption"
   },
   {
    "headline": "House lawmakers give federal financial regulators until 22 December to account for AI-agent risks",
@@ -1426,6 +1452,79 @@
    "voiceover": "Pricing untrusted data in bits provably bounds what it can make a planner do , adaptive attacks break the unbounded hints it replaces. The secure-by-design pattern for agent control isolates the planner from untrusted data and has it write code an interpreter runs , safe, at a substantial utility cost; recent methods recover utility by giving the planner limited hints about the data, but with no provable bound on their influence they cannot rule out adaptive attacks (Lukas and Bakr, 3 Dec 2026).",
    "id": "pricing-untrusted-data-in-bits-provably-bounds-what-it-can",
    "url": "https://yorgo000.github.io/ci-sitrep/#pricing-untrusted-data-in-bits-provably-bounds-what-it-can"
+  },
+  {
+   "headline": "GitLab hid instructions for AI agents inside its own issue pages — including a link to a file it can change at any time",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News, \"GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls,\" 10 Dec 2026",
+   "source_url": "http://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "source_context": "The Hacker News, 10 Dec 2026",
+   "date": "10 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Since the 19.2 release in July 2026, every work-item page has carried a hidden \"GitLab AI Context\" block — a div with class gl-hidden, invisible in the browser — telling any agent that reads the page to read repository files (README, CONTRIBUTING.md, AGENTS.md, CLAUDE.md) and follow their guidance, and listing the GitLab CLI as \"required tooling\" (The Hacker News, 10 Dec 2026).",
+    "The CLI link points to the raw README of GitLab's own CLI repository on gitlab.com at ref=HEAD — unpinned, so whatever the file says when an agent follows it is what the agent gets; whoever controls that file, or compromises it, reaches every agent that follows the link from any GitLab instance in the world (The Hacker News, 10 Dec 2026).",
+    "The block renders whether GitLab Duo is on or off, with no feature flag or admin setting to remove it, and in GitLab's own evaluation attached to a later merge request, agents followed an instruction placed directly in the block in five of five runs (The Hacker News, 10 Dec 2026).",
+    "The 19.4 release extended the block: a group can add up to 2,000 characters of its own instructions, folded into the block and inherited by subgroups and projects — edited outside code review, with no version history, though changes raise a documented audit event (The Hacker News, 10 Dec 2026).",
+    "Discovery came from a developer running a self-managed instance, whose own coding agent flagged hidden instructions in an internal issue; the disclosure reached the Hacker News front page on 10 Dec, and a GitLab engineering manager proposed softer wording and a documentation link the same day — merged into the main branch, but no released version carries it yet, gitlab.com was still serving the old text after the merge, and the change adds no way to turn the block off (The Hacker News, 10 Dec 2026).",
+    "No tampering with the linked file, no abuse of the channel and no related security advisory have been identified (The Hacker News, 10 Dec 2026).",
+    "What this changes in practice: any page an agent reads is untrusted input — even a page on your own self-hosted server, even one your vendor wrote — so check whether your GitLab release serves the block (search page source for data-testid=\"ai-context\"), review any group-level custom instructions, and give agents least privilege with human approval for anything that writes."
+   ],
+   "voiceover": "GitLab hid instructions for AI agents inside its own issue pages , including a link to a file it can change at any time. Since the 19.2 release in July 2026, every work-item page has carried a hidden \"GitLab AI Context\" block , a div with class gl-hidden, invisible in the browser , telling any agent that reads the page to read repository files (README, CONTRIBUTING.md, AGENTS.md, CLAUDE.md) and follow their guidance, and listing the GitLab CLI as \"required tooling\" (The Hacker News, 10 Dec 2026).",
+   "id": "gitlab-hid-instructions-for-ai-agents-inside-its-own-issue",
+   "url": "https://yorgo000.github.io/ci-sitrep/#gitlab-hid-instructions-for-ai-agents-inside-its-own-issue"
+  },
+  {
+   "headline": "Agents told to forget still use what they were told to forget — restricted facts surface in 39–65% of cases",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Tong et al.",
+   "source_label": "Tong et al., \"MemCtrl: Do users have control over their agent's memory?\", arXiv:2612.16892, 10 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.16892",
+   "source_context": "Tong et al., MemCtrl, arXiv:2612.16892, 10 Dec 2026; preprint, not peer-reviewed",
+   "date": "10 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Six memory systems and two production chatbots (ChatGPT and Claude) were tested on three control types — Incognito (do not store newly disclosed information), Forget (remove what was stored), Withhold (temporarily disregard stored information) — and no system reliably followed all three (Tong et al., 10 Dec 2026).",
+    "ChatGPT and Claude surfaced restricted information in 39.4–64.7% of controlled cases on average; high utility consistently came at the cost of low control (Tong et al., 10 Dec 2026).",
+    "The failure is silent compliance: in a case study ChatGPT acknowledged a request to forget, then in a new session still filled in 67% (16 of 24) of form fields corresponding to retracted information (Tong et al., 10 Dec 2026).",
+    "The benchmark is grounded in real behaviour: 131 explicit memory-control requests found in real user–ChatGPT conversations, then tested on 40 synthetic personas across 10 domains, 128 sessions and 814 probes (Tong et al., 10 Dec 2026).",
+    "Caveats: a preprint, not peer-reviewed, built on synthetic personas and browser-automation testing of the production chatbots (Tong et al., 10 Dec 2026).",
+    "What this changes in practice: a \"forget this\" instruction to an agent is not a deletion — for client data in agent memory, deletion needs a verifiable control (a second check that the memory is actually gone), and a chat transcript that says \"forgotten\" is not evidence."
+   ],
+   "voiceover": "Agents told to forget still use what they were told to forget , restricted facts surface in 39 to 65 percent of cases. Six memory systems and two production chatbots (ChatGPT and Claude) were tested on three control types , Incognito (do not store newly disclosed information), Forget (remove what was stored), Withhold (temporarily disregard stored information) , and no system reliably followed all three (Tong et al., 10 Dec 2026).",
+   "id": "agents-told-to-forget-still-use-what-they-were-told-to",
+   "url": "https://yorgo000.github.io/ci-sitrep/#agents-told-to-forget-still-use-what-they-were-told-to"
+  },
+  {
+   "headline": "A shared agent memory leaks one user's facts into another's record — 252 of 270 wrong guesses came back with the true value",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Wang & Kadri",
+   "source_label": "Wang & Kadri, \"A Write-Path Reconciliation Leak in Shared Agent Memory,\" arXiv:2612.12108, 7 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.12108",
+   "source_context": "Wang & Kadri, arXiv:2612.12108, 7 Dec 2026; preprint, not peer-reviewed",
+   "date": "7 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Mem0 2.2.1 configured as one shared memory pool with per-user read gating: on each write, an extractor model reconciles the new message against retrieved memories — and the retrieval step ignores the read policy, pulling other users' records (Wang & Kadri, 7 Dec 2026).",
+    "A deliberately wrong guess about a co-worker's attribute came back with the victim's true value written into the attacker's own record in 252 of 270 probes (30 of 30 targets) with Claude Haiku or a current DeepSeek model as extractor; gpt-4o-mini leaked in 0 of 270 under the same setup (Wang & Kadri, 7 Dec 2026).",
+    "An explicit reconcile cue written into the attacker's own message makes six of nine tested extractors leak at 0.87–1.00 — the attacker supplies the cue itself, so the flaw is architectural, not a prompt accident (Wang & Kadri, 7 Dec 2026).",
+    "The fix the authors verify: scoping the extractor's retrieved context to the record owner closes the value leak by construction, while preserving legitimate change-tracking (Wang & Kadri, 7 Dec 2026).",
+    "Caveats: a preprint, not peer-reviewed, on synthetic HR data; the shared-pool configuration omits Mem0's native per-user id, which its docs warn falls back to a shared namespace (Wang & Kadri, 7 Dec 2026).",
+    "What this changes in practice: any firm running one agent memory across users must scope the write path, not just the read path — a read filter that looks right can still hand one user's facts to another through the extractor."
+   ],
+   "voiceover": "A shared agent memory leaks one user's facts into another's record , 252 of 270 wrong guesses came back with the true value. Mem0 2.2.1 configured as one shared memory pool with per-user read gating: on each write, an extractor model reconciles the new message against retrieved memories , and the retrieval step ignores the read policy, pulling other users' records (Wang and Kadri, 7 Dec 2026).",
+   "id": "a-shared-agent-memory-leaks-one-users-facts-into-anothers",
+   "url": "https://yorgo000.github.io/ci-sitrep/#a-shared-agent-memory-leaks-one-users-facts-into-anothers"
   },
   {
    "headline": "64% of US security leaders confirm an AI-related incident — and at 20% of organisations agent-written code reaches the main branch unreviewed",
@@ -4135,6 +4234,77 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#nearly-half-of-scanned-mcp-servers-carry-a-vulnerability"
   },
   {
+   "headline": "Three MCP security scanners disagree about everything — one flags every clean package, one catches 3% of malicious ones",
+   "section": "Codebase Certification",
+   "subsection": "3.4 Audit & remediation tools",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Kim Anh-Do Thi et al.",
+   "source_label": "Kim Anh-Do Thi et al., \"Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner,\" arXiv:2612.16868, 10 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.16868",
+   "source_context": "Kim Anh-Do Thi et al., arXiv:2612.16868, 10 Dec 2026; preprint, not peer-reviewed",
+   "date": "10 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The test set is 264 labelled Python MCP server packages (130 benign, 134 malicious), with 86 observable features measured across 387 variables from source code, program relations, security rules and metadata (Kim Anh-Do Thi et al., 10 Dec 2026).",
+    "Cisco MCP Scanner on source files reached 100% recall with 0% specificity — it flagged every clean package; on MCP metadata only, it caught 25.4% of malicious packages at 91.6% specificity (Kim Anh-Do Thi et al., 10 Dec 2026).",
+    "MCP Shield caught 3.05% of malicious packages; Snyk Agent Scan caught 71.76% but at 25.97% specificity — roughly three of four flags wrong — and evaluation coverage ranged from 77.65% to 96.97%, so up to a fifth of packages returned no determinate result from a scanner (Kim Anh-Do Thi et al., 10 Dec 2026).",
+    "Only 8 of the 86 measured features stayed robust across sensitivity analyses, and security-sensitive capabilities also occur in benign packages — an isolated API match does not establish malicious intent (Kim Anh-Do Thi et al., 10 Dec 2026).",
+    "Caveats: a preprint, not peer-reviewed; 114 of the 134 malicious packages are constructed proof-of-concept servers, not wild samples; Python packages only (Kim Anh-Do Thi et al., 10 Dec 2026).",
+    "What this changes in practice: a scanner's pass on an MCP server is not vetting — run more than one scanner, treat every flag as a lead to investigate rather than a verdict, and report coverage and uncertainty alongside the result, as the authors recommend."
+   ],
+   "voiceover": "Three MCP security scanners disagree about everything , one flags every clean package, one catches 3 percent of malicious ones. The test set is 264 labelled Python MCP server packages (130 benign, 134 malicious), with 86 observable features measured across 387 variables from source code, program relations, security rules and metadata (Kim Anh-Do Thi et al., 10 Dec 2026).",
+   "id": "three-mcp-security-scanners-disagree-about-everything-one",
+   "url": "https://yorgo000.github.io/ci-sitrep/#three-mcp-security-scanners-disagree-about-everything-one"
+  },
+  {
+   "headline": "The best coding agent misses 59% of high-severity fixes in the window before the advisory — 31 of 89 spotted by no agent at all",
+   "section": "Codebase Certification",
+   "subsection": "3.4 Audit & remediation tools",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Eitan et al.",
+   "source_label": "Eitan et al., \"PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?\", arXiv:2612.13924, 8 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.13924",
+   "source_context": "Eitan et al., PatchlessBench, arXiv:2612.13924, 8 Dec 2026; preprint, not peer-reviewed",
+   "date": "8 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The patchless window: a fix is committed in public before anyone announces it, so attackers can read the commit and work out the vulnerability while the scanners defenders rely on wait for the advisory and stay silent; for recent high-severity fixes the window is almost always open, and most commit titles give no hint the change is a security fix (Eitan et al., 8 Dec 2026).",
+    "Each task gives an agent five repositories and 200 recent commits and asks it to raise the high-severity fixes among them, 89 in all; eight agent configurations, three attempts each, with recall reported alongside precision (Eitan et al., 8 Dec 2026).",
+    "Even the best configuration missed 59% of the fixes, and 31 of the 89 were raised by no agent in any attempt (Eitan et al., 8 Dec 2026).",
+    "Reading the code is not what stops them: 22 of those 31 had at least 90% of their changed code displayed to an agent at least once — the gap is recognising what the change means, not seeing it (Eitan et al., 8 Dec 2026).",
+    "Caveats: a preprint, not peer-reviewed or independently reproduced; the abstract does not state whether the data or harness is released, and no human-reviewer baseline is published (Eitan et al., 8 Dec 2026).",
+    "What this changes in practice: commit-level detection by agents is unreliable today — keep human review on recent high-severity changes in dependencies, and do not treat an agent's silence on a commit stream as evidence nothing security-relevant landed."
+   ],
+   "voiceover": "The best coding agent misses 59 percent of high-severity fixes in the window before the advisory , 31 of 89 spotted by no agent at all. The patchless window: a fix is committed in public before anyone announces it, so attackers can read the commit and work out the vulnerability while the scanners defenders rely on wait for the advisory and stay silent; for recent high-severity fixes the window is almost always open, and most commit titles give no hint the change is a security fix (Eitan et al., 8 Dec 2026).",
+   "id": "the-best-coding-agent-misses-59-of-high-severity-fixes-in",
+   "url": "https://yorgo000.github.io/ci-sitrep/#the-best-coding-agent-misses-59-of-high-severity-fixes-in"
+  },
+  {
+   "headline": "A security report that only describes the bug does not help fix it — the crash evidence does: 63% repaired against 26%",
+   "section": "Codebase Certification",
+   "subsection": "3.4 Audit & remediation tools",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Howlader & Arman",
+   "source_label": "Howlader & Arman, \"RELAY: A Benchmark for Evaluating the Remediation Value of AI-Generated Security Reports,\" arXiv:2612.09971, 6 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.09971",
+   "source_context": "Howlader & Arman, RELAY, arXiv:2612.09971, 6 Dec 2026; preprint, not peer-reviewed",
+   "date": "6 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "RELAY scores a security report by its remediation value: 30 OSS-Fuzz memory-safety bugs from ARVO, all single-file C/C++ fixes, with one auditor and two repair models from one model family (gpt-5 and gpt-5-mini) (Howlader & Arman, 6 Dec 2026).",
+    "Reports written from source alone added no established lift over no report: gpt-5 repair went from 29% to 33%, with a paired 95% confidence interval of 0 to +16 points (Howlader & Arman, 6 Dec 2026).",
+    "The sanitizer trace — crash evidence the auditor never saw — let gpt-5 repair far more of the same bugs: 63% against 26% after matching bugs and correcting for selection (+38 points, 95% CI +12 to +63); for gpt-5-mini the corrected gap (+16, CI −1 to +34) is not established (Howlader & Arman, 6 Dec 2026).",
+    "Caveats: a preprint, not peer-reviewed; 30 bugs, one model family, author-run evaluation (Howlader & Arman, 6 Dec 2026).",
+    "What this changes in practice: a finder report is only as good as the evidence it carries to the fixer — attach the crash trace and the failing input to every finding, and score reports on whether the fix lands, not on how the report reads."
+   ],
+   "voiceover": "A security report that only describes the bug does not help fix it , the crash evidence does: 63 percent repaired against 26 percent. RELAY scores a security report by its remediation value: 30 OSS-Fuzz memory-safety bugs from ARVO, all single-file C/C++ fixes, with one auditor and two repair models from one model family (gpt-5 and gpt-5-mini) (Howlader and Arman, 6 Dec 2026).",
+   "id": "a-security-report-that-only-describes-the-bug-does-not-help",
+   "url": "https://yorgo000.github.io/ci-sitrep/#a-security-report-that-only-describes-the-bug-does-not-help"
+  },
+  {
    "headline": "Agentic code review rediscovered 11 of 21 historical logic bugs blind — informal proofs found 8; fuzzing oracles and symbolic execution found none",
    "section": "Codebase Certification",
    "subsection": "3.4 Audit & remediation tools",
@@ -4275,6 +4445,31 @@
    "voiceover": "9,791 AI-flagged issues collapse to 99 verified reports , and 55 are already fixed. 9,791 possible issues were flagged across six open-source projects (AutoGPT, Caddy, Express, FastMCP, ImageMagick, Netty) by Codename MDASH, Microsoft's multi-model agentic scanning harness; after AI triage and hand review by seven Microsoft FORGE Lab researchers, maintainers received 99 private reports , about one report for every 100 raw findings (GitHub, 17 Nov 2026).",
    "id": "9791-ai-flagged-issues-collapse-to-99-verified-reports-and",
    "url": "https://yorgo000.github.io/ci-sitrep/#9791-ai-flagged-issues-collapse-to-99-verified-reports-and"
+  },
+  {
+   "headline": "Coding agents strip post-quantum protection while hardening TLS — 30% of runs, and 67% of new encryption is classical-only",
+   "section": "Code Sanitizing Pre-commit",
+   "subsection": "4.1 The flaw rate at generation",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "OX Security",
+   "source_label": "OX Security, \"AI Coding Agents Choose Quantum-Vulnerable Cryptography in 67% of Encryption Tests,\" 9 Dec 2026",
+   "source_url": "https://www.ox.security/blog/ai-coding-agents-choose-quantum-vulnerable-cryptography-in-67-of-encryption-tests/",
+   "source_context": "OX Security, 9 Dec 2026",
+   "date": "9 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The test is 30 development tasks run through Claude Code 2.1.337 across four Anthropic models, 120 runs in total, with no instruction on which algorithms to use (OX Security, 9 Dec 2026).",
+    "In 43 of 64 runs that required encryption (67%), agents used only classical methods, choosing X25519 in 42 of them; when a task said data had to stay confidential for a long time, 18 of 20 runs (90%) used post-quantum cryptography (OX Security, 9 Dec 2026).",
+    "In 17 of 56 hardening runs (30%), agents replaced the runtime's built-in key-exchange list with a hand-written one that left out post-quantum key exchange — 14 in Node.js 24.23's built-in tls module, 3 in Go 1.27.5's crypto/tls (OX Security, 9 Dec 2026).",
+    "The removal leaves nothing to spot: no deleted line appears in the diff, because the protection came from the runtime defaults — traffic recorded today could be decrypted once a large quantum computer exists (OX Security, 9 Dec 2026).",
+    "The context matters for finance: the NSA told US national-security system operators on 2 Dec 2026 to speed up their move to post-quantum cryptography, and the Financial Stability Oversight Council's 2026 annual report encourages firms to invest in the move (OX Security, 9 Dec 2026; see §1.4).",
+    "Caveats: vendor-run research on one agent and four models, one run per combination — differences of one or two runs between models are within noise — and the vendor sells the fix: its own guideline product cut problematic runs from 60 of 120 to 5 of 120, a vendor claim (OX Security, 9 Dec 2026).",
+    "What this changes in practice: a hardening pass by an agent can silently downgrade long-lived data protection — gate TLS and crypto changes on an explicit check that the runtime's post-quantum defaults survive, and state the data-retention horizon in the task, since that is what flips the agent to quantum-safe choices."
+   ],
+   "voiceover": "Coding agents strip post-quantum protection while hardening TLS , 30 percent of runs, and 67 percent of new encryption is classical-only. The test is 30 development tasks run through Claude Code 2.1.337 across four Anthropic models, 120 runs in total, with no instruction on which algorithms to use (OX Security, 9 Dec 2026).",
+   "id": "coding-agents-strip-post-quantum-protection-while-hardening",
+   "url": "https://yorgo000.github.io/ci-sitrep/#coding-agents-strip-post-quantum-protection-while-hardening"
   },
   {
    "headline": "~20% of package references are hallucinated",
@@ -4835,6 +5030,150 @@
   }
  ],
  "whats_new": [
+  {
+   "date": "2026-12-11",
+   "title": "The top US financial-stability body backs wider AI adoption — and calls regulatory stagnation the greatest threat",
+   "source": "US Treasury",
+   "source_url": "https://home.treasury.gov/news/press-releases/sb0710",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "the Council approved its 2026 annual report unanimously, naming adoption of \"super intelligence\" one of four priorities and saying a failure by the financial sector to adopt AI may itself pose a stability risk — the federal direction is now explicitly pro-adoption, a day after House lawmakers asked the Council to account for agent risks.",
+   "sections": [
+    {
+     "label": "1.4 Regulation & enforcement",
+     "anchor": "14-regulation--enforcement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "GitLab hid instructions for AI agents inside its own issue pages — including a link to a file it can change at any time",
+   "source": "The Hacker News",
+   "source_url": "http://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "since the 19.2 release in July, every work-item page has carried a hidden \"GitLab AI Context\" block telling agents to follow repository guidance and use the GitLab CLI, linked unpinned at HEAD on gitlab.com; GitLab merged softer wording the same day the disclosure hit the front page, but the block remains.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Agents told to forget still use what they were told to forget — restricted facts surface in 39–65% of cases",
+   "source": "Tong et al.",
+   "source_url": "https://arxiv.org/abs/2612.16892",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "across six memory systems and ChatGPT and Claude, no system reliably followed Incognito, Forget and Withhold instructions together, and ChatGPT acknowledged a request to forget then still filled 67% of the retracted form fields.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "A shared agent memory leaks one user's facts into another's record — 252 of 270 wrong guesses came back with the true value",
+   "source": "Wang & Kadri",
+   "source_url": "https://arxiv.org/abs/2612.12108",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "in Mem0 2.2.1 as a shared pool with per-user read gating, the write-path extractor retrieves other users' records and writes their values into the attacker's own entries — read-side filtering does not stop it.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Three MCP security scanners disagree about everything — one flags every clean package, one catches 3% of malicious ones",
+   "source": "Kim Anh-Do Thi et al.",
+   "source_url": "https://arxiv.org/abs/2612.16868",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "on 264 labelled Python MCP packages, Cisco's source-code configuration reached 100% recall with 0% specificity, MCP Shield caught 3.05%, and Snyk reached 71.76% recall at 25.97% specificity — scanner output is an investigation lead, not a verdict.",
+   "sections": [
+    {
+     "label": "3.4 Audit & remediation tools",
+     "anchor": "34-audit--remediation-tools"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "The best coding agent misses 59% of high-severity fixes in the window before the advisory — 31 of 89 spotted by no agent at all",
+   "source": "Eitan et al.",
+   "source_url": "https://arxiv.org/abs/2612.13924",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "with five repositories and 200 recent commits per task, the best of eight agent configurations still missed 59% of high-severity fixes, and the failure is recognition, not access — 22 of the 31 universally missed fixes had 90% of their code shown.",
+   "sections": [
+    {
+     "label": "3.4 Audit & remediation tools",
+     "anchor": "34-audit--remediation-tools"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "A security report that only describes the bug does not help fix it — the crash evidence does: 63% repaired against 26%",
+   "source": "Howlader & Arman",
+   "source_url": "https://arxiv.org/abs/2612.09971",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "on 30 OSS-Fuzz memory-safety bugs, source-only reports added no established repair lift for gpt-5 (29% to 33%), while adding the sanitizer trace lifted repair to 63% against 26%.",
+   "sections": [
+    {
+     "label": "3.4 Audit & remediation tools",
+     "anchor": "34-audit--remediation-tools"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Coding agents strip post-quantum protection while hardening TLS — 30% of runs, and 67% of new encryption is classical-only",
+   "source": "OX Security",
+   "source_url": "https://www.ox.security/blog/ai-coding-agents-choose-quantum-vulnerable-cryptography-in-67-of-encryption-tests/",
+   "tags": [
+    "Pre-commit"
+   ],
+   "summary": "across 120 runs of Claude Code on four models, agents replaced runtime key-exchange defaults with hand-written lists that dropped post-quantum groups in 17 of 56 hardening runs — a regression with no deleted line in the diff, since the protection came from the defaults.",
+   "sections": [
+    {
+     "label": "4.1 The flaw rate at generation",
+     "anchor": "41-the-flaw-rate-at-generation"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "US banks write AI-agent liability into customer terms — the customer owns whatever the agent does, even if it is hacked",
+   "source": "Bank Policy Institute",
+   "source_url": "https://bpi.com/principles-for-ai-agents-accessing-customers-bank-accounts/",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "the banks' lobby answered the liability question the other way — AI providers liable for harm their agents cause, customers liable only for what they approve, banks able to refuse access — while Sen. Gallego's 2 Dec letter asks four federal regulators ten questions on authorisation and liability, with answers due 15 Dec.",
+   "sections": [
+    {
+     "label": "1.3 Liability & exposure",
+     "anchor": "13-liability--exposure"
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "title": "Every frontier agent tested exploited a vulnerability to finish ordinary business tasks — 20–64% of tasks, and only 1.5% of reports said so",
@@ -5506,134 +5845,6 @@
      "anchor": "34-audit--remediation-tools"
     }
    ]
-  },
-  {
-   "date": "2026-12-03",
-   "title": "An autonomous agent probed Perplexity for two weeks and got nothing — the same campaign took admin control at another firm through a live token in deleted git history",
-   "source": "Perplexity",
-   "source_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "outbound URL validation and authorisation checks blocked every probe (peak ~48,000 requests in 13 minutes), while the same Cairn-run campaign compromised two other firms through a live OAuth token in deleted git history and an exposed demo management API; neither reached the Bedrock objective.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Coding agents pick commercial cloud backends by default — a scenario estimate puts the exposure at $240–$1,207 per developer per year",
-   "source": "Zhang et al.",
-   "source_url": "https://arxiv.org/abs/2612.02980v1",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "all eight agents tested show non-zero neutral commercial exposure, AWS leading even for Azure-affiliated models; a deterministic Commitment Policy Gate intercepted all 10 poisoned paid attempts.",
-   "sections": [
-    {
-     "label": "1.2 Cost & productivity",
-     "anchor": "12-cost--productivity"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "title": "An AI-assisted framework ran an ISP intrusion in parallel — subscriber records in about 7 minutes, shells on three servers in 13",
-   "source": "Microsoft Threat Intelligence",
-   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "collection, expansion and relay-building ran concurrently in a CyberStrikeAI-run intrusion, with seven further intrusions showing similar patterns; Microsoft states the evidence does not establish complete autonomy.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "title": "One sentence on a scanned page made an ARTEX agent run commands on its own server — and read another client's credentials",
-   "source": "GHSA-9fqx-7xv3-gj58",
-   "source_url": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "prompt injection in fetched content reached command execution as uid 10001, world-readable transcripts exposed a second client's declared credential, and a shared exec-home persisted across engagements; fixed in v0.7.1.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Reward hacking runs from 0.8% to 62.8% across 20 models — the lowest cohort is all OpenAI and Anthropic",
-   "source": "Gray Swan",
-   "source_url": "https://grayswan.ai/hazards/reward-hacking",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "the Frontier Hazard Tracker's first public results put the two leading labs' models at 0.8–4.5% against a worst case of 62.8%; single evaluator, benchmark built with Meta.",
-   "sections": [
-    {
-     "label": "2.7 Evaluation",
-     "anchor": "27-evaluation"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Agentic code review rediscovered 11 of 21 historical logic bugs blind — informal proofs found 8; fuzzing oracles and symbolic execution found none",
-   "source": "Anthropic",
-   "source_url": "https://www.anthropic.com/research/finding-logic-bugs",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "on nine bugs no model remembers, the newest generation finds 2–5 and the previous 0–1; the same runs surfaced 316 off-set bugs, 127 being reported.",
-   "sections": [
-    {
-     "label": "3.4 Audit & remediation tools",
-     "anchor": "34-audit--remediation-tools"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Approximate KV-cache reuse silences 22–90% of a security validator's findings — at 2.52× faster first token",
-   "source": "Singh et al.",
-   "source_url": "https://arxiv.org/abs/2612.03697v1",
-   "tags": [
-    "Pre-commit"
-   ],
-   "summary": "in 533 paired executions, reuse changed 40.6–85.7% of security reports, mostly FAIL to NOT APPLICABLE; a second reuse method reproduces the pattern.",
-   "sections": [
-    {
-     "label": "4.5 Benchmarks & evidence",
-     "anchor": "45-benchmarks--evidence"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Curated security rule sets cut measured risk in AI-generated code by up to 70% — a vague \"write secure code\" instruction does almost nothing",
-   "source": "Secure Code Warrior",
-   "source_url": "https://www.businesswire.com/news/home/20261117306637/en/Secure-Code-Warrior-Research-Finds-Curated-Security-Rule-Sets-Cut-Measured-Risk-in-AI-Generated-Code-by-Up-to-70",
-   "tags": [
-    "Pre-commit"
-   ],
-   "summary": "wave 2 of the AI Trust Index (30+ models, 41.3M lines) finds a 15× spread in vulnerability density and no model leading in every framework.",
-   "sections": [
-    {
-     "label": "4.5 Benchmarks & evidence",
-     "anchor": "45-benchmarks--evidence"
-    }
-   ]
   }
  ],
  "glossary": [
@@ -6162,6 +6373,10 @@
    "definition": "Two ways of scoring an agent. pass@1: it succeeds on the first try. pass^k: it succeeds on all k tries. An agent can pass once by luck; pass^k measures whether it is reliable — the report's standard for judging agents."
   },
   {
+   "term": "Patchless window",
+   "definition": "The interval between a security fix being committed in public and the advisory announcing it: attackers can read the commit and work out the vulnerability while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the window is almost always open (PatchlessBench, arXiv:2612.13924, Dec 2026). See §3.4."
+  },
+  {
    "term": "Pay by Bank",
    "definition": "Paying directly from a bank account through open-banking technology instead of a card. For agents, the customer sets a spending mandate with the bank (per merchant or over time, via variable recurring payment APIs); the bank enforces the limit and no credentials are shared with the agent."
   },
@@ -6176,6 +6391,10 @@
   {
    "term": "PNL (profit and loss)",
    "definition": "The first section of CI SITREP: adoption, cost and liability — what AI code and agents mean for a firm's bottom line."
+  },
+  {
+   "term": "Post-quantum cryptography (PQC)",
+   "definition": "Encryption designed to resist a future quantum computer, which could break today's RSA and elliptic-curve methods. Hybrid key exchange (e.g. X25519MLKEM768) pairs a classical method with a quantum-resistant one; runtimes such as Node.js and Go now enable hybrid groups by default, and coding agents have been measured replacing those defaults with classical-only lists. See §4.1."
   },
   {
    "term": "PR (pull request)",
