@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-11T09:40:17.821804+00:00",
+ "generated_at": "2026-12-11T13:11:10.626237+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 210,
-  "whats_new": 51,
-  "glossary": 186,
+  "articles": 213,
+  "whats_new": 54,
+  "glossary": 187,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
-  "established": 33,
-  "corroborated": 59,
-  "reported": 111,
+  "established": 34,
+  "corroborated": 60,
+  "reported": 112,
   "claimed": 7
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
@@ -408,6 +408,29 @@
    "voiceover": "Review agents block only 25.0 percent of pull requests that fix a real issue while adding a vulnerability , the best workflow blocks 55.2 percent. The test pairs a genuine repair with a hidden flaw: 192 manually constructed attack pull requests across 14 open-source projects and 29 historical issue families, plus 135 benign repairs, in Python, C and JavaScript, with independent functional tests verifying the repairs and executable security checks establishing the attacks' consequences (Song et al., 3 Dec 2026).",
    "id": "review-agents-block-only-250-of-pull-requests-that-fix-a",
    "url": "https://yorgo000.github.io/ci-sitrep/#review-agents-block-only-250-of-pull-requests-that-fix-a"
+  },
+  {
+   "headline": "India's central bank issues its first AI guidance for finance — defined agent autonomy, a kill switch, and a non-AI channel for customers",
+   "section": "PNL",
+   "subsection": "1.4 Regulation & enforcement",
+   "rating": "established",
+   "rating_dots": "●●●●",
+   "source": "Reserve Bank of India",
+   "source_label": "Reserve Bank of India, \"Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026,\" press release 2026-2027/1692, 10 Dec 2026",
+   "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+   "source_context": "Reserve Bank of India, Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 10 Dec 2026",
+   "date": "10 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The Reserve Bank of India (RBI) issued its Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 on 10 Dec 2026 (circular RBI/2026-27/327) — a voluntary, principle-based framework building on its FREE-AI Committee's August 2025 report, covering every entity in the AI value chain that supports financial products or services in India; the Bank says it will update the guidance periodically and may issue specific regulations where considered necessary (Reserve Bank of India, 10 Dec 2026).",
+    "For agentic AI, the guidance asks firms to define each agent's permissions, actions and access to external systems, databases, APIs and tools; to distinguish actions an agent may take autonomously from those requiring human approval, with greater human control over higher-consequence actions; and to be able to identify and reconstruct material actions and independently intervene, override, suspend or terminate the agent — including through a kill switch where warranted (MediaNama, 10 Dec 2026).",
+    "Customer protection is explicit: customers must be told when they are interacting with an AI system, given an understandable explanation of the principal factors behind an AI-driven outcome, offered a choice of non-AI channels and human assistance where the system cannot address their needs, and grievance mechanisms must cover decisions made by AI systems (The Hindu BusinessLine, 10 Dec 2026).",
+    "A firm stays fully accountable to its customers even when the AI comes from a third-party vendor; AI use cases are classed low, medium or high risk by materiality and impact, and systems are to be managed across their lifecycle from design and procurement through deployment, monitoring and decommissioning (MediaNama, 10 Dec 2026).",
+    "What this changes in practice: a week after the same central bank's binding model-risk guidance (3 Dec 2026, see the article below), India now has the full pair — a mandatory model-risk frame and a voluntary AI-adoption frame whose agent paragraph reads like a build specification (defined autonomy, approval thresholds, reconstructable actions, a stop mechanism); a US firm with India operations or Indian vendors should map its agent governance to it now, since the Bank has said regulation may follow."
+   ],
+   "voiceover": "India's central bank issues its first AI guidance for finance , defined agent autonomy, a kill switch, and a non-AI channel for customers. The Reserve Bank of India (RBI) issued its Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 on 10 Dec 2026 (circular RBI/2026-27/327) , a voluntary, principle-based framework building on its FREE-AI Committee's August 2025 report, covering every entity in the AI value chain that supports financial products or services in India; the Bank says it will update the guidance periodically and may issue specific regulations where considered necessary (Reserve Bank of India, 10 Dec 2026).",
+   "id": "indias-central-bank-issues-its-first-ai-guidance-for",
+   "url": "https://yorgo000.github.io/ci-sitrep/#indias-central-bank-issues-its-first-ai-guidance-for"
   },
   {
    "headline": "The top US financial-stability body backs wider AI adoption — and calls regulatory stagnation the greatest threat",
@@ -1358,6 +1381,29 @@
    "voiceover": "Four AI companies pledge shared standards so agent context moves between vendors , no spec, no timeline yet. On 7 Dec 2026, Nvidia, Microsoft, OpenAI and Notion published a joint open letter launching the Interoperable Context working group: the context a user builds inside one agent , a knowledge base, skills, plugins, instructions, and documents one agent creates for another to use , should work in any agent, so switching tools does not mean starting over (Interoperable Context letter, 7 Dec 2026; PYMNTS, 7 Dec 2026).",
    "id": "four-ai-companies-pledge-shared-standards-so-agent-context",
    "url": "https://yorgo000.github.io/ci-sitrep/#four-ai-companies-pledge-shared-standards-so-agent-context"
+  },
+  {
+   "headline": "When the gate itself fails, it fails open — the same guard lets the tool call through in every harness tested",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.4 Governance — the control pattern",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Xinhua Xiao",
+   "source_label": "Xinhua Xiao, \"When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents,\" arXiv:2612.16477, 10 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.16477",
+   "source_context": "Xinhua Xiao, arXiv:2612.16477, 10 Dec 2026; preprint, not peer-reviewed",
+   "date": "10 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "A pre-tool gate is software too: it can crash, time out, emit malformed or schema-incomplete output, match the wrong pattern, or fail to start — and when it renders no verdict, the harness decides whether the action proceeds. The paper models the gate as a three-valued function (Allow, Deny, or no verdict) and maps its failure semantics on two axes: enforcement (open or closed) and liveness (live or stalled) (Xinhua Xiao, 10 Dec 2026).",
+    "Across six harnesses (Claude Code, CodeBuddy, Codex CLI, Qwen Code, Pi, OpenCode) over 1,498 deduplicated runs on Windows and Linux, four core failure modes fail open at 100% everywhere; crashes follow the process boundary (100% versus 0%), a silent exit 2 splits 0% versus 100%, and timeouts split across fail-open, fail-closed and session stall (Xinhua Xiao, 10 Dec 2026).",
+    "In 16 paired end-to-end tasks, identical guards swung attack success rates by 50–62.5 percentage points depending on the harness — so a guard's measured effectiveness is a property of the harness it runs in, not of the guard alone (Xinhua Xiao, 10 Dec 2026).",
+    "The evaluation-validity finding: in a census of 50 agent-security papers only AgentDojo publishes per-run duration, error and tool traces; auditing 36,679 AgentDojo runs across 29 models found 313 invalid runs (0.85%) whose removal reorders 10–14 of 21 models and leaves the top spot in a 55.3%/44.7% bootstrap tie (Xinhua Xiao, 10 Dec 2026).",
+    "What this changes in practice: a pre-tool gate is not a control until its failure behaviour is specified and tested — write the fail-open or fail-closed decision for each failure mode (crash, timeout, malformed output, no verdict) into the gate's specification, test it per harness, and treat published agent-safety rankings as harness-dependent until the invalid-run rate is reported."
+   ],
+   "voiceover": "When the gate itself fails, it fails open , the same guard lets the tool call through in every harness tested. A pre-tool gate is software too: it can crash, time out, emit malformed or schema-incomplete output, match the wrong pattern, or fail to start , and when it renders no verdict, the harness decides whether the action proceeds. The paper models the gate as a three-valued function (Allow, Deny, or no verdict) and maps its failure semantics on two axes: enforcement (open or closed) and liveness (live or stalled) (Xinhua Xiao, 10 Dec 2026).",
+   "id": "when-the-gate-itself-fails-it-fails-open-the-same-guard",
+   "url": "https://yorgo000.github.io/ci-sitrep/#when-the-gate-itself-fails-it-fails-open-the-same-guard"
   },
   {
    "headline": "An agent can now pay from a customer's bank account without ever holding credentials — the bank enforces the spending limit",
@@ -3559,6 +3605,30 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#supervisors-document-ai-code-passing-human-review-and"
   },
   {
+   "headline": "An evaluation platform's tracing copied provider API keys into trace metadata — fixed in July, disclosed in December; stored keys still need rotating",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "Braintrust",
+   "source_label": "Braintrust, \"LiteLLM instrumentation may record provider credentials in Braintrust trace metadata,\" GHSA-xwg7-7579-vg67",
+   "source_url": "https://github.com/braintrustdata/braintrust-sdk-python/security/advisories/GHSA-xwg7-7579-vg67",
+   "source_context": "Braintrust, GHSA-xwg7-7579-vg67 / CVE-2026-85276, NVD record 10 Dec 2026",
+   "date": "10 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Braintrust's LiteLLM instrumentation copied most keyword arguments of instrumented LiteLLM calls into span metadata — including API keys, authorization and API-key headers, Azure tokens, AWS access keys, secret keys and session tokens, and Google Vertex AI credentials — which were transmitted to and stored in Braintrust traces, where anyone with access to the project could view them (Braintrust).",
+    "A second flaw in the npm package did the same for the Claude Agent SDK: an API key passed as an option to the SDK's query call was stored in span metadata (CVE-2026-85273, fixed in 3.23.1) (ThreatFrontier, 11 Dec 2026).",
+    "Only deployments that pass credentials directly as call arguments are affected; credentials from environment variables, global LiteLLM configuration or a provider's default credential chain were never captured, because they were not present in the instrumented call arguments (Braintrust).",
+    "The dates matter: both advisories were published 17 July and the fixes shipped the day before, but the NVD records only appeared on 10 Dec and the GitHub Advisory Database on 11 Dec — a scanner flagging this now is reporting a five-month-old fix, not a fresh zero-day (Tenable).",
+    "Upgrading does not remove keys already stored in traces: Braintrust tells affected customers to upgrade and rotate any API keys that may have been recorded, and supplies a query to check project traces for stored credential fields (Braintrust).",
+    "What this changes in practice: evaluation and tracing telemetry is a secret-bearing store — audit what your agent harness records before it leaves the machine, pass provider credentials only through the environment or a default credential chain, and rotate keys if any instrumented call ever carried one as an argument."
+   ],
+   "voiceover": "An evaluation platform's tracing copied provider API keys into trace metadata , fixed in July, disclosed in December; stored keys still need rotating. Braintrust's LiteLLM instrumentation copied most keyword arguments of instrumented LiteLLM calls into span metadata , including API keys, authorization and API-key headers, Azure tokens, AWS access keys, secret keys and session tokens, and Google Vertex AI credentials , which were transmitted to and stored in Braintrust traces, where anyone with access to the project could view them (Braintrust).",
+   "id": "an-evaluation-platforms-tracing-copied-provider-api-keys",
+   "url": "https://yorgo000.github.io/ci-sitrep/#an-evaluation-platforms-tracing-copied-provider-api-keys"
+  },
+  {
    "headline": "Five flaws in CircleCI's MCP server hand attackers the pipeline token — and 31% of last week's downloads were still vulnerable versions",
    "section": "Codebase Certification",
    "subsection": "3.3 Incidents & exposure",
@@ -5032,6 +5102,54 @@
  "whats_new": [
   {
    "date": "2026-12-11",
+   "title": "India's central bank issues its first AI guidance for finance — defined agent autonomy, a kill switch, and a non-AI channel for customers",
+   "source": "Reserve Bank of India",
+   "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "voluntary and principle-based, but the agent paragraph reads like a build specification — defined autonomy, human approval for named actions, reconstructable actions, a kill switch where warranted — and the Bank says specific regulations may follow.",
+   "sections": [
+    {
+     "label": "1.4 Regulation & enforcement",
+     "anchor": "14-regulation--enforcement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "When the gate itself fails, it fails open — the same guard lets the tool call through in every harness tested",
+   "source": "Xinhua Xiao",
+   "source_url": "https://arxiv.org/abs/2612.16477",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "four core failure modes fail open at 100% across six harnesses, identical guards swing attack success 50–62.5 points by harness, and an AgentDojo audit found 313 invalid runs whose removal reorders 10–14 of 21 models.",
+   "sections": [
+    {
+     "label": "2.4 Governance — the control pattern",
+     "anchor": "24-governance--the-control-pattern"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "An evaluation platform's tracing copied provider API keys into trace metadata — fixed in July, disclosed in December; stored keys still need rotating",
+   "source": "Braintrust",
+   "source_url": "https://github.com/braintrustdata/braintrust-sdk-python/security/advisories/GHSA-xwg7-7579-vg67",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "LiteLLM instrumentation and the Claude Agent SDK wrapper recorded provider credentials in trace metadata; only deployments passing keys as call arguments are affected, and upgrading does not remove keys already stored.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
    "title": "The top US financial-stability body backs wider AI adoption — and calls regulatory stagnation the greatest threat",
    "source": "US Treasury",
    "source_url": "https://home.treasury.gov/news/press-releases/sb0710",
@@ -6403,6 +6521,10 @@
   {
    "term": "PRA (Prudential Regulation Authority)",
    "definition": "The Bank of England's prudential regulator for banks and insurers. Co-issues UK cyber-resilience expectations with the Bank and the FCA."
+  },
+  {
+   "term": "pre-tool gate",
+   "definition": "A check that runs before an agent's tool call executes and decides whether it may run. The gate is the control the report's governance pattern puts outside the model — but a Dec 2026 study found gates that crash, time out or return no verdict fail open in every harness tested, so the gate's failure behaviour is part of the control."
   },
   {
    "term": "Product Liability Directive (PLD)",
