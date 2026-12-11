@@ -645,6 +645,8 @@ public relations.)
 regulator for banks and insurers. Co-issues UK cyber-resilience expectations
 with the Bank and the FCA.
 
+
+**pre-tool gate** — A check that runs before an agent's tool call executes and decides whether it may run. The gate is the control the report's governance pattern puts outside the model — but a Dec 2026 study found gates that crash, time out or return no verdict fail open in every harness tested, so the gate's failure behaviour is part of the control.
 **Product Liability Directive (PLD)** — Directive (EU) 2024/2853, the EU's
 revised product-liability law: from 9 Dec 2026 software and AI systems count
 as "products" under strict liability, AI providers count as manufacturers,
