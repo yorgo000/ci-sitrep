@@ -8,6 +8,8 @@ The acronyms and jargon in the CI SITREP, in plain language. In the report, dott
 vendors talk to each other and hand off work. One of the two interop standards
 the report tracks (with MCP).
 
+**AaOS** — A research operating-system kernel (Huang et al., Dec 2026) that runs an AI agent as an untrusted program beneath a root daemon deciding every effect by deterministic rules, holding irreversible effects in an outbox until commit. In its tests no attack succeeded, against 25 of 50 for an unprotected agent.
+
 **ACA (ACA Group)** — A governance, risk, and compliance firm serving financial
 services; co-runs the annual AI Benchmarking Survey with NSCP. Its 2026 survey
 is the report's US adoption baseline for asset managers and hedge funds.
@@ -23,6 +25,8 @@ for what Confluence<1> calls a CII.
 **agentic** — Of an AI system: acting autonomously toward a goal, using tools
 and making decisions, rather than only responding to prompts. Agentic AI does
 things, not just says things.
+
+**agentic chain of control** — EY's term (Dec 2026) for reported monitoring, detection and recovery capabilities across most or all of an organisation's AI agents. Only 6% of surveyed agent-using organisations reported having one; EY states it is a research construct, not an audit or assurance framework.
 
 **agentic commerce** — Buying, selling, or moving money by AI agents acting
 on a customer's behalf, without the customer executing each step. The use
@@ -349,6 +353,8 @@ Hugging Face malware. See §3.3.
 
 **GreenLight** — PyTorch's open-source rebuild of Meta's RADAR: a risk-gated system that auto-approves low-risk pull requests, but only for authors who already hold merge rights on the files; everyone else gets shadow-mode review that never becomes an approval.
 
+**GSF-Risk Framework (Genome and Social Forces)** — Check Point Research's framework (Dec 2026) for multi-agent failure: design creates Paths (shared memory, handoffs, summaries), agent behaviour supplies Pushes (copying a peer, accepting its claim unchecked), and Impact is the resulting harm. A way to reason about collective risk, not a numerical score.
+
 **guardrail** — A constraint built around an AI system to keep it inside safe
 behaviour: what it may and may not do, say, or touch. Guardrails can be rules,
 filters, or code.
@@ -542,6 +548,8 @@ patch wave" are cited in §2.5.
 
 **NCUA (National Credit Union Administration)** — The US regulator for credit
 unions. Co-issuing interagency TPRM guidance for the first time.
+
+**NemesIIS** — CVE-2026-142748 (Dec 2026), a pre-authentication remote code execution flaw in Microsoft IIS with ASP.NET Framework, found in an AI-assisted review and exploited within a day of its patch, with agentic offensive frameworks among the attackers. Patching does not retire stolen ASP.NET machine keys.
 
 **NIST (National Institute of Standards and Technology)** — The US federal
 standards agency. Its AI Risk Management Framework (AI RMF) is the most-cited
