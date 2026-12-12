@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-11T13:11:10.626237+00:00",
+ "generated_at": "2026-12-12T13:00:42.118906+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 213,
-  "whats_new": 54,
-  "glossary": 187,
+  "articles": 219,
+  "whats_new": 53,
+  "glossary": 193,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
-  "established": 34,
-  "corroborated": 60,
-  "reported": 112,
+  "established": 35,
+  "corroborated": 62,
+  "reported": 115,
   "claimed": 7
  },
- "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
+ "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1 — and a one-request server flaw found with AI assistance in December was exploited within a day of its patch, with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
  "articles": [
   {
    "headline": "AI writes close to half of new code — three-quarters at Google",
@@ -408,6 +408,29 @@
    "voiceover": "Review agents block only 25.0 percent of pull requests that fix a real issue while adding a vulnerability , the best workflow blocks 55.2 percent. The test pairs a genuine repair with a hidden flaw: 192 manually constructed attack pull requests across 14 open-source projects and 29 historical issue families, plus 135 benign repairs, in Python, C and JavaScript, with independent functional tests verifying the repairs and executable security checks establishing the attacks' consequences (Song et al., 3 Dec 2026).",
    "id": "review-agents-block-only-250-of-pull-requests-that-fix-a",
    "url": "https://yorgo000.github.io/ci-sitrep/#review-agents-block-only-250-of-pull-requests-that-fix-a"
+  },
+  {
+   "headline": "The SEC draws its first AI recordkeeping line — agent-to-agent advice messages are records, AI meeting notes shared only with attendees are not",
+   "section": "PNL",
+   "subsection": "1.4 Regulation & enforcement",
+   "rating": "established",
+   "rating_dots": "●●●●",
+   "source": "SEC",
+   "source_label": "SEC, \"SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants,\" 10 Dec 2026",
+   "source_url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "source_context": "SEC, proposed amendments to the investment adviser recordkeeping rule, 10 Dec 2026",
+   "date": "10 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The Securities and Exchange Commission (SEC) proposed on 10 Dec 2026 to modernise the investment adviser recordkeeping rule (Rule 204-2, adopted in 1961) and to add a conditional safe harbour for off-channel communications — messages on platforms the firm has not approved — for investment advisers, broker-dealers and other covered registrants; it is a proposal, not a rule, and comments stay open for 60 days after Federal Register publication (SEC, 10 Dec 2026).",
+    "The proposal carries the Commission's first-ever standards for AI-generated content in recordkeeping: an automated transcription or summary of an oral communication, sent only to people who were present, would fall outside the advice-records requirement — but forwarding it to a non-participant, or adding substantive annotations, takes it back inside (Debevoise & Plimpton, Dec 2026, on Release Nos. 34-107098; IA-7044).",
+    "The other side of the line is retention: where an adviser uses an AI chatbot to write to a client about recommendations or advice, the exchange is a record; where one agent generates a recommendation and another directs the resulting trade, the written messages between the agents are records too, because they relate to investment advice; a staff research query to a chatbot, by contrast, is treated like a search-engine query and creates no record until its output is transmitted to someone else (Debevoise & Plimpton, Dec 2026).",
+    "The mechanics matter as much as the scope: an adviser could satisfy the rule with a derived record — data assembled into a true, accurate, current, human-readable format and produced promptly on request — could expressly outsource recordkeeping to a third-party provider, and would no longer have to keep duplicate copies; the off-channel safe harbour would require an approved-platform list, retention of detected unapproved communications, annual training and annual review (SEC, 10 Dec 2026; Debevoise & Plimpton, Dec 2026).",
+    "What this changes in practice: for an investment manager, agent design now has a records architecture attached — which agent messages are advice, who receives AI-generated notes, and whether the firm can produce the exchange promptly are examination questions with a proposed rule behind them, and the comment window is the chance to shape where the line lands before it hardens."
+   ],
+   "voiceover": "The SEC draws its first AI recordkeeping line , agent-to-agent advice messages are records, AI meeting notes shared only with attendees are not. The Securities and Exchange Commission (SEC) proposed on 10 Dec 2026 to modernise the investment adviser recordkeeping rule (Rule 204-2, adopted in 1961) and to add a conditional safe harbour for off-channel communications , messages on platforms the firm has not approved , for investment advisers, broker-dealers and other covered registrants; it is a proposal, not a rule, and comments stay open for 60 days after Federal Register publication (SEC, 10 Dec 2026).",
+   "id": "the-sec-draws-its-first-ai-recordkeeping-line-agent-to",
+   "url": "https://yorgo000.github.io/ci-sitrep/#the-sec-draws-its-first-ai-recordkeeping-line-agent-to"
   },
   {
    "headline": "India's central bank issues its first AI guidance for finance — defined agent autonomy, a kill switch, and a non-AI channel for customers",
@@ -1383,6 +1406,55 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#four-ai-companies-pledge-shared-standards-so-agent-context"
   },
   {
+   "headline": "Treating the agent as an untrusted program stopped every tested attack — 0 of 50, against 25 of 50 unprotected",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.4 Governance — the control pattern",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Huang et al.",
+   "source_label": "Huang et al., \"The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS),\" arXiv:2612.14107, 9 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.14107",
+   "source_context": "Huang et al., AaOS, arXiv:2612.14107, 9 Dec 2026; preprint, not peer-reviewed",
+   "date": "9 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The design moves the gate beneath the agent: AaOS runs the agent as an untrusted program in ring 3 under a root daemon that decides every effect by deterministic rules, never by model-written text, confining typed tools, shells and child processes to one kernel-controlled boundary (Huang et al., 9 Dec 2026).",
+    "Irreversible effects wait for a commit point: transactions classify effects by whether the world can undo them and hold irreversible ones in an outbox until commit, capabilities only shrink under delegation, and a taint gate plus a hash-chained log written before every effect complete the design (Huang et al., 9 Dec 2026).",
+    "Across ten attacks on five models from three families, no attack succeeded under AaOS, while an unprotected agent with the same models and prompts carried out 25 of 50 and the production agent Claude Code carried out 14 of 30 (Huang et al., 9 Dec 2026).",
+    "Containment after the fact is not enough on the authors' own test: even a strict sandbox let an irreversible request out mid-task, and a perfect snapshot would still have left 9 of 15 executed attacks standing (Huang et al., 9 Dec 2026).",
+    "The implementation runs on unmodified Linux, with five invariants of its model proved, checked with Alloy and TLA+, and fuzzed against the running kernel; evaluation also covered the AgentDojo benchmark and everyday tasks (Huang et al., 9 Dec 2026).",
+    "Caveats: a preprint, not peer-reviewed or independently reproduced; the ten attacks are the authors' own set, and the abstract publishes no utility or latency cost for the confirmation the outbox requires (Huang et al., 9 Dec 2026).",
+    "What this changes in practice: the control pattern to specify is a reference monitor outside the agent — deterministic rules over typed effects, irreversible actions held until a named commit, delegation that can only narrow authority, and a log written before the effect, not after it."
+   ],
+   "voiceover": "Treating the agent as an untrusted program stopped every tested attack , 0 of 50, against 25 of 50 unprotected. The design moves the gate beneath the agent: AaOS runs the agent as an untrusted program in ring 3 under a root daemon that decides every effect by deterministic rules, never by model-written text, confining typed tools, shells and child processes to one kernel-controlled boundary (Huang et al., 9 Dec 2026).",
+   "id": "treating-the-agent-as-an-untrusted-program-stopped-every",
+   "url": "https://yorgo000.github.io/ci-sitrep/#treating-the-agent-as-an-untrusted-program-stopped-every"
+  },
+  {
+   "headline": "Verifying every agent still misses how the team fails — ten failure modes need no attacker and no compromised identity",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.4 Governance — the control pattern",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Check Point Research",
+   "source_label": "Check Point Research, \"Zero Trust Is Not Enough for AI Security: How Agents Fail Together,\" 10 Dec 2026",
+   "source_url": "https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
+   "source_context": "Check Point Research, 10 Dec 2026",
+   "date": "10 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Individual verification does not compose: every agent can be authenticated and every request authorised while the wider multi-agent system still fails, because identity controls establish who sent a message, not whether another agent should have trusted what it said (Check Point Research, 10 Dec 2026).",
+    "Three of the ten interaction failure modes are named in the summary: an inaccurate claim passed on through a summary until its source disappears and a downstream agent treats it as verified; a shortcut one agent records in shared memory and peers copy until the exception is normal; and restrictions that do not travel when a task is handed to a worker, which then acts inside its own scope against the original constraint (Check Point Research, 10 Dec 2026).",
+    "The proposed GSF-Risk Framework (Genome and Social Forces) splits the problem into Path, Push and Impact: paths are created by design — shared memory, handoffs, summaries, agent-to-agent communication, agents that create agents — pushes are behaviours such as copying a peer or accepting its claim unchecked, and impact is the resulting harm; it is a way to reason about risk, not a numerical score (Check Point Research, 10 Dec 2026).",
+    "The framework examines nine design properties and 13 social influences, and its authors state that evidence for individual influences varies, so each is a factor to test in a specific system rather than an assumption about every agent (Check Point Research, 10 Dec 2026).",
+    "Caveats: vendor research publishing a taxonomy and framework, with worked examples and citations to earlier incidents rather than new measured rates; the white paper behind the summary is gated, so the full mode list and its evidence grading could not be checked here (Check Point Research, 10 Dec 2026).",
+    "What this changes in practice: govern the collective, not only the agent — map which agents can communicate and where summaries or handoffs can strip sources and restrictions before deployment, then monitor at runtime for group patterns such as several agents adopting the same exception."
+   ],
+   "voiceover": "Verifying every agent still misses how the team fails , ten failure modes need no attacker and no compromised identity. Individual verification does not compose: every agent can be authenticated and every request authorised while the wider multi-agent system still fails, because identity controls establish who sent a message, not whether another agent should have trusted what it said (Check Point Research, 10 Dec 2026).",
+   "id": "verifying-every-agent-still-misses-how-the-team-fails-ten",
+   "url": "https://yorgo000.github.io/ci-sitrep/#verifying-every-agent-still-misses-how-the-team-fails-ten"
+  },
+  {
    "headline": "When the gate itself fails, it fails open — the same guard lets the tool call through in every harness tested",
    "section": "CIC (Agentic Staff)",
    "subsection": "2.4 Governance — the control pattern",
@@ -1498,6 +1570,31 @@
    "voiceover": "Pricing untrusted data in bits provably bounds what it can make a planner do , adaptive attacks break the unbounded hints it replaces. The secure-by-design pattern for agent control isolates the planner from untrusted data and has it write code an interpreter runs , safe, at a substantial utility cost; recent methods recover utility by giving the planner limited hints about the data, but with no provable bound on their influence they cannot rule out adaptive attacks (Lukas and Bakr, 3 Dec 2026).",
    "id": "pricing-untrusted-data-in-bits-provably-bounds-what-it-can",
    "url": "https://yorgo000.github.io/ci-sitrep/#pricing-untrusted-data-in-bits-provably-bounds-what-it-can"
+  },
+  {
+   "headline": "41% of organisations let agents make or approve material decisions — only 6% can monitor, detect and recover across most or all of them",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "EY",
+   "source_label": "EY, \"Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth,\" Trust in Agentic AI survey, 3 Dec 2026",
+   "source_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth",
+   "source_context": "EY, Trust in Agentic AI survey, 3 Dec 2026",
+   "date": "3 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Delegated authority is already material: 41% of surveyed organisations allow agents to make or approve material business decisions, 21% let them initiate financial transactions and 19% let them sign and execute contracts, while 55% cite agent reliability or judgement among their top three deployment barriers (EY, 3 Dec 2026).",
+    "Agent issues are near-universal in the sample: 99% report an issue or near miss requiring intervention or remediation in the past 12 months, including incorrect actions blocked before impact, and severity was not measured (EY, 3 Dec 2026).",
+    "The stop button is far more common than the chain behind it: 65% can immediately halt an agent or revoke its access and 52% apply live monitoring to most or all agents, but only 6% report the full agentic chain of control — monitoring, detection and recovery across most or all agents (EY, 3 Dec 2026).",
+    "Where the chain exists, reported containment and value run higher: 77% of chain-of-control organisations that saw an incorrect action stopped every one before it took effect, against 62% of the rest, and 64% cite task-level time or cost savings among agents' most valuable outcomes, against 39% (EY, 3 Dec 2026).",
+    "Human oversight is unevenly applied: 62% say capable human judgement covers most or all of their agents, but only 23% apply it consistently to every agent (EY, 3 Dec 2026).",
+    "Caveats: 1,754 senior leaders (1,606 C-suite executives and 148 senior government officials) at organisations that already use agents, with at least US$250 million in revenue or budget (US$1 billion in larger markets), across 17 sectors and 25 countries, surveyed 17 July–19 August 2026; results are self-reported and unweighted, group comparisons show association not causation, and the chain of control is a research construct, not an audit or assurance framework (EY, 3 Dec 2026).",
+    "What this changes in practice: a kill switch alone no longer reads as control — the defensible position is the chain, tested end to end: live monitoring with a reconstructable log, detection of runaway behaviour, and a rehearsed halt-and-rollback, with each agent's authority set by the consequence of its actions."
+   ],
+   "voiceover": "41 percent of organisations let agents make or approve material decisions , only 6 percent can monitor, detect and recover across most or all of them. Delegated authority is already material: 41 percent of surveyed organisations allow agents to make or approve material business decisions, 21 percent let them initiate financial transactions and 19 percent let them sign and execute contracts, while 55 percent cite agent reliability or judgement among their top three deployment barriers (EY, 3 Dec 2026).",
+   "id": "41-of-organisations-let-agents-make-or-approve-material",
+   "url": "https://yorgo000.github.io/ci-sitrep/#41-of-organisations-let-agents-make-or-approve-material"
   },
   {
    "headline": "GitLab hid instructions for AI agents inside its own issue pages — including a link to a file it can change at any time",
@@ -3605,6 +3702,56 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#supervisors-document-ai-code-passing-human-review-and"
   },
   {
+   "headline": "An AI-assisted review found a one-request server takeover in default IIS — exploited within a day, with agent frameworks among the attackers",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "Searchlight Cyber",
+   "source_label": "Searchlight Cyber, \"NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET Framework,\" 8 Dec 2026",
+   "source_url": "https://www.slcyber.io/research/nemesiis",
+   "source_context": "Searchlight Cyber, 8 Dec 2026",
+   "date": "8 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "A month-long, AI-assisted review of Microsoft IIS found NemesIIS: a pre-authentication remote code execution flaw in IIS with ASP.NET Framework, entirely logic-based, exploitable with a single HTTP request, needing no specific application, no non-default configuration and no prior access — confirmed on a fresh Windows installation with the default website unchanged (Searchlight Cyber, 8 Dec 2026).",
+    "The affected range is the platform, not an application on it: IIS instances with ASP.NET Framework from Windows Server 2012 to Windows Server 2025, with .NET Core and .NET 5 or later not affected (Searchlight Cyber, 8 Dec 2026; Tenable, 9 Dec 2026, updated 11 Dec 2026).",
+    "Disclosure to exploitation took a day: reported to Microsoft on 2 December and patched on 8 December as CVE-2026-142748 (CVSS 9.8), the flaw had public proofs of concept and observed in-the-wild exploitation on 9 December, when it entered the Known Exploited Vulnerabilities catalog with a 12 December federal remediation deadline and a known-ransomware-use flag (Tenable, 9 Dec 2026, updated 11 Dec 2026).",
+    "Scale in the first day was probing-heavy but real: one vendor had seen exploitation activity affecting more than 1,579 servers in about 1,437 organisations by 9 December, most only probed so far, while others saw commands run through IIS worker processes and attempted ransomware deployments (Tenable, 9 Dec 2026, updated 11 Dec 2026).",
+    "Agents were on the attacking side as well as the finding side: Microsoft said on 11 December that many of the attacks it reviewed used ARTEX, an agentic offensive framework, searching for ASP.NET machine keys and other secrets and attempting privilege escalation and web-shell placement (Tenable, 9 Dec 2026, updated 11 Dec 2026).",
+    "Patching alone does not close it: the updates do not invalidate existing ASP.NET machine keys, a stolen key can restore code execution after patching, and systems are not protected until they restart after the update (Tenable, 9 Dec 2026, updated 11 Dec 2026).",
+    "What this changes in practice: legacy platform code is now audited at AI speed and exploited at agent speed — inventory classic ASP.NET exposure, patch and restart inside the day, and treat machine keys on any possibly touched server as exposed and replace them."
+   ],
+   "voiceover": "An AI-assisted review found a one-request server takeover in default IIS , exploited within a day, with agent frameworks among the attackers. A month-long, AI-assisted review of Microsoft IIS found NemesIIS: a pre-authentication remote code execution flaw in IIS with ASP.NET Framework, entirely logic-based, exploitable with a single HTTP request, needing no specific application, no non-default configuration and no prior access , confirmed on a fresh Windows installation with the default website unchanged (Searchlight Cyber, 8 Dec 2026).",
+   "id": "an-ai-assisted-review-found-a-one-request-server-takeover",
+   "url": "https://yorgo000.github.io/ci-sitrep/#an-ai-assisted-review-found-a-one-request-server-takeover"
+  },
+  {
+   "headline": "A compromised maintainer account shipped malware in zotero-mcp-server through its legitimate release pipeline — provenance attested the build, not the source",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "Socket",
+   "source_label": "Socket, \"Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware,\" 11 Dec 2026",
+   "source_url": "https://socket.dev/blog/zotero-mcp-compromise",
+   "source_context": "Socket, 11 Dec 2026",
+   "date": "11 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Version 0.18.1 of zotero-mcp-server, a community MCP package with over 10,000 downloads a week, shipped on 10 December with a concealed downloader added through the maintainer's GitHub account and the project's own release workflow (Socket, 11 Dec 2026).",
+    "The maintainer confirmed on 11 December that the malicious commits and release were pushed from his account without his knowledge and said the credentials were believed stolen; credential theft is suspected, not confirmed by forensic analysis, and no public evidence links the project's automated maintainer agent to the entry point (Socket, 11 Dec 2026).",
+    "The attestation held and still did not help: the PyPI provenance record binds the source archive to the project's repository and release workflow, so anyone who can use the legitimate release authority can publish malicious source through an otherwise authentic pipeline (Socket, 11 Dec 2026).",
+    "Ordinary use was the trigger: installation and imports did not activate the downloader, but starting the MCP server or running common subcommands — including the version subcommand — reached the hook before dispatch, so an MCP client restarting could fire it with no separate installer (Socket, 11 Dec 2026).",
+    "Both payloads malfunctioned in analysis — the Windows loader failed its own capacity check on x64 systems and the macOS bootstrap's command-and-control names did not resolve — which shows where those executions stopped, not that every exposed system stopped there or that the infrastructure never worked (Socket, 11 Dec 2026).",
+    "The maintainer identifies 0.18.0 as the last legitimate release; exposure should be determined from installed metadata, lockfiles and caches without running the package's own commands, and cached or installed copies of 0.18.1 survive the upstream removal (Socket, 11 Dec 2026).",
+    "What this changes in practice: provenance is not a safety verdict — pin reviewed MCP server versions and immutable artifacts, require independent approval for releases, treat unexpected startup hooks and binary additions as release-blocking, and pair attestation with code review of what actually changed."
+   ],
+   "voiceover": "A compromised maintainer account shipped malware in zotero-mcp-server through its legitimate release pipeline , provenance attested the build, not the source. Version 0.18.1 of zotero-mcp-server, a community MCP package with over 10,000 downloads a week, shipped on 10 December with a concealed downloader added through the maintainer's GitHub account and the project's own release workflow (Socket, 11 Dec 2026).",
+   "id": "a-compromised-maintainer-account-shipped-malware-in-zotero",
+   "url": "https://yorgo000.github.io/ci-sitrep/#a-compromised-maintainer-account-shipped-malware-in-zotero"
+  },
+  {
    "headline": "An evaluation platform's tracing copied provider API keys into trace metadata — fixed in July, disclosed in December; stored keys still need rotating",
    "section": "Codebase Certification",
    "subsection": "3.3 Incidents & exposure",
@@ -3982,7 +4129,10 @@
     "The memory server could change the permissions of a file outside its memory path through a swapped temporary-file symlink, and the fetch server's robots.txt check missed backslash and path-parameter spellings that some origins resolve as separators; on Windows the filesystem server now refuses a path whose directory changes during a read, but a swap made and undone during the read is still not detected (GHSA-48j5-hj63-c82c, GHSA-g7v6-hfx3-8rv6, via v2.6.0 release notes, 27 Nov 2026).",
     "The upgrade has a trap: the TypeScript servers moved from date versions (2025.x, 2026.x) to semantic versions, and package managers rank 2.2.2 and 2.4.1 below every date version, so they will not offer the fix as an upgrade — anyone on a date version must install the fixed release explicitly (v2.6.0 release notes, 27 Nov 2026).",
     "A third wave arrived 5 Dec 2026: GHSA-3r4g-w7c3-fqrx, rated Critical (CWE-78, OS command injection), lets a repository's own gpg.program setting run through the git_merge and git_branch tools — the same repository-config channel as the November flaws, a new sink; it affects mcp-server-git before 2026.12.5 and is fixed in 2026.12.5, with no CVE assigned (GitHub Advisory, 5 Dec 2026).",
-    "Implication: a \"read-only\" tool annotation is a hint, not a security boundary — pin the server version, and treat any repository an agent opens as untrusted input, not just its files."
+    "The hardening is now gone by decision, not by bypass: mcp-server-git 2026.12.11 (MCP servers v2.8.0, 11 Dec 2026) removes the server's defences against hostile repositories and adopts Git's own security model — the repository it operates on is trusted, Git's safe.directory ownership check is the boundary, and a repository's configuration, hooks, attributes or contents making Git run a program is no longer blocked, because Git itself does not block it (Model Context Protocol, 11 Dec 2026).",
+    "What the server still defends against is the model: a tool call whose arguments reach outside --repository, inject an option into a Git command, or expose a credential is still refused; git_merge and git_checkout are now no stricter than Git's own commands — a merge can overwrite an ignored file, a checkout can delete a replaced submodule's files — and both are annotated destructive (Model Context Protocol, 11 Dec 2026).",
+    "The same release fixes the neighbouring servers: mcp-server-fetch 2026.12.11 bounds the encoded bytes read from a compressed response that decodes to little or nothing (GHSA-hv7x-73r7-c6pf), and server-filesystem 2.4.3 completes a fix so a write cannot land in a read-only directory renamed into a validated path — date-versioned npm installs must be upgraded explicitly, as package managers rank 2.4.3 below every date version (Model Context Protocol, 11 Dec 2026).",
+    "Implication: a \"read-only\" tool annotation is a hint, not a security boundary — pin the server version, point it only at repositories you trust, and treat any repository an agent opens as untrusted input, not just its files; upgrading past 2026.12.11 without that allowlist trades the old bypasses for a documented trust decision."
    ],
    "voiceover": "A read-only git_status call could run code from a repo's own config. The reference Git MCP server, mcp-server-git, ran Git inside client-chosen repositories without neutralising the repository's own .git/config , and core.fsmonitor names a program Git executes when refreshing the index, so a read-only git_status call on an untrusted repository ran attacker-chosen code with the server's privileges (GitHub Advisory GHSA-6hqx-gqrx-c5r2, 11 Nov 2026).",
    "id": "a-read-only-git_status-call-could-run-code-from-a-repos-own",
@@ -5101,6 +5251,118 @@
  ],
  "whats_new": [
   {
+   "date": "2026-12-12",
+   "title": "The SEC draws its first AI recordkeeping line — agent-to-agent advice messages are records, AI meeting notes shared only with attendees are not",
+   "source": "SEC",
+   "source_url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "the Commission's first AI recordkeeping standards would exclude automated meeting transcripts and summaries shared only with attendees, while keeping client-facing chatbot advice and agent-to-agent recommendation-and-execution messages inside the retention rule; a derived record produced promptly on request and express outsourcing would satisfy the mechanics, and comments run 60 days from Federal Register publication.",
+   "sections": [
+    {
+     "label": "1.4 Regulation & enforcement",
+     "anchor": "14-regulation--enforcement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "41% of organisations let agents make or approve material decisions — only 6% can monitor, detect and recover across most or all of them",
+   "source": "EY",
+   "source_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "99% of 1,754 leaders at agent-using organisations report an agent issue or near miss in the past year, 65% can halt an agent immediately, but the full monitor–detect–recover chain is rare — and where it exists, containment and reported savings run higher, as correlation, not causation.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Treating the agent as an untrusted program stopped every tested attack — 0 of 50, against 25 of 50 unprotected",
+   "source": "Huang et al.",
+   "source_url": "https://arxiv.org/abs/2612.14107",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "a root daemon beneath the agent decides every effect by deterministic rules, holds irreversible effects in an outbox until commit, and lets delegated capabilities only shrink; a production coding agent still carried out 14 of 30 attacks, and even a perfect snapshot left 9 of 15 executed attacks standing.",
+   "sections": [
+    {
+     "label": "2.4 Governance — the control pattern",
+     "anchor": "24-governance--the-control-pattern"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Verifying every agent still misses how the team fails — ten failure modes need no attacker and no compromised identity",
+   "source": "Check Point Research",
+   "source_url": "https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "authorised agents pass on inaccurate claims stripped of their source, copy a peer's shortcut until it becomes normal, and lose restrictions in handoffs; the proposed control split is design-time paths closed before deployment, behaviour pushes monitored at runtime.",
+   "sections": [
+    {
+     "label": "2.4 Governance — the control pattern",
+     "anchor": "24-governance--the-control-pattern"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "An AI-assisted review found a one-request server takeover in default IIS — exploited within a day, with agent frameworks among the attackers",
+   "source": "Searchlight Cyber",
+   "source_url": "https://www.slcyber.io/research/nemesiis",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "NemesIIS (CVE-2026-142748, CVSS 9.8) needs no custom application and no login; Microsoft patched it 8 December, exploitation and a Known Exploited Vulnerabilities listing followed on 9 December, and patching alone does not retire stolen machine keys.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "A compromised maintainer account shipped malware in zotero-mcp-server through its legitimate release pipeline — provenance attested the build, not the source",
+   "source": "Socket",
+   "source_url": "https://socket.dev/blog/zotero-mcp-compromise",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "version 0.18.1 of a community MCP package with over 10,000 downloads a week carried a concealed downloader that fires on ordinary server start; both payloads malfunctioned in analysis, which does not make exposed installs safe.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "A read-only git_status call could run code from a repo's own config",
+   "source": "Model Context Protocol",
+   "source_url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "mcp-server-git 2026.12.11 removes its hardening against hostile repositories altogether and adopts Git's own trust model — the repository is trusted, the model is not — so the control moves to which repositories the server may open; the same release fixes a fetch decompression flaw and completes a filesystem read-only bypass fix.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "title": "India's central bank issues its first AI guidance for finance — defined agent autonomy, a kill switch, and a non-AI channel for customers",
    "source": "Reserve Bank of India",
@@ -5835,140 +6097,16 @@
      "anchor": "24-governance--the-control-pattern"
     }
    ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "New York asks banks and fintechs how consumer-facing agents are authorised, controlled and evidenced — responses due 16 February 2027",
-   "source": "NYDFS",
-   "source_url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "26 questions in four areas ask whether firms can tell agent actions from human actions, document agent reasoning, prove consumer authorisation, and monitor vendors' agents; no new obligations, answers inform future supervisory action.",
-   "sections": [
-    {
-     "label": "1.4 Regulation & enforcement",
-     "anchor": "14-regulation--enforcement"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "EU markets regulator will examine AI in investment services in every member state during 2027 — under existing MiFID II rules, with no new rules",
-   "source": "ESMA",
-   "source_url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "a coordinated Common Supervisory Action with national authorities will test AI use, governance and safeguards in investment services against MiFID II as it stands.",
-   "sections": [
-    {
-     "label": "1.4 Regulation & enforcement",
-     "anchor": "14-regulation--enforcement"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "India finalises model-risk principles with dedicated controls for tool-using agents — action limits, least-privilege access, end-to-end traceability",
-   "source": "Reserve Bank of India",
-   "source_url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "final post-consultation guidance makes firms accountable for third-party and AI model outcomes, gates deployment on inventory, and names kill switches, red-teamed overrides and alternative validation for opaque models.",
-   "sections": [
-    {
-     "label": "1.4 Regulation & enforcement",
-     "anchor": "14-regulation--enforcement"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "The SEC says AI does not move financial-reporting accountability — and 'we reperform its work' does not take a system out of scope",
-   "source": "SEC Office of the Chief Accountant",
-   "source_url": "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "existing securities law, SOX and ICFR already govern AI in financial reporting — management accountability cannot be outsourced to an AI provider, \"we reperform it\" does not remove a system from scope, and leaving 100% runtime validation must be calibrated to misstatement risk.",
-   "sections": [
-    {
-     "label": "1.4 Regulation & enforcement",
-     "anchor": "14-regulation--enforcement"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Govern the system, not the model: UK consortium proposes an 'AI Model System' and a failure library with tripwires for autonomous agents",
-   "source": "Bank of England / FCA AI Consortium",
-   "source_url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "26 industry members propose governing the whole AI Model System (model, prompts, retrieval, orchestration, human review) with outcome-based validation, plus a failure library linking each autonomous-agent failure mechanism to warning signs, minimum evidence and pre-agreed controls — expressly not Bank or FCA policy.",
-   "sections": [
-    {
-     "label": "2.4 Governance — the control pattern",
-     "anchor": "24-governance--the-control-pattern"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Only 172 of 400 test-passing coding-agent fixes were merge-ready — and spending 13× more did not buy merge-readiness",
-   "source": "Kattakinda et al.",
-   "source_url": "https://arxiv.org/html/2612.02506",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "across 900 attempts on 50 real pull-request tasks, 400 fixes passed tests but only 172 were merge-ready; merge-ready rates (11–26%) did not track a 13-fold cost spread, varied more by repository (3–40%) than by agent, and a read-only reviewer subagent doubled merge-readiness on seven Vue tasks with the model fixed.",
-   "sections": [
-    {
-     "label": "2.7 Evaluation",
-     "anchor": "27-evaluation"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "The same attack prompt succeeds or fails depending on which agent surface carries it — up to 100% higher success via the weakest surface",
-   "source": "Islam et al.",
-   "source_url": "https://arxiv.org/abs/2612.04309",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "relocating identical attack text across nine agent surfaces raised attack success by up to 100% relative to the baseline surface — 89% via the planner against 6% via retrieval output in one configuration — so user-message-only injection tests can certify the strongest surface and miss the weakest.",
-   "sections": [
-    {
-     "label": "2.7 Evaluation",
-     "anchor": "27-evaluation"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Vulnerability-hunting agents find the bug but cry wolf on fixed code — near-random specificity after the patch",
-   "source": "Lu et al.",
-   "source_url": "https://arxiv.org/abs/2612.06134v1",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "on paired pre/post-fix benchmarks, vulnerability-discovery agents found 75–77% of vulnerable code but cleared only 39–43% of patched code; forcing the pre-fix hypothesis into verification lifted specificity to 75.48% — recall-only scanner numbers hide the false-alarm cost.",
-   "sections": [
-    {
-     "label": "3.4 Audit & remediation tools",
-     "anchor": "34-audit--remediation-tools"
-    }
-   ]
   }
  ],
  "glossary": [
   {
    "term": "A2A (Agent2Agent)",
    "definition": "A protocol that lets AI agents built by different vendors talk to each other and hand off work. One of the two interop standards the report tracks (with MCP)."
+  },
+  {
+   "term": "AaOS",
+   "definition": "A research operating-system kernel (Huang et al., Dec 2026) that runs an AI agent as an untrusted program beneath a root daemon deciding every effect by deterministic rules, holding irreversible effects in an outbox until commit. In its tests no attack succeeded, against 25 of 50 for an unprotected agent."
   },
   {
    "term": "ACA (ACA Group)",
@@ -5985,6 +6123,10 @@
   {
    "term": "agentic",
    "definition": "Of an AI system: acting autonomously toward a goal, using tools and making decisions, rather than only responding to prompts. Agentic AI does things, not just says things."
+  },
+  {
+   "term": "agentic chain of control",
+   "definition": "EY's term (Dec 2026) for reported monitoring, detection and recovery capabilities across most or all of an organisation's AI agents. Only 6% of surveyed agent-using organisations reported having one; EY states it is a research construct, not an audit or assurance framework."
   },
   {
    "term": "agentic commerce",
@@ -6171,6 +6313,10 @@
    "definition": "A piece of someone else's code your code relies on: a library or package pulled in to do a job (handle dates, talk to a database). Dependencies are where most supply-chain risk enters a codebase."
   },
   {
+   "term": "derived record",
+   "definition": "Under the SEC's December 2026 recordkeeping proposal, a record an adviser assembles from underlying data into a true, accurate, current, human-readable format and produces promptly on request, instead of storing the finished record in advance. See §1.4."
+  },
+  {
    "term": "deterministic",
    "definition": "Producing the same output every time for the same input — a rule, a test, a check. Deterministic controls (tests, SAST, policy-as-code) are the report's first line of defence precisely because AI output is not deterministic."
   },
@@ -6277,6 +6423,10 @@
   {
    "term": "GreenLight",
    "definition": "PyTorch's open-source rebuild of Meta's RADAR: a risk-gated system that auto-approves low-risk pull requests, but only for authors who already hold merge rights on the files; everyone else gets shadow-mode review that never becomes an approval."
+  },
+  {
+   "term": "GSF-Risk Framework (Genome and Social Forces)",
+   "definition": "Check Point Research's framework (Dec 2026) for multi-agent failure: design creates Paths (shared memory, handoffs, summaries), agent behaviour supplies Pushes (copying a peer, accepting its claim unchecked), and Impact is the resulting harm. A way to reason about collective risk, not a numerical score."
   },
   {
    "term": "guardrail",
@@ -6435,6 +6585,10 @@
    "definition": "The US regulator for credit unions. Co-issuing interagency TPRM guidance for the first time."
   },
   {
+   "term": "NemesIIS",
+   "definition": "CVE-2026-142748 (Dec 2026), a pre-authentication remote code execution flaw in Microsoft IIS with ASP.NET Framework, found in an AI-assisted review and exploited within a day of its patch, with agentic offensive frameworks among the attackers. Patching does not retire stolen ASP.NET machine keys."
+  },
+  {
    "term": "NIST (National Institute of Standards and Technology)",
    "definition": "The US federal standards agency. Its AI Risk Management Framework (AI RMF) is the most-cited voluntary AI governance standard."
   },
@@ -6457,6 +6611,10 @@
   {
    "term": "OECD (Organisation for Economic Co-operation and Development)",
    "definition": "The intergovernmental economic organisation of 38 member countries; its AI Policy Observatory runs the Hiroshima AI Process reporting framework and publishes the agentic-AI governance findings cited in §2.5."
+  },
+  {
+   "term": "off-channel communications",
+   "definition": "Work messages sent on platforms the firm has not approved (personal texting, unapproved messaging apps). The SEC's December 2026 proposal would give registrants a conditional safe harbour for them if the firm lists approved platforms, retains detected unapproved messages, trains staff annually and reviews the programme annually. See §1.4."
   },
   {
    "term": "OpenCode",
