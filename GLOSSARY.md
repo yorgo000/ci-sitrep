@@ -235,6 +235,8 @@ the database read the same string differently.
 or package pulled in to do a job (handle dates, talk to a database).
 Dependencies are where most supply-chain risk enters a codebase.
 
+**derived record** — Under the SEC's December 2026 recordkeeping proposal, a record an adviser assembles from underlying data into a true, accurate, current, human-readable format and produces promptly on request, instead of storing the finished record in advance. See §1.4.
+
 **deterministic** — Producing the same output every time for the same input — a
 rule, a test, a check. Deterministic controls (tests, SAST, policy-as-code) are
 the report's first line of defence precisely because AI output is not
@@ -577,6 +579,8 @@ generative and agentic AI.
 intergovernmental economic organisation of 38 member countries; its AI
 Policy Observatory runs the Hiroshima AI Process reporting framework and
 publishes the agentic-AI governance findings cited in §2.5.
+
+**off-channel communications** — Work messages sent on platforms the firm has not approved (personal texting, unapproved messaging apps). The SEC's December 2026 proposal would give registrants a conditional safe harbour for them if the firm lists approved platforms, retains detected unapproved messages, trains staff annually and reviews the programme annually. See §1.4.
 
 **OpenCode** — A free, open-source AI coding agent that connects to 200+
 model providers. In November 2026 an attacker pointed it at a major
