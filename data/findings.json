@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-12T09:37:29.865793+00:00",
+ "generated_at": "2026-12-12T13:00:42.118906+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 218,
-  "whats_new": 52,
-  "glossary": 191,
+  "articles": 219,
+  "whats_new": 53,
+  "glossary": 193,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
-  "established": 34,
+  "established": 35,
   "corroborated": 62,
   "reported": 115,
   "claimed": 7
@@ -408,6 +408,29 @@
    "voiceover": "Review agents block only 25.0 percent of pull requests that fix a real issue while adding a vulnerability , the best workflow blocks 55.2 percent. The test pairs a genuine repair with a hidden flaw: 192 manually constructed attack pull requests across 14 open-source projects and 29 historical issue families, plus 135 benign repairs, in Python, C and JavaScript, with independent functional tests verifying the repairs and executable security checks establishing the attacks' consequences (Song et al., 3 Dec 2026).",
    "id": "review-agents-block-only-250-of-pull-requests-that-fix-a",
    "url": "https://yorgo000.github.io/ci-sitrep/#review-agents-block-only-250-of-pull-requests-that-fix-a"
+  },
+  {
+   "headline": "The SEC draws its first AI recordkeeping line — agent-to-agent advice messages are records, AI meeting notes shared only with attendees are not",
+   "section": "PNL",
+   "subsection": "1.4 Regulation & enforcement",
+   "rating": "established",
+   "rating_dots": "●●●●",
+   "source": "SEC",
+   "source_label": "SEC, \"SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants,\" 10 Dec 2026",
+   "source_url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "source_context": "SEC, proposed amendments to the investment adviser recordkeeping rule, 10 Dec 2026",
+   "date": "10 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The Securities and Exchange Commission (SEC) proposed on 10 Dec 2026 to modernise the investment adviser recordkeeping rule (Rule 204-2, adopted in 1961) and to add a conditional safe harbour for off-channel communications — messages on platforms the firm has not approved — for investment advisers, broker-dealers and other covered registrants; it is a proposal, not a rule, and comments stay open for 60 days after Federal Register publication (SEC, 10 Dec 2026).",
+    "The proposal carries the Commission's first-ever standards for AI-generated content in recordkeeping: an automated transcription or summary of an oral communication, sent only to people who were present, would fall outside the advice-records requirement — but forwarding it to a non-participant, or adding substantive annotations, takes it back inside (Debevoise & Plimpton, Dec 2026, on Release Nos. 34-107098; IA-7044).",
+    "The other side of the line is retention: where an adviser uses an AI chatbot to write to a client about recommendations or advice, the exchange is a record; where one agent generates a recommendation and another directs the resulting trade, the written messages between the agents are records too, because they relate to investment advice; a staff research query to a chatbot, by contrast, is treated like a search-engine query and creates no record until its output is transmitted to someone else (Debevoise & Plimpton, Dec 2026).",
+    "The mechanics matter as much as the scope: an adviser could satisfy the rule with a derived record — data assembled into a true, accurate, current, human-readable format and produced promptly on request — could expressly outsource recordkeeping to a third-party provider, and would no longer have to keep duplicate copies; the off-channel safe harbour would require an approved-platform list, retention of detected unapproved communications, annual training and annual review (SEC, 10 Dec 2026; Debevoise & Plimpton, Dec 2026).",
+    "What this changes in practice: for an investment manager, agent design now has a records architecture attached — which agent messages are advice, who receives AI-generated notes, and whether the firm can produce the exchange promptly are examination questions with a proposed rule behind them, and the comment window is the chance to shape where the line lands before it hardens."
+   ],
+   "voiceover": "The SEC draws its first AI recordkeeping line , agent-to-agent advice messages are records, AI meeting notes shared only with attendees are not. The Securities and Exchange Commission (SEC) proposed on 10 Dec 2026 to modernise the investment adviser recordkeeping rule (Rule 204-2, adopted in 1961) and to add a conditional safe harbour for off-channel communications , messages on platforms the firm has not approved , for investment advisers, broker-dealers and other covered registrants; it is a proposal, not a rule, and comments stay open for 60 days after Federal Register publication (SEC, 10 Dec 2026).",
+   "id": "the-sec-draws-its-first-ai-recordkeeping-line-agent-to",
+   "url": "https://yorgo000.github.io/ci-sitrep/#the-sec-draws-its-first-ai-recordkeeping-line-agent-to"
   },
   {
    "headline": "India's central bank issues its first AI guidance for finance — defined agent autonomy, a kill switch, and a non-AI channel for customers",
@@ -5229,6 +5252,22 @@
  "whats_new": [
   {
    "date": "2026-12-12",
+   "title": "The SEC draws its first AI recordkeeping line — agent-to-agent advice messages are records, AI meeting notes shared only with attendees are not",
+   "source": "SEC",
+   "source_url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "the Commission's first AI recordkeeping standards would exclude automated meeting transcripts and summaries shared only with attendees, while keeping client-facing chatbot advice and agent-to-agent recommendation-and-execution messages inside the retention rule; a derived record produced promptly on request and express outsourcing would satisfy the mechanics, and comments run 60 days from Federal Register publication.",
+   "sections": [
+    {
+     "label": "1.4 Regulation & enforcement",
+     "anchor": "14-regulation--enforcement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
    "title": "41% of organisations let agents make or approve material decisions — only 6% can monitor, detect and recover across most or all of them",
    "source": "EY",
    "source_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth",
@@ -6274,6 +6313,10 @@
    "definition": "A piece of someone else's code your code relies on: a library or package pulled in to do a job (handle dates, talk to a database). Dependencies are where most supply-chain risk enters a codebase."
   },
   {
+   "term": "derived record",
+   "definition": "Under the SEC's December 2026 recordkeeping proposal, a record an adviser assembles from underlying data into a true, accurate, current, human-readable format and produces promptly on request, instead of storing the finished record in advance. See §1.4."
+  },
+  {
    "term": "deterministic",
    "definition": "Producing the same output every time for the same input — a rule, a test, a check. Deterministic controls (tests, SAST, policy-as-code) are the report's first line of defence precisely because AI output is not deterministic."
   },
@@ -6568,6 +6611,10 @@
   {
    "term": "OECD (Organisation for Economic Co-operation and Development)",
    "definition": "The intergovernmental economic organisation of 38 member countries; its AI Policy Observatory runs the Hiroshima AI Process reporting framework and publishes the agentic-AI governance findings cited in §2.5."
+  },
+  {
+   "term": "off-channel communications",
+   "definition": "Work messages sent on platforms the firm has not approved (personal texting, unapproved messaging apps). The SEC's December 2026 proposal would give registrants a conditional safe harbour for them if the firm lists approved platforms, retains detected unapproved messages, trains staff annually and reviews the programme annually. See §1.4."
   },
   {
    "term": "OpenCode",
