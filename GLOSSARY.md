@@ -250,6 +250,12 @@ watching.
 new office inside New York's Department of Financial Services that implements
 the RAISE Act and oversees large frontier AI developers.
 
+**DNS rebinding** — An attack where a website the user visits makes the
+browser send requests to a server on the user's own machine or network,
+so a local service that trusts loopback addresses answers a stranger's
+page. The defence is checking the Host and Origin of each request, not
+trusting the address it arrived on. See §3.3.
+
 **Dogwood** — AWS's open-source policy language for governing agent actions.
 Uses Cedar's syntax and adds temporal operators, so a rule can depend on
 what the agent has already done — its order, count, or timing. The policy
@@ -612,6 +618,11 @@ November 2026 study tested four orchestration frameworks against it and found
 every one vulnerable in its default setup.
 
 ## P
+
+**package shadowing** — A malicious package that installs its files under
+the import name of a genuine library, so code that imports the real
+library loads the attacker's copy instead. The distribution name differs;
+the name the code actually loads collides on purpose. See §3.3.
 
 **PairVuln** — Paired pre/post-fix vulnerability benchmarks (Lu et al., arXiv:2612.06134, Dec 2026): commit pairs before and after a security fix, used to measure both recall on vulnerable code and specificity on patched code. End-to-end agents scored 75–77% recall but only 39–43% specificity.
 
