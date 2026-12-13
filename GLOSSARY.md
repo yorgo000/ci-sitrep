@@ -636,6 +636,8 @@ with the agent.
 attack a system the way a real attacker would, to find the holes before
 criminals do.
 
+**Persistent mode** — A model run that keeps working one request for hours, up to 24 in OpenAI's December 2026 version, instead of stopping after a single pass. The persistence is trained in, and the same trait raised warning-override rates in the vendor's own tests (see §2.7).
+
 **PKCE (Proof Key for Code Exchange)** — An OAuth safeguard that ties an authorization code to a verifier held by the client that started the flow, so an intercepted code cannot be redeemed by someone else. It does not stop the party who started the flow — which is why it did not prevent the MCP OAuth takeovers in §2.5.
 
 **PNL (profit and loss)** — The first section of CI SITREP: adoption,
@@ -836,6 +838,8 @@ vulnerabilities" finding.
 the firms whose software, data, or services you depend on. The proposed
 interagency guidance would rewrite the US rules for it; comments close 16 Dec
 2026.
+
+**Tragedy of the commons** — A shared resource drained because each user gains privately while the cost is shared: agent teams exhausting a shared API rate limit are the December 2026 instance (see §2.4). Named by Hardin (1968); Ostrom's work on governing commons is the usual source of fixes.
 
 **trusted publishing** — Publishing a package with a short-lived identity
 token from the CI platform (an OIDC token) instead of a long-lived API key —
