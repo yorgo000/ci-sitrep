@@ -55,6 +55,9 @@
 .tools-drawer{top:var(--qa-banner-h,0px);height:calc(100vh - var(--qa-banner-h,0px));height:calc(100dvh - var(--qa-banner-h,0px))}
 @media (max-width:900px){nav.sidebar{top:var(--qa-banner-h,0px);height:calc(100vh - var(--qa-banner-h,0px));height:calc(100dvh - var(--qa-banner-h,0px))}}
 </style>
+<script src="https://eu-assets.i.posthog.com/static/array.js" crossorigin="anonymous"></script>
+<script>/* PostHog trial — QA ONLY (Yorgo, 2026-12-06). Never on prod. Skipped when the self-ignore flag is set (localStorage ci-sitrep-self-ignore). */
+(function(){var ig=false;try{ig=!!window.localStorage.getItem("ci-sitrep-self-ignore");}catch(e){}if(!ig&&window.posthog){posthog.init("phc_msLJq8zuXPpaPQL3XTbAVNXNmXAZtY9BRTPquoCcAeat",{api_host:"https://eu.i.posthog.com",defaults:"2026-08-30",disable_session_recording:true});}})();</script>
 </head>
 <body>
 <div id="qa-banner" style="position:static;background:#b3543f;color:#fff;font:600 15px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center">QA &mdash; review copy, not the live report &middot; <a href="../index.html" style="color:#fff;text-decoration:underline">live report &rarr;</a></div>
