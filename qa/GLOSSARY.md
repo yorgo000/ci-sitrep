@@ -109,6 +109,8 @@ instructions succeeded in 34.9% of realistic enterprise workflows.
 
 **BOD (Binding Operational Directive)** — A directive from CISA compelling federal civilian agencies to act on a cybersecurity requirement by a set date — for example, remediating a vulnerability listed in the Known Exploited Vulnerabilities catalog.
 
+**bug bounty** — A programme that pays outside researchers for vulnerabilities they find and report through coordinated disclosure. AI-assisted hunting has roughly doubled submission volume at the largest programmes, so the binding cost is now triage: separating reproducible findings from unverified or theoretical reports.
+
 ## C
 
 **Cairn** — An open-source AI penetration-testing framework that hands an
