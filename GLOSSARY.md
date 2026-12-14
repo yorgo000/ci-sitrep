@@ -96,6 +96,8 @@ evaluators at large frontier developers, 24-hour critical-incident
 reporting, and state emergency orders that can suspend a model's training,
 use or release. Introduced, not law.
 
+**asymmetric approval cascade** — Google Cloud's term (Dec 2026) for a second reviewer agent questioning almost none of the first reviewer's approvals and blocking none of its missed attacks, because both models are trained to agree. A disagreeable second seat and mixing model families reduced it in their trials. See §2.7.
+
 **Attack success rate (ASR)** — The share of test cases in which an attack
 achieves its goal against an agent — the headline metric of agent
 prompt-injection benchmarks such as FrontierBreach, where hidden
@@ -162,6 +164,8 @@ field's word is "agent". Formerly CIA.
 **circuit breaker** — A control that stops an agent (or a system) automatically
 when something looks wrong — too many errors, unusual volume, an action outside
 its mandate — and holds it for human review. Named after the electrical device.
+
+**CLAIM Act (Clear Liability for Artificial Intelligence Misconduct Act)** — A bicameral US bill introduced 9 Dec 2026 that would hold a developer liable where an AI system injures a third party through conduct that would be negligence, an intentional tort or a crime if a person did it, with a federal cause of action and no preemption of state law. Introduced, not law. See §1.4.
 
 **Claude Approvals** — The Claude Ship agent that approves routine pull
 requests under an approval policy the team writes as a file in the repository
@@ -282,6 +286,8 @@ runs small, sandboxed programs at set points inside the kernel, letting a
 tool observe or block system activity without changing kernel code or
 restarting. Shirudo uses it to load exploit-blocking shields onto running
 systems.
+
+**EconSecBench** — A benchmark (Marro et al., arXiv:2612.12320, Dec 2026) of 48 hand-built business scenarios testing whether agents with payment authority lose their company money on benign and adversarial requests. All ten models tested lost money under adversarial counterparties (5.6–74.3% of episodes); nine lost money on genuine requests too. See §2.7.
 
 **EI (evolved intelligence)** — Confluence<1>'s term for intelligence that
 evolved rather than was built — human intelligence, in the report's usage.
@@ -549,6 +555,8 @@ agentic AI currently sit outside the US federal one.
 **MOSAIC-Bench** — A benchmark (Steinberg & Gal, arXiv:2605.03952) of compositional vulnerability induction: a malicious end-state split into three routine-looking engineering tickets, each harmless alone, that compose into exploitable code. Production coding agents composed the tickets at 53–86% success; reviewer agents approved about a quarter of the vulnerable cumulative diffs.
 
 ## N
+
+**mutation testing** — Checking a test suite by deliberately introducing small code edits (mutants, such as flipping less-than to less-than-or-equal) and seeing whether the tests catch them. Surviving mutants mark weak tests; Google Cloud wired mutation gates into its coding-agent loop in Dec 2026 and fed survivors back as a repair list. See §2.7.
 
 **NCSC (National Cyber Security Centre)** — The UK's national authority on
 cyber security (part of GCHQ). Its warnings on the AI-driven "vulnerability
