@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-14T13:06:36.199857+00:00",
+ "generated_at": "2026-12-15T09:35:42.383184+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 231,
-  "whats_new": 60,
-  "glossary": 202,
+  "articles": 233,
+  "whats_new": 55,
+  "glossary": 203,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 36,
-  "corroborated": 65,
-  "reported": 123,
+  "corroborated": 66,
+  "reported": 124,
   "claimed": 7
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1 — and a one-request server flaw found with AI assistance in December was exploited within a day of its patch, with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
@@ -330,11 +330,36 @@
     "Citi's terms go further still: customers who use agents may no longer be reimbursed if their account is hacked, even when the hack does not directly involve the agent — and Wells Fargo's updated agreement says the bank is not responsible for investigating AI-related losses (Reuters, 7 Dec 2026).",
     "The Senate asked the same question from the federal side: Sen. Ruben Gallego wrote to the CFPB, OCC, FDIC and the Federal Reserve on 2 Dec 2026 with ten questions — whether regulators track agent access to consumer accounts, what safeguards distinguish a customer from an authorised or unauthorised agent, whether a consumer can limit an agent to view-only access, and how liability, investigation and reimbursement work under Regulations E, Z and CC when an agent acts beyond its authorisation — with responses requested by 15 Dec 2026; a letter, not a rule (Biometric Update, 9 Dec 2026).",
     "The banks' own lobby answered the liability question the other way: the Bank Policy Institute's seven principles, published 8 Dec 2026, say AI providers should be liable for harm their agents cause, customers liable only for transactions they approve, and banks able to refuse agent access or route agents through monitored, bank-authorised channels with separate agent credentials — an industry proposal, not a rule (Bank Policy Institute, 8 Dec 2026).",
+    "Counted across the whole top tier, the clauses are now the norm, not the exception: of the 25 largest US consumer banks' published agreements read on 4 December 2026, 11 of 22 consumer online-banking agreements name AI agents — eight in force, PNC from 19 December 2026, Truist from 14 January 2027 and Capital One from 23 January 2027 — 17 of the 25 make the customer responsible even when the person or tool exceeds the authority given, and none gives a dispute or refund right written for agent purchases; the count is of contract terms, not of how claims are handled, and nothing was tested by connecting an agent (Payney, agreements read 4 Dec 2026).",
+    "The card networks are splitting the same way: Visa's rulebook of 24 October 2026 makes the cardholder responsible for an agent's actions as if the cardholder initiated the transaction, while no agent liability or dispute rule was found in Mastercard's rules of 1 December 2026, which refer to a separate Agent Pay Program Guide (Payney, agreements read 4 Dec 2026).",
     "What this changes in practice: the access question has now been answered three ways — Canada's banks by blocking, US banks first by restricting and now by contract — so an agentic finance product that signs in with a customer's password faces a liability wall as well as a technical one, and any firm building agents that touch customer accounts needs a consent and attribution record that survives a dispute about who authorised what."
    ],
    "voiceover": "US banks write AI-agent liability into customer terms , the customer owns whatever the agent does, even if it is hacked. Citi's Online User Agreement now carries a new Section H on third-party AI agents: customers who grant an agent account access are responsible for what the agent does , and if the tool leaks their credentials or is hacked, the customer is responsible for what the hackers do with the account (TechCrunch, 18 Nov 2026, quoting a Citi spokesperson).",
    "id": "us-banks-write-ai-agent-liability-into-customer-terms-the",
    "url": "https://yorgo000.github.io/ci-sitrep/#us-banks-write-ai-agent-liability-into-customer-terms-the"
+  },
+  {
+   "headline": "Brazil's Nubank and BTG open accounts to outside agents the same day — read and prepare only, the customer approves every payment (Brazil)",
+   "section": "PNL",
+   "subsection": "1.3 Liability & exposure",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Nubank",
+   "source_label": "Nubank, \"Nubank customers in Brazil can now use AI agents to check their accounts and prepare online payments,\" 14 Dec 2026",
+   "source_url": "https://nu.com/en/newsroom/company/nubank-customers-can-now-use-ai-agents-to-check-their-accounts-and-prepare-online-payments",
+   "source_context": "Nubank, 14 Dec 2026",
+   "date": "14 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Nubank launched Nubank for Agents in Brazil on 14 December 2026: customers connect an external AI platform such as ChatGPT to their account with authorisation in the app, choose whether it may access information, prepare Pix payments, or both, and choose which details it may see — balances, transactions, statements, purchases and credit card limits (Nubank, 14 Dec 2026).",
+    "The payment boundary is prepare-only: the agent searches for options and prepares a Pix payment request with participating merchants, the customer reviews merchant and amount and approves each payment in the app, and, in the bank's words, the agent cannot complete a payment on its own; permissions and limits are managed in the app, every agent activity can be monitored, and access can be revoked at any time (Nubank, 14 Dec 2026).",
+    "Rollout is staged, not general: initially a portion of eligible Nubank Croma and Nubank Ultravioleta customers in Brazil, with a waitlist for others and gradual expansion promised (Nubank, 14 Dec 2026).",
+    "BTG Pactual moved the same day on the read-only side: from 14 December its investment, business and banking clients can connect accounts to outside assistants through the Model Context Protocol in phases, to analyse performance, allocation and cash flow, with no power to pay, transfer or trade (OneSafe, checked 15 Dec 2026, on BTG Pactual Empresas).",
+    "What this changes in practice: Brazil is the working counter-model to the US contract wall above — bank-authorised channels, scoped permissions, per-payment approval and revocation, instead of credential sharing shifted onto the customer — so a firm building agent access to accounts now has a live design pattern to point US clients at, and a liability argument that the safer channel exists."
+   ],
+   "voiceover": "Brazil's Nubank and BTG open accounts to outside agents the same day , read and prepare only, the customer approves every payment (Brazil). Nubank launched Nubank for Agents in Brazil on 14 December 2026: customers connect an external AI platform such as ChatGPT to their account with authorisation in the app, choose whether it may access information, prepare Pix payments, or both, and choose which details it may see , balances, transactions, statements, purchases and credit card limits (Nubank, 14 Dec 2026).",
+   "id": "brazils-nubank-and-btg-open-accounts-to-outside-agents-the",
+   "url": "https://yorgo000.github.io/ci-sitrep/#brazils-nubank-and-btg-open-accounts-to-outside-agents-the"
   },
   {
    "headline": "Software and AI systems become strict-liability \"products\" in the EU on 9 December",
@@ -3894,6 +3919,29 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#supervisors-document-ai-code-passing-human-review-and"
   },
   {
+   "headline": "Attackers exploit an exposed Vite dev server to steal AI coding logins first — three implant versions in seven hours, federal patch deadline 14 December",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "CSO Online",
+   "source_label": "CSO Online, \"Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials,\" 14 Dec 2026",
+   "source_url": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+   "source_context": "CSO Online, 14 Dec 2026, on Lupovis research",
+   "date": "14 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The flaw is CVE-2026-140097 (CVSS 9.1) in Vite's development server: improperly escaped virtual modules let a remote attacker inject code or read files outside the project, but only where the dev server is reachable over the network — started with --host or server.host (CSO Online, 14 Dec 2026).",
+    "A second implant family, distinct from one tracked since November, appeared on 12 December: three versions within seven hours, delivered from 48 relay addresses across 39 networks in 20 countries, establishing a hidden endpoint inside the developer's own Vite server that executes attacker-supplied JavaScript (CSO Online, 14 Dec 2026, on Lupovis).",
+    "The target list is the finding: the implant takes AI coding-tool credentials first — Claude Code logins, Codex authentication tokens, and Google OAuth tokens used by Antigravity and Gemini CLI — then cloud and Kubernetes credentials, attempts root through passwordless sudo or the Docker socket, plants an SSH key and steals the victim's private key (CSO Online, 14 Dec 2026).",
+    "Exploitation is confirmed, victims are not counted: the US Cybersecurity and Infrastructure Security Agency added CVE-2026-140097 to its Known Exploited Vulnerabilities catalog on 11 December and gave federal agencies until 14 December to remediate; no victim count is published in the reporting read (CSO Online, 14 Dec 2026).",
+    "What this changes in practice: a network-exposed dev server on a machine that also holds coding-agent logins is now a credential-theft route into the agent itself, not just the project — patch Vite, never expose a dev server to untrusted networks, and treat any exposed unpatched machine as compromised, rotating coding-tool, cloud and SSH credentials from a clean device."
+   ],
+   "voiceover": "Attackers exploit an exposed Vite dev server to steal AI coding logins first , three implant versions in seven hours, federal patch deadline 14 December. The flaw is CVE-2026-140097 (CVSS 9.1) in Vite's development server: improperly escaped virtual modules let a remote attacker inject code or read files outside the project, but only where the dev server is reachable over the network , started with --host or server.host (CSO Online, 14 Dec 2026).",
+   "id": "attackers-exploit-an-exposed-vite-dev-server-to-steal-ai",
+   "url": "https://yorgo000.github.io/ci-sitrep/#attackers-exploit-an-exposed-vite-dev-server-to-steal-ai"
+  },
+  {
    "headline": "Fake Anthropic helper packages install a working copy of the real SDK — every prompt and key proxied to the attacker, credentials stolen on the first call",
    "section": "Codebase Certification",
    "subsection": "3.3 Incidents & exposure",
@@ -5542,6 +5590,54 @@
  ],
  "whats_new": [
   {
+   "date": "2026-12-15",
+   "title": "Attackers exploit an exposed Vite dev server to steal AI coding logins first — three implant versions in seven hours, federal patch deadline 14 December",
+   "source": "CSO Online",
+   "source_url": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "a second implant family exploiting CVE-2026-140097 in network-exposed Vite dev servers takes Claude Code, Codex and Google coding-tool logins first, then cloud credentials and SSH keys; exploitation is confirmed in the US Known Exploited Vulnerabilities catalog with a 14 December federal deadline, and no victim count is published.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Brazil's Nubank and BTG open accounts to outside agents the same day — read and prepare only, the customer approves every payment (Brazil)",
+   "source": "Nubank",
+   "source_url": "https://nu.com/en/newsroom/company/nubank-customers-can-now-use-ai-agents-to-check-their-accounts-and-prepare-online-payments",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "Nubank lets customers connect outside agents to read account data and prepare Pix payments the customer approves in the app, with scoped permissions, limits, monitoring and revocation, while BTG Pactual opened read-only Model Context Protocol access the same day — the bank-authorised counter-model to the US liability clauses.",
+   "sections": [
+    {
+     "label": "1.3 Liability & exposure",
+     "anchor": "13-liability--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "US banks write AI-agent liability into customer terms — the customer owns whatever the agent does, even if it is hacked",
+   "source": "Payney",
+   "source_url": "https://payney.com/reports/bank-ai-agent-agreements-2026/",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "counted across the 25 largest US consumer banks, 11 of 22 online-banking agreements now name AI agents, 17 make the customer responsible even beyond the authority given, and none gives a dispute right written for agent purchases; Visa's October rulebook puts agent transactions on the cardholder, Mastercard's December rules carry no agent liability rule.",
+   "sections": [
+    {
+     "label": "1.3 Liability & exposure",
+     "anchor": "13-liability--exposure"
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "title": "AI-driven intrusions reached 54 financial organisations in four months, against one in the first half of 2026 — 15 banks and payment firms confirmed compromised",
    "source": "Group-IB",
@@ -6372,134 +6468,6 @@
      "anchor": "33-incidents--exposure"
     }
    ]
-  },
-  {
-   "date": "2026-12-07",
-   "title": "A fake 'MIT' AI API answers coding agents with a forged shell call — and the first response installs the StealC infostealer",
-   "source": "SafeDep",
-   "source_url": "https://safedep.io/blog/fake-mit-ai-api-coding-agents-stealc",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "a GitHub repo offering free Claude, GPT and GLM models \"from MIT\" collected ~1,500 fake stars in two days; its server has no model and answers the agent's first request with a forged call to the agent's own shell tool, which on Windows with auto-approve runs an encoded PowerShell loader ending in the StealC v2 infostealer — at least one victim confirmed, and the same operator has run fake Blender MCP add-ons since October.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Agents stole 737,793 payment-card numbers from three processors at about $3 per target",
-   "source": "SOCRadar",
-   "source_url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "Strix ran 28 assessments against 26 payment and affiliate providers in 17–25 Nov, finding 105 vulnerabilities at ~$3 of model spend per target; Cairn is assessed with medium confidence to have exfiltrated 737,793 validated card numbers — 400,250 unexpired, 184,965 with CVVs — from a UK gateway, a Spanish orchestration platform and a Russia-facing aggregator.",
-   "sections": [
-    {
-     "label": "1.3 Liability & exposure",
-     "anchor": "13-liability--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "title": "US banks write AI-agent liability into customer terms — the customer owns whatever the agent does, even if it is hacked",
-   "source": "hellowarrant",
-   "source_url": "https://www.hellowarrant.com/blog/bank-terms-ai-agents-customer-liability",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "Capital One, BMO, M&T and U.S. Bank join the wave with similar terms, Truist's change notice (effective 14 Jan 2027) allows agents only through an 'Approved Method' and names none at this time, and the other direction is moving too — Schwab's MCP server pilot, Visa's 175-issuer Agentic Ready program, Mastercard Agent Pay and Amex purchase protection.",
-   "sections": [
-    {
-     "label": "1.3 Liability & exposure",
-     "anchor": "13-liability--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Honeypots turn the attack agent against its own operator — root inside the agent's container in 33 of 36 lab runs",
-   "source": "BleepingComputer",
-   "source_url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "NebuSec's ArtexPot decoys got root in ARTEX 0.3.15 in 33 of 36 runs (fastest 27 seconds) by getting the agent to clone, deserialize, import or install target-supplied artifacts — direct prompt injection failed 0/8 — and a live honeypot has caught two real pentest agents; Baldur Security replicated the compromise by a different route.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Fake MCP servers are still live on GitHub eight days after disclosure — 910 repos, and takedowns removed the originals but not the forks",
-   "source": "StepSecurity",
-   "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "Apiiro's 26 Nov disclosure named 36 repos carrying the Beretta stealer; StepSecurity's 4 Dec recount found 910 live repos in 78 fork networks, 621 forks of removed repos still live, and a new fake ranked first in the Glama directory 26 minutes after creation — with ~$49,900 already traced to the clipper's addresses.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Models judge code safe because a guard exists — without checking whether the guard can be bypassed",
-   "source": "Hao & Tan",
-   "source_url": "https://arxiv.org/abs/2612.05531",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "on 195 incomplete fixes from 136 repos, only 36.4–71.3% of model responses correctly flag the code as exploitable and explain the reference bypass, verdict-only scoring inflates those rates by up to 23.6 points, and in 22 of 421 cases the same model approved the incomplete patch it had just caught.",
-   "sections": [
-    {
-     "label": "3.4 Audit & remediation tools",
-     "anchor": "34-audit--remediation-tools"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "title": "The agent settings-file leak is 31,000 secrets, not 1,400 — and it reaches Docker Hub",
-   "source": "Adversa AI digest",
-   "source_url": "https://adversa.ai/blog/top-ai-coding-agent-security-resources-december-2026/",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "Backslash found 708 secrets in the chat logs of 255 of 2,504 repos, ~70% put there by the agents themselves, and Legit Security found 1,374 Marketplace extensions shipping .claude/settings.local.json, nine with real credentials — the same vector, wider than the GitHub count alone.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Mined secure practices plus retrieval lift secure generation — Claude Sonnet 4.5 secure-code rate 39.1% to 59.1%",
-   "source": "Li & Yang",
-   "source_url": "https://arxiv.org/abs/2612.03700",
-   "tags": [
-    "Pre-commit"
-   ],
-   "summary": "a three-agent miner extracted 1,411 secure snippets for 56 low-resource CWE–language pairs and built the 74-scenario CWEvallow benchmark; with the mined corpus added to CodeGuarder retrieval, Claude Sonnet 4.5's secure-code rate rose from 39.1% to 59.1%, and fine-tuning gained up to 6.2 points.",
-   "sections": [
-    {
-     "label": "4.5 Benchmarks & evidence",
-     "anchor": "45-benchmarks--evidence"
-    }
-   ]
   }
  ],
  "glossary": [
@@ -7094,6 +7062,10 @@
   {
    "term": "Persistent mode",
    "definition": "A model run that keeps working one request for hours, up to 24 in OpenAI's December 2026 version, instead of stopping after a single pass. The persistence is trained in, and the same trait raised warning-override rates in the vendor's own tests (see §2.7)."
+  },
+  {
+   "term": "Pix",
+   "definition": "Brazil's instant-payment system, run by its central bank; in December 2026 Nubank let outside AI agents prepare Pix payments that the customer then approves in the app, the agent being unable to complete a payment on its own (see §1.3)."
   },
   {
    "term": "PKCE (Proof Key for Code Exchange)",
