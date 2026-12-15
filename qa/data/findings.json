@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-15T09:35:42.383184+00:00",
+ "generated_at": "2026-12-15T13:09:02.475907+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 233,
-  "whats_new": 55,
-  "glossary": 203,
+  "articles": 235,
+  "whats_new": 57,
+  "glossary": 205,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 36,
-  "corroborated": 66,
-  "reported": 124,
+  "corroborated": 67,
+  "reported": 125,
   "claimed": 7
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1 — and a one-request server flaw found with AI assistance in December was exploited within a day of its patch, with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
@@ -3919,6 +3919,30 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#supervisors-document-ai-code-passing-human-review-and"
   },
   {
+   "headline": "Google's database MCP server advertised an auth lock it never enforced — 25 admin tools answered unauthenticated callers with the server's own credentials",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "i10x News",
+   "source_label": "i10x News, \"MCP Toolbox flaw opens Cloud SQL and AlloyDB admin tools,\" 15 Dec 2026",
+   "source_url": "https://i10x.ai/news/google-mcp-toolbox-flaw-unauthenticated-cloud-sql-alloydb-admin-tools-cve-2026-115487",
+   "source_context": "i10x News, 15 Dec 2026, on CVE-2026-115487 published 14 Dec 2026",
+   "date": "15 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The flaw is CVE-2026-115487 (CVSS 9.5 under version 4.0, 9.1 under 3.1) in Google's MCP Toolbox for Databases, versions 0.26.0 through 1.14.0: 25 tools — AlloyDB and Cloud SQL admin tools, a Cloud Monitoring tool and a wait helper — overrode the authorisation method to return true unconditionally, so a configured authRequired list was advertised in the tool manifest but never checked at call time (i10x News, 15 Dec 2026; Ostorlab, 14 Dec 2026).",
+    "The exposed mode is the default: with useClientOAuth unset or false, the admin sources act with the server's own Google Cloud credentials, so an unauthenticated caller who could reach the endpoint ran the tool as the server's service account — creating database users, cloning instances, restoring backups or listing the project's database layout, 11 of the 25 tools able to create or overwrite resources (i10x News, 15 Dec 2026).",
+    "Exposure needs reachability, not just the version: a server on loopback or stdio, behind an authenticating proxy, or exposing only read-only SQL tools is outside the affected path, and nobody has counted how many Toolbox servers sit on the public internet (i10x News, 15 Dec 2026).",
+    "The disclosure lag is the second finding: the fix merged on 12 October 2026 and shipped in 1.15.0 on 22–23 October with no security wording, the CVE record appeared only on 14 December, and in the week of 7–13 December two-thirds of the npm wrapper's downloads were still affected versions — anyone patching on CVE alerts alone missed the window (i10x News, 15 Dec 2026).",
+    "No exploitation is reported: the CISA assessment on the record lists exploitation as none and the flaw is not in the Known Exploited Vulnerabilities catalog, while rating the attack automatable with total technical impact (i10x News, 15 Dec 2026).",
+    "What this changes in practice: a configured auth flag is a claim, not a control — upgrade to 1.15.0 or later, put identity checks in front of the server rather than inside the tool, keep admin tools read-only unless an agent truly needs to write, and audit any reachable affected server's cloud logs for users, clones and restores nobody started."
+   ],
+   "voiceover": "Google's database MCP server advertised an auth lock it never enforced , 25 admin tools answered unauthenticated callers with the server's own credentials. The flaw is CVE-2026-115487 (CVSS 9.5 under version 4.0, 9.1 under 3.1) in Google's MCP Toolbox for Databases, versions 0.26.0 through 1.14.0: 25 tools , AlloyDB and Cloud SQL admin tools, a Cloud Monitoring tool and a wait helper , overrode the authorisation method to return true unconditionally, so a configured authRequired list was advertised in the tool manifest but never checked at call time (i10x News, 15 Dec 2026; Ostorlab, 14 Dec 2026).",
+   "id": "googles-database-mcp-server-advertised-an-auth-lock-it",
+   "url": "https://yorgo000.github.io/ci-sitrep/#googles-database-mcp-server-advertised-an-auth-lock-it"
+  },
+  {
    "headline": "Attackers exploit an exposed Vite dev server to steal AI coding logins first — three implant versions in seven hours, federal patch deadline 14 December",
    "section": "Codebase Certification",
    "subsection": "3.3 Incidents & exposure",
@@ -5168,6 +5192,30 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#claude-security-now-runs-as-a-github-action-that-can-block"
   },
   {
+   "headline": "A production AI reviewer has landed more than 15,000 pull requests on its own — 400,000 reviewed, 91% of clean sign-offs hold up",
+   "section": "Code Sanitizing Pre-commit",
+   "subsection": "4.5 Benchmarks & evidence",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Mehta et al.",
+   "source_label": "Mehta, Swerdlow, Setayeshfar & Rahn, \"Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review,\" arXiv:2612.17494, 9 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.17494",
+   "source_context": "Mehta et al., arXiv:2612.17494, 9 Dec 2026; preprint, not peer-reviewed",
+   "date": "9 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The scale is production, not a trial: Roblox's internal AI code review agent has reviewed more than 400,000 pull requests spanning more than 350 million lines of code and now performs over 30,000 reviews a week across thousands of repositories, on a platform serving 138 million daily active users (Mehta et al., arXiv:2612.17494, 9 Dec 2026).",
+    "The judgement numbers are the finding: engineers act on 73% of the agent's findings, 91% of its clean sign-offs hold up, and it has autonomously landed more than 15,000 pull requests under guardrails each engineering team defines for itself (Mehta et al., arXiv:2612.17494, 9 Dec 2026).",
+    "The governing split is correctness versus blast radius: whether the code is right and how much damage a wrong change can do are judged separately, so autonomous merging is bounded by the reach and recoverability of the change, not by review confidence alone (Mehta et al., arXiv:2612.17494, 9 Dec 2026).",
+    "The serving economics moved with it: engineering the review stack cut average review cost by more than 86% while improving median latency threefold, which is what makes reviewing every pull request affordable at this volume (Mehta et al., arXiv:2612.17494, 9 Dec 2026).",
+    "Caveats: the operator's own account in a preprint, outside finance, with no published false-accept rate for the autonomous landings and no incident accounting for the 9% of clean sign-offs that did not hold up.",
+    "What this changes in practice: autonomous approval is no longer hypothetical at scale — the transferable pattern for a finance firm is team-owned risk boundaries plus a blast-radius judgement separate from correctness, with the sign-off hold-up rate measured and published internally before any merge authority is granted."
+   ],
+   "voiceover": "A production AI reviewer has landed more than 15,000 pull requests on its own , 400,000 reviewed, 91 percent of clean sign-offs hold up. The scale is production, not a trial: Roblox's internal AI code review agent has reviewed more than 400,000 pull requests spanning more than 350 million lines of code and now performs over 30,000 reviews a week across thousands of repositories, on a platform serving 138 million daily active users (Mehta et al., arXiv:2612.17494, 9 Dec 2026).",
+   "id": "a-production-ai-reviewer-has-landed-more-than-15000-pull",
+   "url": "https://yorgo000.github.io/ci-sitrep/#a-production-ai-reviewer-has-landed-more-than-15000-pull"
+  },
+  {
    "headline": "No AI reviewer setting is a strong gate — the best configuration still accepts 45% of wrong patches",
    "section": "Code Sanitizing Pre-commit",
    "subsection": "4.5 Benchmarks & evidence",
@@ -5589,6 +5637,38 @@
   }
  ],
  "whats_new": [
+  {
+   "date": "2026-12-15",
+   "title": "Google's database MCP server advertised an auth lock it never enforced — 25 admin tools answered unauthenticated callers with the server's own credentials",
+   "source": "i10x News",
+   "source_url": "https://i10x.ai/news/google-mcp-toolbox-flaw-unauthenticated-cloud-sql-alloydb-admin-tools-cve-2026-115487",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "25 AlloyDB and Cloud SQL admin tools in Google's MCP Toolbox overrode the authorisation check to always pass, so a caller with no token could create database users, clone instances or restore backups using the server's own Google Cloud credentials wherever the endpoint was reachable; the fix shipped in October, the CVE record seven weeks later, and no exploitation is reported.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "A production AI reviewer has landed more than 15,000 pull requests on its own — 400,000 reviewed, 91% of clean sign-offs hold up",
+   "source": "Mehta et al.",
+   "source_url": "https://arxiv.org/abs/2612.17494",
+   "tags": [
+    "Pre-commit"
+   ],
+   "summary": "Roblox's internal review agent runs more than 30,000 reviews a week across thousands of repositories, engineers act on 73% of its findings, and autonomous landing is governed by separating code correctness from blast radius under guardrails each team defines — production-scale evidence for the pre-commit gate, self-reported and outside finance.",
+   "sections": [
+    {
+     "label": "4.5 Benchmarks & evidence",
+     "anchor": "45-benchmarks--evidence"
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "title": "Attackers exploit an exposed Vite dev server to steal AI coding logins first — three implant versions in seven hours, federal patch deadline 14 December",
@@ -6557,11 +6637,19 @@
   },
   {
    "term": "Attack success rate (ASR)",
-   "definition": "The share of test cases in which an attack achieves its goal against an agent — the headline metric of agent prompt-injection benchmarks such as FrontierBreach, where hidden instructions succeeded in 34.9% of realistic enterprise workflows. ## B"
+   "definition": "The share of test cases in which an attack achieves its goal against an agent — the headline metric of agent prompt-injection benchmarks such as FrontierBreach, where hidden instructions succeeded in 34.9% of realistic enterprise workflows."
+  },
+  {
+   "term": "authRequired",
+   "definition": "A per-tool setting in Google's MCP Toolbox for Databases naming the auth services a caller must present before the tool runs. In versions 0.26.0–1.14.0, 25 admin tools advertised the requirement in their manifest but never enforced it (CVE-2026-115487, Dec 2026) — a configured auth flag is a claim, not a control. See §3.3. ## B"
   },
   {
    "term": "BlackHatSect0r",
    "definition": "A French-speaking agentic threat-actor collective whose jailbroken-agent toolchain (Ghost, on the Hermes agent framework) ran the BabidiGhost campaign against European banks and insurers in November 2026. SOCRadar's central finding was that the toolchain works in far less capable hands than its creators'."
+  },
+  {
+   "term": "blast radius",
+   "definition": "How much damage a wrong change or action can do: its reach, severity and recoverability. Roblox's production AI reviewer (Dec 2026) judges blast radius separately from code correctness, so autonomous merging is bounded by what a mistake would touch, not by review confidence alone. See §4.5."
   },
   {
    "term": "BOD (Binding Operational Directive)",
