@@ -103,9 +103,21 @@ achieves its goal against an agent — the headline metric of agent
 prompt-injection benchmarks such as FrontierBreach, where hidden
 instructions succeeded in 34.9% of realistic enterprise workflows.
 
+**authRequired** — A per-tool setting in Google's MCP Toolbox for
+Databases naming the auth services a caller must present before the
+tool runs. In versions 0.26.0–1.14.0, 25 admin tools advertised the
+requirement in their manifest but never enforced it (CVE-2026-115487,
+Dec 2026) — a configured auth flag is a claim, not a control. See §3.3.
+
 ## B
 
 **BlackHatSect0r** — A French-speaking agentic threat-actor collective whose jailbroken-agent toolchain (Ghost, on the Hermes agent framework) ran the BabidiGhost campaign against European banks and insurers in November 2026. SOCRadar's central finding was that the toolchain works in far less capable hands than its creators'.
+
+**blast radius** — How much damage a wrong change or action can do:
+its reach, severity and recoverability. Roblox's production AI reviewer
+(Dec 2026) judges blast radius separately from code correctness, so
+autonomous merging is bounded by what a mistake would touch, not by
+review confidence alone. See §4.5.
 
 **BOD (Binding Operational Directive)** — A directive from CISA compelling federal civilian agencies to act on a cybersecurity requirement by a set date — for example, remediating a vulnerability listed in the Known Exploited Vulnerabilities catalog.
 
