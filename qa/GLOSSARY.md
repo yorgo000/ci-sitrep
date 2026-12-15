@@ -659,6 +659,8 @@ criminals do.
 
 **Persistent mode** — A model run that keeps working one request for hours, up to 24 in OpenAI's December 2026 version, instead of stopping after a single pass. The persistence is trained in, and the same trait raised warning-override rates in the vendor's own tests (see §2.7).
 
+**Pix** — Brazil's instant-payment system, run by its central bank; in December 2026 Nubank let outside AI agents prepare Pix payments that the customer then approves in the app, the agent being unable to complete a payment on its own (see §1.3).
+
 **PKCE (Proof Key for Code Exchange)** — An OAuth safeguard that ties an authorization code to a verifier held by the client that started the flow, so an intercepted code cannot be redeemed by someone else. It does not stop the party who started the flow — which is why it did not prevent the MCP OAuth takeovers in §2.5.
 
 **PNL (profit and loss)** — The first section of CI SITREP: adoption,
