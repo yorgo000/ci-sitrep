@@ -441,6 +441,34 @@
   .sotm-box { margin: 40px 0 20px; }
   .sotm-box summary { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; cursor: pointer; margin: 0 0 8px; }
   .sotm-box .sotm-abstract { margin-bottom: 0; }
+  /* Bottom-line list (scratch study 2026-12-16): one reading column,
+     bullet rows, domain headings, generous spacing. */
+  .bl-list { padding: 16px 20px 14px; line-height: 1.55; }
+  .bl-domain { margin: 0 0 18px; }
+  .bl-domain:last-of-type { margin-bottom: 10px; }
+  .bl-domain-head { font-size: 14px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--logo-navy); margin: 0 0 6px; }
+  .bl-rows { list-style: none; margin: 0; padding: 0; max-width: 76ch; }
+  .bl-row { position: relative; padding: 5px 0 5px 22px; }
+  .bl-row::before { content: "•"; position: absolute; left: 4px; color: #a33b20; font-weight: 700; }
+  .bl-row + .bl-row { border-top: 1px solid rgba(40,48,96,0.10); }
+  .bl-row a { font-weight: 600; }
+  .bl-sub { list-style: none; margin: 6px 0 2px; padding: 0; }
+  .bl-sub li { position: relative; padding: 3px 0 3px 20px; }
+  .bl-sub li::before { content: "–"; position: absolute; left: 2px; color: #a33b20; }
+  .bl-researcher { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid rgba(40,48,96,0.18); }
+  .bl-tabbar { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+  .bl-tab { font: inherit; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; padding: 8px 12px; border: 1px solid var(--logo-navy); border-radius: 999px; background: transparent; color: var(--logo-navy); cursor: pointer; }
+  .bl-tab[aria-selected="true"] { background: var(--logo-navy); color: #fff; }
+  .bl-tab:focus-visible { outline: 2px solid #a33b20; outline-offset: 2px; }
+  .bl-unread { margin-left: 7px; font-size: 11px; font-weight: 700; color: #b3543f; text-transform: none; letter-spacing: 0; }
+  .bl-tab[aria-selected="true"] .bl-unread { color: #f0b9a8; }
+  .bl-panel-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 8px; }
+  .bl-read-state { font-size: 13px; color: var(--muted); }
+  .bl-mark-read { font: inherit; font-size: 13px; color: var(--muted); background: #fdfbf7; border: 1px solid var(--line); border-radius: 4px; padding: 4px 10px; cursor: pointer; margin-left: auto; }
+  .bl-mark-read:hover:not(:disabled) { color: var(--accent); border-color: var(--accent); }
+  .bl-mark-read:disabled { opacity: 0.55; cursor: default; }
+  .bl-mark-read:focus-visible { outline: 2px solid #a33b20; outline-offset: 2px; }
+  @media (max-width: 560px) { .bl-list { padding: 14px 14px 12px; } .bl-tab { flex: 1 1 42%; } }
   /* Page-top TOC (2026-11-23 nav round): the page contents live at
      the top of the page on every viewport — the sidebar carries the
      site sections now. The <details> starts closed; the reader opens
@@ -1334,7 +1362,7 @@
 <p>Every article carries a confidence rating — a dots score for how much confidence you can place in its finding. See the legend on the main page for what each level means.</p>
 <h3 id="about-how-this-is-made">How this is made</h3>
 <p>CI SITREP is a Right-Time Situational Awareness Tool, published by Confluence&lt;1&gt;. It exists so that we only need to monitor one SITREP — and now we're letting you in on it too.</p>
-<p>It takes a lot to put together. The report opened to the public on November 12, 2026; since then we have reviewed 1428 sources and kept 196 of them — a 13.7% acceptance rate. Most of what we review doesn't clear the bar. The result is 241 findings, every one confidence-rated (44% Established or Corroborated), drawn from 438 source links, every one verified live. Before anything publishes, it passes 94 automated checks. The work is done by 6 CII's (AI agents) — research, editing, publishing — working under an editing team with 39 years of cumulative experience building critical systems for finance.</p>
+<p>It takes a lot to put together. The report opened to the public on November 12, 2026; since then we have reviewed 1433 sources and kept 198 of them — a 13.8% acceptance rate. Most of what we review doesn't clear the bar. The result is 241 findings, every one confidence-rated (44% Established or Corroborated), drawn from 438 source links, every one verified live. Before anything publishes, it passes 94 automated checks. The work is done by 6 CII's (AI agents) — research, editing, publishing — working under an editing team with 39 years of cumulative experience building critical systems for finance.</p>
 <p><strong>How we choose what to look at.</strong> There is no fixed list of sources to defend. The radar runs fresh every morning across the four sections — PNL, CIC (Agentic Staff), Codebase Certification, Code Sanitizing Pre-commit — and everything found is judged against one bar: would it change what our clients need to do? Vetting happens on the fly, at intake. Reader suggestions are open: write to ci-sitrep@confluence1.com.</p>
 <p><strong>What gets in.</strong> One bar: could this change how a firm building critical systems in finance should act — its offerings, its controls, its budget, its risk posture? Routine news, vendor marketing, and minor updates don't clear it. The scope is created intelligence in code and finance, US evidence first; UK, EU, and APAC items enter when they bear on US firms and are labelled with their jurisdiction. Every finding is confidence-rated, every source link is verified live before it publishes, and where the evidence is thin we say so rather than fill the gap. What we consider and leave out — with the reason — is listed on <a href="not-included.html">What didn't make it</a>.</p>
 <p><strong>What it is for.</strong> Advising the finance industry on critical technologies and building the critical systems that they depend on. It is designed to be useful to elite operators — people with profit-and-loss responsibility who need the information that sits behind the good calls - and nothing they don't need.</p>
@@ -1431,7 +1459,7 @@
 <hr />
 <h3 id="self-audit-source-review-funnel">Source review funnel</h3>
 <p>The daily watch reviews far more than it publishes. The bar for entry is whether a finding could change how a firm building critical systems in finance should act — routine news, vendor marketing, and minor updates do not qualify.</p>
-<p>Source-review tracking runs from November 12, 2026, when the report opened to the public. In that window the daily watch has reviewed <strong>1428</strong> sources and added <strong>196</strong> new articles (updating <strong>46</strong> existing ones). That is a 13.7% acceptance rate — most of what is reviewed does not clear the bar for entry.</p>
+<p>Source-review tracking runs from November 12, 2026, when the report opened to the public. In that window the daily watch has reviewed <strong>1433</strong> sources and added <strong>198</strong> new articles (updating <strong>47</strong> existing ones). That is a 13.8% acceptance rate — most of what is reviewed does not clear the bar for entry.</p>
 <table>
 <thead>
 <tr>
@@ -1443,6 +1471,13 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>2026-12-16</td>
+<td>5</td>
+<td>2</td>
+<td>1</td>
+<td>Morning catch-up: morning window (04:30-08:00 ET) quiet for material new publications except a weekly-schedule preview for whole-repository AI scans, judged Below the bar (Fed/OCC/FDIC AI RFI still unpublished; CISA KEV 15 Dec additions VMware vCenter and ONLYOFFICE, both non-AI). Three missed 14-15 Dec items picked up: 2 new articles — Loom for AWS nine authorisation flaws (2.5, Corroborated, AWS bulletin 2026-218-AWS, 15 Dec) — users could decide other users' tool-call approvals, read other groups' conversations/logs/traces, bind other groups' tool servers and IAM roles, run agents with other groups' execution roles and overwrite or delete other groups' stored secrets, fixed in 1.10.3 with key rotation and cross-group binding removal also required, exploitation not reported in the bulletin; Copilot code review general availability (4.2, Reported, GitHub Changelog 15 Dec) — Adaptive/Max effort and secret, dependency and licence scans left preview, preview settings now apply where preview features were off, default effort switches Balanced to Adaptive 14 Jan 2027, Max estimated $10 a review against $0.25 Lite and $1.50 Balanced, all three scans off by default, secret scanning in on-demand security reviews runs by default from 29 Jan 2027, no detection measurement published. 1 updated article: NemesIIS (3.3) — self-spreading NemesIIS Autohunt worm disclosed 14 Dec, more than 289,100 attempts from 3,647 addresses across 76 countries by 15 Dec, ransomware deployment documented. DIFF: +3 entries dated 2026-12-16, no prune (feed 54-&gt;57). Watchlist: +2 dated items (14 Jan 2027 Adaptive default; 29 Jan 2027 secret-scanning default). Glossary +2 (Loom for AWS, NemesIIS Autohunt). REJECTED +4 (GitHub weekly AI Scan Below the bar; Google agent-governance maturity model Below the bar; Citrix NetScaler suspected-agent exploitation Not yet; context-mode deny-policy bypass Below the bar). Dashboard, Situation at hand and CI vs EI unchanged (no headline figure moved, macro picture reinforced not changed, no new human baseline). Census 239-&gt;241 articles / feed 54-&gt;57 / landscape HUD 272-&gt;274 (verify_levels.py census baselines updated in staging). Marker cleanup stripped 12 expired markers. Verify 94/0, 24 warnings reviewed (verb-opener flags all pre-existing, none on new bullets after rewording; curl link failures pre-existing bot-protected, new links browser-opened live). Render-check advisory 4/6 (tile-landing and back-restore scenario timeouts, same flake as 11/13/14/15 Dec; third-row, phone-overflow, modal, countdowns pass). No new reader mail (inbox: only the two previously triaged messages). Sources opened in full: AWS Security Bulletin 2026-218-AWS (primary), GitHub Changelog Copilot code review GA (primary), GitHub Changelog on-demand secret scanning (primary), Security Affairs NemesIIS Autohunt report, Google Cloud agent-governance post.</td>
+</tr>
 <tr>
 <td>2026-12-16</td>
 <td>4</td>
@@ -1491,13 +1526,6 @@
 <td>5</td>
 <td>0</td>
 <td>5 new articles: AI Hulud worm (AIR Research Lab, 10 Dec, Reported; 345 repos in 44 min, &gt;400 by 10 Dec, agent config as executable code) + PostHog MCP breach (11 Dec, Corroborated; 329 plain-text provider keys via MCP-to-internal chain) in 3.3; Anthropic multi-agent governance (9 Dec, Reported; commons drain 23/24h, prescriptive rules beat money/sanctions) + Paglieri et al. self-governance (arXiv:2612.07908, 4 Dec, Reported; juries work until cheaters hold half the votes) in 2.4; GPT-6.3 Astra system card (11 Dec, Reported; warning-override 29.3% vs 17.4%) in 2.7. DIFF: 5 new entries dated 13 Dec; 2 stale 5 Dec entries pruned. REJECTED.md (F-28): 4 entries (Tracebit games Below the bar, Qwen SSH fix Below the bar, BCG retail switching Out of scope, PermProbe Not yet). Glossary +2 (persistent mode, tragedy of the commons). Dashboard, Situation at hand, CI-vs-EI unchanged (no headline number or human baseline moved; new items reinforce governance-gap thesis). Watchlist +1 (agent-configuration scanning). Census 219-&gt;224 articles / 53-&gt;56 feed / 252-&gt;257 landscape rows (staging verify_levels). Verify 94 pass 0 fail, 21 warnings reviewed (known bot-protected curl failures; new source links opened live). Render-check advisory 5/6 twice, different scenario timing out each run (back-restore, then tile-landing; each passed in the other run) — flake, reported. Sources reviewed counts distinct sources opened/reviewed in full or via primary snippets.</td>
-</tr>
-<tr>
-<td>2026-12-12</td>
-<td>2</td>
-<td>1</td>
-<td>0</td>
-<td>Morning catch-up: morning window (04:30-08:00 ET) quiet for material new publications (Fed/OCC/FDIC AI RFI still unpublished; CISA KEV no additions since 11 Dec Vite, already judged by main run). One missed official-body publication picked up: SEC AI recordkeeping proposal (1.4, Established, SEC 10 Dec) — first-ever AI recordkeeping standards under Rule 204-2: automated meeting transcripts/summaries shared only with attendees excluded, client-facing chatbot advice and agent-to-agent recommendation/execution messages retained, derived records and express outsourcing permitted, off-channel safe harbour with approved-platform list, annual training and review; proposal only, comments 60 days from Federal Register publication. DIFF: +1 new 2026-12-12 entry, no prune (feed 52-&gt;53). What we're watching: +1 (SEC comment outcome). Glossary +2 (derived record, off-channel communications). REJECTED +2 (Wiz Dev Companion Below the bar; CFO Observer FSOC re-reporting Already covered). Situation at hand, dashboard and CI vs EI unchanged (no figure moved, macro picture unchanged, no new human baseline). Census 218-&gt;219 articles / feed 52-&gt;53 / landscape HUD 251-&gt;252 (verify_levels.py census baselines updated in staging). Verify 94/0, 21 warnings reviewed (verb-opener flags pre-existing, none on new bullets; curl link failures pre-existing bot-protected, new SEC/Debevoise links browser-opened live). Render-check 6/6. No new reader mail (inbox: only the two previously triaged messages). Sources opened in full: SEC press release 2026-127, Debevoise &amp; Plimpton analysis.</td>
 </tr>
 </tbody>
 </table>
@@ -4219,8 +4247,8 @@ have had to fix it.</p>
     // links to still has an un-consumed LEAF dot. Leaf dots, not the
     // subsection heading's dot — the headings are derived in step 5,
     // and this step must run before the bottom-line step below.
-    document.querySelectorAll('.sotm-abstract p .changed-dot').forEach(function (dot) {
-      var p = dot.closest('p');
+    document.querySelectorAll('.sotm-abstract .bl-domain .changed-dot, .sotm-abstract .bl-tab .changed-dot').forEach(function (dot) {
+      var p = dot.closest('.bl-domain') || document.getElementById((dot.closest('[aria-controls]') || {}).getAttribute ? dot.closest('[aria-controls]').getAttribute('aria-controls') : '') || document.querySelector('.sotm-abstract');
       var live = false;
       p.querySelectorAll('a[href*="#"]').forEach(function (a) {
         var hash = (a.getAttribute('href') || '').split('#')[1];
@@ -4243,6 +4271,104 @@ have had to fix it.</p>
         h.classList.toggle('consumed', !live);
       });
     });
+    // 3b. Bottom-line tab read state (Yorgo, 2026-12-16): each tab
+    // shows its unread count ("· N new", same words as the minimap
+    // aggregates) and its panel head states the position in words —
+    // "N unread changes · latest YYYY-MM-DD" or a quiet "All read" —
+    // so today's news is distinguishable from yesterday's leftovers
+    // at a glance. The date is the newest data-changed among the
+    // tab's unread leaf dots (existing markers only, nothing
+    // invented). "Mark all as read" stores the same article:/tile:
+    // keys a "Got it" press stores, for every unread article the tab
+    // links to — so dots, highlights, minimap aggregates and the
+    // tab dot all re-derive from the one store, and a later change
+    // (newer data-changed) re-lights exactly as today.
+    document.querySelectorAll('.bl-panel').forEach(function (panel) {
+      var unread = {}, latest = '';
+      panel.querySelectorAll('a[href*="#"]').forEach(function (a) {
+        var hash = (a.getAttribute('href') || '').split('#')[1];
+        if (!hash) return;
+        var scopes = [];
+        var target = document.getElementById(hash);
+        var sbody = target && target.nextElementSibling;
+        if (sbody && sbody.classList.contains('section-body')) scopes.push(sbody);
+        var mm = document.querySelector('[data-minimap-subsection="' + hash + '"]');
+        if (mm) scopes.push(mm);
+        scopes.forEach(function (scope) {
+          scope.querySelectorAll('.changed-dot[data-article]:not(.consumed)').forEach(function (d) {
+            unread[d.getAttribute('data-article')] = d.getAttribute('data-changed');
+            if (d.getAttribute('data-changed') > latest) latest = d.getAttribute('data-changed');
+          });
+        });
+      });
+      var n = Object.keys(unread).length;
+      panel._blUnread = unread;
+      var tab = document.getElementById(panel.getAttribute('aria-labelledby'));
+      var badge = tab && tab.querySelector('.bl-unread');
+      if (badge) { badge.hidden = n === 0; badge.textContent = '· ' + n + ' new'; }
+      var state = panel.querySelector('.bl-read-state');
+      if (state) state.textContent = n === 0 ? 'All read'
+        : n + ' unread change' + (n === 1 ? '' : 's') + ' · latest ' + latest;
+      var btn = panel.querySelector('.bl-mark-read');
+      if (btn) btn.disabled = n === 0;
+    });
+    if (!window.__blMarkWired) {
+      window.__blMarkWired = true;
+      document.addEventListener('click', function (e) {
+        var btn = e.target.closest && e.target.closest('.bl-mark-read');
+        if (!btn || btn.disabled) return;
+        var panel = btn.closest('.bl-panel');
+        var unread = (panel && panel._blUnread) || {};
+        var seen = loadSeen();
+        Object.keys(unread).forEach(function (aid) {
+          seen['article:' + aid] = unread[aid];
+          seen['tile:' + aid] = unread[aid];
+        });
+        saveSeen(seen);
+        refreshDots();
+      });
+    }
+    // Bottom-line tabs (scratch study): delegated so level-swap
+    // re-renders keep working; hash into a panel activates its tab.
+    if (!window.__blTabsWired) {
+      window.__blTabsWired = true;
+      function blActivate(slug, focus) {
+        document.querySelectorAll('.bl-tab').forEach(function (t) {
+          var on = t.getAttribute('data-bl-tab') === slug;
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          t.tabIndex = on ? 0 : -1;
+          var panel = document.getElementById(t.getAttribute('aria-controls'));
+          if (panel) panel.hidden = !on;
+          if (on && focus) t.focus();
+        });
+      }
+      document.addEventListener('click', function (e) {
+        var t = e.target.closest && e.target.closest('.bl-tab');
+        if (t) blActivate(t.getAttribute('data-bl-tab'), false);
+      });
+      document.addEventListener('keydown', function (e) {
+        var t = e.target.closest && e.target.closest('.bl-tab');
+        if (!t) return;
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.bl-tab'));
+        var i = tabs.indexOf(t), j = null;
+        if (e.key === 'ArrowRight') j = (i + 1) % tabs.length;
+        if (e.key === 'ArrowLeft') j = (i - 1 + tabs.length) % tabs.length;
+        if (e.key === 'Home') j = 0;
+        if (e.key === 'End') j = tabs.length - 1;
+        if (j !== null) { e.preventDefault(); blActivate(tabs[j].getAttribute('data-bl-tab'), true); }
+      });
+      function blFromHash() {
+        var h = (location.hash || '').replace('#', '');
+        var panel = h && document.getElementById(h);
+        if (panel && panel.classList.contains('bl-panel')) {
+          var box = document.getElementById('bottom-line');
+          if (box) box.open = true;
+          blActivate(h.replace('bottom-line-', ''), false);
+        }
+      }
+      window.addEventListener('hashchange', blFromHash);
+      blFromHash();
+    }
     // 4. Situation-at-hand heading dot: visible iff the block contains
     // a visible LEAF dot (strip or net-impact tile) or a visible SOTM
     // dot. Leaf + SOTM only — the net-impact heading's aggregate dot
