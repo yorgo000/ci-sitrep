@@ -623,6 +623,11 @@ supervisor pattern is the production-default orchestration.
 federal financial regulator. Its Guideline E-23 (effective 1 May 2027)
 expressly brings AI/ML models inside model-risk scope.
 
+**output token** — A unit of text an AI model generates. Output-token
+volume measures how much work users hand to AI, not the value or quality
+of the result; Dec 2026 enterprise data put agents at 76% of output
+tokens. See §1.1.
+
 **over-reach (MCP)** — A tool call an MCP gateway permits whose backend
 then returns or changes objects outside the least-privilege grant
 (Nguyen Tran Thanh Lam, OverReach, arXiv:2612.04826, Dec 2026). The
@@ -821,6 +826,12 @@ Its 2026 survey found 30% of large firms already use agentic AI in operations.
 **shadow AI** — AI tools (or agents) running inside a firm without IT knowing
 about them: installed by employees, outside governance, invisible until
 something goes wrong.
+
+**shutdown drill** — A rehearsed test of stopping a misbehaving agent:
+who may stop it, how long the stop takes, and what happens to its
+in-flight work and access. Dec 2026 survey evidence: 60% of large US
+companies using agents were confident they could stop one, 45% had
+tested it. See §2.5.
 
 **slopsquatting** — Registering the package name an AI coding tool
 hallucinated, then publishing malicious code under it — so the next developer
