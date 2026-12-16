@@ -514,6 +514,12 @@ the wrong thing — a wrong condition, an off-by-one boundary, a violated
 invariant. Logic bugs survive fuzzers that only look for crashes, which
 is why they need review or proof-style checking.
 
+**Loom for AWS** — An open-source platform customers deploy in their
+own cloud accounts to build, run and govern AI agents, tool servers
+and their credentials across resource groups. Nine authorisation
+flaws disclosed in Dec 2026 let users cross those group boundaries;
+see §2.5.
+
 ## M
 
 **MadPot** — Amazon Web Services' global honeypot network: tens of
@@ -580,6 +586,10 @@ patch wave" are cited in §2.5.
 unions. Co-issuing interagency TPRM guidance for the first time.
 
 **NemesIIS** — CVE-2026-142748 (Dec 2026), a pre-authentication remote code execution flaw in Microsoft IIS with ASP.NET Framework, found in an AI-assisted review and exploited within a day of its patch, with agentic offensive frameworks among the attackers. Patching does not retire stolen ASP.NET machine keys.
+
+**NemesIIS Autohunt** — A self-spreading worm disclosed in Dec 2026
+that scans random network blocks for servers vulnerable to NemesIIS
+and installs a downloader for a next-stage payload; see §3.3.
 
 **NIST (National Institute of Standards and Technology)** — The US federal
 standards agency. Its AI Risk Management Framework (AI RMF) is the most-cited
