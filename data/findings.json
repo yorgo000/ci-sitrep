@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-16T09:39:48.578673+00:00",
+ "generated_at": "2026-12-16T13:11:31.702939+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 239,
-  "whats_new": 54,
-  "glossary": 207,
+  "articles": 241,
+  "whats_new": 57,
+  "glossary": 209,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 36,
-  "corroborated": 68,
-  "reported": 128,
+  "corroborated": 69,
+  "reported": 129,
   "claimed": 7
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1 — and a one-request server flaw found with AI assistance in December was exploited within a day of its patch, with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
@@ -1740,6 +1740,31 @@
    "voiceover": "Pricing untrusted data in bits provably bounds what it can make a planner do , adaptive attacks break the unbounded hints it replaces. The secure-by-design pattern for agent control isolates the planner from untrusted data and has it write code an interpreter runs , safe, at a substantial utility cost; recent methods recover utility by giving the planner limited hints about the data, but with no provable bound on their influence they cannot rule out adaptive attacks (Lukas and Bakr, 3 Dec 2026).",
    "id": "pricing-untrusted-data-in-bits-provably-bounds-what-it-can",
    "url": "https://yorgo000.github.io/ci-sitrep/#pricing-untrusted-data-in-bits-provably-bounds-what-it-can"
+  },
+  {
+   "headline": "Nine flaws in an agent-governance platform let one team approve another's tool calls, read its traces and run agents with its cloud roles",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "AWS Security Bulletin 2026-218-AWS",
+   "source_label": "AWS Security Bulletin 2026-218-AWS, \"Issue with Loom for AWS,\" 15 Dec 2026",
+   "source_url": "https://aws.amazon.com/security/security-bulletins/2026-218-aws/",
+   "source_context": "AWS Security Bulletin 2026-218-AWS, 15 Dec 2026",
+   "date": "15 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The platform is Loom for AWS, an open-source system customers deploy in their own cloud accounts to build, run and govern agents, tool servers and their credentials across resource groups; nine authorisation issues (CVE-2026-150476 to CVE-2026-150484) are fixed in version 1.10.3 or later (AWS Security Bulletin 2026-218-AWS, 15 Dec 2026).",
+    "Approval was separable from ownership in two ways: before 1.7.4 an authenticated user could approve or reject another user's pending tool-call approval and be shown as its decider, and for Google Agent Development Kit (ADK) agents in 1.7.0 through 1.8.6 approval policies were not enforced at all, so content an agent reads could force tools that require the invoking user's confirmation to run without it (AWS Security Bulletin 2026-218-AWS, 15 Dec 2026).",
+    "Group boundaries did not hold for data or credentials: before 1.8.5 agent conversations, runtime logs and traces — including prompts, model responses and tool output — were readable across resource groups, and before 1.9.0 a user could bind another group's tool servers, remote agents, memory stores and code-interpreter identity and access management (IAM) roles to their own agents, obtain machine-to-machine tokens with another group's authoriser credentials, and run agents with another group's IAM execution roles (AWS Security Bulletin 2026-218-AWS, 15 Dec 2026).",
+    "Stored secrets could be moved, overwritten or destroyed across groups before 1.10.1, and before 1.10.3 a super administrator could make the platform send its LiteLLM proxy administrative key to a host of their choosing and reach internal network locations (AWS Security Bulletin 2026-218-AWS, 15 Dec 2026).",
+    "Remediation goes past the upgrade: rotate the proxy key and any credentials that appeared in traces, remove cross-group bindings and the credential providers they created, redeploy agents that use approval policies (1.10.6 or later is recommended for those), and check cloud audit logs for secret deletions; three of the nine flaws — the approval-decision bypass, the cross-group reads and the cross-group resource use — had no workaround (AWS Security Bulletin 2026-218-AWS, 15 Dec 2026).",
+    "Exploitation status: none reported in the bulletin (AWS Security Bulletin 2026-218-AWS, 15 Dec 2026).",
+    "What this changes in practice: the governance platform is itself a privileged control plane, so its approval, isolation and credential-custody checks need the same adversarial testing as the agents it governs — a multi-group deployment that ran an affected version should treat its traces as cross-readable and its approval record as unreliable until both are re-established."
+   ],
+   "voiceover": "Nine flaws in an agent-governance platform let one team approve another's tool calls, read its traces and run agents with its cloud roles. The platform is Loom for AWS, an open-source system customers deploy in their own cloud accounts to build, run and govern agents, tool servers and their credentials across resource groups; nine authorisation issues (CVE-2026-150476 to CVE-2026-150484) are fixed in version 1.10.3 or later (AWS Security Bulletin 2026-218-AWS, 15 Dec 2026).",
+   "id": "nine-flaws-in-an-agent-governance-platform-let-one-team",
+   "url": "https://yorgo000.github.io/ci-sitrep/#nine-flaws-in-an-agent-governance-platform-let-one-team"
   },
   {
    "headline": "60% of large US companies using agents say they could stop a misbehaving one — only 45% have ever tested it, and a third keep complete records",
@@ -4153,6 +4178,8 @@
     "Scale in the first day was probing-heavy but real: one vendor had seen exploitation activity affecting more than 1,579 servers in about 1,437 organisations by 9 December, most only probed so far, while others saw commands run through IIS worker processes and attempted ransomware deployments (Tenable, 9 Dec 2026, updated 11 Dec 2026).",
     "Agents were on the attacking side as well as the finding side: Microsoft said on 11 December that many of the attacks it reviewed used ARTEX, an agentic offensive framework, searching for ASP.NET machine keys and other secrets and attempting privilege escalation and web-shell placement (Tenable, 9 Dec 2026, updated 11 Dec 2026).",
     "Patching alone does not close it: the updates do not invalidate existing ASP.NET machine keys, a stolen key can restore code execution after patching, and systems are not protected until they restart after the update (Tenable, 9 Dec 2026, updated 11 Dec 2026).",
+    "Exploitation became self-spreading within a week of the patch: a worm named NemesIIS Autohunt, disclosed on 14 Dec 2026, picks a country and a random network block, scans it on ports 80 and 443 with 512 concurrent threads, fingerprints hosts running the affected server, and installs a downloader for a next-stage payload the reporting does not name (Security Affairs, 15 Dec 2026).",
+    "Attempt volume by 15 December was mass-scale: more than 289,100 exploitation attempts from 3,647 attacker addresses across 76 countries had been recorded, at least eight distinct operations were using the exploit within 48 hours of the update to install credential stealers and remote-access tools, and ransomware deployment is documented, including a hidden administrator account with remote access turned on (Security Affairs, 15 Dec 2026).",
     "What this changes in practice: legacy platform code is now audited at AI speed and exploited at agent speed — inventory classic ASP.NET exposure, patch and restart inside the day, and treat machine keys on any possibly touched server as exposed and replace them."
    ],
    "voiceover": "An AI-assisted review found a one-request server takeover in default IIS , exploited within a day, with agent frameworks among the attackers. A month-long, AI-assisted review of Microsoft IIS found NemesIIS: a pre-authentication remote code execution flaw in IIS with ASP.NET Framework, entirely logic-based, exploitable with a single HTTP request, needing no specific application, no non-default configuration and no prior access , confirmed on a fresh Windows installation with the default website unchanged (Searchlight Cyber, 8 Dec 2026).",
@@ -5192,6 +5219,31 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#the-failure-mode-moved-up-the-stack-tenzai-dec-2025-5-tools"
   },
   {
+   "headline": "Copilot code review's deepest tiers and three security scans are generally available — Adaptive becomes the default on 14 January, the scans stay off until switched on",
+   "section": "Code Sanitizing Pre-commit",
+   "subsection": "4.2 Product landscape",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog, \"Copilot code review: Max, Adaptive, security scans generally available,\" 15 Dec 2026",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+   "source_context": "GitHub Changelog, 15 Dec 2026",
+   "date": "15 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Five features left public preview on 15 Dec 2026: Adaptive review effort, Max review effort, Secret Protection AI Scan, dependency-vulnerability checks and licence-compliance checks; settings saved during the preview now apply even in organisations that had preview features turned off, so reviews there may use more AI credits (GitHub Changelog, 15 Dec 2026).",
+    "Adaptive picks Lite, Balanced or Max for each pull request by complexity and risk, never above the maximum effort set for the enterprise, organisation or repository, and shows which level it picked; on 14 Jan 2027 the built-in default effort changes from Balanced to Adaptive wherever nothing else sets the level, and Adaptive can choose Max (GitHub Changelog, 15 Dec 2026).",
+    "Max runs independent review passes across models from different providers and reconciles their findings into one review; estimated average consumption is $0.25 in AI credits for Lite, $1.50 for Balanced and $10 for Max, and each additional review, including automatic reviews of new pushes, uses credits again (GitHub Changelog, 15 Dec 2026).",
+    "All three scans are off by default and enabled per organisation or repository: the secret scan flags exposed secrets on lines a pull request adds, combining 500+ deterministic secret types with model-detected secrets that have no recognisable format; the dependency check comments on advisories for added or updated packages, low severity excluded; the licence check tests packages against a built-in list of commonly allowed licences, not the enterprise's own licence policy (GitHub Changelog, 15 Dec 2026).",
+    "Secret scanning inside on-demand security reviews runs by default from 29 Jan 2027 across the Copilot command-line tool, the Copilot app, editor chat harness sessions and supported software development kit (SDK) integrations; it scans the changes under review rather than repository history, at an estimated $0.02 to $0.10 per scan, and Lite reviews do not run it (GitHub Changelog, 15 Dec 2026).",
+    "Detection measurement: none published with the general-availability announcement — no catch rate or false-positive rate for Adaptive, Max or the three scans (GitHub Changelog, 15 Dec 2026).",
+    "What this changes in practice: the default is now a cost and control decision with a date on it — set the maximum effort deliberately before 14 January, switch the three scans on explicitly rather than assuming general availability means active, and budget Max at roughly forty times a Lite review until independent detection evidence exists."
+   ],
+   "voiceover": "Copilot code review's deepest tiers and three security scans are generally available , Adaptive becomes the default on 14 January, the scans stay off until switched on. Five features left public preview on 15 Dec 2026: Adaptive review effort, Max review effort, Secret Protection AI Scan, dependency-vulnerability checks and licence-compliance checks; settings saved during the preview now apply even in organisations that had preview features turned off, so reviews there may use more AI credits (GitHub Changelog, 15 Dec 2026).",
+   "id": "copilot-code-reviews-deepest-tiers-and-three-security-scans",
+   "url": "https://yorgo000.github.io/ci-sitrep/#copilot-code-reviews-deepest-tiers-and-three-security-scans"
+  },
+  {
    "headline": "GitHub's merge agent now fixes review comments and code-scanning alerts on its own — and admins can switch it on for every pull request by policy",
    "section": "Code Sanitizing Pre-commit",
    "subsection": "4.2 Product landscape",
@@ -5731,6 +5783,54 @@
   }
  ],
  "whats_new": [
+  {
+   "date": "2026-12-16",
+   "title": "Nine flaws in an agent-governance platform let one team approve another's tool calls, read its traces and run agents with its cloud roles",
+   "source": "AWS Security Bulletin 2026-218-AWS",
+   "source_url": "https://aws.amazon.com/security/security-bulletins/2026-218-aws/",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "Loom for AWS, deployed by customers to govern agents and their credentials across resource groups, let authenticated users decide other users' tool-call approvals, read other groups' conversations and traces, bind other groups' tool servers and cloud roles, and overwrite or delete other groups' stored secrets; version 1.10.3 fixes all nine, remediation also requires rotating keys and removing cross-group bindings, and exploitation is not reported in the bulletin.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Copilot code review's deepest tiers and three security scans are generally available — Adaptive becomes the default on 14 January, the scans stay off until switched on",
+   "source": "GitHub Changelog",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+   "tags": [
+    "Pre-commit"
+   ],
+   "summary": "Adaptive and Max review effort and the secret, dependency and licence scans left preview on 15 December, preview settings now apply even where preview features were off, the default effort switches to Adaptive on 14 Jan 2027 with Max estimated at $10 a review against $0.25 for Lite, all three scans remain off by default, and secret scanning in on-demand security reviews runs by default from 29 Jan 2027.",
+   "sections": [
+    {
+     "label": "4.2 Product landscape",
+     "anchor": "42-product-landscape"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "An AI-assisted review found a one-request server takeover in default IIS — exploited within a day, with agent frameworks among the attackers",
+   "source": "Searchlight Cyber",
+   "source_url": "https://www.slcyber.io/research/nemesiis",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "exploitation of NemesIIS became self-spreading within a week of the patch — the NemesIIS Autohunt worm disclosed 14 December scans random network blocks and installs a downloader — with more than 289,100 attempts from 3,647 addresses across 76 countries recorded by 15 December and ransomware deployment documented.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "title": "Agents now produce 62% of finance and insurance output tokens at OpenAI's enterprise customers — 76% across industries, up from 3% a year earlier",
@@ -7051,7 +7151,11 @@
   },
   {
    "term": "logic bug",
-   "definition": "A defect where code runs without crashing but computes the wrong thing — a wrong condition, an off-by-one boundary, a violated invariant. Logic bugs survive fuzzers that only look for crashes, which is why they need review or proof-style checking. ## M"
+   "definition": "A defect where code runs without crashing but computes the wrong thing — a wrong condition, an off-by-one boundary, a violated invariant. Logic bugs survive fuzzers that only look for crashes, which is why they need review or proof-style checking."
+  },
+  {
+   "term": "Loom for AWS",
+   "definition": "An open-source platform customers deploy in their own cloud accounts to build, run and govern AI agents, tool servers and their credentials across resource groups. Nine authorisation flaws disclosed in Dec 2026 let users cross those group boundaries; see §2.5. ## M"
   },
   {
    "term": "MadPot",
@@ -7116,6 +7220,10 @@
   {
    "term": "NemesIIS",
    "definition": "CVE-2026-142748 (Dec 2026), a pre-authentication remote code execution flaw in Microsoft IIS with ASP.NET Framework, found in an AI-assisted review and exploited within a day of its patch, with agentic offensive frameworks among the attackers. Patching does not retire stolen ASP.NET machine keys."
+  },
+  {
+   "term": "NemesIIS Autohunt",
+   "definition": "A self-spreading worm disclosed in Dec 2026 that scans random network blocks for servers vulnerable to NemesIIS and installs a downloader for a next-stage payload; see §3.3."
   },
   {
    "term": "NIST (National Institute of Standards and Technology)",
