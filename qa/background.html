@@ -470,6 +470,7 @@
   .bl-mark-read:focus-visible { outline: 2px solid #a33b20; outline-offset: 2px; }
   .bl-summary-state { color: #b3543f; font-weight: 600; text-transform: none; letter-spacing: 0; }
   .bl-row .changed-part::after { content: " (" attr(data-changed) ")"; font-size: 11px; color: var(--muted); }
+  @media print { .bl-panel[hidden] { display: block; } .bl-mark-read { display: none; } }
   @media (max-width: 560px) { .bl-list { padding: 14px 14px 12px; } .bl-tab { flex: 1 1 42%; } }
   /* Page-top TOC (2026-11-23 nav round): the page contents live at
      the top of the page on every viewport — the sidebar carries the
@@ -4285,7 +4286,7 @@ have had to fix it.</p>
     // links to — so dots, highlights, minimap aggregates and the
     // tab dot all re-derive from the one store, and a later change
     // (newer data-changed) re-lights exactly as today.
-    var blTotal = 0, blLatest = '';
+    var blAll = {}, blLatest = '';
     document.querySelectorAll('.bl-panel').forEach(function (panel) {
       var unread = {}, latest = '';
       panel.querySelectorAll('a[href*="#"]').forEach(function (a) {
@@ -4314,10 +4315,11 @@ have had to fix it.</p>
         : n + ' unread in linked sections · latest ' + latest;
       var btn = panel.querySelector('.bl-mark-read');
       if (btn) btn.disabled = n === 0;
-      blTotal += n; if (latest > blLatest) blLatest = latest;
+      Object.keys(unread).forEach(function (k) { blAll[k] = 1; }); if (latest > blLatest) blLatest = latest;
     });
     var sumState = document.querySelector('.bl-summary-state');
-    if (sumState) sumState.textContent = blTotal === 0 ? ' · all read' : ' · ' + blTotal + ' new · latest ' + blLatest;
+    var blTotal = Object.keys(blAll).length;
+    if (sumState) sumState.textContent = blTotal === 0 ? ' · all read' : ' · ' + blTotal + ' new in linked sections · latest ' + blLatest;
     if (!window.__blMarkWired) {
       window.__blMarkWired = true;
       document.addEventListener('click', function (e) {
