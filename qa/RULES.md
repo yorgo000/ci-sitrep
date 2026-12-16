@@ -184,10 +184,15 @@ never occur inside links, highlights, or strong text. Per-domain
 anchors `#bottom-line-pnl` / `-cic` / `-codebase-certification` /
 `-pre-commit` open the box and activate that tab; `#bottom-line`
 unchanged. The researcher pointer stays visible below whichever tab
-is open. Each tab carries its unread count ("· N new") and each
-panel head states "N unread changes · latest YYYY-MM-DD" (newest
-existing change marker among the tab's unread articles) or a quiet
-"All read", with a per-tab "Mark all as read" control (Yorgo,
+is open. Each tab carries its unread count and latest date
+("· N new · D Mon"), the collapsed summary carries the total,
+and each panel head states "N unread in linked sections · latest
+YYYY-MM-DD" (newest existing change marker among unread articles
+in the subsections the tab's rows link to — the count's scope is
+the linked sections, not the panel rows or the whole domain, and
+an article in a subsection linked from two tabs counts in both)
+or a quiet "All read", with a per-tab "Mark all as read (linked
+sections)" control (Yorgo,
 2026-12-16 — today's news versus yesterday's leftovers must be
 obvious). Marking stores the same `article:`/`tile:` seen keys as a
 "Got it" press for every unread article the tab links to; a later
