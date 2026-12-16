@@ -170,7 +170,28 @@ their panels all start collapsed (§4).
 **The bottom line (the abstract).** The markdown source keeps
 `## Situation at hand` as four paragraphs, one per domain in domain
 order; only the render moves it into the box labelled "The bottom
-line" (the names were inverted 2026-11-25 — §1). Every claim in it is
+line" (the names were inverted 2026-11-25 — §1). Render form
+(Yorgo, 2026-12-16, Variant B tabs + rows): the four domains sit
+behind a pill tab bar (PNL / CIC / Codebase Certification /
+Pre-commit, changed dot on each tab); inside a tab the paragraph
+renders as bullet rows — sentences become rows, long sentences split
+at clause boundaries, a comma enumeration becomes nested dash rows
+under its lead clause. This is a deterministic render-only transform
+(`build_html.py::_bottom_line_list`): the watch still writes four
+paragraphs and the writing contract below is unchanged; words are
+preserved (list "and"s may drop where commas become bullets), splits
+never occur inside links, highlights, or strong text. Per-domain
+anchors `#bottom-line-pnl` / `-cic` / `-codebase-certification` /
+`-pre-commit` open the box and activate that tab; `#bottom-line`
+unchanged. The researcher pointer stays visible below whichever tab
+is open. Each tab carries its unread count ("· N new") and each
+panel head states "N unread changes · latest YYYY-MM-DD" (newest
+existing change marker among the tab's unread articles) or a quiet
+"All read", with a per-tab "Mark all as read" control (Yorgo,
+2026-12-16 — today's news versus yesterday's leftovers must be
+obvious). Marking stores the same `article:`/`tile:` seen keys as a
+"Got it" press for every unread article the tab links to; a later
+change re-lights dots as usual. Every claim in it is
 grounded in the report's own findings and traceable via an internal
 link to the section that evidences it. Revise it whenever a material
 shift lands that changes the macro picture; never let it go stale or
