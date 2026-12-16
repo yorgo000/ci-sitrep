@@ -441,6 +441,34 @@
   .sotm-box { margin: 40px 0 20px; }
   .sotm-box summary { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; cursor: pointer; margin: 0 0 8px; }
   .sotm-box .sotm-abstract { margin-bottom: 0; }
+  /* Bottom-line list (scratch study 2026-12-16): one reading column,
+     bullet rows, domain headings, generous spacing. */
+  .bl-list { padding: 16px 20px 14px; line-height: 1.55; }
+  .bl-domain { margin: 0 0 18px; }
+  .bl-domain:last-of-type { margin-bottom: 10px; }
+  .bl-domain-head { font-size: 14px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--logo-navy); margin: 0 0 6px; }
+  .bl-rows { list-style: none; margin: 0; padding: 0; max-width: 76ch; }
+  .bl-row { position: relative; padding: 5px 0 5px 22px; }
+  .bl-row::before { content: "•"; position: absolute; left: 4px; color: #a33b20; font-weight: 700; }
+  .bl-row + .bl-row { border-top: 1px solid rgba(40,48,96,0.10); }
+  .bl-row a { font-weight: 600; }
+  .bl-sub { list-style: none; margin: 6px 0 2px; padding: 0; }
+  .bl-sub li { position: relative; padding: 3px 0 3px 20px; }
+  .bl-sub li::before { content: "–"; position: absolute; left: 2px; color: #a33b20; }
+  .bl-researcher { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid rgba(40,48,96,0.18); }
+  .bl-tabbar { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+  .bl-tab { font: inherit; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; padding: 8px 12px; border: 1px solid var(--logo-navy); border-radius: 999px; background: transparent; color: var(--logo-navy); cursor: pointer; }
+  .bl-tab[aria-selected="true"] { background: var(--logo-navy); color: #fff; }
+  .bl-tab:focus-visible { outline: 2px solid #a33b20; outline-offset: 2px; }
+  .bl-unread { margin-left: 7px; font-size: 11px; font-weight: 700; color: #b3543f; text-transform: none; letter-spacing: 0; }
+  .bl-tab[aria-selected="true"] .bl-unread { color: #f0b9a8; }
+  .bl-panel-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 8px; }
+  .bl-read-state { font-size: 13px; color: var(--muted); }
+  .bl-mark-read { font: inherit; font-size: 13px; color: var(--muted); background: #fdfbf7; border: 1px solid var(--line); border-radius: 4px; padding: 4px 10px; cursor: pointer; margin-left: auto; }
+  .bl-mark-read:hover:not(:disabled) { color: var(--accent); border-color: var(--accent); }
+  .bl-mark-read:disabled { opacity: 0.55; cursor: default; }
+  .bl-mark-read:focus-visible { outline: 2px solid #a33b20; outline-offset: 2px; }
+  @media (max-width: 560px) { .bl-list { padding: 14px 14px 12px; } .bl-tab { flex: 1 1 42%; } }
   /* Page-top TOC (2026-11-23 nav round): the page contents live at
      the top of the page on every viewport — the sidebar carries the
      site sections now. The <details> starts closed; the reader opens
@@ -2470,8 +2498,8 @@
     // links to still has an un-consumed LEAF dot. Leaf dots, not the
     // subsection heading's dot — the headings are derived in step 5,
     // and this step must run before the bottom-line step below.
-    document.querySelectorAll('.sotm-abstract p .changed-dot').forEach(function (dot) {
-      var p = dot.closest('p');
+    document.querySelectorAll('.sotm-abstract .bl-domain .changed-dot, .sotm-abstract .bl-tab .changed-dot').forEach(function (dot) {
+      var p = dot.closest('.bl-domain') || document.getElementById((dot.closest('[aria-controls]') || {}).getAttribute ? dot.closest('[aria-controls]').getAttribute('aria-controls') : '') || document.querySelector('.sotm-abstract');
       var live = false;
       p.querySelectorAll('a[href*="#"]').forEach(function (a) {
         var hash = (a.getAttribute('href') || '').split('#')[1];
@@ -2494,6 +2522,104 @@
         h.classList.toggle('consumed', !live);
       });
     });
+    // 3b. Bottom-line tab read state (Yorgo, 2026-12-16): each tab
+    // shows its unread count ("· N new", same words as the minimap
+    // aggregates) and its panel head states the position in words —
+    // "N unread changes · latest YYYY-MM-DD" or a quiet "All read" —
+    // so today's news is distinguishable from yesterday's leftovers
+    // at a glance. The date is the newest data-changed among the
+    // tab's unread leaf dots (existing markers only, nothing
+    // invented). "Mark all as read" stores the same article:/tile:
+    // keys a "Got it" press stores, for every unread article the tab
+    // links to — so dots, highlights, minimap aggregates and the
+    // tab dot all re-derive from the one store, and a later change
+    // (newer data-changed) re-lights exactly as today.
+    document.querySelectorAll('.bl-panel').forEach(function (panel) {
+      var unread = {}, latest = '';
+      panel.querySelectorAll('a[href*="#"]').forEach(function (a) {
+        var hash = (a.getAttribute('href') || '').split('#')[1];
+        if (!hash) return;
+        var scopes = [];
+        var target = document.getElementById(hash);
+        var sbody = target && target.nextElementSibling;
+        if (sbody && sbody.classList.contains('section-body')) scopes.push(sbody);
+        var mm = document.querySelector('[data-minimap-subsection="' + hash + '"]');
+        if (mm) scopes.push(mm);
+        scopes.forEach(function (scope) {
+          scope.querySelectorAll('.changed-dot[data-article]:not(.consumed)').forEach(function (d) {
+            unread[d.getAttribute('data-article')] = d.getAttribute('data-changed');
+            if (d.getAttribute('data-changed') > latest) latest = d.getAttribute('data-changed');
+          });
+        });
+      });
+      var n = Object.keys(unread).length;
+      panel._blUnread = unread;
+      var tab = document.getElementById(panel.getAttribute('aria-labelledby'));
+      var badge = tab && tab.querySelector('.bl-unread');
+      if (badge) { badge.hidden = n === 0; badge.textContent = '· ' + n + ' new'; }
+      var state = panel.querySelector('.bl-read-state');
+      if (state) state.textContent = n === 0 ? 'All read'
+        : n + ' unread change' + (n === 1 ? '' : 's') + ' · latest ' + latest;
+      var btn = panel.querySelector('.bl-mark-read');
+      if (btn) btn.disabled = n === 0;
+    });
+    if (!window.__blMarkWired) {
+      window.__blMarkWired = true;
+      document.addEventListener('click', function (e) {
+        var btn = e.target.closest && e.target.closest('.bl-mark-read');
+        if (!btn || btn.disabled) return;
+        var panel = btn.closest('.bl-panel');
+        var unread = (panel && panel._blUnread) || {};
+        var seen = loadSeen();
+        Object.keys(unread).forEach(function (aid) {
+          seen['article:' + aid] = unread[aid];
+          seen['tile:' + aid] = unread[aid];
+        });
+        saveSeen(seen);
+        refreshDots();
+      });
+    }
+    // Bottom-line tabs (scratch study): delegated so level-swap
+    // re-renders keep working; hash into a panel activates its tab.
+    if (!window.__blTabsWired) {
+      window.__blTabsWired = true;
+      function blActivate(slug, focus) {
+        document.querySelectorAll('.bl-tab').forEach(function (t) {
+          var on = t.getAttribute('data-bl-tab') === slug;
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          t.tabIndex = on ? 0 : -1;
+          var panel = document.getElementById(t.getAttribute('aria-controls'));
+          if (panel) panel.hidden = !on;
+          if (on && focus) t.focus();
+        });
+      }
+      document.addEventListener('click', function (e) {
+        var t = e.target.closest && e.target.closest('.bl-tab');
+        if (t) blActivate(t.getAttribute('data-bl-tab'), false);
+      });
+      document.addEventListener('keydown', function (e) {
+        var t = e.target.closest && e.target.closest('.bl-tab');
+        if (!t) return;
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.bl-tab'));
+        var i = tabs.indexOf(t), j = null;
+        if (e.key === 'ArrowRight') j = (i + 1) % tabs.length;
+        if (e.key === 'ArrowLeft') j = (i - 1 + tabs.length) % tabs.length;
+        if (e.key === 'Home') j = 0;
+        if (e.key === 'End') j = tabs.length - 1;
+        if (j !== null) { e.preventDefault(); blActivate(tabs[j].getAttribute('data-bl-tab'), true); }
+      });
+      function blFromHash() {
+        var h = (location.hash || '').replace('#', '');
+        var panel = h && document.getElementById(h);
+        if (panel && panel.classList.contains('bl-panel')) {
+          var box = document.getElementById('bottom-line');
+          if (box) box.open = true;
+          blActivate(h.replace('bottom-line-', ''), false);
+        }
+      }
+      window.addEventListener('hashchange', blFromHash);
+      blFromHash();
+    }
     // 4. Situation-at-hand heading dot: visible iff the block contains
     // a visible LEAF dot (strip or net-impact tile) or a visible SOTM
     // dot. Leaf + SOTM only — the net-impact heading's aggregate dot
