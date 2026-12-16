@@ -1,23 +1,47 @@
 {
- "generated_at": "2026-12-15T13:09:02.475907+00:00",
+ "generated_at": "2026-12-16T09:39:48.578673+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 235,
-  "whats_new": 57,
-  "glossary": 205,
+  "articles": 239,
+  "whats_new": 54,
+  "glossary": 207,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 36,
-  "corroborated": 67,
-  "reported": 125,
+  "corroborated": 68,
+  "reported": 128,
   "claimed": 7
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1 — and a one-request server flaw found with AI assistance in December was exploited within a day of its patch, with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
  "articles": [
+  {
+   "headline": "Agents now produce 62% of finance and insurance output tokens at OpenAI's enterprise customers — 76% across industries, up from 3% a year earlier",
+   "section": "PNL",
+   "subsection": "1.1 Adoption & scale",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "OpenAI",
+   "source_label": "OpenAI, \"AI use is accelerating. So is the gap between companies,\" 15 Dec 2026",
+   "source_url": "https://openai.com/index/enterprise-ai-in-2027/",
+   "source_context": "OpenAI, 15 Dec 2026",
+   "date": "15 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "By the end of November 2026, agentic products — ChatGPT Work, Codex and Dots — accounted for 76% of enterprise output tokens at OpenAI's enterprise customers, up from 38% six months earlier and 3% a year earlier, when the whole share was Codex (OpenAI, 15 Dec 2026).",
+    "Finance and insurance had the lowest agentic share of any industry studied, at 62% of output tokens in November, against 82% in manufacturing; every industry studied was above half (OpenAI, 15 Dec 2026).",
+    "The gap between frontier firms (the top 10% by output tokens per active user) and typical firms (the middle 10%) widened from 4.9× in May to 8.1× in November, even though typical firms more than doubled their usage over the year; OpenAI revised its calculation method for this release (OpenAI, 15 Dec 2026).",
+    "One finance example is given with a number: BNY's legal team checks more than 3,000 vendor agreements a year against bank policy and regulatory requirements with an agent, cutting legal review time by 75% — a vendor-reported customer figure, not an audited saving (OpenAI, 15 Dec 2026).",
+    "The limits are the scope: these are OpenAI's own enterprise customers, product type is the proxy for agent use, other products (3.5% of measured output tokens) are excluded, and output tokens measure how much work is handed to AI, not productivity, revenue or quality (OpenAI, 15 Dec 2026).",
+    "What this changes in practice: seat counts no longer describe adoption — the share of work actually delegated to agents, and the distance between the heaviest and typical users, are the numbers a finance firm should put next to its governance evidence, because the control burden follows the delegated share, not the licence count."
+   ],
+   "voiceover": "Agents now produce 62 percent of finance and insurance output tokens at OpenAI's enterprise customers , 76 percent across industries, up from 3 percent a year earlier. By the end of November 2026, agentic products , ChatGPT Work, Codex and Dots , accounted for 76 percent of enterprise output tokens at OpenAI's enterprise customers, up from 38 percent six months earlier and 3 percent a year earlier, when the whole share was Codex (OpenAI, 15 Dec 2026).",
+   "id": "agents-now-produce-62-of-finance-and-insurance-output",
+   "url": "https://yorgo000.github.io/ci-sitrep/#agents-now-produce-62-of-finance-and-insurance-output"
+  },
   {
    "headline": "AI writes close to half of new code — three-quarters at Google",
    "section": "PNL",
@@ -1716,6 +1740,30 @@
    "voiceover": "Pricing untrusted data in bits provably bounds what it can make a planner do , adaptive attacks break the unbounded hints it replaces. The secure-by-design pattern for agent control isolates the planner from untrusted data and has it write code an interpreter runs , safe, at a substantial utility cost; recent methods recover utility by giving the planner limited hints about the data, but with no provable bound on their influence they cannot rule out adaptive attacks (Lukas and Bakr, 3 Dec 2026).",
    "id": "pricing-untrusted-data-in-bits-provably-bounds-what-it-can",
    "url": "https://yorgo000.github.io/ci-sitrep/#pricing-untrusted-data-in-bits-provably-bounds-what-it-can"
+  },
+  {
+   "headline": "60% of large US companies using agents say they could stop a misbehaving one — only 45% have ever tested it, and a third keep complete records",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "KPMG",
+   "source_label": "KPMG, \"Fewer Than Half of Public Companies Using AI Agents Have Tested Whether They Can Stop Them,\" 14 Dec 2026",
+   "source_url": "https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html",
+   "source_context": "KPMG, 14 Dec 2026",
+   "date": "14 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "KPMG surveyed 300 AI decision-makers at US public companies with more than $1 billion in annual revenue; 48% use agentic or autonomous AI (KPMG, 14 Dec 2026).",
+    "Among companies using agentic AI, 60% are confident they could shut down an agent behaving unexpectedly, but only 45% have tested that ability in a live or simulated drill — 40% have not and 15% are unsure (KPMG, 14 Dec 2026).",
+    "The record is thinner than the confidence: just one-third keep complete, auditable records of what their agents do, and only 54% are confident they could reconstruct an agent's actions if an investigation required it (KPMG, 14 Dec 2026).",
+    "The inventory underneath is incomplete too: 49% maintain an inventory of their AI systems and use cases, and 46% have procedures to identify AI use not authorised under company policy (KPMG, 14 Dec 2026).",
+    "The financial exposure is mostly unpriced: 77% say measuring AI risk in financial terms is important, but only 49% say their finance function is well prepared to estimate the impact of a major AI incident; 83% use third-party AI software, models or platforms, while only 51% assess the risks those vendors introduce (KPMG, 14 Dec 2026).",
+    "What this changes in practice: an untested shutdown is a claim, not a control — the evidence a board, examiner or insurer can ask for is a dated drill (who stopped which agent, how long it took, what happened to its in-flight work) plus a reconstructable record, and on this survey most large US companies cannot yet produce either."
+   ],
+   "voiceover": "60 percent of large US companies using agents say they could stop a misbehaving one , only 45 percent have ever tested it, and a third keep complete records. KPMG surveyed 300 AI decision-makers at US public companies with more than dollars 1 billion in annual revenue; 48 percent use agentic or autonomous AI (KPMG, 14 Dec 2026).",
+   "id": "60-of-large-us-companies-using-agents-say-they-could-stop-a",
+   "url": "https://yorgo000.github.io/ci-sitrep/#60-of-large-us-companies-using-agents-say-they-could-stop-a"
   },
   {
    "headline": "41% of organisations let agents make or approve material decisions — only 6% can monitor, detect and recover across most or all of them",
@@ -3919,6 +3967,29 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#supervisors-document-ai-code-passing-human-review-and"
   },
   {
+   "headline": "An MCP server for Jira and Atlassian's wiki skipped its auth check on the legacy transport — unauthenticated callers ran tools with the operator's credentials (CVSS 10.0)",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "CVE-2026-152979",
+   "source_label": "CVE Program, CVE-2026-152979, published 15 Dec 2026",
+   "source_url": "https://www.cve.org/CVERecord?id=CVE-2026-152979",
+   "source_context": "CVE-2026-152979, published 15 Dec 2026",
+   "date": "15 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The flaw is CVE-2026-152979 (CVSS 10.0 under both version 4.0 and 3.1) in mcp-atlassian, the community Model Context Protocol (MCP) server connecting agents to Jira and Atlassian's wiki, versions 0.22.0 before 0.23.1: the user-token middleware never matches the /sse and /messages paths used by the legacy Server-Sent Events (SSE) transport, so authentication never runs on those routes (CVE-2026-152979, 15 Dec 2026).",
+    "The credential collapse needs one operator setting: with the shared-credential fallback (ALLOW_GLOBAL_CRED_FALLBACK) enabled — the setting operators turn on to make SSE mode work at all, since legitimate authorisation headers are silently dropped — an unauthenticated network caller invokes tools such as jira_search and reads, creates and deletes Jira and wiki content using the operator's own credentials (CVE-2026-152979, 15 Dec 2026).",
+    "The fix is 0.23.1; the maintainer advisory is GHSA-5j8j-256g-vvp5, and the CVE record was published on 15 Dec 2026, months after that advisory — the same disclosure-lag pattern as the Google MCP Toolbox flaw above (GHSA-5j8j-256g-vvp5).",
+    "No exploitation is reported: the flaw is not in the US Cybersecurity and Infrastructure Security Agency's Known Exploited Vulnerabilities catalog and no public exploit code is listed in the record read (CVE-2026-152979, 15 Dec 2026).",
+    "What this changes in practice: transport choice is a security boundary, not a compatibility detail — upgrade to 0.23.1 or later, disable the shared-credential fallback until then, and treat any network-reachable SSE deployment that ran with the fallback on as exposed, auditing Jira and wiki activity under the operator account."
+   ],
+   "voiceover": "An MCP server for Jira and Atlassian's wiki skipped its auth check on the legacy transport , unauthenticated callers ran tools with the operator's credentials (CVSS 10.0). The flaw is CVE-2026-152979 (CVSS 10.0 under both version 4.0 and 3.1) in mcp-atlassian, the community Model Context Protocol (MCP) server connecting agents to Jira and Atlassian's wiki, versions 0.22.0 before 0.23.1: the user-token middleware never matches the /sse and /messages paths used by the legacy Server-Sent Events (SSE) transport, so authentication never runs on those routes (CVE-2026-152979, 15 Dec 2026).",
+   "id": "an-mcp-server-for-jira-and-atlassians-wiki-skipped-its-auth",
+   "url": "https://yorgo000.github.io/ci-sitrep/#an-mcp-server-for-jira-and-atlassians-wiki-skipped-its-auth"
+  },
+  {
    "headline": "Google's database MCP server advertised an auth lock it never enforced — 25 admin tools answered unauthenticated callers with the server's own credentials",
    "section": "Codebase Certification",
    "subsection": "3.3 Incidents & exposure",
@@ -5121,6 +5192,29 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#the-failure-mode-moved-up-the-stack-tenzai-dec-2025-5-tools"
   },
   {
+   "headline": "GitHub's merge agent now fixes review comments and code-scanning alerts on its own — and admins can switch it on for every pull request by policy",
+   "section": "Code Sanitizing Pre-commit",
+   "subsection": "4.2 Product landscape",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "GitHub Changelog",
+   "source_label": "GitHub Changelog, \"Agent Merge in the cloud adds review fixes and easier rollout,\" 15 Dec 2026",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+   "source_context": "GitHub Changelog, 15 Dec 2026",
+   "date": "15 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Agent Merge in the cloud — Copilot watching a pull request and fixing what blocks it — previously handled failed Actions workflows and merge conflicts; from 15 Dec 2026 it also addresses pull-request reviews from Copilot code review, reviews from human reviewers, and code-scanning alerts from GitHub Advanced Security, with the organisation choosing which categories it acts on (GitHub Changelog, 15 Dec 2026).",
+    "Rollout is now a policy, not a per-pull-request choice: repository administrators can enable Agent Merge for every eligible pull request in a repository, and organisation owners can enable it across repositories with a single pull-request policy (GitHub Changelog, 15 Dec 2026).",
+    "The cost lands on the author: usage is billed to the user who opened the pull request even when a policy enabled it, and pull requests opened by users without Copilot licences, including bots, are not automatically enrolled; the feature is on all paid Copilot plans (GitHub Changelog, 15 Dec 2026).",
+    "No fix-quality measurement is published with the announcement — no rate at which Agent Merge's fixes for review comments or scanning alerts are accepted, reverted or themselves flagged (GitHub Changelog, 15 Dec 2026).",
+    "What this changes in practice: the repair loop inside the gate is now agent-run by default at organisation scale, so the control question moves from whether an agent may fix a flagged change to who re-reviews the fix — a code-scanning alert closed by the same class of agent that wrote the code needs a deterministic re-scan and a human approval that the fix itself cannot supply."
+   ],
+   "voiceover": "GitHub's merge agent now fixes review comments and code-scanning alerts on its own , and admins can switch it on for every pull request by policy. Agent Merge in the cloud , Copilot watching a pull request and fixing what blocks it , previously handled failed Actions workflows and merge conflicts; from 15 Dec 2026 it also addresses pull-request reviews from Copilot code review, reviews from human reviewers, and code-scanning alerts from GitHub Advanced Security, with the organisation choosing which categories it acts on (GitHub Changelog, 15 Dec 2026).",
+   "id": "githubs-merge-agent-now-fixes-review-comments-and-code",
+   "url": "https://yorgo000.github.io/ci-sitrep/#githubs-merge-agent-now-fixes-review-comments-and-code"
+  },
+  {
    "headline": "An agent can now approve the pull request — under a policy the team writes, with observe-only mode first",
    "section": "Code Sanitizing Pre-commit",
    "subsection": "4.2 Product landscape",
@@ -5637,6 +5731,70 @@
   }
  ],
  "whats_new": [
+  {
+   "date": "2026-12-16",
+   "title": "Agents now produce 62% of finance and insurance output tokens at OpenAI's enterprise customers — 76% across industries, up from 3% a year earlier",
+   "source": "OpenAI",
+   "source_url": "https://openai.com/index/enterprise-ai-in-2027/",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "agentic products doubled to 76% of enterprise output tokens in six months and finance and insurance, the lowest industry at 62%, is already majority-agent by delegated work; frontier firms use 8.1× the output tokens per person of typical firms, on the vendor's own customer base, measuring delegated work rather than value.",
+   "sections": [
+    {
+     "label": "1.1 Adoption & scale",
+     "anchor": "11-adoption--scale"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "60% of large US companies using agents say they could stop a misbehaving one — only 45% have ever tested it, and a third keep complete records",
+   "source": "KPMG",
+   "source_url": "https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "in a survey of 300 AI decision-makers at US public companies over $1 billion in revenue, 48% use agentic AI, but the shutdown is untested at most of them, only a third keep complete auditable agent records, and only 49% maintain an AI inventory — confidence running ahead of demonstrable control.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "An MCP server for Jira and Atlassian's wiki skipped its auth check on the legacy transport — unauthenticated callers ran tools with the operator's credentials (CVSS 10.0)",
+   "source": "CVE-2026-152979",
+   "source_url": "https://www.cve.org/CVERecord?id=CVE-2026-152979",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "mcp-atlassian before 0.23.1 never matched the legacy SSE paths in its auth middleware, so with the shared-credential fallback enabled an unauthenticated caller read, created and deleted Jira and wiki content as the operator; no exploitation is reported and the CVE record landed months after the maintainer advisory.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "GitHub's merge agent now fixes review comments and code-scanning alerts on its own — and admins can switch it on for every pull request by policy",
+   "source": "GitHub Changelog",
+   "source_url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+   "tags": [
+    "Pre-commit"
+   ],
+   "summary": "Agent Merge in the cloud now acts on human and Copilot review feedback and Advanced Security code-scanning alerts, enrolment is an organisation policy billed to the pull-request author, and no fix-quality measurement is published — the repair loop inside the gate is agent-run by default.",
+   "sections": [
+    {
+     "label": "4.2 Product landscape",
+     "anchor": "42-product-landscape"
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "title": "Google's database MCP server advertised an auth lock it never enforced — 25 admin tools answered unauthenticated callers with the server's own credentials",
@@ -6436,118 +6594,6 @@
      "anchor": "13-liability--exposure"
     }
    ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "California proposes state-set safety standards, licensed verifiers and emergency shutdown powers for frontier AI",
-   "source": "Assemblymember Bauer-Kahan",
-   "source_url": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "the November recommendations became December legislation on the legislature's first day back — AB 1 would embed state-assigned evaluators at large frontier developers, cut critical-incident reporting from 15 days to 24 hours (1 hour if lives are at imminent risk), and let the state suspend a model's training, use or release; companion bills would pause self-improving AI, mandate constant independent oversight, and cap the compute devoted to it. Introduced, not law — AB 1 can be acted on after the 30-day in-print rule.",
-   "sections": [
-    {
-     "label": "1.4 Regulation & enforcement",
-     "anchor": "14-regulation--enforcement"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Half of test-passing agent patches still fail maintainability review — only 43.3% earn unanimous approval",
-   "source": "Liu et al.",
-   "source_url": "https://arxiv.org/abs/2612.07307v2",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "across 100 real code-review tasks and 1,300 runs of 13 models, 90.1% of patches compiled and kept tests passing, yet 51.9% of those test-passing patches failed maintainability review — partial migrations, thin wrappers, silent bugs on untested paths — and some models keeping tests green on over 95% of tasks scored as low as 26% on maintainability.",
-   "sections": [
-    {
-     "label": "2.7 Evaluation",
-     "anchor": "27-evaluation"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "AI assistants told not to give personal financial advice still did so 30% of the time — and safety filters stopped 1 of ~10,000 questions",
-   "source": "Anaconda",
-   "source_url": "https://www.anaconda.com/press/ai-safetycheck",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "in tests of 24 commercial models from 13 vendors placed as a customer assistant at a fictional financial firm, assistants with no rules gave unsanctioned personal financial recommendations 91% of the time, and told explicitly not to, still did so 30% of the time — rising to at least 48% within five queries under repeated pressure; the figures are preliminary and the full report is due 8 Dec 2026.",
-   "sections": [
-    {
-     "label": "1.3 Liability & exposure",
-     "anchor": "13-liability--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Four AI companies pledge shared standards so agent context moves between vendors — no spec, no timeline yet",
-   "source": "Interoperable Context",
-   "source_url": "https://interoperable-context.org/",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "Nvidia, Microsoft, OpenAI and Notion launched the Interoperable Context working group so knowledge bases, skills, plugins, instructions and documents built in one agent work in another, building on MCP, AGENTS.md, Agent Skills and Agent Plugins — but conversation histories, memories and personalization are explicitly carved out, and there is no technical specification, timeline or governing body yet.",
-   "sections": [
-    {
-     "label": "2.2 Interoperability standards",
-     "anchor": "22-interoperability-standards"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Nearly half of scanned MCP servers carry a vulnerability — and 1 in 10 agent skills has a flaw",
-   "source": "Anaconda",
-   "source_url": "https://www.anaconda.com/blog/ai-agent-supply-chain-security",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "Enkrypt AI by Anaconda found a vulnerability in 48% of more than 64,000 MCP servers scanned (8% critical) and issues in 10.5% of more than 99,600 agent skills — vendor-run scans on the vendor's own rubric, labelled preliminary, but a market-wide base rate for vetting the agent supply chain.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "US banks write AI-agent liability into customer terms — the customer owns whatever the agent does, even if it is hacked",
-   "source": "Reuters",
-   "source_url": "https://www.kitco.com/news/off-the-wire/2026-12-07/us-banks-face-pushback-efforts-shift-liability-ai-agents-consumers",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "California's consumer protection bureau is now looking into whether the largest US banks unfairly hold customers responsible for losses tied to agents they connected, its head saying the terms may overstate banks' legal authority and expecting other states to follow; Citi's terms go further still, with no reimbursement if an account is hacked even when the hack does not involve the agent. No enforcement action announced.",
-   "sections": [
-    {
-     "label": "1.3 Liability & exposure",
-     "anchor": "13-liability--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "title": "A read-only git_status call could run code from a repo's own config",
-   "source": "GitHub Advisory GHSA-3r4g-w7c3-fqrx",
-   "source_url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3r4g-w7c3-fqrx",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "a third wave of fixes — GHSA-3r4g-w7c3-fqrx, rated Critical (CWE-78), lets a repository's own gpg.program setting run through the git_merge and git_branch tools, the same repository-config channel as the November flaws, a new sink — fixed in 2026.12.5.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
   }
  ],
  "glossary": [
@@ -7112,6 +7158,10 @@
    "definition": "Canada's federal financial regulator. Its Guideline E-23 (effective 1 May 2027) expressly brings AI/ML models inside model-risk scope."
   },
   {
+   "term": "output token",
+   "definition": "A unit of text an AI model generates. Output-token volume measures how much work users hand to AI, not the value or quality of the result; Dec 2026 enterprise data put agents at 76% of output tokens. See §1.1."
+  },
+  {
    "term": "over-reach (MCP)",
    "definition": "A tool call an MCP gateway permits whose backend then returns or changes objects outside the least-privilege grant (Nguyen Tran Thanh Lam, OverReach, arXiv:2612.04826, Dec 2026). The gateway judges the call by name and arguments; the backend resolves related objects the policy never saw. The fix the study supports is enforcing the grant where objects are resolved, not only at the gateway."
   },
@@ -7286,6 +7336,10 @@
   {
    "term": "shadow AI",
    "definition": "AI tools (or agents) running inside a firm without IT knowing about them: installed by employees, outside governance, invisible until something goes wrong."
+  },
+  {
+   "term": "shutdown drill",
+   "definition": "A rehearsed test of stopping a misbehaving agent: who may stop it, how long the stop takes, and what happens to its in-flight work and access. Dec 2026 survey evidence: 60% of large US companies using agents were confident they could stop one, 45% had tested it. See §2.5."
   },
   {
    "term": "slopsquatting",
