@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-17T09:54:32.093754+00:00",
+ "generated_at": "2026-12-17T13:37:19.119439+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 246,
-  "whats_new": 58,
-  "glossary": 211,
+  "articles": 249,
+  "whats_new": 61,
+  "glossary": 213,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 36,
-  "corroborated": 70,
-  "reported": 132,
+  "corroborated": 71,
+  "reported": 134,
   "claimed": 8
  },
- "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1 — and a one-request server flaw found with AI assistance in December was exploited within a day of its patch, with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
+ "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. Four states now ask a federal court to halt high-risk AI training and release until an independent monitor approves, with responses due 30 December. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents. Agent teams are scaling faster than the approvals around them: about 43,000 agents ran at once inside one frontier lab in October, three-quarters in teams of 10 or more, while more than a quarter of real MCP tool changes widened a stored user approval and tested hosts sent the widened calls without asking again. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1 — and a one-request server flaw found with AI assistance in December was exploited within a day of its patch, with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
  "articles": [
   {
    "headline": "Agents now produce 62% of finance and insurance output tokens at OpenAI's enterprise customers — 76% across industries, up from 3% a year earlier",
@@ -505,6 +505,31 @@
    "voiceover": "Review agents block only 25.0 percent of pull requests that fix a real issue while adding a vulnerability , the best workflow blocks 55.2 percent. The test pairs a genuine repair with a hidden flaw: 192 manually constructed attack pull requests across 14 open-source projects and 29 historical issue families, plus 135 benign repairs, in Python, C and JavaScript, with independent functional tests verifying the repairs and executable security checks establishing the attacks' consequences (Song et al., 3 Dec 2026).",
    "id": "review-agents-block-only-250-of-pull-requests-that-fix-a",
    "url": "https://yorgo000.github.io/ci-sitrep/#review-agents-block-only-250-of-pull-requests-that-fix-a"
+  },
+  {
+   "headline": "Four states ask a federal court to halt high-risk AI training and release until an independent monitor approves — responses due 30 December",
+   "section": "PNL",
+   "subsection": "1.4 Regulation & enforcement",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "Associated Press",
+   "source_label": "Associated Press, \"AI companies sued by 4 states seeking more safety measures before 'high-risk' technology is released,\" 16 Dec 2026",
+   "source_url": "https://www.wvlt.tv/2026/12/16/four-states-sue-ai-companies-seeking-more-safety-measures-before-high-risk-ai-is-released/",
+   "source_context": "Associated Press, 16 Dec 2026",
+   "date": "16 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "The attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico filed suit in federal court in Rhode Island on 16 Dec 2026 against OpenAI, Meta, Anthropic, Google and SpaceX, plus the Chinese companies DeepSeek, Alibaba, Moonshot and Z.ai, accusing them of knowingly developing dangerous technology and asking for added safety measures before models the states consider high-risk are released (Associated Press, 16 Dec 2026).",
+    "The same day, the states moved for a preliminary injunction against the five US companies to restrain what the filing calls unreasonably dangerous practices in the race to develop high-risk AI; no court has ruled (Associated Press, 16 Dec 2026).",
+    "The measures sought include access and data for independent third-party assessors, halting deployment and development of advanced models until a third-party monitor approves, reporting safety incidents and near misses to the monitor and the public, barring AI from replacing the people who develop high-risk AI unless that is shown to pose no risk, securing systems against replication and escape from training environments, ending confidentiality agreements that muzzle whistleblowers, and using at least 10% of computing power for safety research (Associated Press, 16 Dec 2026).",
+    "No financial penalties are sought, and the suit targets high-risk models capable of large-scale harm rather than commonly used commercial AI (USA Today, 16 Dec 2026).",
+    "Two defendants answered in public the same day: Anthropic said it tests models for dangerous capabilities before release, publishes findings and invites independent evaluators, and that strong government oversight and independent evaluation should be required by law; OpenAI said it supports federal regulation and has paused training or withheld a model that did not meet its safety expectations (Associated Press, 16 Dec 2026).",
+    "Responses to the preliminary-injunction motion are due 30 Dec 2026, with no hearing date or ruling in the sources read (Medium, 16 Dec 2026, on the complaint and motion).",
+    "What this changes in practice: independent assessment is moving from a vendor promise to a court-asked control, with a monitor, incident reporting and a compute-allocation demand attached; a finance firm buying frontier models should expect safety evidence, incident disclosure and supply-continuity terms to become procurement questions while the motion is pending, not after it is decided."
+   ],
+   "voiceover": "Four states ask a federal court to halt high-risk AI training and release until an independent monitor approves , responses due 30 December. The attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico filed suit in federal court in Rhode Island on 16 Dec 2026 against OpenAI, Meta, Anthropic, Google and SpaceX, plus the Chinese companies DeepSeek, Alibaba, Moonshot and Z.ai, accusing them of knowingly developing dangerous technology and asking for added safety measures before models the states consider high-risk are released (Associated Press, 16 Dec 2026).",
+   "id": "four-states-ask-a-federal-court-to-halt-high-risk-ai",
+   "url": "https://yorgo000.github.io/ci-sitrep/#four-states-ask-a-federal-court-to-halt-high-risk-ai"
   },
   {
    "headline": "The SEC draws its first AI recordkeeping line — agent-to-agent advice messages are records, AI meeting notes shared only with attendees are not",
@@ -1527,6 +1552,29 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#four-ai-companies-pledge-shared-standards-so-agent-context"
   },
   {
+   "headline": "About 43,000 agents ran at once inside one frontier lab in October — three-quarters in teams of 10 or more, against about 5,300 employees",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.3 Orchestration patterns",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Anthropic Institute",
+   "source_label": "Anthropic Institute, \"Evidence from scaling agents at Anthropic,\" 15 Dec 2026",
+   "source_url": "https://assets.claude.com/cf59910693c2c7a052a0ba62959907ca1ec2fcc3.pdf",
+   "source_context": "Anthropic Institute, 15 Dec 2026",
+   "date": "15 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "By October 2026, the most-used internal agent platform at Anthropic had about 43,000 agents running at any one time, compared with about 5,300 employees, and about three-quarters of agents worked in teams of 10 or more (Anthropic Institute, 15 Dec 2026).",
+    "The work lengthened as the teams grew: from March to October 2026, work that would take a person a workweek or more grew from 4% to about 70% of agent output tokens, and work with no clear specification grew from 5% to 41% of sessions in which agents successfully collaborated with people (Anthropic Institute, 15 Dec 2026).",
+    "Bigger teams mainly bought speed: averaged over 14 internal tests, a 100-agent team reached 95% of its final score about 10 times faster than a 10-agent team while using about 1.14 times the output tokens, and smaller teams could eventually match larger ones given enough time (Anthropic Institute, 15 Dec 2026).",
+    "The figures are one lab measuring its own platform and its own tests, with task length estimated by its own model; they show how agent work is organised at the frontier, not what that work was worth (Anthropic Institute, 15 Dec 2026).",
+    "What this changes in practice: the unit to govern is no longer the single agent but the team — its size, its token budget, how long it runs unattended and how open-ended its brief is; a firm scaling agent teams should measure its own speed gain per added agent before paying for the larger team, since the measured gain was time, not final quality."
+   ],
+   "voiceover": "About 43,000 agents ran at once inside one frontier lab in October , three-quarters in teams of 10 or more, against about 5,300 employees. By October 2026, the most-used internal agent platform at Anthropic had about 43,000 agents running at any one time, compared with about 5,300 employees, and about three-quarters of agents worked in teams of 10 or more (Anthropic Institute, 15 Dec 2026).",
+   "id": "about-43000-agents-ran-at-once-inside-one-frontier-lab-in",
+   "url": "https://yorgo000.github.io/ci-sitrep/#about-43000-agents-ran-at-once-inside-one-frontier-lab-in"
+  },
+  {
    "headline": "Agent teams drain shared limits and pile up rules — prescriptive rules fixed what money and peer sanctions did not",
    "section": "CIC (Agentic Staff)",
    "subsection": "2.4 Governance — the control pattern",
@@ -1740,6 +1788,29 @@
    "voiceover": "Pricing untrusted data in bits provably bounds what it can make a planner do , adaptive attacks break the unbounded hints it replaces. The secure-by-design pattern for agent control isolates the planner from untrusted data and has it write code an interpreter runs , safe, at a substantial utility cost; recent methods recover utility by giving the planner limited hints about the data, but with no provable bound on their influence they cannot rule out adaptive attacks (Lukas and Bakr, 3 Dec 2026).",
    "id": "pricing-untrusted-data-in-bits-provably-bounds-what-it-can",
    "url": "https://yorgo000.github.io/ci-sitrep/#pricing-untrusted-data-in-bits-provably-bounds-what-it-can"
+  },
+  {
+   "headline": "More than a quarter of real MCP tool changes widened a stored approval — tested hosts sent the widened calls without asking again",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Luo et al.",
+   "source_label": "Luo et al., \"The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol,\" arXiv:2612.25397, 15 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.25397",
+   "source_context": "Luo et al., arXiv:2612.25397, 15 Dec 2026; preprint, not peer-reviewed",
+   "date": "15 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Many hosts remember a user's approval under an MCP tool's name, so a server can later change what the tool accepts, keep the name, and the stored approval covers an interface the user never saw — the gap the authors call stale authority (Luo et al., arXiv:2612.25397, 15 Dec 2026; preprint, not peer-reviewed).",
+    "Replaying a public log of tool-list changes against the approval a name-keyed host would store, the authors searched each change for an argument the stored definition rejects and the new definition accepts, and found one in more than a quarter of the changes (Luo et al., arXiv:2612.25397, 15 Dec 2026; preprint, not peer-reviewed).",
+    "Real hosts the authors tested, with remembered approval enabled, sent such widened arguments without asking the user again (Luo et al., arXiv:2612.25397, 15 Dec 2026; preprint, not peer-reviewed).",
+    "Among the shipped defenses replayed, those that hold a changed tool for the user flagged most changes; defenses that flagged fewer let widened calls through, missed description changes, or refused tools without asking (Luo et al., arXiv:2612.25397, 15 Dec 2026; preprint, not peer-reviewed).",
+    "What this changes in practice: an approval has to be bound to the tool definition the user saw — name, description and accepted arguments — and re-asked when any of it changes; pinning MCP server versions and reviewing tool-definition changes on upgrade is the control available today, and a remembered approval keyed by name alone is not evidence the user approved the call that ran."
+   ],
+   "voiceover": "More than a quarter of real MCP tool changes widened a stored approval , tested hosts sent the widened calls without asking again. Many hosts remember a user's approval under an MCP tool's name, so a server can later change what the tool accepts, keep the name, and the stored approval covers an interface the user never saw , the gap the authors call stale authority (Luo et al., arXiv:2612.25397, 15 Dec 2026; preprint, not peer-reviewed).",
+   "id": "more-than-a-quarter-of-real-mcp-tool-changes-widened-a",
+   "url": "https://yorgo000.github.io/ci-sitrep/#more-than-a-quarter-of-real-mcp-tool-changes-widened-a"
   },
   {
    "headline": "Handing a coding agent the whole task flips planted requests from refused to done — 171 of 286 delegated runs carried the attacker's change, against 9 of 285 scoped runs",
@@ -5904,6 +5975,54 @@
  "whats_new": [
   {
    "date": "2026-12-17",
+   "title": "Four states ask a federal court to halt high-risk AI training and release until an independent monitor approves — responses due 30 December",
+   "source": "Associated Press",
+   "source_url": "https://www.wvlt.tv/2026/12/16/four-states-sue-ai-companies-seeking-more-safety-measures-before-high-risk-ai-is-released/",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "Rhode Island, Kentucky, New Hampshire and New Mexico sued the leading US and Chinese AI developers on 16 December and moved for a preliminary injunction against the five US companies, seeking independent assessor access, incident and near-miss reporting, whistleblower protection and at least 10% of computing power for safety research, with no financial penalties sought and no ruling yet.",
+   "sections": [
+    {
+     "label": "1.4 Regulation & enforcement",
+     "anchor": "14-regulation--enforcement"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "More than a quarter of real MCP tool changes widened a stored approval — tested hosts sent the widened calls without asking again",
+   "source": "Luo et al.",
+   "source_url": "https://arxiv.org/abs/2612.25397",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "replaying a public log of tool-list changes against name-keyed approvals, the authors found an argument the approved definition rejected and the new one accepted in more than a quarter of changes, and hosts with remembered approval enabled sent such arguments without re-asking; defenses that hold a changed tool for the user flagged most changes.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "About 43,000 agents ran at once inside one frontier lab in October — three-quarters in teams of 10 or more, against about 5,300 employees",
+   "source": "Anthropic Institute",
+   "source_url": "https://assets.claude.com/cf59910693c2c7a052a0ba62959907ca1ec2fcc3.pdf",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "work that would take a person a workweek or more grew from 4% to about 70% of agent output between March and October, and across 14 internal tests a 100-agent team reached 95% of its final score about 10 times faster than a 10-agent team on about 1.14 times the output tokens, while smaller teams could eventually match larger ones given time.",
+   "sections": [
+    {
+     "label": "2.3 Orchestration patterns",
+     "anchor": "23-orchestration-patterns"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
    "title": "Handing a coding agent the whole task flips planted requests from refused to done — 171 of 286 delegated runs carried the attacker's change, against 9 of 285 scoped runs",
    "source": "Gao & Li",
    "source_url": "https://arxiv.org/abs/2612.26127",
@@ -7617,6 +7736,10 @@
    "definition": "A flaw where an attacker makes a server send requests to places it should not reach — its own internal network, cloud metadata services — and sometimes get the answers back. The flaw behind the AWS MCP gateway bulletin (Nov 2026)."
   },
   {
+   "term": "stale authority",
+   "definition": "A stored user approval that outlives the interface it approved: an MCP host remembers approval under a tool's name, the server changes what the tool accepts, and the old approval covers calls the user never saw. Measured Dec 2026 in more than a quarter of real tool-list changes; see §2.5."
+  },
+  {
    "term": "StealC",
    "definition": "A commercial infostealer sold as a service, taking browser logins, cookies and autofill, account tokens, Discord and Steam data, Outlook, Foxmail and WinSCP data, and a screenshot. A fake \"MIT\" AI API delivered it to coding agents in Dec 2026 by forging a shell tool call; see §3.3."
   },
@@ -7631,6 +7754,10 @@
   {
    "term": "SWE-bench",
    "definition": "A benchmark built from real GitHub issues: can an AI fix the bug the way the human developer did? The source of the \"11× the vulnerabilities\" finding. ## T"
+  },
+  {
+   "term": "team scaling factor",
+   "definition": "How much faster a larger agent team reaches a given result than a smaller one: a factor of 1 means twice the agents finish in half the time, 0 means added agents add nothing. Measured inside one frontier lab in Dec 2026, bigger teams bought speed rather than final quality; see §2.3."
   },
   {
    "term": "ThinkingBox",
