@@ -336,6 +336,8 @@ report's standard for a trustworthy gate — passing tests is not enough.
 
 ## F
 
+**Fairwind Beacon** — The tightly governed tier of Google's Fairwind Program (Dec 2026) through which its frontier cyber model is available only to approved critical-infrastructure operators, allied governments and authorised red-team and security-research providers. See §3.4.
+
 **FAISF (Frontier AI Information Sharing Forum)** — A Bank of England forum,
 launched July 2026, where systemically important UK financial firms share
 experience on using frontier AI for cyber defence.
@@ -479,6 +481,8 @@ remediate listed flaws by the catalog's due date.
 **kill switch** — A control that stops an AI agent (or system) immediately and
 completely when it goes wrong — and proves it stopped. A kill switch that has
 never been tested is a claim, not a control.
+
+**Kiro Crew** — Amazon's open-source, self-hosted AI agent framework; its gateway runs agents that process external content, so the gateway account's reachable credentials define the blast radius of a sandbox escape. See §2.5.
 
 **Know Your Agent (KYA)** — A protocol, being developed under MAS's SAFR work, for trusted exchange of an agent's identity, whom it represents, its authority, mandate, provenance and reliability — so a bank can verify an agent before it transacts.
 
