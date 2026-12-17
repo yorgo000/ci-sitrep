@@ -870,6 +870,8 @@ server send requests to places it should not reach — its own internal network,
 cloud metadata services — and sometimes get the answers back. The flaw behind
 the AWS MCP gateway bulletin (Nov 2026).
 
+**stale authority** — A stored user approval that outlives the interface it approved: an MCP host remembers approval under a tool's name, the server changes what the tool accepts, and the old approval covers calls the user never saw. Measured Dec 2026 in more than a quarter of real tool-list changes; see §2.5.
+
 **StealC** — A commercial infostealer sold as a service, taking browser
 logins, cookies and autofill, account tokens, Discord and Steam data,
 Outlook, Foxmail and WinSCP data, and a screenshot. A fake "MIT" AI API
@@ -891,6 +893,8 @@ bug the way the human developer did? The source of the "11× the
 vulnerabilities" finding.
 
 ## T
+
+**team scaling factor** — How much faster a larger agent team reaches a given result than a smaller one: a factor of 1 means twice the agents finish in half the time, 0 means added agents add nothing. Measured inside one frontier lab in Dec 2026, bigger teams bought speed rather than final quality; see §2.3.
 
 **ThinkingBox** — A Microsoft / Hugging Face benchmark of 507 stateful business workflows, each run 20 times: it measures whether an agent completes work reliably on every attempt (pass^k), not just once (pass@1). Its headline finding is that 67% of failures terminate cleanly with no tool error, and the agent then reports done.
 
