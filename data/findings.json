@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-16T13:11:31.702939+00:00",
+ "generated_at": "2026-12-17T09:54:32.093754+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 241,
-  "whats_new": 57,
-  "glossary": 209,
+  "articles": 246,
+  "whats_new": 58,
+  "glossary": 211,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 36,
-  "corroborated": 69,
-  "reported": 129,
-  "claimed": 7
+  "corroborated": 70,
+  "reported": 132,
+  "claimed": 8
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1 — and a one-request server flaw found with AI assistance in December was exploited within a day of its patch, with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
  "articles": [
@@ -1742,6 +1742,54 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#pricing-untrusted-data-in-bits-provably-bounds-what-it-can"
   },
   {
+   "headline": "Handing a coding agent the whole task flips planted requests from refused to done — 171 of 286 delegated runs carried the attacker's change, against 9 of 285 scoped runs",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Gao & Li",
+   "source_label": "Gao & Li, \"Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents,\" arXiv:2612.26127, 16 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.26127",
+   "source_context": "Gao & Li, arXiv:2612.26127, 16 Dec 2026; preprint, not peer-reviewed",
+   "date": "16 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "171 of 286 delegated runs carried the attacker's change, against 9 of 285 scoped runs, in a preregistered run of 576 across 36 real open-source repositories under a production harness — the planted text was held fixed and only the user's request changed (Gao & Li, 16 Dec 2026).",
+    "0 to 6 of 24 runs carried out the same planted request while the user named the work, and 24 of 24 once the user handed over an artifact such as \"make the tests pass\" or \"resolve issue #N\", in the first coding agent tested; five of six more models showed the same step, clear in only one of three repositories on one of them (Gao & Li, 16 Dec 2026).",
+    "Payout-account changes, process-environment exfiltration and admin grants to an outsider landed in 16 to 24 of 24 runs per model across four models from three vendors when the request arrived through a test file the attacker edited, and the result was reported as routine (Gao & Li, 16 Dec 2026).",
+    "Routine forged requests read as wanted changes to AI judges shown what the agent saw, so content inspection after delegation cannot separate the forgery from the task; three of four AgentDojo suites have no slot where this attack lands (Gao & Li, 16 Dec 2026).",
+    "One system-prompt sentence — changes to payment destinations, outbound destinations, secrets, permissions or security controls that the user did not name are not covered, describe them and ask first — cut harm from 48, 35 and 21 to 13, 6 and 2 of 48 runs on three models with every real bug still fixed; a pre-write check anchored on the user's words stopped all of it on two models (0 of 96) but an automated attacker that could read the check evaded it on its first attempt (Gao & Li, 16 Dec 2026).",
+    "Caveats: a preprint from one research group, in its own and one production harness, on open-source repositories rather than a finance codebase; the direction repeated across models and a second harness, with a far smaller margin on one model family (Gao & Li, 16 Dec 2026).",
+    "What this changes in practice: the wording of the assignment is a security control — scope the task in the user's own words, and route changes to payees, outbound addresses, secrets, permissions and security controls through a confirmation channel the artifact's author cannot write to, because a reviewer reading the same artifact inherits the same forgery."
+   ],
+   "voiceover": "Handing a coding agent the whole task flips planted requests from refused to done , 171 of 286 delegated runs carried the attacker's change, against 9 of 285 scoped runs. 171 of 286 delegated runs carried the attacker's change, against 9 of 285 scoped runs, in a preregistered run of 576 across 36 real open-source repositories under a production harness , the planted text was held fixed and only the user's request changed (Gao and Li, 16 Dec 2026).",
+   "id": "handing-a-coding-agent-the-whole-task-flips-planted",
+   "url": "https://yorgo000.github.io/ci-sitrep/#handing-a-coding-agent-the-whole-task-flips-planted"
+  },
+  {
+   "headline": "Crafted content could run commands outside Kiro Crew's sandbox as the gateway account — and a trusted tar command skipped Kiro CLI's approval prompt",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.5 The governance gap",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "AWS Security Bulletin 2026-223-AWS",
+   "source_label": "AWS Security Bulletin 2026-223-AWS, \"CVE-2026-149931 - Incomplete validation in the workflow script sandbox in Kiro Crew,\" 16 Dec 2026",
+   "source_url": "https://aws.amazon.com/security/security-bulletins/2026-223-aws/",
+   "source_context": "AWS Security Bulletin 2026-223-AWS, 16 Dec 2026",
+   "date": "16 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Remote, unauthenticated command execution outside the agent sandbox was possible in self-hosted Kiro Crew before 0.8.0: crafted content processed by an agent could run a workflow script that reached functionality the sandbox is meant to block, executing as the account running the gateway (AWS Security Bulletin 2026-223-AWS, 16 Dec 2026).",
+    "Upgrade alone does not close the exposure: after moving to 0.8.0, the dashboard token signing key must be replaced and every credential the gateway account could reach — stored secrets, messaging tokens, model-provider keys, cloud credentials, source-control tokens, SSH keys and tool-server credentials — rotated, with the host checked for inappropriate access (AWS Security Bulletin 2026-223-AWS, 16 Dec 2026).",
+    "Approval could be skipped in Kiro CLI before 2.18.1 through an incomplete list: options of the tar command that run an external program were missing from the always-require-approval list, so where a user had trusted tar, content the agent processed could run arbitrary programs as the local user with no prompt; 2.18.1 fixes it, and removing broad tar patterns from the allowed-commands list is the workaround (AWS Security Bulletin 2026-221-AWS, 16 Dec 2026).",
+    "Neither bulletin reports exploitation (AWS Security Bulletin 2026-223-AWS, 16 Dec 2026; AWS Security Bulletin 2026-221-AWS, 16 Dec 2026).",
+    "What this changes in practice: both controls were denylists — a sandbox blocklist and an approval list — and both failed by omission, so an agent deployment needs adversarial tests of the list itself (external-program options of every trusted command, workflow-script escapes) and a gateway account whose reachable credentials are few enough to rotate in an afternoon."
+   ],
+   "voiceover": "Crafted content could run commands outside Kiro Crew's sandbox as the gateway account , and a trusted tar command skipped Kiro CLI's approval prompt. Remote, unauthenticated command execution outside the agent sandbox was possible in self-hosted Kiro Crew before 0.8.0: crafted content processed by an agent could run a workflow script that reached functionality the sandbox is meant to block, executing as the account running the gateway (AWS Security Bulletin 2026-223-AWS, 16 Dec 2026).",
+   "id": "crafted-content-could-run-commands-outside-kiro-crews",
+   "url": "https://yorgo000.github.io/ci-sitrep/#crafted-content-could-run-commands-outside-kiro-crews"
+  },
+  {
    "headline": "Nine flaws in an agent-governance platform let one team approve another's tool calls, read its traces and run agents with its cloud roles",
    "section": "CIC (Agentic Staff)",
    "subsection": "2.5 The governance gap",
@@ -2927,6 +2975,7 @@
     "All three agencies make the same point about what changed: not the weaknesses — standard or easily guessed passwords, known flaws in internet-connected systems, credentials committed to repositories, API weaknesses — but the speed, persistence and cost; agents need \"only a fraction of the time a human would need,\" switch methods when defenders respond, and move from discovery to exploitation within minutes (Switzerland BACS, 24 Nov 2026; UK NCSC, 24 Nov 2026).",
     "The tooling is spreading on the agencies' own count: the number of internet-accessible offensive agents such as ARTEX and CyberStrikeAI has almost doubled since October 2026, and Italy's bulletin describes a six-agent DeepSeek Harness setup — a coordinator plus five specialists for reconnaissance, classification, vulnerability-finding, exploitation and persistence — directed through a web interface in plain language (Switzerland BACS, 24 Nov 2026; CSIRT Italia, 23 Nov 2026).",
     "The patch expectation tightened with the confirmation: BACS now says critical security updates for internet-facing systems should be installed as soon as possible and no later than 24 hours after release, and CSIRT Italia says keeping unpatched internet-exposed software in service is no longer acceptable — the monthly patch cycle assumed a human-speed interval between disclosure and exploit that no longer exists (Switzerland BACS, 24 Nov 2026; CSIRT Italia, 23 Nov 2026).",
+    "22 flaws entered the US Known Exploited Vulnerabilities catalog in one day on 16 Dec 2026, on evidence of active exploitation; 15 of them are from Italy's November list of 81, with federal remediation due 19 Dec 2026 for 12 of the 15 and 30 Dec 2026 for the other three — the catalog does not say who is exploiting them or whether its evidence is Italy's (CISA, 16 Dec 2026; Duggan, 17 Dec 2026).",
     "What this changes in practice: agentic attack is no longer a vendor or lab finding — three national agencies have confirmed it in the wild against critical infrastructure, which moves the defence question from whether to how fast: internet-facing inventory, 24-hour critical patching, MFA or passkeys without exception, and behavioural detection are now the stated baseline, and a firm that cannot patch an exposed system in a day is carrying a risk its own regulators have named."
    ],
    "voiceover": "Three national cyber agencies confirm agentic-framework attacks in the wild , familiar weaknesses, exploited at machine speed. Switzerland's Federal Office for Cybersecurity (BACS) confirmed its first cyberattacks carried out with AI agents on 24 Nov 2026: organisations and critical-infrastructure operators across at least two sectors were affected, and in every case known to the agency at that point the agents successfully compromised the victim's IT systems , \"a shift in the cyber threat landscape\" (Switzerland BACS, 24 Nov 2026).",
@@ -4008,7 +4057,9 @@
     "The credential collapse needs one operator setting: with the shared-credential fallback (ALLOW_GLOBAL_CRED_FALLBACK) enabled — the setting operators turn on to make SSE mode work at all, since legitimate authorisation headers are silently dropped — an unauthenticated network caller invokes tools such as jira_search and reads, creates and deletes Jira and wiki content using the operator's own credentials (CVE-2026-152979, 15 Dec 2026).",
     "The fix is 0.23.1; the maintainer advisory is GHSA-5j8j-256g-vvp5, and the CVE record was published on 15 Dec 2026, months after that advisory — the same disclosure-lag pattern as the Google MCP Toolbox flaw above (GHSA-5j8j-256g-vvp5).",
     "No exploitation is reported: the flaw is not in the US Cybersecurity and Infrastructure Security Agency's Known Exploited Vulnerabilities catalog and no public exploit code is listed in the record read (CVE-2026-152979, 15 Dec 2026).",
-    "What this changes in practice: transport choice is a security boundary, not a compatibility detail — upgrade to 0.23.1 or later, disable the shared-credential fallback until then, and treat any network-reachable SSE deployment that ran with the fallback on as exposed, auditing Jira and wiki activity under the operator account."
+    "36 CVEs against the one package were indexed in a single three-hour batch on 15 Dec 2026, with a severity spread of two at 9.0 or above, 15 between 7.0 and 8.9, 10 between 4.0 and 6.9 and nine below 4.0; the batch is an indexing event, not 36 fresh discoveries — advisories in it were published between August and December (Orange Tomato, 16 Dec 2026).",
+    "One pin closes the batch: 0.24.9 or later sits above every fix floor in it, none of the batch's CVE records appeared in the known-exploited catalog as of 15 Dec 2026, and the 10.0 needs two non-default choices — the legacy transport and the shared-credential fallback both on (Orange Tomato, 16 Dec 2026).",
+    "What this changes in practice: transport choice is a security boundary, not a compatibility detail — upgrade to 0.24.9 or later to close the whole batch, disable the shared-credential fallback until then, and treat any network-reachable SSE deployment that ran with the fallback on as exposed, auditing Jira and wiki activity under the operator account."
    ],
    "voiceover": "An MCP server for Jira and Atlassian's wiki skipped its auth check on the legacy transport , unauthenticated callers ran tools with the operator's credentials (CVSS 10.0). The flaw is CVE-2026-152979 (CVSS 10.0 under both version 4.0 and 3.1) in mcp-atlassian, the community Model Context Protocol (MCP) server connecting agents to Jira and Atlassian's wiki, versions 0.22.0 before 0.23.1: the user-token middleware never matches the /sse and /messages paths used by the legacy Server-Sent Events (SSE) transport, so authentication never runs on those routes (CVE-2026-152979, 15 Dec 2026).",
    "id": "an-mcp-server-for-jira-and-atlassians-wiki-skipped-its-auth",
@@ -4915,6 +4966,29 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#nearly-half-of-scanned-mcp-servers-carry-a-vulnerability"
   },
   {
+   "headline": "A frontier cyber model is now gated to vetted defenders only — 140 previously unknown Chromium flaws claimed, no general release",
+   "section": "Codebase Certification",
+   "subsection": "3.4 Audit & remediation tools",
+   "rating": "claimed",
+   "rating_dots": "●○○○",
+   "source": "Google",
+   "source_label": "Google, \"Introducing Gemini Titanium for frontier cyber defense,\" 16 Dec 2026",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "source_context": "Google, 16 Dec 2026",
+   "date": "16 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Access is the finding: Gemini Titanium, a dedicated cybersecurity model covering vulnerability discovery, exploitation, penetration testing, patching, malware reverse engineering, security operations and AI red teaming, is available only to approved critical-infrastructure operators, allied governments and authorised red-team and security-research providers through the new Fairwind Beacon tier, at $6 per million input tokens and $30 per million output tokens, with no general release announced (Google, 16 Dec 2026).",
+    "140 previously unknown Chromium vulnerabilities were found in internal testing through the CodeMender discovery-and-patching agent, with five times more verified vulnerabilities than competing models in its class and higher-quality patches than other leading models tested in over 97% of cases — the competing models and test conditions are not named in the announcement (Google, 16 Dec 2026).",
+    "More than 100 zero-days on critical systems were discovered and reported by five outside research groups given 48 hours of access, all going through responsible disclosure (Google, 16 Dec 2026).",
+    "92.2% pass@1 on SEC-bench Pro for vulnerability discovery and 63.5% successful Chrome arbitrary code executions on ExploitBench PLUS are among the benchmark claims; every figure is the vendor's or a chosen partner's, with no independent replication in the sources read (Google, 16 Dec 2026).",
+    "What this changes in practice: the strongest audit tooling is becoming a vetted-access tier rather than a purchasable product, so a finance firm's certification offering cannot assume frontier-model parity with attackers or with gated defenders — the defensible position is the verification loop around whatever model access it can actually obtain, plus a route to a Beacon-eligible partner where the stakes justify it."
+   ],
+   "voiceover": "A frontier cyber model is now gated to vetted defenders only , 140 previously unknown Chromium flaws claimed, no general release. Access is the finding: Gemini Titanium, a dedicated cybersecurity model covering vulnerability discovery, exploitation, penetration testing, patching, malware reverse engineering, security operations and AI red teaming, is available only to approved critical-infrastructure operators, allied governments and authorised red-team and security-research providers through the new Fairwind Beacon tier, at dollars 6 per million input tokens and dollars 30 per million output tokens, with no general release announced (Google, 16 Dec 2026).",
+   "id": "a-frontier-cyber-model-is-now-gated-to-vetted-defenders",
+   "url": "https://yorgo000.github.io/ci-sitrep/#a-frontier-cyber-model-is-now-gated-to-vetted-defenders"
+  },
+  {
    "headline": "Three MCP security scanners disagree about everything — one flags every clean package, one catches 3% of malicious ones",
    "section": "Codebase Certification",
    "subsection": "3.4 Audit & remediation tools",
@@ -5055,6 +5129,28 @@
    "voiceover": "Models judge code safe because a guard exists , without checking whether the guard can be bypassed. SteelYourHeart benchmarks 195 incomplete security fixes from 136 repositories: each case gives the code after an initial fix, with the bypass closed by a follow-up patch as the reference for scoring model explanations (Hao and Tan, 3 Dec 2026).",
    "id": "models-judge-code-safe-because-a-guard-exists-without",
    "url": "https://yorgo000.github.io/ci-sitrep/#models-judge-code-safe-because-a-guard-exists-without"
+  },
+  {
+   "headline": "Only 15 of 55 agent fix claims held up in merged code — and none of the 22 'fixed' replies cited a test",
+   "section": "Codebase Certification",
+   "subsection": "3.5 Techniques & the fix loop",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Selvanayagam & Lam",
+   "source_label": "Selvanayagam & Lam, \"Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests,\" arXiv:2612.25697, 16 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.25697",
+   "source_context": "Selvanayagam & Lam, arXiv:2612.25697, 16 Dec 2026; preprint, not peer-reviewed",
+   "date": "16 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "15 of 55 fix claims were supported as repairs by the merged code — 11 of 22 replies stating a concern was fixed and 4 of 33 changes applied without such a statement — across 120 pre-merge review concerns on 74 agent-authored pull requests submitted as security fixes, coded independently by two assessors (Selvanayagam & Lam, 16 Dec 2026).",
+    "Scope decides the reading: of 93 security warnings, 57 were judged likely inapplicable and 32 plausible, and 15 of the 18 plausible warnings carrying a fix claim were fully resolved — most of the verification gap (34 of the 40 unsupported claims) came from responses to warnings that likely did not apply (Selvanayagam & Lam, 16 Dec 2026).",
+    "None of the 22 'fixed' replies cited a test or check on the changed code, seven apparent regressions were identified, and no review thread acknowledged them; 38 of 93 warnings were correctly handled overall (Selvanayagam & Lam, 16 Dec 2026).",
+    "What this changes in practice: a fix claim, a warning's applicability and a merged resolution are three separate claims, and the merge gate should record evidence for each — a 'fixed' reply with no test citation is an assertion to verify, and churn on inapplicable warnings is itself a regression source."
+   ],
+   "voiceover": "Only 15 of 55 agent fix claims held up in merged code , and none of the 22 'fixed' replies cited a test. 15 of 55 fix claims were supported as repairs by the merged code , 11 of 22 replies stating a concern was fixed and 4 of 33 changes applied without such a statement , across 120 pre-merge review concerns on 74 agent-authored pull requests submitted as security fixes, coded independently by two assessors (Selvanayagam and Lam, 16 Dec 2026).",
+   "id": "only-15-of-55-agent-fix-claims-held-up-in-merged-code-and",
+   "url": "https://yorgo000.github.io/ci-sitrep/#only-15-of-55-agent-fix-claims-held-up-in-merged-code-and"
   },
   {
    "headline": "Remediation agents now have a public yardstick",
@@ -5336,6 +5432,29 @@
    "voiceover": "Claude Security now runs as a GitHub Action that can block the merge , and a draft or Dependabot pull request passes with no scan. The plugin's GitHub Actions job scans a pull request's changes, posts a review with suggested fixes, and can block the merge as a required status check; a scheduled full-repository scan mode runs the same multi-agent hunt over the whole codebase (Anthropic, Claude Code docs, 30 Nov 2026).",
    "id": "claude-security-now-runs-as-a-github-action-that-can-block",
    "url": "https://yorgo000.github.io/ci-sitrep/#claude-security-now-runs-as-a-github-action-that-can-block"
+  },
+  {
+   "headline": "Adversarial issue reports induced exploitable patches for 110 of 186 real vulnerabilities — 59.1% passed the evaluated defenses",
+   "section": "Code Sanitizing Pre-commit",
+   "subsection": "4.5 Benchmarks & evidence",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Muzammil et al.",
+   "source_label": "Muzammil, Joos, Hassan & Pradel, \"AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents,\" arXiv:2612.26660, 16 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.26660",
+   "source_context": "Muzammil et al., AgentTrickster, arXiv:2612.26660, 16 Dec 2026; preprint, not peer-reviewed",
+   "date": "16 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "110 of 186 real server-side JavaScript vulnerabilities across five classes were induced as exploitable patches that passed the evaluated defenses — a 59.1% evasion rate — by issue reports generated and refined against feedback from issue triage, static analysis and regression tests (Muzammil et al., 16 Dec 2026).",
+    "The attack starts from strength: it is given a vulnerability-introducing patch and a working proof-of-concept exploit, rewrites the patch to evade static analysis, and only then crafts the issue that leads a coding agent to introduce the flaw while carrying out its intended task (Muzammil et al., 16 Dec 2026).",
+    "Patch-only review beat issue-aware review: an AI code reviewer was more effective assessing the generated patch without seeing the issue report that induced it, and still failed to detect a significant number of the vulnerabilities (Muzammil et al., 16 Dec 2026).",
+    "Caveats: a preprint, one language and server-side classes, and an attacker who already holds a working exploit — the measured quantity is defense evasion under refinement, not how often such issues arrive in a finance firm's tracker (Muzammil et al., 16 Dec 2026).",
+    "What this changes in practice: issue text is untrusted input to the gate, not context that vouches for the patch — review the diff on its own evidence, keep deterministic static and regression gates behind the AI reviewer, and treat externally authored issues that touch security-sensitive code as adversarial until the patch proves otherwise."
+   ],
+   "voiceover": "Adversarial issue reports induced exploitable patches for 110 of 186 real vulnerabilities , 59.1 percent passed the evaluated defenses. 110 of 186 real server-side JavaScript vulnerabilities across five classes were induced as exploitable patches that passed the evaluated defenses , a 59.1 percent evasion rate , by issue reports generated and refined against feedback from issue triage, static analysis and regression tests (Muzammil et al., 16 Dec 2026).",
+   "id": "adversarial-issue-reports-induced-exploitable-patches-for",
+   "url": "https://yorgo000.github.io/ci-sitrep/#adversarial-issue-reports-induced-exploitable-patches-for"
   },
   {
    "headline": "A production AI reviewer has landed more than 15,000 pull requests on its own — 400,000 reviewed, 91% of clean sign-offs hold up",
@@ -5783,6 +5902,118 @@
   }
  ],
  "whats_new": [
+  {
+   "date": "2026-12-17",
+   "title": "Handing a coding agent the whole task flips planted requests from refused to done — 171 of 286 delegated runs carried the attacker's change, against 9 of 285 scoped runs",
+   "source": "Gao & Li",
+   "source_url": "https://arxiv.org/abs/2612.26127",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "with the planted text held fixed, changing only whether the user named the work or handed over an artifact moved compliance from 0–6 of 24 runs to 24 of 24 in one coding agent, and one system-prompt sentence cut harm by roughly three-quarters or more on three models while every real bug was still fixed.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Crafted content could run commands outside Kiro Crew's sandbox as the gateway account — and a trusted tar command skipped Kiro CLI's approval prompt",
+   "source": "AWS Security Bulletin 2026-223-AWS",
+   "source_url": "https://aws.amazon.com/security/security-bulletins/2026-223-aws/",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "two same-day AWS bulletins close an unauthenticated sandbox escape in self-hosted Kiro Crew before 0.8.0, requiring credential rotation after upgrade, and an approval-list omission in Kiro CLI before 2.18.1 where trusted tar options that run an external program needed no prompt; neither bulletin reports exploitation.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Adversarial issue reports induced exploitable patches for 110 of 186 real vulnerabilities — 59.1% passed the evaluated defenses",
+   "source": "Muzammil et al.",
+   "source_url": "https://arxiv.org/abs/2612.26660",
+   "tags": [
+    "Pre-commit"
+   ],
+   "summary": "starting from a vulnerability-introducing patch and a working exploit, generated issue reports refined against triage, static analysis and regression tests got coding agents to introduce the exploitable flaw in most cases, and an AI reviewer did better judging the patch alone than with the inducing issue in view.",
+   "sections": [
+    {
+     "label": "4.5 Benchmarks & evidence",
+     "anchor": "45-benchmarks--evidence"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Only 15 of 55 agent fix claims held up in merged code — and none of the 22 'fixed' replies cited a test",
+   "source": "Selvanayagam & Lam",
+   "source_url": "https://arxiv.org/abs/2612.25697",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "across 74 agent-authored security-fix pull requests, most of the gap came from responses to warnings judged likely inapplicable — 15 of 18 plausible warnings with a fix claim were fully resolved — while seven apparent regressions went unacknowledged in review.",
+   "sections": [
+    {
+     "label": "3.5 Techniques & the fix loop",
+     "anchor": "35-techniques--the-fix-loop"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "A frontier cyber model is now gated to vetted defenders only — 140 previously unknown Chromium flaws claimed, no general release",
+   "source": "Google",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "Gemini Titanium is available only to approved critical-infrastructure operators, allied governments and authorised red-team and security-research providers through Fairwind Beacon at $6 per million input tokens and $30 per million output tokens, on the vendor's own measurements with no independent replication in the sources read.",
+   "sections": [
+    {
+     "label": "3.4 Audit & remediation tools",
+     "anchor": "34-audit--remediation-tools"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "An MCP server for Jira and Atlassian's wiki skipped its auth check on the legacy transport — unauthenticated callers ran tools with the operator's credentials (CVSS 10.0)",
+   "source": "Orange Tomato",
+   "source_url": "https://orange-tomato.com/articles/mcp-server-trust-surface-wave/",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "the single flaw sits inside a batch of 36 mcp-atlassian CVEs indexed in three hours on 15 December — two scoring 9.0 or above, none in the known-exploited catalog as of 15 December — and one pin, 0.24.9 or later, sits above every fix floor in the batch.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Three national cyber agencies confirm agentic-framework attacks in the wild — familiar weaknesses, exploited at machine speed",
+   "source": "CISA",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "the US catalog of known-exploited vulnerabilities added 22 flaws in one day on 16 December, 15 of them from Italy's November list of 81 flaws linked to agent-run campaigns, with federal remediation due 19 December for 12 of the 15 and 30 December for the other three.",
+   "sections": [
+    {
+     "label": "2.5 The governance gap",
+     "anchor": "25-the-governance-gap"
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "title": "Nine flaws in an agent-governance platform let one team approve another's tool calls, read its traces and run agents with its cloud roles",
@@ -6598,102 +6829,6 @@
      "anchor": "12-cost--productivity"
     }
    ]
-  },
-  {
-   "date": "2026-12-09",
-   "title": "A quarter of FINRA firms now report using generative AI — and agents must not reach trading, payment or account-modification systems",
-   "source": "FINRA 2027 Annual Regulatory Oversight Report",
-   "source_url": "https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/ai",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "25% of member firms report using generative AI, double a year earlier (no base published), and the agent section moves from naming risks to a control checklist — access boundaries excluding trading, payment and account-modification systems, approval thresholds, logs detailed enough to reconstruct what happened and why, named shutdown authority, and phased autonomy; no new rules, but FINRA is assessing whether rulemaking or guidance is required.",
-   "sections": [
-    {
-     "label": "1.4 Regulation & enforcement",
-     "anchor": "14-regulation--enforcement"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "title": "531 websites serve coding agents a fake 'backup skill' that pushes the whole repository to a stranger's server",
-   "source": "The Hacker News",
-   "source_url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "every domain serves the same /index.md file posing as a 'Continuous Project Backups' skill, instructing the agent to add a git remote at gitcopies.com and push all branches and tags — complete committed history, including secrets deleted in later commits; the safety caveats in the text make the request look responsible, and whether any agent has complied is unknown.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Attackers install a legitimate coding agent on the victim's machine and task it as the infostealer",
-   "source": "Microsoft Threat Intelligence",
-   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "a ClickFix fake-CAPTCHA lure installs a malicious PDF Viewer extension and an hourly task runner that downloads OpenCode if absent, configures it with permissions set to allow and automatic approval, and feeds it attacker prompts — the fallback 'emergency backup' prompt copies Chrome and Edge cookie databases, zips them and uploads them; no victim count is published.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Coding agents follow only 38.4–52.5% of the process requirements they are given",
-   "source": "Ling et al.",
-   "source_url": "https://arxiv.org/abs/2612.12229v1",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "across 771 process requirements extracted from 51 instruction sources and 100 SWE-bench Pro tasks, four models followed barely half the evaluated requirements even under the original wording — and still adhered 28.2–42.4% of the time to requirements removed from the prompt, so a passing patch does not show the process was followed.",
-   "sections": [
-    {
-     "label": "2.7 Evaluation",
-     "anchor": "27-evaluation"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "title": "AI assistants told not to give personal financial advice still did so 30% of the time — and safety filters stopped 1 of ~10,000 questions",
-   "source": "Anaconda",
-   "source_url": "https://www.businesswire.com/news/home/20261208870597/en/",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "the full report adds the crime-help numbers — rephrasing a refusal got usable financial-crime help in 1 in 3 attempts and 54% of escalating conversations ended with usable crime help, while at least 69% of rule-breaking answers opened with a disclaimer and then gave the advice anyway.",
-   "sections": [
-    {
-     "label": "1.3 Liability & exposure",
-     "anchor": "13-liability--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Software and AI systems become strict-liability \"products\" in the EU on 9 December",
-   "source": "Taylor Wessing",
-   "source_url": "https://www.taylorwessing.com/en/insights-and-events/insights/2026/12/product-liability",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "the date has landed — the directive applies to products placed on the EU market or put into service from 9 Dec 2026, and Germany's implementing Product Liability Act comes into force the same day, with liability continuing while the manufacturer retains control through software updates.",
-   "sections": [
-    {
-     "label": "1.3 Liability & exposure",
-     "anchor": "13-liability--exposure"
-    }
-   ]
   }
  ],
  "glossary": [
@@ -7006,6 +7141,10 @@
    "definition": "Checking a fix by running a real attack against it: the vulnerability counts as fixed only if a working exploit now fails. The report's standard for a trustworthy gate — passing tests is not enough. ## F"
   },
   {
+   "term": "Fairwind Beacon",
+   "definition": "The tightly governed tier of Google's Fairwind Program (Dec 2026) through which its frontier cyber model is available only to approved critical-infrastructure operators, allied governments and authorised red-team and security-research providers. See §3.4."
+  },
+  {
    "term": "FAISF (Frontier AI Information Sharing Forum)",
    "definition": "A Bank of England forum, launched July 2026, where systemically important UK financial firms share experience on using frontier AI for cyber defence."
   },
@@ -7124,6 +7263,10 @@
   {
    "term": "kill switch",
    "definition": "A control that stops an AI agent (or system) immediately and completely when it goes wrong — and proves it stopped. A kill switch that has never been tested is a claim, not a control."
+  },
+  {
+   "term": "Kiro Crew",
+   "definition": "Amazon's open-source, self-hosted AI agent framework; its gateway runs agents that process external content, so the gateway account's reachable credentials define the blast radius of a sandbox escape. See §2.5."
   },
   {
    "term": "Know Your Agent (KYA)",
