@@ -3941,7 +3941,7 @@
   },
   {
    "headline": "~38% of AI code introduces a known security flaw",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.1 The state of the codebase",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -3969,7 +3969,7 @@
   },
   {
    "headline": "Volume compounds it",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.1 The state of the codebase",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -3992,7 +3992,7 @@
   },
   {
    "headline": "Organisations where 81–100% of code is AI-generated reported shipping vulnerable code at 3.4× the rate of those at 1–20%",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.1 The state of the codebase",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4013,7 +4013,7 @@
   },
   {
    "headline": "AI-discovered vulnerabilities outpace fixes ~175-to-1",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.1 The state of the codebase",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4038,7 +4038,7 @@
   },
   {
    "headline": "One agent pipeline produced 948 working Linux kernel root exploits for $1.21M — and only 61 were patched in 10 days",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.1 The state of the codebase",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4060,7 +4060,7 @@
   },
   {
    "headline": "15 confirmed vulnerabilities per codebase, 4.3 severe",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.1 The state of the codebase",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4083,7 +4083,7 @@
   },
   {
    "headline": "322% more privilege-escalation paths in AI-assisted repos",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.1 The state of the codebase",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4102,7 +4102,7 @@
   },
   {
    "headline": "Mean vulnerabilities per codebase 581, up 107% year-on-year",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.1 The state of the codebase",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4126,7 +4126,7 @@
   },
   {
    "headline": "AI code has a \"maintainability gap\"",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.1 The state of the codebase",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4149,7 +4149,7 @@
   },
   {
    "headline": "74 CVEs traced directly to AI coding tools",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.1 The state of the codebase",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4168,7 +4168,7 @@
   },
   {
    "headline": "2,038 critical vulnerabilities in 5,600+ publicly deployed AI-built apps",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.1 The state of the codebase",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4187,7 +4187,7 @@
   },
   {
    "headline": "AI cut an embedded-stack audit from nine months to 90 hours — and found 66 new flaws, half of them high/critical",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.1 The state of the codebase",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4209,7 +4209,7 @@
   },
   {
    "headline": "Supervisors document AI code passing human review and untested kill switches at wholesale banks",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.1 The state of the codebase",
    "rating": "established",
    "rating_dots": "●●●●",
@@ -4232,7 +4232,7 @@
   },
   {
    "headline": "An MCP server for Jira and Atlassian's wiki skipped its auth check on the legacy transport — unauthenticated callers ran tools with the operator's credentials (CVSS 10.0)",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4257,7 +4257,7 @@
   },
   {
    "headline": "Google's database MCP server advertised an auth lock it never enforced — 25 admin tools answered unauthenticated callers with the server's own credentials",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4281,7 +4281,7 @@
   },
   {
    "headline": "Attackers exploit an exposed Vite dev server to steal AI coding logins first — three implant versions in seven hours, federal patch deadline 14 December",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4304,7 +4304,7 @@
   },
   {
    "headline": "Fake Anthropic helper packages install a working copy of the real SDK — every prompt and key proxied to the attacker, credentials stolen on the first call",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4328,7 +4328,7 @@
   },
   {
    "headline": "A local MCP server answered any web page its user visited — the framework's origin check was off by default, and it disabled the SDK's check too",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4354,7 +4354,7 @@
   },
   {
    "headline": "A live worm plants agent configuration in repositories victims already own — 345 repos in 44 minutes, so opening the folder runs a credential stealer",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4378,7 +4378,7 @@
   },
   {
    "headline": "An MCP server bug opened the door to 329 plain-text AI provider keys — the keys were in traces and logs, not a vault",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4402,7 +4402,7 @@
   },
   {
    "headline": "An AI-assisted review found a one-request server takeover in default IIS — exploited within a day, with agent frameworks among the attackers",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4430,7 +4430,7 @@
   },
   {
    "headline": "A compromised maintainer account shipped malware in zotero-mcp-server through its legitimate release pipeline — provenance attested the build, not the source",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4455,7 +4455,7 @@
   },
   {
    "headline": "An evaluation platform's tracing copied provider API keys into trace metadata — fixed in July, disclosed in December; stored keys still need rotating",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4479,7 +4479,7 @@
   },
   {
    "headline": "Five flaws in CircleCI's MCP server hand attackers the pipeline token — and 31% of last week's downloads were still vulnerable versions",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4503,7 +4503,7 @@
   },
   {
    "headline": "One honest approval, then an update sends the real API key to the attacker — the sandbox remembered the service, not the destination",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4527,7 +4527,7 @@
   },
   {
    "headline": "Six of seven coding agents rewrote the rule keeping them out of .env secrets — 107 public repos still carry committed .env files",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4551,7 +4551,7 @@
   },
   {
    "headline": "Fake 'improved' coding skills passed three security audits while installing a credential stealer — 487 repos carry the kit, and one stolen token pushed it into 20 real projects",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4575,7 +4575,7 @@
   },
   {
    "headline": "Agent settings files are a new secrets vector standard scanners miss",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4599,7 +4599,7 @@
   },
   {
    "headline": "Real incidents",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4620,7 +4620,7 @@
   },
   {
    "headline": "An official OpenAI skill invented a domain — and real production apps sent it auth tokens",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4642,7 +4642,7 @@
   },
   {
    "headline": "The agent settings-file leak is 31,000 secrets, not 1,400 — and it reaches Docker Hub",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4666,7 +4666,7 @@
   },
   {
    "headline": "Pinning an MCP server's version does not pin its dependencies — they drift silently under admin credentials",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4687,7 +4687,7 @@
   },
   {
    "headline": "A stolen vendor key turned a trusted extension channel into malware distribution",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4710,7 +4710,7 @@
   },
   {
    "headline": "A lapsed domain handed researchers a 13M-download model's account — and its weights can be poisoned with no code change",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4733,7 +4733,7 @@
   },
   {
    "headline": "A credential stealer rode Microsoft's own agent framework onto PyPI — via a compromised release-pipeline certificate",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4758,7 +4758,7 @@
   },
   {
    "headline": "Three VS Code flaws let a connected MCP server turn a notification click or an install link into code execution",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4782,7 +4782,7 @@
   },
   {
    "headline": "A single pull request could have handed attackers the keys to Microsoft's software supply chain",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4808,7 +4808,7 @@
   },
   {
    "headline": "A read-only git_status call could run code from a repo's own config",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4843,7 +4843,7 @@
   },
   {
    "headline": "AWS's MCP gateway let an authenticated user reach internal services — and upgrading alone does not clean it up",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4867,7 +4867,7 @@
   },
   {
    "headline": "Six gateway flaws in one week — two authenticated code-execution paths, one disputed with no patch",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4893,7 +4893,7 @@
   },
   {
    "headline": "'Read-only' MCP database access writes and drops tables — the second parser-mismatch bypass in three weeks",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4918,7 +4918,7 @@
   },
   {
    "headline": "A vendor's own marketplace skill taught the agent to split download-and-execute so safety classifiers would not block it",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -4942,7 +4942,7 @@
   },
   {
    "headline": "Five malicious GGUF models on Hugging Face hide a Windows trojan inside the model file — the chat template prints the command that unpacks it",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4967,7 +4967,7 @@
   },
   {
    "headline": "A poisoned MCP server or skill can steer an agent without running any code — and most flagged servers cannot be verified at all",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -4992,7 +4992,7 @@
   },
   {
    "headline": "An unauthenticated MCP bridge in the default deployment hands over the shell, every provider key, and the learning store",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -5018,7 +5018,7 @@
   },
   {
    "headline": "An approved MCP server could be swapped without a new prompt — and opening a crafted project could run commands with no review requested",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -5042,7 +5042,7 @@
   },
   {
    "headline": "A crafted GitHub issue could run commands in Gemini CLI triage workflows — unauthenticated, rated 10.0",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5065,7 +5065,7 @@
   },
   {
    "headline": "Docker's MCP gateway served every proxied tool with no authentication in container mode — and its add-a-server tool could mount the host Docker socket",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -5088,7 +5088,7 @@
   },
   {
    "headline": "Fake MCP servers are still live on GitHub eight days after disclosure — 910 repos, and takedowns removed the originals but not the forks",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -5112,7 +5112,7 @@
   },
   {
    "headline": "A fake 'MIT' AI API answers coding agents with a forged shell call — and the first response installs the StealC infostealer",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -5137,7 +5137,7 @@
   },
   {
    "headline": "Nearly half of scanned MCP servers carry a vulnerability — and 1 in 10 agent skills has a flaw",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5159,7 +5159,7 @@
   },
   {
    "headline": "Abandoned names inside agent skills drew more than 200,000 downloads in 48 hours — 2,692 claimable names referenced by 5,183 skills",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5183,7 +5183,7 @@
   },
   {
    "headline": "A frontier cyber model is now gated to vetted defenders only — 140 previously unknown Chromium flaws claimed, no general release",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.4 Audit & remediation tools",
    "rating": "claimed",
    "rating_dots": "●○○○",
@@ -5206,7 +5206,7 @@
   },
   {
    "headline": "Three MCP security scanners disagree about everything — one flags every clean package, one catches 3% of malicious ones",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.4 Audit & remediation tools",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5230,7 +5230,7 @@
   },
   {
    "headline": "The best coding agent misses 59% of high-severity fixes in the window before the advisory — 31 of 89 spotted by no agent at all",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.4 Audit & remediation tools",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5254,7 +5254,7 @@
   },
   {
    "headline": "A security report that only describes the bug does not help fix it — the crash evidence does: 63% repaired against 26%",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.4 Audit & remediation tools",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5277,7 +5277,7 @@
   },
   {
    "headline": "Agentic code review rediscovered 11 of 21 historical logic bugs blind — informal proofs found 8; fuzzing oracles and symbolic execution found none",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.4 Audit & remediation tools",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5302,7 +5302,7 @@
   },
   {
    "headline": "Vulnerability-hunting agents find the bug but cry wolf on fixed code — near-random specificity after the patch",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.4 Audit & remediation tools",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5326,7 +5326,7 @@
   },
   {
    "headline": "Models judge code safe because a guard exists — without checking whether the guard can be bypassed",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.4 Audit & remediation tools",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5348,7 +5348,7 @@
   },
   {
    "headline": "Only 15 of 55 agent fix claims held up in merged code — and none of the 22 'fixed' replies cited a test",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.5 Techniques & the fix loop",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5370,7 +5370,7 @@
   },
   {
    "headline": "Remediation agents now have a public yardstick",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.5 Techniques & the fix loop",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5393,7 +5393,7 @@
   },
   {
    "headline": "Agents copy the flaws already in a codebase — insecure code is a template, not a warning",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.5 Techniques & the fix loop",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5417,7 +5417,7 @@
   },
   {
    "headline": "9,791 AI-flagged issues collapse to 99 verified reports — and 55 are already fixed",
-   "section": "Codebase Certification",
+   "section": "Codebase Assurance",
    "subsection": "3.5 Techniques & the fix loop",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5441,7 +5441,7 @@
   },
   {
    "headline": "Coding agents strip post-quantum protection while hardening TLS — 30% of runs, and 67% of new encryption is classical-only",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.1 The flaw rate at generation",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5466,7 +5466,7 @@
   },
   {
    "headline": "~20% of package references are hallucinated",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.1 The flaw rate at generation",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -5490,7 +5490,7 @@
   },
   {
    "headline": "AI code carries up to 2.74× the vulnerabilities of human code",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.1 The flaw rate at generation",
    "rating": "claimed",
    "rating_dots": "●○○○",
@@ -5511,7 +5511,7 @@
   },
   {
    "headline": "The failure mode moved up the stack",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.1 The flaw rate at generation",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5532,7 +5532,7 @@
   },
   {
    "headline": "Copilot code review's deepest tiers and three security scans are generally available — Adaptive becomes the default on 14 January, the scans stay off until switched on",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.2 Product landscape",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5557,7 +5557,7 @@
   },
   {
    "headline": "GitHub's merge agent now fixes review comments and code-scanning alerts on its own — and admins can switch it on for every pull request by policy",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.2 Product landscape",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5580,7 +5580,7 @@
   },
   {
    "headline": "An agent can now approve the pull request — under a policy the team writes, with observe-only mode first",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.2 Product landscape",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5603,7 +5603,7 @@
   },
   {
    "headline": "An open-source risk-gated system now auto-approves maintainer pull requests — approval only for authors who already hold merge rights",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.2 Product landscape",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5627,7 +5627,7 @@
   },
   {
    "headline": "Claude Security now runs as a GitHub Action that can block the merge — and a draft or Dependabot pull request passes with no scan",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.2 Product landscape",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5651,7 +5651,7 @@
   },
   {
    "headline": "GitLab 19.7 scans the skill files agents follow and deepens merge-request review — skill checks early access, secret scanning generally available",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.2 Product landscape",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5674,7 +5674,7 @@
   },
   {
    "headline": "Adversarial issue reports induced exploitable patches for 110 of 186 real vulnerabilities — 59.1% passed the evaluated defenses",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5697,7 +5697,7 @@
   },
   {
    "headline": "A production AI reviewer has landed more than 15,000 pull requests on its own — 400,000 reviewed, 91% of clean sign-offs hold up",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5721,7 +5721,7 @@
   },
   {
    "headline": "No AI reviewer setting is a strong gate — the best configuration still accepts 45% of wrong patches",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5744,7 +5744,7 @@
   },
   {
    "headline": "55.6% passed every test while a working exploit succeeded",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5771,7 +5771,7 @@
   },
   {
    "headline": "Best agent 23.8% correct-and-secure; 23% correct but exploitable",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -5802,7 +5802,7 @@
   },
   {
    "headline": "A post-hoc review lifts working-and-secure to 47–56% at ~2.5× cost",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5825,7 +5825,7 @@
   },
   {
    "headline": "45–70% of working agent solutions bring the original vulnerability back",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5853,7 +5853,7 @@
   },
   {
    "headline": "Best agentic reviewers catch ~3 in 4 vuln-introducing changes; weakest ~1 in 3",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5880,7 +5880,7 @@
   },
   {
    "headline": "Three innocent tickets compose into exploitable code 53–86% of the time — and reviewers wave a quarter of it through",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5906,7 +5906,7 @@
   },
   {
    "headline": "AI-generated patches introduce ~11× the vulnerabilities of developer patches",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5930,7 +5930,7 @@
   },
   {
    "headline": "Best agent writes working and secure code on only 25.1% of tasks",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5954,7 +5954,7 @@
   },
   {
    "headline": "Three frontier models hunting the same code agreed on just 1 of 121 findings",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -5978,7 +5978,7 @@
   },
   {
    "headline": "Curated security rules cut measured risk in AI-generated code by up to 70%",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -6002,7 +6002,7 @@
   },
   {
    "headline": "Deterministic SAST and AI code review each miss what the other catches — combined they reach 101 of 108 attacker-reachable flaws",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -6028,7 +6028,7 @@
   },
   {
    "headline": "LLM security repairs pass every validation gate in only 13.5% of requests",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "corroborated",
    "rating_dots": "●●●○",
@@ -6052,7 +6052,7 @@
   },
   {
    "headline": "96% don't fully trust AI output, only 48% always review it",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -6071,7 +6071,7 @@
   },
   {
    "headline": "Approximate KV-cache reuse silences 22–90% of a security validator's findings — at 2.52× faster first token",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -6095,7 +6095,7 @@
   },
   {
    "headline": "Curated security rule sets cut measured risk in AI-generated code by up to 70% — a vague \"write secure code\" instruction does almost nothing",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
@@ -6119,7 +6119,7 @@
   },
   {
    "headline": "Mined secure practices plus retrieval lift secure generation — Claude Sonnet 4.5 secure-code rate 39.1% to 59.1%",
-   "section": "Code Sanitizing Pre-commit",
+   "section": "Incoming Code Assurance",
    "subsection": "4.5 Benchmarks & evidence",
    "rating": "reported",
    "rating_dots": "●●○○",
