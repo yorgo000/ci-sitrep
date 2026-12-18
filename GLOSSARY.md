@@ -236,6 +236,12 @@ flaw gets a CVE number, it is officially on the record.
 software weakness (e.g. CWE-89, SQL injection) — the types, where CVE lists the
 instances.
 
+**Cyber insurance** — Insurance against the cost of a cyberattack: incident
+response, legal and notification costs, ransom and business interruption.
+Premiums and coverage limits are set at renewal, usually annually in
+January, and reinsurers — insurers of insurers — set the price and capacity
+behind them. See §1.3.
+
 ## D
 
 **DAST (dynamic application security testing)** — Security testing of a running
