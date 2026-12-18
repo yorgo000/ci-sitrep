@@ -24,9 +24,9 @@ Want the full visual tour? See the [Quick Guide](quick-guide.html) — the workf
 
 **CIC:** [Adoption has run ahead of governance](#25-the-governance-gap) on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. <span data-changed="2026-12-12">In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents</span>. <span data-changed="2026-12-17">Agent teams are scaling faster than the approvals around them: about 43,000 agents ran at once inside one frontier lab in October, three-quarters in teams of 10 or more, while more than a quarter of real MCP tool changes widened a stored user approval and tested hosts sent the widened calls without asking again</span>. <span data-changed="2026-12-18">A criminal group's recovered agent diary shows the same pattern from the attacking side — 71 sessions against lenders and payment firms, approval gates switched off, and manual payout approval the one control that held</span>.
 
-**Codebase Certification:** The tools that find flaws are outpacing the fixes by [roughly 175 to 1](#31-the-state-of-the-codebase) — <span data-changed="2026-12-12">and a one-request server flaw found with AI assistance in December was [exploited within a day of its patch](#33-incidents--exposure), with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed</span>. <span data-changed="2026-12-18">The instructions agents follow are rotting in place: abandoned names inside published skills drew more than 200,000 researcher-planted downloads in 48 hours, with 2,692 claimable names still referenced by 5,183 skills</span>.
+**Codebase Assurance:** The tools that find flaws are outpacing the fixes by [roughly 175 to 1](#31-the-state-of-the-codebase) — <span data-changed="2026-12-12">and a one-request server flaw found with AI assistance in December was [exploited within a day of its patch](#33-incidents--exposure), with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed</span>. <span data-changed="2026-12-18">The instructions agents follow are rotting in place: abandoned names inside published skills drew more than 200,000 researcher-planted downloads in 48 hours, with 2,692 claimable names still referenced by 5,183 skills</span>.
 
-**Pre-commit:** [More than a third of AI-written code still carries a known security flaw](#41-the-flaw-rate-at-generation) — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.
+**Incoming Code Assurance:** [More than a third of AI-written code still carries a known security flaw](#41-the-flaw-rate-at-generation) — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.
 
 ## DIFF
 
@@ -173,7 +173,7 @@ What is coming up, and what we are looking for — the dated events on the horiz
   - [2.7 Evaluation](#27-evaluation)
   - [2.8 Best practices](#28-best-practices)
   - [2.9 Hype vs verified](#29-hype-vs-verified)
-- [3. Codebase Certification: attesting what is already there](#3-codebase-certification-attesting-what-is-already-there)
+- [3. Codebase Assurance: what is already running, measured and verified](#3-codebase-assurance-what-is-already-running-measured-and-verified)
   - [3.1 The state of the codebase](#31-the-state-of-the-codebase)
   - [3.2 Problem classes](#32-problem-classes)
   - [3.3 Incidents & exposure](#33-incidents--exposure)
@@ -183,7 +183,7 @@ What is coming up, and what we are looking for — the dated events on the horiz
   - [3.7 Best practice — finance](#37-best-practice--finance)
   - [3.8 Hype vs verified](#38-hype-vs-verified)
   - [3.9 What this means in practice](#39-what-this-means-in-practice)
-- [4. Code Sanitizing Pre-commit: stopping bad code getting in](#4-code-sanitizing-pre-commit-stopping-bad-code-getting-in)
+- [4. Incoming Code Assurance: checked and cleaned before it can enter production](#4-incoming-code-assurance-checked-and-cleaned-before-it-can-enter-production)
   - [4.1 The flaw rate at generation](#41-the-flaw-rate-at-generation)
   - [4.2 Product landscape](#42-product-landscape)
   - [4.3 What the gates catch](#43-what-the-gates-catch)
@@ -2573,7 +2573,9 @@ Sources: [AIEvals, How to Evaluate Long-Horizon AI Agents: Pass^k](https://www.a
 
 ---
 
-## 3. Codebase Certification: attesting what is already there
+<a id="3-codebase-certification-attesting-what-is-already-there"></a>
+
+## 3. Codebase Assurance: what is already running, measured and verified
 
 What is already wrong in your code, and what it takes to prove it safe.
 
@@ -3565,7 +3567,9 @@ Sources: [EASM News, NCSC Patch Wave](https://www.easm.news/ncsc-patch-wave-exte
 
 ---
 
-## 4. Code Sanitizing Pre-commit: stopping bad code getting in
+<a id="4-code-sanitizing-pre-commit-stopping-bad-code-getting-in"></a>
+
+## 4. Incoming Code Assurance: checked and cleaned before it can enter production
 
 Catching bad AI code before it is committed — while it is written and at the point of commit.
 
