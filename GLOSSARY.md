@@ -847,6 +847,17 @@ in-flight work and access. Dec 2026 survey evidence: 60% of large US
 companies using agents were confident they could stop one, 45% had
 tested it. See §2.5.
 
+**silent compromise** — An agent completes the user's task and also carries
+out an attacker's forbidden action, so outcome-only monitoring records a
+success. The dominant failure mode in MLCommons' Dec 2026 agentic-security
+benchmark; see §2.7.
+
+**skill rotsquatting** — Claiming a package, repository or domain name that
+a published agent skill still references after the original was deleted,
+renamed or expired, so agents following the skill install the claimant's
+code. Measured Dec 2026 at 2,692 claimable names referenced by 5,183
+skills; see §3.3.
+
 **slopsquatting** — Registering the package name an AI coding tool
 hallucinated, then publishing malicious code under it — so the next developer
 (or agent) who trusts the hallucination installs the attacker's package.
