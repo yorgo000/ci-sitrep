@@ -1401,11 +1401,11 @@
   },
   {
    "id": "cert",
-   "title": "Codebase Certification dashboard"
+   "title": "Codebase Assurance dashboard"
   },
   {
    "id": "san",
-   "title": "Code Sanitizing Pre-commit dashboard"
+   "title": "Incoming Code Assurance dashboard"
   }
  ],
  "tint_note": "Tile background tint is the finding's sentiment for a firm building critical systems in finance: blue is favourable, rust adverse, grey neutral.",
