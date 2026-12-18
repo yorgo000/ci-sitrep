@@ -208,7 +208,9 @@ do, with fines up to 10% of worldwide turnover.
 
 **Codebase Assurance** — The third section of CI SITREP: what is already running — the code already written, shipped, or deployed, measured, verified, audit-ready, and fixed where it fails. Renamed from Codebase Certification on 18 Dec 2026. See §3.
 
-**Codebase Certification** — Former name (until 18 Dec 2026) of **Codebase Assurance**; see that entry.
+**Codebase Certification** — Former name (until 18 Dec 2026) of [Codebase Assurance](glossary.html#codebase-assurance); see that entry.
+
+**Code Sanitizing Pre-commit** — Former name (until 18 Dec 2026) of [Incoming Code Assurance](glossary.html#incoming-code-assurance); see that entry.
 
 **Common Supervisory Action** — A coordinated examination run by ESMA with
 EU national regulators at the same time, under one framework, to test how
@@ -726,8 +728,9 @@ regulator for banks and insurers. Co-issues UK cyber-resilience expectations
 with the Bank and the FCA.
 
 
+**Pre-commit** — Former name (until 18 Dec 2026) of [Incoming Code Assurance](glossary.html#incoming-code-assurance); see that entry. The developer term itself means the point before a change is committed to the codebase.
+
 **pre-tool gate** — A check that runs before an agent's tool call executes and decides whether it may run. The gate is the control the report's governance pattern puts outside the model — but a Dec 2026 study found gates that crash, time out or return no verdict fail open in every harness tested, so the gate's failure behaviour is part of the control.
-**Pre-commit** — Former name (until 18 Dec 2026) of **Incoming Code Assurance**; see that entry. The developer term itself means the point before a change is committed to the codebase.
 
 **Product Liability Directive (PLD)** — Directive (EU) 2024/2853, the EU's
 revised product-liability law: from 9 Dec 2026 software and AI systems count
