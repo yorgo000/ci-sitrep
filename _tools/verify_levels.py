@@ -162,7 +162,7 @@ def hud_group_children(tree, group):
 # --- Variant checks -------------------------------------------------------
 
 def check_census(md_path, pages, data):
-    """Census preserved: 182 articles / 42 feed / 63 figures / 8 strip /
+    """Census preserved: 255 articles / 62 feed / 63 figures / 8 strip /
     4 countdowns, plus the live domain-heading counts (panel figures per
     domain: PNL 14, CIC 25, Cert 4, San 10 — after the 2026-11-25
     redistribution the panel-home counts equal the by-content counts:
@@ -243,19 +243,184 @@ def check_census(md_path, pages, data):
     articles — CIC +3 (FBI PSA I-120526-PSA, Alibaba Cloud attestation
     prompt, DP-Bits), Cert +1 (Docker MCP Gateway CVEs); feed +4 new
     2026-12-06 entries, −5 stale 2026-11-28 entries pruned);
-    figures/strip/countdowns unchanged (dashboard.json untouched)."""
+    figures/strip/countdowns unchanged (dashboard.json untouched).
+    Morning catch-up 2026-12-06: articles 182→183 and feed 42→43 (1 new
+    article — CIC +1 (OECD HAIP 2.0 agentic-governance findings, 1 Dec,
+    picked up as a missed official-body publication); feed +1 new
+    2026-12-06 entry, no prune); figures/strip/countdowns unchanged
+    (dashboard.json untouched).
+    Daily watch 2026-12-07: articles 183→188 and feed 43→48 (5 new
+    articles — PNL +1 (SOCRadar card theft), CIC +1 (ArtexPot
+    honeypots), Cert +2 (MIOU fake MCP servers, SteelYourHeart),
+    San +1 (Secure-Miner); feed +7 new 2026-12-07 entries incl. 2
+    updated (bank terms, settings-file leak), −2 stale 2026-11-29
+    entries pruned); figures/strip/countdowns unchanged
+    (dashboard.json untouched).
+    Morning catch-up 2026-12-07: articles 188→189 and feed 48→49 (1 new
+    article — Cert +1 (SafeDep fake MIT AI API / StealC, 6 Dec, missed by
+    the 04:30 run); REJECTED +1 (Help Net Security Multi Surface Attack
+    re-reporting, Already covered); figures/strip/countdowns unchanged
+    (dashboard.json untouched).
+    Daily watch 2026-12-08: articles 189→192 and feed 49→46 (3 new
+    articles — PNL +1 (Anaconda financial advice, 1 Dec), CIC +1
+    (Interoperable Context, 7 Dec), Cert +1 (Anaconda MCP/skill scan,
+    1 Dec); feed +5 new 2026-12-08 entries incl. 2 updated (bank terms,
+    mcp-server-git), −8 stale 2026-11-30 entries pruned; REJECTED +4
+    (Legal 500 OCC summary, Cullen advisory, Comment and Control
+    re-reporting, UiPath release); figures/strip/countdowns unchanged
+    (dashboard.json untouched).
+    Morning catch-up 2026-12-08: articles 192→193 and feed 46→48 (1 new
+    article — CIC +1 (ReviewBench-M, 4 Dec, missed by main runs); feed +2
+    new 2026-12-08 entries incl. 1 updated (California bill package,
+    7 Dec); REJECTED +2 (Salesforce GA, Nextcloud MCP CVE); figures/
+    strip/countdowns unchanged (dashboard.json untouched).
+    Daily watch 2026-12-09: articles 193→196 and feed stays 48 (3 new
+    articles — CIC +3 (Unit 42 fake backup skill, Microsoft OpenCode
+    ClickFix, process-requirement adherence); feed +5 new 2026-12-09
+    entries incl. 2 updated (Anaconda full report, EU Product
+    Liability Directive landing), −5 stale 2026-12-01 entries pruned;
+    REJECTED +4 (SpecBench, Red Hat AI 3.6, Socket Mops, BoldCreate);
+    figures/strip/countdowns unchanged (dashboard.json untouched).
+    Morning catch-up 2026-12-09: articles stay 196 and feed 48→49
+    (1 updated article — PNL FINRA 2027 oversight report, 7 Dec,
+    missed by main runs; feed +1 new 2026-12-09 updated entry, no
+    prune; REJECTED +3 (FossID IDE SCA, Microsoft safety framework,
+    NYDFS re-reporting); figures/strip/countdowns unchanged
+    (dashboard.json untouched).
+    Daily watch 2026-12-10: articles 196→200 and feed 49→48 (4 new
+    articles — PNL +2 (HarnessTax, 3 Dec; Waters–Pettersen FSOC
+    letter, 9 Dec), CIC +1 (Cycode agentic-development survey, 9 Dec),
+    Cert +1 (CircleCI MCP flaws, NVD records 9 Dec); feed +4 new
+    2026-12-10 entries, −5 stale 2026-12-02 entries pruned;
+    REJECTED +4 (Kong LogLurking, NewCore survey, NVIDIA CUDA
+    kernels, CISA KEV F5 entry); figures/strip/countdowns unchanged
+    (dashboard.json untouched).
+    Morning catch-up 2026-12-10: articles 200→202 and feed 48→50
+    (2 new articles missed by main runs — CIC +1 VerticalExploit,
+    arXiv:2612.08340, revised 8 Dec; San +1 VeilPRBench,
+    arXiv:2612.05271, 3 Dec; feed +2 new 2026-12-10 entries, no
+    prune; REJECTED +3 (Goodfin MCP launch, Cyberport/Longbridge
+    Hong Kong report, ECB Elderson speech re-reporting);
+    figures/strip/countdowns unchanged (dashboard.json untouched).
+    Daily watch 2026-12-11: articles 202→210 and feed 50→51 (8 new
+    articles — PNL +1 (FSOC 2026 annual report, 10 Dec), CIC +3
+    (GitLab hidden AI-context block, 10 Dec; MemCtrl memory-control
+    benchmark, arXiv:2612.16892, 10 Dec; Mem0 write-path leak,
+    arXiv:2612.12108, 7 Dec), Cert +3 (MCP-scanner evaluation,
+    arXiv:2612.16868, 10 Dec; PatchlessBench, arXiv:2612.13924, 8 Dec;
+    RELAY, arXiv:2612.09971, 6 Dec), San +1 (OX post-quantum crypto
+    choices, 9 Dec); 1 updated article — PNL bank-terms article
+    (Gallego letter, 2 Dec; BPI principles, 8 Dec); feed +9 new
+    2026-12-11 entries, −8 stale 2026-12-03 entries pruned;
+    REJECTED +2 (CaP-Safe robot-code benchmark, Aviatrix OpenCode
+    re-report); figures/strip/countdowns unchanged
+    (dashboard.json untouched); Situation-at-hand PNL paragraph
+    updated (FSOC counterweight); watchlist +1 (Gallego responses
+    due 15 Dec); glossary +2 (patchless window, post-quantum
+    cryptography).
+    Morning catch-up 2026-12-11: articles 210→213 and feed 51→54 (3 new
+    articles — PNL +1 (RBI RAAI Guidance, 10 Dec), CIC +1 (Gate Fails
+    pre-tool failure semantics, arXiv:2612.16477, 10 Dec), Cert +1
+    (Braintrust trace-metadata credential leak, NVD 10 Dec); feed +3
+    new 2026-12-11 entries; REJECTED +2 (harness-safety preprint,
+    NewClaw CVE); figures/strip/countdowns unchanged; watchlist +1
+    (RBI regulation follow-up); glossary +1 (pre-tool gate).
+    Daily watch 2026-12-12: articles 213→218 and feed 54→52 (5 new
+    articles — CIC +3 (EY chain-of-control survey, 3 Dec; AaOS,
+    arXiv:2612.14107, 9 Dec; Check Point multi-agent failure modes,
+    10 Dec), Cert +2 (NemesIIS, 8 Dec; zotero-mcp-server compromise,
+    11 Dec); 1 updated article — mcp-server-git trusted-repository
+    release, 11 Dec; feed +6 new 2026-12-12 entries, −8 stale
+    2026-12-04 entries pruned; REJECTED +4; figures/strip/countdowns
+    unchanged; Situation-at-hand CIC + Certification clauses;
+    watchlist +1 (trusted-repository allowlists); glossary +4.
+    Morning catch-up 2026-12-12: articles 218→219 and feed 52→53 (1 new
+    article — PNL +1 (SEC AI recordkeeping proposal, 10 Dec); feed +1 new
+    2026-12-12 entry, no prune; REJECTED +2 (Wiz Dev Companion, CFO
+    Observer FSOC re-reporting); figures/strip/countdowns unchanged;
+    watchlist +1 (SEC comment outcome); glossary +2 (derived record,
+    off-channel communications).
+    Daily watch 2026-12-13: articles 219→224 and feed 53→56 (5 new
+    articles — CIC +3 (Anthropic multi-agent governance, 9 Dec;
+    Paglieri et al. self-governance, arXiv:2612.07908, 4 Dec; GPT-6.3
+    Astra system card, 11 Dec), Cert +2 (AI Hulud worm, 10 Dec;
+    PostHog MCP breach, 11 Dec); feed +5 new 2026-12-13 entries, −2
+    stale 2026-12-05 entries pruned; REJECTED +4; figures/strip/
+    countdowns unchanged; watchlist +1 (agent-configuration
+    scanning); glossary +2 (persistent mode, tragedy of the
+    commons).
+    Morning catch-up 2026-12-13: articles 224→226 and feed 56→58 (2 new
+    articles — Cert +2 (fake Anthropic helper packages, 12 Dec; FastMCP
+    loopback origin check, GHSA-8wrm-97hg-3347, 12 Dec); feed +2 new
+    2026-12-13 entries, no prune; REJECTED +2 (miniOrange WordPress MCP
+    CSRF, MindPattern synthesis); figures/strip/countdowns unchanged;
+    glossary +2 (DNS rebinding, package shadowing).
+    Daily watch 2026-12-14: articles 226→229 and feed stays 58 (3 new
+    articles — PNL +1 (CLAIM Act, 9 Dec), CIC +2 (Google Cloud
+    multi-agent coding loops, 12 Dec; EconSecBench, arXiv:2612.12320,
+    8 Dec); 2 updated articles — FastMCP seven advisories and DBHub
+    third read-only bypass, both 12 Dec; feed +5 new 2026-12-14
+    entries, −5 stale 2026-12-06 entries pruned; REJECTED +3;
+    figures/strip/countdowns unchanged; watchlist +1 (CLAIM Act);
+    glossary +4.
+    Morning catch-up 2026-12-14: articles 229→231 and feed 58→60 (2 new
+    articles — PNL +2 (Group-IB AI-driven intrusions at 54 financial
+    organisations, 10 Dec; GitHub bug bounty submissions +119%, 9 Dec);
+    feed +2 new 2026-12-14 entries, no prune; REJECTED +4 (Harness
+    survey, Google AX, gsd-core CVE-2026-150804, mcp-memory-service
+    CVE-2026-151186); figures/strip/countdowns unchanged;
+    glossary +1 (bug bounty).
+    2026-12-15: articles 231→233 and feed 60→55 (2 new articles —
+    Vite dev-server implant stealing AI coding logins, 14 Dec;
+    Nubank/BTG Brazil agent account access, 14 Dec; 1 updated —
+    bank agent-liability terms counted across 25 banks, Payney;
+    feed +3 new 2026-12-15 entries, −8 stale 2026-12-07 entries
+    pruned; REJECTED +3; glossary +1 (Pix).
+    Morning catch-up 2026-12-15: articles 233→235 and feed 55→57 (2 new
+    articles — Google MCP Toolbox authRequired bypass CVE-2026-115487,
+    14 Dec; Roblox production AI reviewer, arXiv:2612.17494, 9 Dec);
+    feed +2 new 2026-12-15 entries, no prune; REJECTED +3 (malicious
+    npm impersonation packages, Fixstars Vega Security, Alpheous);
+    figures/strip/countdowns unchanged; glossary +2 (authRequired,
+    blast radius).
+    2026-12-16: articles 235→239 and feed 57→54 (4 new articles —
+    OpenAI enterprise agent share, 15 Dec; KPMG governance survey,
+    14 Dec; mcp-atlassian SSE auth bypass CVE-2026-152979, 15 Dec;
+    GitHub Agent Merge expansion, 15 Dec); feed +4 new 2026-12-16
+    entries, −7 stale 2026-12-08 entries pruned; REJECTED +3;
+    figures/strip/countdowns unchanged; glossary +2 (output token,
+    shutdown drill).
+    2026-12-16 morning catch-up: articles 239\u2192241 and feed 54\u219257
+    (2 new articles \u2014 Loom for AWS nine flaws, 15 Dec; Copilot code
+    review GA, 15 Dec; 1 updated \u2014 NemesIIS Autohunt worm); feed +3
+    new 2026-12-16 entries, no prune; REJECTED +4; figures/strip/
+    countdowns unchanged; glossary +2 (Loom for AWS, NemesIIS
+    Autohunt).
+    2026-12-17: articles 241->246 and feed 57->58 (5 new articles —
+    Delegation forgery study, Kiro Crew/CLI bulletins, Gemini
+    Titanium, Claimed Fixed verification gap, AgentTrickster;
+    2 updated — mcp-atlassian 36-CVE batch, CISA KEV 22 additions);
+    feed +7 new 2026-12-17 entries, -6 stale 2026-12-09 entries
+    pruned; REJECTED +6; figures/strip/countdowns unchanged;
+    glossary +2 (Fairwind Beacon, Kiro Crew).
+    2026-12-17 morning catch-up: articles 246->249 and feed 58->61
+    (3 new articles — four-state high-risk AI suit, 16 Dec; stale
+    authority MCP approval study, 15 Dec; Anthropic agent scaling,
+    15 Dec); feed +3 new 2026-12-17 entries, no prune; REJECTED +1;
+    figures/strip/countdowns unchanged; glossary +2 (stale authority,
+    team scaling factor)."""
     problems = []
     land = pages["landscape"]
     diff = pages["diff"]
     sit = pages["sitrep"]
     n_art = len(re.findall(r"<details data-subject=", land))
-    if n_art != 182:
-        problems.append(f"articles: {n_art} (expected 182)")
+    if n_art != 255:
+        problems.append(f"articles: {n_art} (expected 255)")
     n_feed = sum(len(re.findall(r"<li[^>]*>", ul))
                  for ul in re.findall(r'<ul class="whats-new-feed">(.*?)</ul>',
                                       diff, re.DOTALL))
-    if n_feed != 42:
-        problems.append(f"feed entries: {n_feed} (expected 42)")
+    if n_feed != 62:
+        problems.append(f"feed entries: {n_feed} (expected 62)")
     n_fig = len(list(bd.iter_figures(data)))
     if n_fig != 63:
         problems.append(f"figures: {n_fig} (expected 63)")
@@ -286,7 +451,7 @@ def check_census(md_path, pages, data):
         fail("variant census preserved", "; ".join(problems))
     else:
         ok("variant census preserved",
-           "182 articles / 42 feed / 63 figures / 8 strip / 4 countdowns; "
+           "255 articles / 62 feed / 63 figures / 8 strip / 4 countdowns; "
            "71 sitrep tiles; domain headings PNL 14 / CIC 25 / Cert 4 / San 10")
 
 
@@ -357,9 +522,9 @@ def check_page_order(pages):
                if k in land]
     n_art = len(re.findall(r"<details data-subject=", land))
     if all(v != -1 for v in lpos.values()) and lpos["rep"] < lpos["embed"] \
-            and not labsent and n_art == 182 and 'id="archive"' not in land:
+            and not labsent and n_art == 255 and 'id="archive"' not in land:
         ok("landscape page order",
-           "Landscape < report-embed < 182 articles; no SITREP / DIFF / Archive")
+           "Landscape < report-embed < 255 articles; no SITREP / DIFF / Archive")
     else:
         fail("landscape page order",
              f"positions {lpos}; articles {n_art}; unexpected: {labsent}; "
@@ -459,7 +624,7 @@ def check_nav_levels(pages):
     four groups in order (SITREP / DIFF / Landscape / BACKGROUND),
     each group's children as page links; no index.html and no bare
     section anchors in the tree. Landscape's children are the four
-    sections + 29 subsections + 155 articles (188 rows); the other
+    sections + 29 subsections + 159 articles (192 rows); the other
     groups' child lists are exact."""
     sitrep_group = ["sitrep.html#bottom-line",
                     "sitrep.html#situation-at-hand",
@@ -542,8 +707,8 @@ def check_nav_levels(pages):
             ok(f"nav: {label} group links on every page", " · ".join(want))
         else:
             fail(f"nav: {label} group links on every page", "; ".join(bad))
-    # Landscape: the four sections in order among 188 rows
-    # (4 sections + 29 subsections + 155 articles).
+    # Landscape: the four sections in order among 192 rows
+    # (4 sections + 29 subsections + 159 articles).
     bad = []
     for name, page in pages.items():
         tree = hud_sections_tree(page)
@@ -551,15 +716,15 @@ def check_nav_levels(pages):
             bad.append(f"{name}: no HUD tree")
             continue
         got = hud_group_children(tree, "landscape")
-        if got is None or len(got) != 215:
-            bad.append(f"{name}: Landscape has {len(got) if got else 0} rows (expected 215)")
+        if got is None or len(got) != 288:
+            bad.append(f"{name}: Landscape has {len(got) if got else 0} rows (expected 288)")
             continue
         pos = [got.index(h) if h in got else -1 for h in land_sections]
         if any(p == -1 for p in pos) or pos != sorted(pos):
             bad.append(f"{name}: Landscape section order {pos}")
     if not bad:
         ok("nav: Landscape group links on every page",
-           "4 sections in order among 215 rows (sections + subsections + 182 articles)")
+           "4 sections in order among 288 rows (sections + subsections + 255 articles)")
     else:
         fail("nav: Landscape group links on every page", "; ".join(bad))
 
@@ -1256,13 +1421,13 @@ def check_toc_levels(pages):
     as rows (the former page-top TOCs): sitrep 16 (2 + 12 + the
     What-didn't-make-it row, F-28 2026-11-27, + the Quick Guide
     row, 2026-12-04), diff
-    5 (4 domains + watchlist), landscape 215 (4 sections + 29
-    subsections + 182 articles), background 11 (11 rows — the
+    5 (4 domains + watchlist), landscape 288 (4 sections + 29
+    subsections + 255 articles), background 11 (11 rows — the
     page-H2 landing row was removed in the TOC cleanup,
     2026-11-25; the P&L Heatmap tool row joined 2026-11-26).
     DIFF's group carries the watchlist row; BACKGROUND's carries
     the R&D sub-group."""
-    expected = {"sitrep": 16, "diff": 6, "landscape": 215,
+    expected = {"sitrep": 16, "diff": 6, "landscape": 288,
                 "instruments": 4, "background": 7}
     problems = []
     for name, want in expected.items():
@@ -1278,7 +1443,7 @@ def check_toc_levels(pages):
         fail("per-page TOCs", "; ".join(problems))
     else:
         ok("per-page TOCs",
-           "in the HUD tree: sitrep 16 / diff 6 (incl. countdown + watchlist) / landscape 215 / instruments 4 / background 7 (incl. R&D)")
+           "in the HUD tree: sitrep 16 / diff 6 (incl. countdown + watchlist) / landscape 288 / instruments 4 / background 7 (incl. R&D)")
 
 
 def check_current_levels(pages):
