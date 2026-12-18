@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-18T09:33:10.981205+00:00",
+ "generated_at": "2026-12-18T13:00:57.194685+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 255,
-  "whats_new": 62,
-  "glossary": 215,
+  "articles": 256,
+  "whats_new": 65,
+  "glossary": 216,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 36,
   "corroborated": 71,
-  "reported": 140,
+  "reported": 141,
   "claimed": 8
  },
- "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. Four states now ask a federal court to halt high-risk AI training and release until an independent monitor approves, with responses due 30 December. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents. Agent teams are scaling faster than the approvals around them: about 43,000 agents ran at once inside one frontier lab in October, three-quarters in teams of 10 or more, while more than a quarter of real MCP tool changes widened a stored user approval and tested hosts sent the widened calls without asking again. A criminal group's recovered agent diary shows the same pattern from the attacking side — 71 sessions against lenders and payment firms, approval gates switched off, and manual payout approval the one control that held. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1 — and a one-request server flaw found with AI assistance in December was exploited within a day of its patch, with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed. The instructions agents follow are rotting in place: abandoned names inside published skills drew more than 200,000 researcher-planted downloads in 48 hours, with 2,692 claimable names still referenced by 5,183 skills. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
+ "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. Four states now ask a federal court to halt high-risk AI training and release until an independent monitor approves, with responses due 30 December. The attack wave is now pricing itself: US cyber-insurance claims hit a record, one broker took 141 in a week against a weekly average of 13 last year, and January renewals are set to cost more for less cover. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents. Agent teams are scaling faster than the approvals around them: about 43,000 agents ran at once inside one frontier lab in October, three-quarters in teams of 10 or more, while more than a quarter of real MCP tool changes widened a stored user approval and tested hosts sent the widened calls without asking again. A criminal group's recovered agent diary shows the same pattern from the attacking side — 71 sessions against lenders and payment firms, approval gates switched off, and manual payout approval the one control that held. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1 — and a one-request server flaw found with AI assistance in December was exploited within a day of its patch, with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed. The instructions agents follow are rotting in place: abandoned names inside published skills drew more than 200,000 researcher-planted downloads in 48 hours, with 2,692 claimable names still referenced by 5,183 skills. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
  "articles": [
   {
    "headline": "Agents now produce 62% of finance and insurance output tokens at OpenAI's enterprise customers — 76% across industries, up from 3% a year earlier",
@@ -356,6 +356,7 @@
     "The banks' own lobby answered the liability question the other way: the Bank Policy Institute's seven principles, published 8 Dec 2026, say AI providers should be liable for harm their agents cause, customers liable only for transactions they approve, and banks able to refuse agent access or route agents through monitored, bank-authorised channels with separate agent credentials — an industry proposal, not a rule (Bank Policy Institute, 8 Dec 2026).",
     "Counted across the whole top tier, the clauses are now the norm, not the exception: of the 25 largest US consumer banks' published agreements read on 4 December 2026, 11 of 22 consumer online-banking agreements name AI agents — eight in force, PNC from 19 December 2026, Truist from 14 January 2027 and Capital One from 23 January 2027 — 17 of the 25 make the customer responsible even when the person or tool exceeds the authority given, and none gives a dispute or refund right written for agent purchases; the count is of contract terms, not of how claims are handled, and nothing was tested by connecting an agent (Payney, agreements read 4 Dec 2026).",
     "The card networks are splitting the same way: Visa's rulebook of 24 October 2026 makes the cardholder responsible for an agent's actions as if the cardholder initiated the transaction, while no agent liability or dispute rule was found in Mastercard's rules of 1 December 2026, which refer to a separate Agent Pay Program Guide (Payney, agreements read 4 Dec 2026).",
+    "The hard block is now formal at a global bank: HSBC told customers on 16 December 2026 that it does not permit third-party AI agents to access customer accounts or transact on its digital platforms — payments, deposits, custody and contract execution, unrestricted fund transfers, security-control and personal-information changes and delegated authority are all barred, any change only once the risks can be safely managed, and customers must never share passwords or one-time passcodes with an agent or its developer (UK; HSBC, 16 Dec 2026; reported 17 Dec 2026).",
     "What this changes in practice: the access question has now been answered three ways — Canada's banks by blocking, US banks first by restricting and now by contract — so an agentic finance product that signs in with a customer's password faces a liability wall as well as a technical one, and any firm building agents that touch customer accounts needs a consent and attribution record that survives a dispute about who authorised what."
    ],
    "voiceover": "US banks write AI-agent liability into customer terms , the customer owns whatever the agent does, even if it is hacked. Citi's Online User Agreement now carries a new Section H on third-party AI agents: customers who grant an agent account access are responsible for what the agent does , and if the tool leaks their credentials or is hacked, the customer is responsible for what the hackers do with the account (TechCrunch, 18 Nov 2026, quoting a Citi spokesperson).",
@@ -457,6 +458,31 @@
    "voiceover": "AI-driven intrusions reached 54 financial organisations in four months, against one in the first half of 2026 , 15 banks and payment firms confirmed compromised. Evidence of AI-driven intrusions reaching 54 financial organisations between August and early December 2026, against one in the first half of the year, was found in investigations of three financially motivated groups using agents since September; the counts are the vendor's own, no victim is named, and no country is stated (Group-IB, 10 Dec 2026).",
    "id": "ai-driven-intrusions-reached-54-financial-organisations-in",
    "url": "https://yorgo000.github.io/ci-sitrep/#ai-driven-intrusions-reached-54-financial-organisations-in"
+  },
+  {
+   "headline": "US cyber-insurance claims hit a record — Marsh took 141 in a week, more than ten times last year's weekly average, and January renewals will cost more for less cover",
+   "section": "PNL",
+   "subsection": "1.3 Liability & exposure",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Financial Times",
+   "source_label": "Financial Times, \"US cyber insurance claims hit record after surge in AI-powered attacks,\" 18 Dec 2026",
+   "source_url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+   "source_context": "Financial Times, 18 Dec 2026",
+   "date": "18 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Marsh, the largest insurance broker, received 141 US cyber-insurance claims last week, more than ten times its weekly average of 13 a year earlier; Aon received 630 US claims in the third quarter, up 50% from 421 a year earlier (Financial Times, 18 Dec 2026, via Longbridge, 18 Dec 2026).",
+    "The claims span ransomware, phishing and third-party exposure of confidential information, and more are tied to systemic events — breaches or outages at technology providers many firms share; since early November dozens of US companies, including NRG Energy, MetLife, Apollo's insurer Athene, DoorDash and Barnes & Noble, have reported being directly or indirectly affected (Financial Times, 18 Dec 2026).",
+    "The price is moving: brokers say cyber insurers have recently raised premiums, and reinsurers have said they will raise rates and may cut coverage limits at the annual renewals in early January — a decisive response one Marsh Re executive called unusual (Financial Times, 18 Dec 2026).",
+    "Capacity is the second constraint: the surge is straining specialist privacy lawyers and incident-response teams, one client in a live ransomware attack had to approach three law firms over conflicts, and firms without long-term forensic agreements may struggle to get attention (Financial Times, 18 Dec 2026).",
+    "Insurers are answering with agents of their own: cyber insurer CFC and some security specialists use AI agents to review incidents and identify exposed sensitive data faster, while many insured firms are using agents to find and patch flaws (Financial Times, 18 Dec 2026).",
+    "Caveats: these are claim counts, not payouts, and no total loss figure is published; the AI attribution is the brokers' and the report's framing of an attack surge, not a finding that each claim was caused by AI (Financial Times, 18 Dec 2026).",
+    "What this changes in practice: cyber cover is repricing in January on the back of the agent-speed attack wave, so the renewal conversation now runs through demonstrable controls — patch speed, third-party exposure, a retained incident-response firm — and a firm that cannot evidence them should budget for higher premiums, lower limits, or both."
+   ],
+   "voiceover": "US cyber-insurance claims hit a record , Marsh took 141 in a week, more than ten times last year's weekly average, and January renewals will cost more for less cover. Marsh, the largest insurance broker, received 141 US cyber-insurance claims last week, more than ten times its weekly average of 13 a year earlier; Aon received 630 US claims in the third quarter, up 50 percent from 421 a year earlier (Financial Times, 18 Dec 2026, via Longbridge, 18 Dec 2026).",
+   "id": "us-cyber-insurance-claims-hit-a-record-marsh-took-141-in-a",
+   "url": "https://yorgo000.github.io/ci-sitrep/#us-cyber-insurance-claims-hit-a-record-marsh-took-141-in-a"
   },
   {
    "headline": "AI assistants told not to give personal financial advice still did so 30% of the time — and safety filters stopped 1 of ~10,000 questions",
@@ -4808,6 +4834,7 @@
     "The hardening is now gone by decision, not by bypass: mcp-server-git 2026.12.11 (MCP servers v2.8.0, 11 Dec 2026) removes the server's defences against hostile repositories and adopts Git's own security model — the repository it operates on is trusted, Git's safe.directory ownership check is the boundary, and a repository's configuration, hooks, attributes or contents making Git run a program is no longer blocked, because Git itself does not block it (Model Context Protocol, 11 Dec 2026).",
     "What the server still defends against is the model: a tool call whose arguments reach outside --repository, inject an option into a Git command, or expose a credential is still refused; git_merge and git_checkout are now no stricter than Git's own commands — a merge can overwrite an ignored file, a checkout can delete a replaced submodule's files — and both are annotated destructive (Model Context Protocol, 11 Dec 2026).",
     "The same release fixes the neighbouring servers: mcp-server-fetch 2026.12.11 bounds the encoded bytes read from a compressed response that decodes to little or nothing (GHSA-hv7x-73r7-c6pf), and server-filesystem 2.4.3 completes a fix so a write cannot land in a read-only directory renamed into a validated path — date-versioned npm installs must be upgraded explicitly, as package managers rank 2.4.3 below every date version (Model Context Protocol, 11 Dec 2026).",
+    "A fourth wave landed 18 Dec 2026: MCP servers v2.9.0 fixes mcp-server-git returning the full command line of an ext:: remote — with any token on it — to the model, because credential redaction only matched web addresses (affected 2026.11.4 through 2026.12.11, fixed in 2026.12.18, GHSA-3vc8-qc33-7g2j), and a filesystem-server flaw where one file with very long lines held read_text_file at 100% CPU for about 35 seconds on an 8 MiB file (through 2.4.3, fixed in 2.5.0, GHSA-rppc-7pwm-qf4p); date-versioned npm installs again rank the semantic fix below their current version and must install it explicitly, and the everything test server ships a known session-binding issue fixed in v2.10.0, with one principal per instance as the workaround (Model Context Protocol, 18 Dec 2026).",
     "Implication: a \"read-only\" tool annotation is a hint, not a security boundary — pin the server version, point it only at repositories you trust, and treat any repository an agent opens as untrusted input, not just its files; upgrading past 2026.12.11 without that allowlist trades the old bypasses for a documented trust decision."
    ],
    "voiceover": "A read-only git_status call could run code from a repo's own config. The reference Git MCP server, mcp-server-git, ran Git inside client-chosen repositories without neutralising the repository's own .git/config , and core.fsmonitor names a program Git executes when refreshing the index, so a read-only git_status call on an untrusted repository ran attacker-chosen code with the server's privileges (GitHub Advisory GHSA-6hqx-gqrx-c5r2, 11 Nov 2026).",
@@ -6116,6 +6143,54 @@
  "whats_new": [
   {
    "date": "2026-12-18",
+   "title": "US cyber-insurance claims hit a record — Marsh took 141 in a week, more than ten times last year's weekly average, and January renewals will cost more for less cover",
+   "source": "Financial Times",
+   "source_url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "Aon logged 630 US claims in the third quarter, up 50% year on year, brokers say insurers have already raised premiums, and reinsurers plan higher rates and possibly lower limits at the early-January renewals while specialist lawyers and incident-response teams strain to keep up.",
+   "sections": [
+    {
+     "label": "1.3 Liability & exposure",
+     "anchor": "13-liability--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "US banks write AI-agent liability into customer terms — the customer owns whatever the agent does, even if it is hacked",
+   "source": "HSBC",
+   "source_url": "https://www.hsbc.com/ai-agents",
+   "tags": [
+    "PNL"
+   ],
+   "summary": "HSBC, with 41 million customers worldwide, formally bars third-party agents from customer accounts and transactions until the risks can be safely managed — the hard-block end of the spectrum, against the US contract-shift model.",
+   "sections": [
+    {
+     "label": "1.3 Liability & exposure",
+     "anchor": "13-liability--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "A read-only git_status call could run code from a repo's own config",
+   "source": "Model Context Protocol",
+   "source_url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "the reference servers' fourth fix wave in five weeks closes a Git token leak to the model and a filesystem CPU freeze, and date-versioned installs again will not be offered the fix as an upgrade.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
    "title": "Bank cyber examinations paused after a frontier model launch have resumed — nearly a dozen OCC exam changes are in work, none yet public",
    "source": "FedScoop",
    "source_url": "https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/",
@@ -7322,7 +7397,11 @@
   },
   {
    "term": "CWE (Common Weakness Enumeration)",
-   "definition": "The standard catalogue of *kinds* of software weakness (e.g. CWE-89, SQL injection) — the types, where CVE lists the instances. ## D"
+   "definition": "The standard catalogue of *kinds* of software weakness (e.g. CWE-89, SQL injection) — the types, where CVE lists the instances."
+  },
+  {
+   "term": "Cyber insurance",
+   "definition": "Insurance against the cost of a cyberattack: incident response, legal and notification costs, ransom and business interruption. Premiums and coverage limits are set at renewal, usually annually in January, and reinsurers — insurers of insurers — set the price and capacity behind them. See §1.3. ## D"
   },
   {
    "term": "DAST (dynamic application security testing)",
