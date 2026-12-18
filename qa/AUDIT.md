@@ -81,7 +81,7 @@ The rules the report is built and maintained under. These are not aspirations �
 
 ## Coverage — what we track and what we might be missing
 
-**Covered:** four sections, updated daily — (1) PNL: money, adoption, liability, (2) CIC (Agentic Staff): the agent workforce, (3) Codebase Certification: attesting what is already there, (4) Code Sanitizing Pre-commit: stopping bad code getting in. Focus is critical systems in finance, with the regulatory landscape that governs them (US federal and state, EU, UK, Hong Kong, Singapore, Canada).
+**Covered:** four sections, updated daily — (1) PNL: money, adoption, liability, (2) CIC (Agentic Staff): the agent workforce, (3) Codebase Assurance: attesting what is already there, (4) Incoming Code Assurance: stopping bad code getting in. Focus is critical systems in finance, with the regulatory landscape that governs them (US federal and state, EU, UK, Hong Kong, Singapore, Canada).
 
 **Known gaps — things we are watching for that have not arrived yet:** the live list is on the report's front page, in [What we're watching](index.html#what-were-watching) — the dated events on the horizon and the open questions the report is tracking. It is maintained in the open, in the same file as the report, so it never goes stale.
 
