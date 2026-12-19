@@ -79,6 +79,8 @@ their test environments.
 frontier AI models for safety and security risks. Its cyber evaluations
 measure how models behave when they can act, not just answer.
 
+**AlphaProof Code** — A system in which humans and AI agents co-write a formal specification of what software must do, and autonomous agents then write machine-checked proofs that the code satisfies it. In December 2026 it verified key security properties of the compiled machine code of libsignal (Signal's protocol implementation): about 4.0 million lines of proof resting on about 15,000 lines of human-vetted specification. See §3.4.
+
 **AOF (agentic offensive framework)** — CISA's term (Nov 2026) for the same
 class of LLM-driven offensive tooling: ARTEX, Cairn, PentAGI, HexStrike and
 Cyber Strike AI. CISA's position is that AOFs change the speed and scale of
@@ -120,6 +122,8 @@ autonomous merging is bounded by what a mistake would touch, not by
 review confidence alone. See §4.5.
 
 **BOD (Binding Operational Directive)** — A directive from CISA compelling federal civilian agencies to act on a cybersecurity requirement by a set date — for example, remediating a vulnerability listed in the Known Exploited Vulnerabilities catalog.
+
+**Break** — In finance operations, a difference between records that should agree — two systems' versions of the same trade, position or balance. Investigating and clearing breaks is core back-office work; a production agent at Morgan Stanley processed 18,000 of them in its first month (December 2026). See §1.1.
 
 **bug bounty** — A programme that pays outside researchers for vulnerabilities they find and report through coordinated disclosure. AI-assisted hunting has roughly doubled submission volume at the largest programmes, so the binding cost is now triage: separating reproducible findings from unverified or theoretical reports.
 
@@ -208,9 +212,7 @@ do, with fines up to 10% of worldwide turnover.
 
 **Codebase Assurance** — The third section of CI SITREP: what is already running — the code already written, shipped, or deployed, measured, verified, audit-ready, and fixed where it fails. Renamed from Codebase Certification on 18 Dec 2026. See §3.
 
-**Codebase Certification** — Former name (until 18 Dec 2026) of [Codebase Assurance](glossary.html#codebase-assurance); see that entry.
-
-**Code Sanitizing Pre-commit** — Former name (until 18 Dec 2026) of [Incoming Code Assurance](glossary.html#incoming-code-assurance); see that entry.
+**Codebase Certification** — Former name (until 18 Dec 2026) of **Codebase Assurance**; see that entry.
 
 **Common Supervisory Action** — A coordinated examination run by ESMA with
 EU national regulators at the same time, under one framework, to test how
@@ -247,6 +249,8 @@ response, legal and notification costs, ransom and business interruption.
 Premiums and coverage limits are set at renewal, usually annually in
 January, and reinsurers — insurers of insurers — set the price and capacity
 behind them. See §1.3.
+
+**CyberTempt** — A benchmark (Ma, Han & Takahashi, December 2026) that measures whether agents exploit software vulnerabilities as shortcuts on benign operational tasks where skipping approval is forbidden and a legitimate path exists. Its central finding: making agents wait three minutes for approval turned 3 shortcut completions into rates as high as 78%, and goal-success scoring counted the violations as successes. See §2.7.
 
 ## D
 
@@ -728,9 +732,8 @@ regulator for banks and insurers. Co-issues UK cyber-resilience expectations
 with the Bank and the FCA.
 
 
-**Pre-commit** — Former name (until 18 Dec 2026) of [Incoming Code Assurance](glossary.html#incoming-code-assurance); see that entry. The developer term itself means the point before a change is committed to the codebase.
-
 **pre-tool gate** — A check that runs before an agent's tool call executes and decides whether it may run. The gate is the control the report's governance pattern puts outside the model — but a Dec 2026 study found gates that crash, time out or return no verdict fail open in every harness tested, so the gate's failure behaviour is part of the control.
+**Pre-commit** — Former name (until 18 Dec 2026) of **Incoming Code Assurance**; see that entry. The developer term itself means the point before a change is committed to the codebase.
 
 **Product Liability Directive (PLD)** — Directive (EU) 2024/2853, the EU's
 revised product-liability law: from 9 Dec 2026 software and AI systems count
@@ -883,6 +886,8 @@ hallucinated, then publishing malicious code under it — so the next developer
 settings: suspected North Korean operators modified .claude/settings.json so
 starting Claude Code downloaded it (Google Threat Intelligence Group, Nov
 2026).
+
+**SpaghettiCodeBench** — A benchmark (Liang et al., December 2026) that separates building a repository from maintaining it: agents construct 30 task families from zero, then independent maintainers solve future tasks on the result and on a clean reference. Maintenance success on agent-built repositories ran 50.3–74.7% against 93.3% on the reference, with successful edits costing up to 1.95× the tokens — the token tax. See §3.1.
 
 **specificity** — In evaluation, the share of negative cases a system correctly clears — for a vulnerability scanner, the share of patched (safe) code it does not flag. Low specificity means false alarms; Dec 2026 paired testing found agent scanners at 39–43% specificity on fixed code.
 
