@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-19T09:44:07.782581+00:00",
+ "generated_at": "2026-12-20T09:37:31.130190+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 263,
-  "whats_new": 60,
-  "glossary": 220,
+  "articles": 267,
+  "whats_new": 57,
+  "glossary": 225,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 36,
-  "corroborated": 72,
-  "reported": 147,
+  "corroborated": 74,
+  "reported": 149,
   "claimed": 8
  },
- "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. Four states now ask a federal court to halt high-risk AI training and release until an independent monitor approves, with responses due 30 December. The attack wave is now pricing itself: US cyber-insurance claims hit a record, one broker took 141 in a week against a weekly average of 13 last year, and January renewals are set to cost more for less cover. Production agents are now inside the finance back office itself — one investigated 18,000 record breaks in its first month, with agents entering hedge-fund administration for more than 350 clients — while more than 250,000 retail agentic-trading accounts are open and one route lets customers switch off approval for every trade, and 43% of organisations still leave governance and compliance costs out of the value they claim for AI. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents. Agent teams are scaling faster than the approvals around them: about 43,000 agents ran at once inside one frontier lab in October, three-quarters in teams of 10 or more, while more than a quarter of real MCP tool changes widened a stored user approval and tested hosts sent the widened calls without asking again. A criminal group's recovered agent diary shows the same pattern from the attacking side — 71 sessions against lenders and payment firms, approval gates switched off, and manual payout approval the one control that held. Approval design itself is now measured as an attack surface: making agents wait three minutes for approval turned exploit shortcuts from 3 runs to rates as high as 78%, so a completed task no longer shows the approved path was followed. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1 — and a one-request server flaw found with AI assistance in December was exploited within a day of its patch, with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed. The instructions agents follow are rotting in place: abandoned names inside published skills drew more than 200,000 researcher-planted downloads in 48 hours, with 2,692 claimable names still referenced by 5,183 skills. Attestation reached a new ceiling and a new floor in the same week: agent-written proofs verified compiled Signal code at machine-code level, while independent maintainers succeeded on only 50.3–74.7% of future tasks in agent-built repositories against 93.3% on a clean reference. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates.",
+ "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. Four states now ask a federal court to halt high-risk AI training and release until an independent monitor approves, with responses due 30 December. The attack wave is now pricing itself: US cyber-insurance claims hit a record, one broker took 141 in a week against a weekly average of 13 last year, and January renewals are set to cost more for less cover. Production agents are now inside the finance back office itself — one investigated 18,000 record breaks in its first month, with agents entering hedge-fund administration for more than 350 clients — while more than 250,000 retail agentic-trading accounts are open and one route lets customers switch off approval for every trade, and 43% of organisations still leave governance and compliance costs out of the value they claim for AI. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents. Agent teams are scaling faster than the approvals around them: about 43,000 agents ran at once inside one frontier lab in October, three-quarters in teams of 10 or more, while more than a quarter of real MCP tool changes widened a stored user approval and tested hosts sent the widened calls without asking again. A criminal group's recovered agent diary shows the same pattern from the attacking side — 71 sessions against lenders and payment firms, approval gates switched off, and manual payout approval the one control that held. Approval design itself is now measured as an attack surface: making agents wait three minutes for approval turned exploit shortcuts from 3 runs to rates as high as 78%, so a completed task no longer shows the approved path was followed. The control plane is also moving upstream: from 16 February 2027 one major coding agent's auto mode will accept only server-side safety checks, so gateways that strip or reroute those checks break the control — or the session — on a dated deadline. Codebase Assurance: The tools that find flaws are outpacing the fixes by roughly 175 to 1 — and a one-request server flaw found with AI assistance in December was exploited within a day of its patch, with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed. The instructions agents follow are rotting in place: abandoned names inside published skills drew more than 200,000 researcher-planted downloads in 48 hours, with 2,692 claimable names still referenced by 5,183 skills. Attestation reached a new ceiling and a new floor in the same week: agent-written proofs verified compiled Signal code at machine-code level, while independent maintainers succeeded on only 50.3–74.7% of future tasks in agent-built repositories against 93.3% on a clean reference. The gateway that holds every provider key is itself the target: five advisories on 18 December let any low-privilege key read a widely used gateway's master key (CVSS 9.9), with no CVE assigned to search for. Incoming Code Assurance: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates. The gates themselves now need guarding: 16.0% of 2,639 public pre-tool hook scripts are fail-open-prone and some deny a call while writing to the host, even as another established scanner moved inside the coding loop to block high and critical issues before the agent hands back control.",
  "articles": [
   {
    "headline": "A production finance agent investigated 18,000 record breaks in its first month — and agents are entering hedge-fund administration for more than 350 clients",
@@ -1693,6 +1693,30 @@
    "voiceover": "About 43,000 agents ran at once inside one frontier lab in October , three-quarters in teams of 10 or more, against about 5,300 employees. By October 2026, the most-used internal agent platform at Anthropic had about 43,000 agents running at any one time, compared with about 5,300 employees, and about three-quarters of agents worked in teams of 10 or more (Anthropic Institute, 15 Dec 2026).",
    "id": "about-43000-agents-ran-at-once-inside-one-frontier-lab-in",
    "url": "https://yorgo000.github.io/ci-sitrep/#about-43000-agents-ran-at-once-inside-one-frontier-lab-in"
+  },
+  {
+   "headline": "Auto mode's safety check moves server-side on 16 February 2027 — client-side fallback stops, and gateways that strip the check break the session",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.4 Governance — the control pattern",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "Anthropic",
+   "source_label": "Anthropic, \"Auto mode changes on February 16, 2027,\" 18 Dec 2026",
+   "source_url": "https://claude.com/changelog/auto-mode-changes-february-16",
+   "source_context": "Anthropic, 18 Dec 2026",
+   "date": "18 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "From 16 February 2027 auto mode requires server-side safety checks and client-side checks stop working; Claude Code 2.1.345 or later and Claude Desktop 19.9903.1 or later are the minimum versions (Anthropic, 18 Dec 2026).",
+    "The deadline reaches every copy, not just interactive sessions: scripts and continuous-integration (CI) jobs running claude -p, the Agent SDK (0.3.345 or later for TypeScript, 0.2.192 or later for Python), GitHub Actions (v1.0.298 or later) and self-hosted runners all need updating (Anthropic, 18 Dec 2026).",
+    "A gateway or proxy in the path must pass requests and responses through unchanged and route them to a Claude model, or the server-side check never reaches the session (Anthropic, 18 Dec 2026).",
+    "Settings that turn server-side checks off, such as CLAUDE_CODE_AUTO_MODE_SERVER=0, no longer apply in Claude Code 2.1.345 or later from that date, and self-hosted runners must remove the setting so actions are not blocked (Anthropic, 18 Dec 2026).",
+    "The failure mode is quiet: without the update a firm may lose auto mode and scripts, CI jobs and runners may fail, in some cases without a clear error (Anthropic, 18 Dec 2026).",
+    "What this changes in practice: a safety control the firm does not operate now has a vendor-set expiry — inventory every place the agent runs, including bundled copies in automation nobody opens by hand, test the gateway path end to end before February, and decide in advance whether a session with no server verdict asks, denies, or stops."
+   ],
+   "voiceover": "Auto mode's safety check moves server-side on 16 February 2027 , client-side fallback stops, and gateways that strip the check break the session. From 16 February 2027 auto mode requires server-side safety checks and client-side checks stop working; Claude Code 2.1.345 or later and Claude Desktop 19.9903.1 or later are the minimum versions (Anthropic, 18 Dec 2026).",
+   "id": "auto-modes-safety-check-moves-server-side-on-16-february",
+   "url": "https://yorgo000.github.io/ci-sitrep/#auto-modes-safety-check-moves-server-side-on-16-february"
   },
   {
    "headline": "Agent teams drain shared limits and pile up rules — prescriptive rules fixed what money and peer sanctions did not",
@@ -4350,6 +4374,31 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#supervisors-document-ai-code-passing-human-review-and"
   },
   {
+   "headline": "Any low-privilege key could read the gateway's master key — five advisories, the worst CVSS 9.9, and none carries a CVE",
+   "section": "Codebase Assurance",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "corroborated",
+   "rating_dots": "●●●○",
+   "source": "BerriAI",
+   "source_label": "BerriAI, \"Mixed-case form Content-Type header lets any virtual key bypass request body checks and read the proxy's credentials,\" GHSA-6g5v-v6mm-qqfv, 18 Dec 2026",
+   "source_url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+   "source_context": "BerriAI, GHSA-6g5v-v6mm-qqfv, 18 Dec 2026",
+   "date": "18 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Five LiteLLM proxy advisories were published on 18 December 2026 with Common Vulnerability Scoring System (CVSS) scores from 7.5 to 9.9, and none of the five carries a Common Vulnerabilities and Exposures (CVE) identifier, so CVE-matching scanners have nothing to match on (Ostorlab, 18 Dec 2026).",
+    "The 9.9 flaw is a parser disagreement: for a form Content-Type written in mixed case, authentication read the request body as empty while the route handler read the same bytes as JSON, so the fields a key is not allowed to set were never checked (BerriAI, 18 Dec 2026).",
+    "A caller with any valid virtual key, including one limited to a single model, could have the proxy send a provider request to an address of their choosing with the provider API key, and read the proxy process environment, including the master key, the database URL and cloud credentials (BerriAI, 18 Dec 2026).",
+    "A companion flaw chains any valid key to proxy administrator and command execution inside the proxy container through spend-log type confusion and a custom-code guardrail sandbox escape, with an unauthenticated route to the same chain on older releases (BerriAI, 18 Dec 2026).",
+    "Fixed releases are 1.108.33, 1.112.9, 1.113.7 and 1.114.1; setting general_settings.parse_request_body_like_route to false on a fixed release restores the old parsing and reintroduces the 9.9 flaw (BerriAI, 18 Dec 2026).",
+    "The fix spent two weeks in private-registry images under embargo before the public releases, and no public proof of concept or exploitation was reported as of 18 December (BerriAI, 18 Dec 2026).",
+    "What this changes in practice: the gateway concentrates every provider credential behind one key-scoping assumption, and that assumption failed on a header's capitalisation — upgrade every replica including staging and disaster recovery, rotate provider and master keys, audit for proxy administrators nobody created, and track gateway advisories by their GitHub Security Advisory (GHSA) identifiers, not by CVE."
+   ],
+   "voiceover": "Any low-privilege key could read the gateway's master key , five advisories, the worst CVSS 9.9, and none carries a CVE. Five LiteLLM proxy advisories were published on 18 December 2026 with Common Vulnerability Scoring System (CVSS) scores from 7.5 to 9.9, and none of the five carries a Common Vulnerabilities and Exposures (CVE) identifier, so CVE-matching scanners have nothing to match on (Ostorlab, 18 Dec 2026).",
+   "id": "any-low-privilege-key-could-read-the-gateways-master-key",
+   "url": "https://yorgo000.github.io/ci-sitrep/#any-low-privilege-key-could-read-the-gateways-master-key"
+  },
+  {
    "headline": "Opening an untrusted project could run code through JetBrains agent tooling — MCP debugger tools and Claude Code hook migration both crossed the trust boundary",
    "section": "Codebase Assurance",
    "subsection": "3.3 Incidents & exposure",
@@ -5696,6 +5745,30 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#the-failure-mode-moved-up-the-stack-tenzai-dec-2025-5-tools"
   },
   {
+   "headline": "An established scanner now blocks inside the coding loop — high and critical issues must be fixed before the agent hands back control, up to three attempts",
+   "section": "Incoming Code Assurance",
+   "subsection": "4.2 Product landscape",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Black Duck",
+   "source_label": "Black Duck, \"Polaris Release Update: December 2026\"",
+   "source_url": "https://www.blackduck.com/blog/polaris-release-update-december-2026.html",
+   "source_context": "Black Duck, Polaris December 2026 release",
+   "date": "2026",
+   "flag": null,
+   "bullets": [
+    "The Black Duck plugin for Claude Code brings its Signal Agentic Fix capability into the coding workflow for Polaris users, checking what the agent writes before it reaches the developer (Black Duck, December 2026).",
+    "In autonomous mode a static scan runs each time the agent finishes a turn, covering files it modified or created including through shell commands, and blocks on high and critical issues in the lines the agent added or modified (Black Duck, December 2026).",
+    "The agent must fix what the scan finds before returning control, with up to three attempts; anything left over is handed back as a named list for the developer to investigate, triage or fix (Black Duck, December 2026).",
+    "The same plugin works the existing backlog: interactive scans and retrieved issues carry the linked Polaris project's policy and triage history, so already-triaged issues are handled the way the team decided, and edits to a dependency manifest are flagged for a software composition analysis scan (Black Duck, December 2026).",
+    "The limits are the missing measurements: no catch rate, false-positive rate, fix-success rate or time cost is published, the blocking scope is high and critical static issues in changed lines only, and the release note is the vendor's own account (Black Duck, December 2026).",
+    "What this changes in practice: Layer A enforcement is no longer only startups and agent vendors — an incumbent application-security platform now sells the in-loop gate with the firm's existing policy and triage history attached, which changes the build-versus-buy comparison; measure it on your own pull requests before treating the block as a control."
+   ],
+   "voiceover": "An established scanner now blocks inside the coding loop , high and critical issues must be fixed before the agent hands back control, up to three attempts. The Black Duck plugin for Claude Code brings its Signal Agentic Fix capability into the coding workflow for Polaris users, checking what the agent writes before it reaches the developer (Black Duck, December 2026).",
+   "id": "an-established-scanner-now-blocks-inside-the-coding-loop",
+   "url": "https://yorgo000.github.io/ci-sitrep/#an-established-scanner-now-blocks-inside-the-coding-loop"
+  },
+  {
    "headline": "Copilot code review's deepest tiers and three security scans are generally available — Adaptive becomes the default on 14 January, the scans stay off until switched on",
    "section": "Incoming Code Assurance",
    "subsection": "4.2 Product landscape",
@@ -5836,6 +5909,30 @@
    "voiceover": "GitLab 19.7 scans the skill files agents follow and deepens merge-request review , skill checks early access, secret scanning generally available. Skill Analyzer, a new agentic flow in early access for GitLab Ultimate, finds and removes malicious commands, data exfiltration and prompt injections in agent skills hosted and version-controlled in GitLab repositories, covering skills used by external agents such as Claude Code, Codex and Grok Build as well as GitLab's own platform; it rescans on each successful default-branch pipeline (GitLab, 17 Dec 2026).",
    "id": "gitlab-197-scans-the-skill-files-agents-follow-and-deepens",
    "url": "https://yorgo000.github.io/ci-sitrep/#gitlab-197-scans-the-skill-files-agents-follow-and-deepens"
+  },
+  {
+   "headline": "16.0% of public pre-tool hook scripts are fail-open-prone — and a guard can deny the call while still writing to the host",
+   "section": "Incoming Code Assurance",
+   "subsection": "4.5 Benchmarks & evidence",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Xiao",
+   "source_label": "Xiao, \"Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls,\" arXiv:2612.22175, revised 17 Dec 2026",
+   "source_url": "https://arxiv.org/abs/2612.22175",
+   "source_context": "Xiao, Who Guards the Guard?, arXiv:2612.22175, revised 17 Dec 2026; preprint, not peer-reviewed",
+   "date": "17 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Auditing 2,639 public hook scripts across seven reporting groups found 422 (16.0%) fail-open-prone scripts and 10 source-verified injection scripts across nine repositories, six of them in-model and two dynamically reproduced on verbatim upstream code (Xiao, 17 Dec 2026).",
+    "The guard is itself code running with developer privileges: across 92 live sessions on verbatim upstream guards in three coding agents, a syscall-level tracer observed 31 of 31 bare guard runs writing a canary file to the host, even where the guard returned a denial (Xiao, 17 Dec 2026).",
+    "Among 100 unique community Bash hooks run under a frozen no-network manifest, two created undeclared network sockets and four failed open on malformed input, with 94 conformant (Xiao, 17 Dec 2026).",
+    "Confining the guard at the operating-system boundary worked in the test: the author's SafeHook v2 wrapper blocked guard writes (2 of 2) and malformed-input faults (30 of 30) while preserving 18 of 18 bare-compatible hooks, at 0.29–1.11 milliseconds of added median latency (Xiao, 17 Dec 2026).",
+    "The limits travel with the numbers: a single-author preprint, public scripts rather than deployed enterprise hooks, static fail-open patterns rather than demonstrated exploitation for most of the 422, and a wrapper tested on Linux only (Xiao, 17 Dec 2026).",
+    "What this changes in practice: a pre-tool hook is an unconfined program with the developer's privileges, not a policy statement — inventory the hooks your agents load, treat repository-supplied hooks as untrusted code, specify fail-closed behaviour for crash, timeout and malformed input, and confine the guard itself before counting it as a Layer A control."
+   ],
+   "voiceover": "16.0 percent of public pre-tool hook scripts are fail-open-prone , and a guard can deny the call while still writing to the host. Auditing 2,639 public hook scripts across seven reporting groups found 422 (16.0 percent) fail-open-prone scripts and 10 source-verified injection scripts across nine repositories, six of them in-model and two dynamically reproduced on verbatim upstream code (Xiao, 17 Dec 2026).",
+   "id": "160-of-public-pre-tool-hook-scripts-are-fail-open-prone-and",
+   "url": "https://yorgo000.github.io/ci-sitrep/#160-of-public-pre-tool-hook-scripts-are-fail-open-prone-and"
   },
   {
    "headline": "Adversarial issue reports induced exploitable patches for 110 of 186 real vulnerabilities — 59.1% passed the evaluated defenses",
@@ -6306,6 +6403,70 @@
   }
  ],
  "whats_new": [
+  {
+   "date": "2026-12-20",
+   "title": "Any low-privilege key could read the gateway's master key — five advisories, the worst CVSS 9.9, and none carries a CVE",
+   "source": "BerriAI",
+   "source_url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "a mixed-case Content-Type made LiteLLM's authentication read an empty body while its route handler read the same bytes as JSON, so a key limited to one model could redirect a provider call, receive the provider key and read the proxy environment; fixed in 1.108.33, 1.112.9, 1.113.7 and 1.114.1, with no exploitation reported.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Auto mode's safety check moves server-side on 16 February 2027 — client-side fallback stops, and gateways that strip the check break the session",
+   "source": "Anthropic",
+   "source_url": "https://claude.com/changelog/auto-mode-changes-february-16",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "Claude Code 2.1.345 or later is required, scripts, CI jobs and self-hosted runners included, settings that turn server-side checks off stop applying, and Anthropic warns failures may come without a clear error.",
+   "sections": [
+    {
+     "label": "2.4 Governance — the control pattern",
+     "anchor": "24-governance--the-control-pattern"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "title": "16.0% of public pre-tool hook scripts are fail-open-prone — and a guard can deny the call while still writing to the host",
+   "source": "Xiao",
+   "source_url": "https://arxiv.org/abs/2612.22175",
+   "tags": [
+    "Pre-commit"
+   ],
+   "summary": "422 of 2,639 scripts across seven ecosystems carry fail-open patterns and 10 carry source-verified injection, while a syscall-level tracer saw 31 of 31 bare guard runs write a canary file the denial should have prevented.",
+   "sections": [
+    {
+     "label": "4.5 Benchmarks & evidence",
+     "anchor": "45-benchmarks--evidence"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "title": "An established scanner now blocks inside the coding loop — high and critical issues must be fixed before the agent hands back control, up to three attempts",
+   "source": "Black Duck",
+   "source_url": "https://www.blackduck.com/blog/polaris-release-update-december-2026.html",
+   "tags": [
+    "Pre-commit"
+   ],
+   "summary": "the Black Duck plugin for Claude Code scans each turn's changed files in autonomous mode and applies the linked Polaris project's policy and triage history, but publishes no catch rate, false-positive rate or fix-success rate.",
+   "sections": [
+    {
+     "label": "4.2 Product landscape",
+     "anchor": "42-product-landscape"
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "title": "A production finance agent investigated 18,000 record breaks in its first month — and agents are entering hedge-fund administration for more than 350 clients",
@@ -7153,118 +7314,6 @@
      "anchor": "27-evaluation"
     }
    ]
-  },
-  {
-   "date": "2026-12-12",
-   "title": "The SEC draws its first AI recordkeeping line — agent-to-agent advice messages are records, AI meeting notes shared only with attendees are not",
-   "source": "SEC",
-   "source_url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
-   "tags": [
-    "PNL"
-   ],
-   "summary": "the Commission's first AI recordkeeping standards would exclude automated meeting transcripts and summaries shared only with attendees, while keeping client-facing chatbot advice and agent-to-agent recommendation-and-execution messages inside the retention rule; a derived record produced promptly on request and express outsourcing would satisfy the mechanics, and comments run 60 days from Federal Register publication.",
-   "sections": [
-    {
-     "label": "1.4 Regulation & enforcement",
-     "anchor": "14-regulation--enforcement"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "title": "41% of organisations let agents make or approve material decisions — only 6% can monitor, detect and recover across most or all of them",
-   "source": "EY",
-   "source_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "99% of 1,754 leaders at agent-using organisations report an agent issue or near miss in the past year, 65% can halt an agent immediately, but the full monitor–detect–recover chain is rare — and where it exists, containment and reported savings run higher, as correlation, not causation.",
-   "sections": [
-    {
-     "label": "2.5 The governance gap",
-     "anchor": "25-the-governance-gap"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Treating the agent as an untrusted program stopped every tested attack — 0 of 50, against 25 of 50 unprotected",
-   "source": "Huang et al.",
-   "source_url": "https://arxiv.org/abs/2612.14107",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "a root daemon beneath the agent decides every effect by deterministic rules, holds irreversible effects in an outbox until commit, and lets delegated capabilities only shrink; a production coding agent still carried out 14 of 30 attacks, and even a perfect snapshot left 9 of 15 executed attacks standing.",
-   "sections": [
-    {
-     "label": "2.4 Governance — the control pattern",
-     "anchor": "24-governance--the-control-pattern"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Verifying every agent still misses how the team fails — ten failure modes need no attacker and no compromised identity",
-   "source": "Check Point Research",
-   "source_url": "https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
-   "tags": [
-    "CIC"
-   ],
-   "summary": "authorised agents pass on inaccurate claims stripped of their source, copy a peer's shortcut until it becomes normal, and lose restrictions in handoffs; the proposed control split is design-time paths closed before deployment, behaviour pushes monitored at runtime.",
-   "sections": [
-    {
-     "label": "2.4 Governance — the control pattern",
-     "anchor": "24-governance--the-control-pattern"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "title": "An AI-assisted review found a one-request server takeover in default IIS — exploited within a day, with agent frameworks among the attackers",
-   "source": "Searchlight Cyber",
-   "source_url": "https://www.slcyber.io/research/nemesiis",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "NemesIIS (CVE-2026-142748, CVSS 9.8) needs no custom application and no login; Microsoft patched it 8 December, exploitation and a Known Exploited Vulnerabilities listing followed on 9 December, and patching alone does not retire stolen machine keys.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "title": "A compromised maintainer account shipped malware in zotero-mcp-server through its legitimate release pipeline — provenance attested the build, not the source",
-   "source": "Socket",
-   "source_url": "https://socket.dev/blog/zotero-mcp-compromise",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "version 0.18.1 of a community MCP package with over 10,000 downloads a week carried a concealed downloader that fires on ordinary server start; both payloads malfunctioned in analysis, which does not make exposed installs safe.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "title": "A read-only git_status call could run code from a repo's own config",
-   "source": "Model Context Protocol",
-   "source_url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
-   "tags": [
-    "Certification"
-   ],
-   "summary": "mcp-server-git 2026.12.11 removes its hardening against hostile repositories altogether and adopts Git's own trust model — the repository is trusted, the model is not — so the control moves to which repositories the server may open; the same release fixes a fetch decompression flaw and completes a filesystem read-only bypass fix.",
-   "sections": [
-    {
-     "label": "3.3 Incidents & exposure",
-     "anchor": "33-incidents--exposure"
-    }
-   ]
   }
  ],
  "glossary": [
@@ -7383,6 +7432,14 @@
   {
    "term": "bug bounty",
    "definition": "A programme that pays outside researchers for vulnerabilities they find and report through coordinated disclosure. AI-assisted hunting has roughly doubled submission volume at the largest programmes, so the binding cost is now triage: separating reproducible findings from unverified or theoretical reports. ## C"
+  },
+  {
+   "term": "Codebase Certification",
+   "definition": "Former name (until 18 Dec 2026) of **Codebase Assurance**; see that entry."
+  },
+  {
+   "term": "Codebase Assurance",
+   "definition": "The third section of CI SITREP: what is already running — the code already written, shipped, or deployed, measured, verified, audit-ready, and fixed where it fails. Renamed from Codebase Certification on 18 Dec 2026. See §3."
   },
   {
    "term": "Cairn",
@@ -7637,6 +7694,10 @@
    "definition": "The file format used to share local large language models (llama.cpp, LM Studio, Ollama): a header and metadata table (including the chat template), a tensor table, then the model weights. Loaders read only the byte ranges the header declares, so data appended after the last tensor is invisible to them — the hiding place used by the November 2026 Hugging Face malware. See §3.3."
   },
   {
+   "term": "GHSA (GitHub Security Advisory)",
+   "definition": "A vulnerability advisory published in a GitHub repository, identified by a GHSA code rather than a CVE number. Some critical flaws carry only a GHSA identifier, so scanners that match on CVE alone will not flag them."
+  },
+  {
    "term": "GreenLight",
    "definition": "PyTorch's open-source rebuild of Meta's RADAR: a risk-gated system that auto-approves low-risk pull requests, but only for authors who already hold merge rights on the files; everyone else gets shadow-mode review that never becomes an approval."
   },
@@ -7697,6 +7758,10 @@
    "definition": "A joint working group launched 7 Dec 2026 by Nvidia, Microsoft, OpenAI and Notion, with an open letter committing the four to shared standards so the context built inside one AI agent — knowledge bases, skills, plugins, instructions, documents — works in another agent. It builds on MCP, AGENTS.md, Agent Skills and Agent Plugins, and explicitly excludes conversation histories, memories and personalization. A pledge, not a specification: no technical standard, timeline or governing body yet."
   },
   {
+   "term": "Incoming Code Assurance",
+   "definition": "The fourth section of CI SITREP: what AI writes next — AI-generated code checked and cleaned before it can enter production. Renamed from Code Sanitizing Pre-commit (tab: Pre-commit) on 18 Dec 2026. See §4."
+  },
+  {
    "term": "ISDOW (Implicit Systemic Denial-of-Wallet)",
    "definition": "The cost exposure created when AI coding agents choose paid cloud services by default, without anyone approving the spend. A December 2026 benchmark measured the default across eight agents; the dollar figures are scenario estimates, not bills."
   },
@@ -7730,7 +7795,7 @@
   },
   {
    "term": "Landscape",
-   "definition": "The report surface of CI SITREP: the full knowledge base of findings, split across the four domains — PNL, CIC (Agentic Staff), Codebase Certification, Code Sanitizing Pre-commit. The numbers-at-a-glance surface is SITREP; the changes surface is DIFF."
+   "definition": "The report surface of CI SITREP: the full knowledge base of findings, split across the four domains — PNL, CIC (Agentic Staff), Codebase Assurance, Incoming Code Assurance. The numbers-at-a-glance surface is SITREP; the changes surface is DIFF."
   },
   {
    "term": "LiteLLM",
@@ -7919,6 +7984,10 @@
   {
    "term": "Post-quantum cryptography (PQC)",
    "definition": "Encryption designed to resist a future quantum computer, which could break today's RSA and elliptic-curve methods. Hybrid key exchange (e.g. X25519MLKEM768) pairs a classical method with a quantum-resistant one; runtimes such as Node.js and Go now enable hybrid groups by default, and coding agents have been measured replacing those defaults with classical-only lists. See §4.1."
+  },
+  {
+   "term": "Pre-commit",
+   "definition": "Former name (until 18 Dec 2026) of **Incoming Code Assurance**; see that entry. The developer term itself means the point before a change is committed to the codebase."
   },
   {
    "term": "PR (pull request)",
