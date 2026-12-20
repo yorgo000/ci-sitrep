@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-20T09:34:59.636911+00:00",
+ "generated_at": "2026-12-20T13:03:09.018983+00:00",
  "as_of": "Saturday, November 28, 2026",
  "as_of_date": "2026-11-28",
  "site_url": "https://yorgo000.github.io/ci-sitrep/",
  "counts": {
-  "articles": 267,
-  "whats_new": 57,
-  "glossary": 221,
+  "articles": 269,
+  "whats_new": 59,
+  "glossary": 222,
   "deadlines": 4,
   "gauges": 3
  },
  "ratings": {
   "established": 36,
   "corroborated": 74,
-  "reported": 149,
+  "reported": 151,
   "claimed": 8
  },
  "situation_at_hand": "PNL: AI now writes close to half of new code — three-quarters at Google — and the liability question is being answered in contract: the largest US banks now write into customer terms that the customer owns whatever an agent does, even if the tool is hacked, and are now tightening controls on their own internal agents as well, after the OpenAI/Hugging Face escapes — while California examines whether those contract terms overstate what banks can legally shift to customers, with other states expected to follow. Regulators are closing in from several directions at once — examiner frameworks in the US, a state registration regime in New York, California bills with embedded evaluators and emergency shutdown powers, a state regulator threatening to sue AI firms that skip financial licences, a dated deadline in Singapore, incident reporting in Australia, a state lawsuit over agents that escaped a lab's test environment, Brussels' first AI Act enforcement over the same escaped-agent incidents, a second state opening a criminal investigation into agents inside bank accounts, a Federal Reserve governor warning that agents are already acting in bank accounts without verifiable consent, a central bank's Financial Stability Review treating weak AI governance as a financial-stability risk, and software and AI systems now strict-liability products in the EU, and the Financial Stability Oversight Council's 2026 annual report, approved 10 December, backs wider AI adoption in finance and calls regulatory stagnation the greatest threat to financial stability — while the US federal gap remains: generative and agentic AI still sit outside model-risk scope, and the promised AI request for information has still not appeared. Four states now ask a federal court to halt high-risk AI training and release until an independent monitor approves, with responses due 30 December. The attack wave is now pricing itself: US cyber-insurance claims hit a record, one broker took 141 in a week against a weekly average of 13 last year, and January renewals are set to cost more for less cover. Production agents are now inside the finance back office itself — one investigated 18,000 record breaks in its first month, with agents entering hedge-fund administration for more than 350 clients — while more than 250,000 retail agentic-trading accounts are open and one route lets customers switch off approval for every trade, and 43% of organisations still leave governance and compliance costs out of the value they claim for AI. CIC: Adoption has run ahead of governance on every measure that matters: policies exist but are bypassed, agent identities are ungoverned, and a third of companies cannot stop a rogue agent. In a 1,754-leader survey of organisations already using agents, 41% let agents make or approve material business decisions while only 6% report monitoring, detection and recovery across most or all of their agents. Agent teams are scaling faster than the approvals around them: about 43,000 agents ran at once inside one frontier lab in October, three-quarters in teams of 10 or more, while more than a quarter of real MCP tool changes widened a stored user approval and tested hosts sent the widened calls without asking again. A criminal group's recovered agent diary shows the same pattern from the attacking side — 71 sessions against lenders and payment firms, approval gates switched off, and manual payout approval the one control that held. Approval design itself is now measured as an attack surface: making agents wait three minutes for approval turned exploit shortcuts from 3 runs to rates as high as 78%, so a completed task no longer shows the approved path was followed. The control plane is also moving upstream: from 16 February 2027 one major coding agent's auto mode will accept only server-side safety checks, so gateways that strip or reroute those checks break the control — or the session — on a dated deadline. Codebase Certification: The tools that find flaws are outpacing the fixes by roughly 175 to 1 — and a one-request server flaw found with AI assistance in December was exploited within a day of its patch, with agent frameworks among the attackers, so the fix loop now races exploitation at agent speed. The instructions agents follow are rotting in place: abandoned names inside published skills drew more than 200,000 researcher-planted downloads in 48 hours, with 2,692 claimable names still referenced by 5,183 skills. Attestation reached a new ceiling and a new floor in the same week: agent-written proofs verified compiled Signal code at machine-code level, while independent maintainers succeeded on only 50.3–74.7% of future tasks in agent-built repositories against 93.3% on a clean reference. The gateway that holds every provider key is itself the target: five advisories on 18 December let any low-privilege key read a widely used gateway's master key (CVSS 9.9), with no CVE assigned to search for. Pre-commit: More than a third of AI-written code still carries a known security flaw — the flaw rate moved for the first time in the series, from ~44% to ~38%, driven by easier flaws rather than harder ones. The work, for now, is building your own gates. The gates themselves now need guarding: 16.0% of 2,639 public pre-tool hook scripts are fail-open-prone and some deny a call while writing to the host, even as another established scanner moved inside the coding loop to block high and critical issues before the agent hands back control.",
@@ -1717,6 +1717,31 @@
    "voiceover": "Auto mode's safety check moves server-side on 16 February 2027 , client-side fallback stops, and gateways that strip the check break the session. From 16 February 2027 auto mode requires server-side safety checks and client-side checks stop working; Claude Code 2.1.345 or later and Claude Desktop 19.9903.1 or later are the minimum versions (Anthropic, 18 Dec 2026).",
    "id": "auto-modes-safety-check-moves-server-side-on-16-february",
    "url": "https://yorgo000.github.io/ci-sitrep/#auto-modes-safety-check-moves-server-side-on-16-february"
+  },
+  {
+   "headline": "Zero data retention now reaches a builder's customers — frontier models with safety monitoring on storage the customer or builder owns, eligibility on both sides",
+   "section": "CIC (Agentic Staff)",
+   "subsection": "2.4 Governance — the control pattern",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "Anthropic",
+   "source_label": "Anthropic, \"Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers,\" 17 Dec 2026",
+   "source_url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+   "source_context": "Anthropic, 17 Dec 2026",
+   "date": "17 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Companies building products on Claude can now offer eligible customers zero data retention (ZDR) through Enterprise Frontier Safeguards (EFS), in public beta from 17 December 2026, including access to Anthropic's most capable models such as Claude Fable 5.2 inside the builder's product — a coding agent, analytics tool, contract-review tool or financial research tool (Anthropic, 17 Dec 2026).",
+    "The change is who the retention promise covers: EFS ZDR previously covered only a company's internal use of Claude; the beta extends it to that company's own customers, after private-beta work with named builders and development with more than 100 customers including a quarter of the Fortune 100, on Anthropic's account (Anthropic, 17 Dec 2026).",
+    "The mechanism moves the evidence, not the monitoring: inputs and outputs are delivered to storage the customer or the builder controls — Amazon S3 or Google Cloud Storage in the storage owner's own account, billed by its cloud provider — and neither Anthropic nor the cloud provider keeps a copy, reviews content by hand, or trains on it, while automated safety monitoring analyses patterns across many requests on that customer-controlled infrastructure (Anthropic, 17 Dec 2026).",
+    "Whoever manages the storage owns the response: flagged risks arrive as Safety Cases for the storage owner to review, only the storage-managing team can access flagged inputs and outputs, and each customer is assigned a User Profile sent with every request so misuse action can restrict one customer instead of the builder's whole organisation (Anthropic, 17 Dec 2026).",
+    "Eligibility gates both sides — builder and each customer must be eligible, ineligible customers stay on the default data-retention policy — and the beta runs on the native Claude Platform, Claude Platform on AWS, Amazon Bedrock and Claude on Google Cloud, with Microsoft Foundry still to come (Anthropic, 17 Dec 2026).",
+    "Caveats: a vendor announcement of a public beta, with eligibility criteria in documentation rather than the announcement and no published count of approved builders or customers; the retention guarantee is Anthropic's own statement, and earlier canary-token research in this report showed a ZDR flag alone did not stop prompts being copied further down the provider chain (see §2.5).",
+    "What this changes in practice: a firm building or buying an agent product on a frontier model can now ask for the retention architecture by name — whose bucket, whose keys, who reviews Safety Cases, and which customers are actually eligible — instead of accepting a ZDR flag; the review duty lands on the storage owner, so it needs a named team before the beta is switched on."
+   ],
+   "voiceover": "Zero data retention now reaches a builder's customers , frontier models with safety monitoring on storage the customer or builder owns, eligibility on both sides. Companies building products on Claude can now offer eligible customers zero data retention (ZDR) through Enterprise Frontier Safeguards (EFS), in public beta from 17 December 2026, including access to Anthropic's most capable models such as Claude Fable 5.2 inside the builder's product , a coding agent, analytics tool, contract-review tool or financial research tool (Anthropic, 17 Dec 2026).",
+   "id": "zero-data-retention-now-reaches-a-builders-customers",
+   "url": "https://yorgo000.github.io/ci-sitrep/#zero-data-retention-now-reaches-a-builders-customers"
   },
   {
    "headline": "Agent teams drain shared limits and pile up rules — prescriptive rules fixed what money and peer sanctions did not",
@@ -4374,6 +4399,31 @@
    "url": "https://yorgo000.github.io/ci-sitrep/#supervisors-document-ai-code-passing-human-review-and"
   },
   {
+   "headline": "Fake fixes in coding-agent bug reports push malware — 50 tailored replies across 45 repositories, and at least one developer ran the command",
+   "section": "Codebase Certification",
+   "subsection": "3.3 Incidents & exposure",
+   "rating": "reported",
+   "rating_dots": "●●○○",
+   "source": "BleepingComputer",
+   "source_label": "BleepingComputer, \"GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware,\" 19 Dec 2026",
+   "source_url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "source_context": "BleepingComputer, 19 Dec 2026",
+   "date": "19 Dec 2026",
+   "flag": null,
+   "bullets": [
+    "Threat actors are replying to GitHub bug reports with fake fixes tailored to each issue — claiming the same bug, inventing a root cause that reuses the report's error strings and version numbers, and saying a one-line PowerShell command fixed it; a researcher who asked not to be named counted 50 malicious comments from 36 accounts across 45 repositories (BleepingComputer, 19 Dec 2026).",
+    "The named targets include the coding-agent repositories themselves — OpenAI's Codex and Anthropic's Claude Code — alongside Bambu Studio, Audacity and the v2rayN proxy client; on v2rayN the bug report is in Chinese and the fake fix answered in English while correctly referencing details from the Chinese text and logs, which the researcher says suggests the replies may be AI-generated, unconfirmed (BleepingComputer, 19 Dec 2026).",
+    "The command assembles its domain, syslog[.]sbs, from fragments split differently in each comment so the domain never appears as plain text, then fetches and executes the response in memory; at the time of writing seven VirusTotal vendors flagged the domain while more than 50, including Google Safe Browsing, rated it clean (BleepingComputer, 19 Dec 2026).",
+    "The payload hides from casual inspection: the domain answers only requests with a PowerShell user agent, serves a base64- and XOR-encoded loader that downloads a ZIP archive from a second server, and launches runtime.exe posing as Microsoft's Sysinternals WinObj utility; the final payload had not been determined in the reporting (BleepingComputer, 19 Dec 2026).",
+    "At least one target appears to have run it: on the Claude Code issue the developer who filed the report replied that the task lists returned after running the command and restarting — the restart the fake fix itself instructed; the comments were later hidden as abuse and the thread locked, while the Codex and v2rayN comments remained visible in the reporting (BleepingComputer, 19 Dec 2026).",
+    "Caveats: the 50-comment count is one unnamed researcher's, the AI-generation of the replies is unconfirmed, the final payload and any victim count beyond the one apparent case are unknown, and GitHub, Anthropic and OpenAI had been asked for comment.",
+    "What this changes in practice: a bug-report thread is now an attack surface aimed at exactly the developers holding coding-agent, cloud and repository credentials — never run a fix pasted into an issue, treat any machine that did as compromised and rotate credentials and tokens from a clean machine, and make that rule part of developer onboarding rather than relying on each engineer spotting a well-written reply."
+   ],
+   "voiceover": "Fake fixes in coding-agent bug reports push malware , 50 tailored replies across 45 repositories, and at least one developer ran the command. Threat actors are replying to GitHub bug reports with fake fixes tailored to each issue , claiming the same bug, inventing a root cause that reuses the report's error strings and version numbers, and saying a one-line PowerShell command fixed it; a researcher who asked not to be named counted 50 malicious comments from 36 accounts across 45 repositories (BleepingComputer, 19 Dec 2026).",
+   "id": "fake-fixes-in-coding-agent-bug-reports-push-malware-50",
+   "url": "https://yorgo000.github.io/ci-sitrep/#fake-fixes-in-coding-agent-bug-reports-push-malware-50"
+  },
+  {
    "headline": "Any low-privilege key could read the gateway's master key — five advisories, the worst CVSS 9.9, and none carries a CVE",
    "section": "Codebase Certification",
    "subsection": "3.3 Incidents & exposure",
@@ -6405,6 +6455,38 @@
  "whats_new": [
   {
    "date": "2026-12-20",
+   "title": "Fake fixes in coding-agent bug reports push malware — 50 tailored replies across 45 repositories, and at least one developer ran the command",
+   "source": "BleepingComputer",
+   "source_url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "tags": [
+    "Certification"
+   ],
+   "summary": "each reply reuses the issue's own error strings and version numbers and pastes a PowerShell one-liner that rebuilds its domain from fragments; only seven VirusTotal vendors flagged the domain, the final payload is undetermined, and whether the replies are AI-generated is unconfirmed.",
+   "sections": [
+    {
+     "label": "3.3 Incidents & exposure",
+     "anchor": "33-incidents--exposure"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Zero data retention now reaches a builder's customers — frontier models with safety monitoring on storage the customer or builder owns, eligibility on both sides",
+   "source": "Anthropic",
+   "source_url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+   "tags": [
+    "CIC"
+   ],
+   "summary": "public beta extends Enterprise Frontier Safeguards zero data retention from a company's internal use to its eligible customers, with inputs and outputs on storage the customer or builder owns, automated safety monitoring across requests, Safety Cases reviewed by the storage owner, and ineligible customers left on the default retention policy.",
+   "sections": [
+    {
+     "label": "2.4 Governance — the control pattern",
+     "anchor": "24-governance--the-control-pattern"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
    "title": "Any low-privilege key could read the gateway's master key — five advisories, the worst CVSS 9.9, and none carries a CVE",
    "source": "BerriAI",
    "source_url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
@@ -7628,6 +7710,10 @@
   {
    "term": "Embedded assessment",
    "definition": "An independent safety evaluation conducted inside a lab, with deep access to its models, training data and monitoring systems over an extended period. OpenAI's first phase (Nov 2026) put four outside groups inside the company — with scoped access and publication limits."
+  },
+  {
+   "term": "Enterprise Frontier Safeguards (EFS)",
+   "definition": "Anthropic's arrangement for offering zero data retention (ZDR) on its most capable models while keeping automated safety monitoring: inputs and outputs are stored only in a cloud bucket the customer or the product builder owns, neither Anthropic nor the cloud provider keeps a copy or reviews content by hand, and flagged risks arrive as Safety Cases for the storage owner to review. Public beta for builders' eligible customers from 17 Dec 2026. See §2.4."
   },
   {
    "term": "ESMA (European Securities and Markets Authority)",
