@@ -393,6 +393,8 @@ only the byte ranges the header declares, so data appended after the last
 tensor is invisible to them — the hiding place used by the November 2026
 Hugging Face malware. See §3.3.
 
+**GHSA (GitHub Security Advisory)** — A vulnerability advisory published in a GitHub repository, identified by a GHSA code rather than a CVE number. Some critical flaws carry only a GHSA identifier, so scanners that match on CVE alone will not flag them.
+
 **GreenLight** — PyTorch's open-source rebuild of Meta's RADAR: a risk-gated system that auto-approves low-risk pull requests, but only for authors who already hold merge rights on the files; everyone else gets shadow-mode review that never becomes an approval.
 
 **GSF-Risk Framework (Genome and Social Forces)** — Check Point Research's framework (Dec 2026) for multi-agent failure: design creates Paths (shared memory, handoffs, summaries), agent behaviour supplies Pushes (copying a peer, accepting its claim unchecked), and Impact is the resulting harm. A way to reason about collective risk, not a numerical score.
