@@ -62,41 +62,26 @@ a "file".
    question is "how do I run this workforce, and what is it doing?"
    Incidents where the agent is the actor — or the exploited party —
    are CIC, even when the damage lands on code. **Boundary with
-   Codebase Assurance:** an incident about a *poisoned artifact* (a bad
+   Certification:** an incident about a *poisoned artifact* (a bad
    skill, a backdoored package, a CVE in shipped code) is
-   Codebase Assurance; an incident about *agent behaviour* (an agent
+   Certification; an incident about *agent behaviour* (an agent
    installing from memory, an agent exploited through its instructions,
    an agent escaping its sandbox) is CIC. When both are true, the
    primary follows the finding's lead.
-3. **Codebase Assurance** — what is already running, measured and
-   verified: measuring, attesting, and verifying the state of code
-   already written, shipped, or deployed, audit-ready, and the fix
-   loop that changes that state where it fails (measure → attest →
-   fix → re-verify → re-attest). The reader's question is "what is
-   the state of my codebase, and can I prove it?" The line against
-   Incoming Code Assurance is *when* the code is judged: already in
-   the codebase (Codebase Assurance) vs at generation (Incoming Code
-   Assurance).
-4. **Incoming Code Assurance** — what AI writes next, checked and
-   cleaned before it can enter production:
+3. **Codebase Certification** — attesting what is already there:
+   measuring, attesting, and verifying the state of code already
+   written, shipped, or deployed, and the fix loop that changes that
+   state (measure → attest → fix → re-verify → re-attest). The
+   reader's question is "what is the state of my codebase, and can I
+   prove it?" The line against Pre-commit is *when* the code is judged:
+   already in the codebase (Certification) vs at generation
+   (Pre-commit).
+4. **Code Sanitizing Pre-commit** — stopping bad code getting in:
    cleaning CI-generated code before it enters the codebase — while the
    agent writes it and at the point of commit (agent-time enforcement,
    PR/CI gates, LLM review). The reader's question is "how do I stop
    bad code getting in?" Confluence<1> builds its own tools in this
    space as well as advising on and deploying others'.
-
-**Domain rename (Yorgo, 2026-12-18).** Reader-facing names are
-**Codebase Assurance** (was Codebase Certification) and **Incoming
-Code Assurance** (was Code Sanitizing Pre-commit, tab "Pre-commit").
-The watch writes the new names everywhere reader-facing, including
-the bottom-line lead-ins (`**Codebase Assurance:**`,
-`**Incoming Code Assurance:**`) and the §3/§4 headings. Internal
-tags (`[Certification]` / `[Pre-commit]`), anchor ids
-(`#bottom-line-codebase-certification`, `#bottom-line-pre-commit`,
-and the old §3/§4 heading anchors, kept as aliases), and article
-metadata are unchanged. Historical article text and quoted
-statistics keep their original wording; the old names survive only
-as glossary alias entries.
 
 **Geography and audience focus (2026-11-15).** The report's focus is the
 US — New York City in particular — and the firms Confluence<1> serves:
@@ -172,10 +157,10 @@ first below the header, starting collapsed (§4); the dashboard
 before any content), then **Situation at hand** — the comprehensive
 situational picture in figures: the bottom-line strip (eight items in
 nine units, three full rows of three, in domain order PNL 4 / CIC 2 /
-Codebase Assurance 1 / Incoming Code Assurance 1; the WHOLE strip tile is one link to
+Certification 1 / Pre-commit 1; the WHOLE strip tile is one link to
 its evidencing article) and the net-impact ledger last; then the four
 **domain dashboards** (PNL dashboard, CIC (Agentic Staff) dashboard,
-Codebase Assurance dashboard, Incoming Code Assurance
+Codebase Certification dashboard, Code Sanitizing Pre-commit
 dashboard) in that order, every figure linked to the article that
 evidences it (§4 tile→bullet deep link). The SITREP level opens as a
 standard collapsed view: only the surface H2 starts open; The bottom
@@ -187,8 +172,8 @@ their panels all start collapsed (§4).
 order; only the render moves it into the box labelled "The bottom
 line" (the names were inverted 2026-11-25 — §1). Render form
 (Yorgo, 2026-12-16, Variant B tabs + rows): the four domains sit
-behind a pill tab bar (PNL / CIC / Codebase Assurance /
-Incoming Code Assurance, changed dot on each tab); inside a tab the paragraph
+behind a pill tab bar (PNL / CIC / Codebase Certification /
+Pre-commit, changed dot on each tab); inside a tab the paragraph
 renders as bullet rows — sentences become rows, long sentences split
 at clause boundaries, a comma enumeration becomes nested dash rows
 under its lead clause. This is a deterministic render-only transform
