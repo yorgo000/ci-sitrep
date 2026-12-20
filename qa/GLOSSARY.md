@@ -337,6 +337,14 @@ lab, with deep access to its models, training data and monitoring systems over
 an extended period. OpenAI's first phase (Nov 2026) put four outside groups
 inside the company — with scoped access and publication limits.
 
+**Enterprise Frontier Safeguards (EFS)** — Anthropic's arrangement for
+offering zero data retention (ZDR) on its most capable models while keeping
+automated safety monitoring: inputs and outputs are stored only in a cloud
+bucket the customer or the product builder owns, neither Anthropic nor the
+cloud provider keeps a copy or reviews content by hand, and flagged risks
+arrive as Safety Cases for the storage owner to review. Public beta for
+builders' eligible customers from 17 Dec 2026. See §2.4.
+
 **ESMA (European Securities and Markets Authority)** — The EU's financial
 markets regulator and supervisor. It coordinates national regulators and runs
 joint examinations (Common Supervisory Actions) of investment firms.
@@ -732,6 +740,7 @@ public relations.)
 **PRA (Prudential Regulation Authority)** — The Bank of England's prudential
 regulator for banks and insurers. Co-issues UK cyber-resilience expectations
 with the Bank and the FCA.
+
 
 **Pre-commit** — Former name (until 18 Dec 2026) of **Incoming Code Assurance**; see that entry. The developer term itself means the point before a change is committed to the codebase.
 
