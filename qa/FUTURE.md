@@ -535,6 +535,27 @@ viral coefficient **K > 1.0** AND the viral cycle time **ct ≤ 1 week**
 
 ---
 
+## F-31 — Tooltip review (thorough)
+
+**Status:** Held — saved for later, do not start (Yorgo, 2026-12-21)
+**Proposed:** 2026-12-21 (Yorgo)
+
+A thorough review of the report's tooltips / glossary-in-place:
+
+- No phrases we are making up left unexplained — every coined phrase
+  carries its definition where it first appears.
+- Do not oddly explain parts of words as if they are terms. Yorgo's
+  example (2026-12-21 screenshot): a tooltip on "pts" inside a
+  percentage-points phrase, explaining the unit as if "pts" were a
+  term of art.
+
+**Notes / open questions:**
+- Held at Yorgo's word during the Quick Guide restructure round
+  (2026-12-21); recorded here so it is not lost. Scope, method and
+  timing are his call when he releases it.
+
+---
+
 ## Template for new features
 
 ```markdown
