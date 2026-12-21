@@ -823,6 +823,20 @@
   .dash-filter-hint { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
   .dash-clear-row { margin-top: 12px; }
   .dash-count { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+  /* View Manager Apply bar (2026-12-21): sticky at the drawer
+     foot so Apply is always in reach while staging changes;
+     the pending line says the page still shows the applied
+     view. The toast confirms: "Applied — Showing X of Y". */
+  .vm-apply-bar { position: sticky; bottom: -32px; display: flex; align-items: center; gap: 12px; margin: 16px -18px -32px; padding: 12px 18px 16px; background: #faf6ef; border-top: 1px solid var(--line); z-index: 5; }
+  @media (max-width: 600px) { .vm-apply-bar { padding-left: 64px; } }
+  .vm-pending { font-size: 13px; color: var(--muted); flex: 1; min-width: 0; }
+  .vm-pending.has-pending { color: #b3543f; font-weight: 600; }
+  .vm-apply-btn { font: inherit; font-size: 14px; font-weight: 700; color: #fff; background: var(--logo-navy, #283060); border: 1px solid var(--logo-navy, #283060); border-radius: 6px; padding: 9px 22px; cursor: pointer; flex: none; }
+  .vm-apply-btn:hover:not(:disabled) { background: #35407a; }
+  .vm-apply-btn:disabled { opacity: 0.45; cursor: default; }
+  .vm-apply-btn:focus-visible { outline: 2px solid #b3543f; outline-offset: 2px; }
+  .vm-toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 1200; background: var(--logo-navy, #283060); color: #fff; font-size: 14px; font-weight: 600; padding: 10px 18px; border-radius: 8px; box-shadow: 0 8px 28px rgba(40,48,96,0.35); max-width: min(92vw, 520px); text-align: center; }
+  .vm-toast[hidden] { display: none; }
   .dash-empty { font-size: 15px; color: var(--muted); font-style: italic; margin: 16px 0; }
   .dash-empty .dash-clear-btn { font-style: normal; margin-left: 8px; }
   /* The tile shell: one card for every figure, strip, and deadline.
@@ -1361,9 +1375,9 @@
 <div class="tools-section">
 <p class="tools-section-title">Filters</p>
 <p class="tools-active-line"><span class="sfp-active" id="sfp-active"></span></p>
-<div class="dash-filters" id="dash-filters"><details class="dash-filters-panel" open><summary>Filters</summary><p class="dash-filter-hint">Filters stay as you set them, on every page — only Clear all changes them.</p><div class="dash-match-mode"><span>Multiple values:</span> <label><input type="radio" name="dash-match-mode" value="any" checked> Match any</label> <label><input type="radio" name="dash-match-mode" value="all"> Match all</label></div><p class="dash-cap-note" id="dash-cap-note" hidden></p><div class="dash-filter-row"><fieldset class="dash-multi"><legend>Industry</legend><div class="dash-multi-grid"><label><input type="checkbox" data-filter="industry" value="banking"> Banking</label><label><input type="checkbox" data-filter="industry" value="asset-management"> Asset management</label><label><input type="checkbox" data-filter="industry" value="hedge-funds"> Hedge funds</label><label><input type="checkbox" data-filter="industry" value="insurance"> Insurance</label><label><input type="checkbox" data-filter="industry" value="mga"> MGA</label><label><input type="checkbox" data-filter="industry" value="payments"> Payments</label><label><input type="checkbox" data-filter="industry" value="capital-markets"> Capital markets</label><label><input type="checkbox" data-filter="industry" value="fintech"> Fintech</label><label><input type="checkbox" data-filter="industry" value="software"> Software</label><label><input type="checkbox" data-filter="industry" value="cloud"> Cloud</label><label><input type="checkbox" data-filter="industry" value="ai-labs"> AI labs</label><label><input type="checkbox" data-filter="industry" value="professional-services"> Professional services</label><label><input type="checkbox" data-filter="industry" value="cross-industry"> Cross-industry</label></div></fieldset><label class="dash-filter">Severity <select data-filter="severity"><option value="">All</option><option value="critical">Critical</option><option value="material">Material</option><option value="directional">Directional</option><option value="background">Background</option></select></label><fieldset class="dash-multi"><legend>P&amp;L impact</legend><div class="dash-multi-grid"><label><input type="checkbox" data-filter="pnl-impact" value="revenue"> Revenue</label><label><input type="checkbox" data-filter="pnl-impact" value="cost"> Cost</label><label><input type="checkbox" data-filter="pnl-impact" value="risk"> Risk</label><label><input type="checkbox" data-filter="pnl-impact" value="compliance"> Compliance</label></div></fieldset><label class="dash-filter">Horizon <select data-filter="horizon"><option value="">All</option><option value="immediate">Immediate</option><option value="quarter">This quarter</option><option value="year">Within 12 months</option><option value="longer">Longer term</option></select></label><label class="dash-filter">Technical level <select data-filter="register"><option value="">All</option><option value="technical">Technical</option><option value="mixed">Mixed</option><option value="business">Business</option></select></label></div><div class="dash-filter-row"><fieldset class="dash-multi"><legend>Section</legend><div class="dash-multi-grid"><label><input type="checkbox" data-filter="subject" value="pnl"> PNL</label><label><input type="checkbox" data-filter="subject" value="cic"> CIC (Agentic Staff)</label><label><input type="checkbox" data-filter="subject" value="cert"> Codebase Assurance</label><label><input type="checkbox" data-filter="subject" value="san"> Incoming Code Assurance</label></div></fieldset><fieldset class="dash-multi"><legend>Type</legend><div class="dash-multi-grid"><label><input type="checkbox" data-filter="type" value="benchmark"> Benchmark</label><label><input type="checkbox" data-filter="type" value="study"> Study</label><label><input type="checkbox" data-filter="type" value="product"> Product</label><label><input type="checkbox" data-filter="type" value="incident"> Incident</label><label><input type="checkbox" data-filter="type" value="regulation"> Regulation</label><label><input type="checkbox" data-filter="type" value="guidance"> Guidance</label><label><input type="checkbox" data-filter="type" value="survey"> Survey</label><label><input type="checkbox" data-filter="type" value="framework"> Framework</label><label><input type="checkbox" data-filter="type" value="practice"> Practice</label><label><input type="checkbox" data-filter="type" value="verdict"> Verdict</label></div></fieldset><label class="dash-filter">Confidence <select data-filter="confidence"><option value="">All</option><option value="established">Established</option><option value="corroborated">Corroborated</option><option value="reported">Reported</option><option value="claimed">Claimed</option></select></label><fieldset class="dash-multi"><legend>Jurisdiction</legend><div class="dash-multi-grid"><label><input type="checkbox" data-filter="jurisdiction" value="global"> Global</label><label><input type="checkbox" data-filter="jurisdiction" value="us-federal"> US federal</label><label><input type="checkbox" data-filter="jurisdiction" value="us-state"> US state</label><label><input type="checkbox" data-filter="jurisdiction" value="new-york"> New York</label><label><input type="checkbox" data-filter="jurisdiction" value="uk"> UK</label><label><input type="checkbox" data-filter="jurisdiction" value="eu"> EU</label><label><input type="checkbox" data-filter="jurisdiction" value="hong-kong"> Hong Kong</label><label><input type="checkbox" data-filter="jurisdiction" value="singapore"> Singapore</label><label><input type="checkbox" data-filter="jurisdiction" value="greece"> Greece</label></div></fieldset><label class="dash-filter">Company <select data-filter="company"><option value="">All</option><option value="Morgan Stanley">Morgan Stanley</option><option value="Robinhood">Robinhood</option><option value="Marsh">Marsh</option><option value="Aon">Aon</option><option value="CFC">CFC</option><option value="Citi">Citi</option><option value="PNC">PNC</option><option value="Citizens">Citizens</option><option value="Wells Fargo">Wells Fargo</option><option value="JPMorgan">JPMorgan</option><option value="Bank of America">Bank of America</option><option value="Truist">Truist</option><option value="Capital One">Capital One</option><option value="BMO">BMO</option><option value="M&amp;amp;T">M&amp;amp;T</option><option value="U.S. Bank">U.S. Bank</option><option value="OpenAI">OpenAI</option><option value="Anthropic">Anthropic</option><option value="Google">Google</option><option value="Meta">Meta</option><option value="SpaceX">SpaceX</option><option value="Nubank">Nubank</option><option value="BTG Pactual">BTG Pactual</option><option value="GitHub">GitHub</option><option value="LangChain">LangChain</option><option value="MLCommons">MLCommons</option><option value="Amazon">Amazon</option><option value="KPMG">KPMG</option><option value="Pydantic">Pydantic</option><option value="LiteLLM">LiteLLM</option><option value="JetBrains">JetBrains</option><option value="Model Context Protocol">Model Context Protocol</option><option value="Microsoft">Microsoft</option><option value="Vite">Vite</option><option value="FastMCP">FastMCP</option><option value="Bytebase">Bytebase</option><option value="Black Duck">Black Duck</option><option value="GitLab">GitLab</option><option value="Roblox">Roblox</option></select></label></div><div class="dash-clear-row"><button type="button" class="dash-clear-btn" data-clear-filters>Clear all filters</button></div></details></div>
+<div class="dash-filters" id="dash-filters"><details class="dash-filters-panel" open><summary>Filters</summary><p class="dash-filter-hint">Choose filters and sort, then press Apply — nothing changes until you do. Applied filters stay as you set them, on every page.</p><div class="dash-match-mode"><span>Multiple values:</span> <label><input type="radio" name="dash-match-mode" value="any" checked> Match any</label> <label><input type="radio" name="dash-match-mode" value="all"> Match all</label></div><p class="dash-cap-note" id="dash-cap-note" hidden></p><div class="dash-filter-row"><fieldset class="dash-multi"><legend>Industry</legend><div class="dash-multi-grid"><label><input type="checkbox" data-filter="industry" value="banking"> Banking</label><label><input type="checkbox" data-filter="industry" value="asset-management"> Asset management</label><label><input type="checkbox" data-filter="industry" value="hedge-funds"> Hedge funds</label><label><input type="checkbox" data-filter="industry" value="insurance"> Insurance</label><label><input type="checkbox" data-filter="industry" value="mga"> MGA</label><label><input type="checkbox" data-filter="industry" value="payments"> Payments</label><label><input type="checkbox" data-filter="industry" value="capital-markets"> Capital markets</label><label><input type="checkbox" data-filter="industry" value="fintech"> Fintech</label><label><input type="checkbox" data-filter="industry" value="software"> Software</label><label><input type="checkbox" data-filter="industry" value="cloud"> Cloud</label><label><input type="checkbox" data-filter="industry" value="ai-labs"> AI labs</label><label><input type="checkbox" data-filter="industry" value="professional-services"> Professional services</label><label><input type="checkbox" data-filter="industry" value="cross-industry"> Cross-industry</label></div></fieldset><label class="dash-filter">Severity <select data-filter="severity"><option value="">All</option><option value="critical">Critical</option><option value="material">Material</option><option value="directional">Directional</option><option value="background">Background</option></select></label><fieldset class="dash-multi"><legend>P&amp;L impact</legend><div class="dash-multi-grid"><label><input type="checkbox" data-filter="pnl-impact" value="revenue"> Revenue</label><label><input type="checkbox" data-filter="pnl-impact" value="cost"> Cost</label><label><input type="checkbox" data-filter="pnl-impact" value="risk"> Risk</label><label><input type="checkbox" data-filter="pnl-impact" value="compliance"> Compliance</label></div></fieldset><label class="dash-filter">Horizon <select data-filter="horizon"><option value="">All</option><option value="immediate">Immediate</option><option value="quarter">This quarter</option><option value="year">Within 12 months</option><option value="longer">Longer term</option></select></label><label class="dash-filter">Technical level <select data-filter="register"><option value="">All</option><option value="technical">Technical</option><option value="mixed">Mixed</option><option value="business">Business</option></select></label></div><div class="dash-filter-row"><fieldset class="dash-multi"><legend>Section</legend><div class="dash-multi-grid"><label><input type="checkbox" data-filter="subject" value="pnl"> PNL</label><label><input type="checkbox" data-filter="subject" value="cic"> CIC (Agentic Staff)</label><label><input type="checkbox" data-filter="subject" value="cert"> Codebase Assurance</label><label><input type="checkbox" data-filter="subject" value="san"> Incoming Code Assurance</label></div></fieldset><fieldset class="dash-multi"><legend>Type</legend><div class="dash-multi-grid"><label><input type="checkbox" data-filter="type" value="benchmark"> Benchmark</label><label><input type="checkbox" data-filter="type" value="study"> Study</label><label><input type="checkbox" data-filter="type" value="product"> Product</label><label><input type="checkbox" data-filter="type" value="incident"> Incident</label><label><input type="checkbox" data-filter="type" value="regulation"> Regulation</label><label><input type="checkbox" data-filter="type" value="guidance"> Guidance</label><label><input type="checkbox" data-filter="type" value="survey"> Survey</label><label><input type="checkbox" data-filter="type" value="framework"> Framework</label><label><input type="checkbox" data-filter="type" value="practice"> Practice</label><label><input type="checkbox" data-filter="type" value="verdict"> Verdict</label></div></fieldset><label class="dash-filter">Confidence <select data-filter="confidence"><option value="">All</option><option value="established">Established</option><option value="corroborated">Corroborated</option><option value="reported">Reported</option><option value="claimed">Claimed</option></select></label><fieldset class="dash-multi"><legend>Jurisdiction</legend><div class="dash-multi-grid"><label><input type="checkbox" data-filter="jurisdiction" value="global"> Global</label><label><input type="checkbox" data-filter="jurisdiction" value="us-federal"> US federal</label><label><input type="checkbox" data-filter="jurisdiction" value="us-state"> US state</label><label><input type="checkbox" data-filter="jurisdiction" value="new-york"> New York</label><label><input type="checkbox" data-filter="jurisdiction" value="uk"> UK</label><label><input type="checkbox" data-filter="jurisdiction" value="eu"> EU</label><label><input type="checkbox" data-filter="jurisdiction" value="hong-kong"> Hong Kong</label><label><input type="checkbox" data-filter="jurisdiction" value="singapore"> Singapore</label><label><input type="checkbox" data-filter="jurisdiction" value="greece"> Greece</label></div></fieldset><label class="dash-filter">Company <select data-filter="company"><option value="">All</option><option value="Morgan Stanley">Morgan Stanley</option><option value="Robinhood">Robinhood</option><option value="Marsh">Marsh</option><option value="Aon">Aon</option><option value="CFC">CFC</option><option value="Citi">Citi</option><option value="PNC">PNC</option><option value="Citizens">Citizens</option><option value="Wells Fargo">Wells Fargo</option><option value="JPMorgan">JPMorgan</option><option value="Bank of America">Bank of America</option><option value="Truist">Truist</option><option value="Capital One">Capital One</option><option value="BMO">BMO</option><option value="M&amp;amp;T">M&amp;amp;T</option><option value="U.S. Bank">U.S. Bank</option><option value="OpenAI">OpenAI</option><option value="Anthropic">Anthropic</option><option value="Google">Google</option><option value="Meta">Meta</option><option value="SpaceX">SpaceX</option><option value="Nubank">Nubank</option><option value="BTG Pactual">BTG Pactual</option><option value="GitHub">GitHub</option><option value="LangChain">LangChain</option><option value="MLCommons">MLCommons</option><option value="Amazon">Amazon</option><option value="KPMG">KPMG</option><option value="Pydantic">Pydantic</option><option value="LiteLLM">LiteLLM</option><option value="JetBrains">JetBrains</option><option value="Model Context Protocol">Model Context Protocol</option><option value="Microsoft">Microsoft</option><option value="Vite">Vite</option><option value="FastMCP">FastMCP</option><option value="Bytebase">Bytebase</option><option value="Black Duck">Black Duck</option><option value="GitLab">GitLab</option><option value="Roblox">Roblox</option></select></label></div><div class="dash-clear-row"><button type="button" class="dash-clear-btn" data-clear-filters>Clear all filters</button></div></details></div>
 <p class="dash-count" id="dash-count">Showing 60 of 60 entries</p>
-</div>
+</div><div class="vm-apply-bar" id="vm-apply-bar"><span class="vm-pending" id="vm-pending" aria-live="polite"></span><button type="button" class="vm-apply-btn" id="vm-apply" disabled>Apply</button></div><div class="vm-toast" id="vm-toast" role="status" aria-live="polite" hidden></div>
 </div>
 <div id="tools-scrim" hidden></div>
 <h2 id="diff" class="surface-heading"><span class="surface-title">Diff — What changed and what's coming <span class="section-count">(60 entries)</span></span><div class="sec-controls">Sections: <button type="button" data-act="expand"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l7 6 7-6"/><path d="M5 12l7 6 7-6"/></svg>Expand all</button><button type="button" data-act="collapse"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18l7-6 7 6"/><path d="M5 12l7-6 7 6"/></svg>Collapse all</button></div></h2>
@@ -2922,9 +2936,23 @@
   function saveStored(key, val) {
     try { window.localStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* no storage */ }
   }
+  // Staged Apply (Yorgo, 2026-12-21): controls hold pending
+  // state; appliedState is what the page shows, what persists,
+  // and what the badges/count describe. Only the Apply button
+  // moves pending -> applied. Live-apply behind the drawer
+  // was invisible and felt broken; staging + an "Applied"
+  // notification makes the effect evident.
+  var appliedState = null;
+  function pendingState() {
+    return {filters: activeFilters(), matchMode: matchMode,
+            sortKey: sortSel ? sortSel.value : 'panel',
+            sortDir: sortDir};
+  }
   function saveFilterState() {
-    saveStored(FILTER_KEY, activeFilters());
-    if (sortSel) saveStored(SORT_KEY, {key: sortSel.value, dir: sortDir});
+    if (!appliedState) return;
+    saveStored(FILTER_KEY, appliedState.filters);
+    if (sortSel) saveStored(SORT_KEY, {key: appliedState.sortKey, dir: appliedState.sortDir});
+    saveMatchMode(appliedState.matchMode);
   }
   function restoreFilterState() {
     var saved = loadStored(FILTER_KEY);
@@ -3001,12 +3029,12 @@
     // comma-joined; every other dimension is space-joined tokens.
     return dim === 'company' ? attr.split(',') : attr.split(' ');
   }
-  function matches(el, filters) {
+  function matches(el, filters, mode) {
     for (var dim in filters) {
       var vals = valuesOf(el, dim);
       if (!vals) return false;
       var want = filters[dim];
-      if (matchMode === 'all' && want.length > 1) {
+      if (mode === 'all' && want.length > 1) {
         // Match all: the element must carry EVERY selected value.
         // (With one selected value the two modes are identical, so
         // single-select dimensions are unaffected by construction.)
@@ -3023,12 +3051,12 @@
     }
     return true;
   }
-  function tileMatches(tile, filters) {
+  function tileMatches(tile, filters, mode) {
     // Untaggable figures are never hidden by any filter.
     if (tile.classList.contains('tile-untagged')) return true;
-    return matches(tile, filters);
+    return matches(tile, filters, mode);
   }
-  function updateIndicator(filters) {
+  function updateIndicator(filters, mode) {
     // Round 2 (2026-11-25): the filter controls live in the Tools
     // drawer, and the badges on the Tools buttons carry the count
     // only ("· N filter(s) active") — the dimension names would wrap
@@ -3058,16 +3086,16 @@
     // The mode is invisible while the panel is closed — say so when
     // it changes the result (Match all with 2+ values in some
     // dimension), so the counts never puzzle a returning reader.
-    if (matchMode === 'all') {
+    if (mode === 'all') {
       for (var dim in filters) {
         if (filters[dim].length > 1) { text += ' \u00b7 Match all'; break; }
       }
     }
     indicatorEl.textContent = text;
   }
-  function updateCapNote(filters) {
+  function updateCapNote(filters, mode) {
     if (!capNoteEl) return;
-    if (matchMode !== 'all') { capNoteEl.hidden = true; capNoteEl.textContent = ''; return; }
+    if (mode !== 'all') { capNoteEl.hidden = true; capNoteEl.textContent = ''; return; }
     var over = [];
     for (var dim in filters) {
       var cap = TAG_CAPS[dim];
@@ -3090,7 +3118,7 @@
     // While a non-default sort is active the labels stay hidden
     // regardless: the sort has reordered the tiles, so a label no
     // longer describes the tiles under it.
-    var sorted = sortSel ? sortSel.value !== 'panel' : false;
+    var sorted = appliedState ? appliedState.sortKey !== 'panel' : false;
     grids.forEach(function (g) {
       var kids = Array.prototype.slice.call(g.children);
       kids.forEach(function (kid, i) {
@@ -3123,11 +3151,11 @@
     });
   }
   function applyFilters() {
-    var filters = activeFilters();
-    updateCapNote(filters);
+    var filters = appliedState.filters;
+    var mode = appliedState.matchMode;
     var visible = 0;
     tiles.forEach(function (t) {
-      var show = tileMatches(t, filters);
+      var show = tileMatches(t, filters, mode);
       t.style.display = show ? '' : 'none';
       if (show) visible++;
     });
@@ -3156,13 +3184,13 @@
     });
     var visArticles = 0;
     articles.forEach(function (a) {
-      var show = matches(a, filters);
+      var show = matches(a, filters, mode);
       a.style.display = show ? '' : 'none';
       if (show) visArticles++;
     });
     var visFeed = 0;
     feedItems.forEach(function (li) {
-      var show = matches(li, filters);
+      var show = matches(li, filters, mode);
       li.style.display = show ? '' : 'none';
       if (show) visFeed++;
     });
@@ -3229,7 +3257,7 @@
       }
     }
     updateLabels();
-    updateIndicator(filters);
+    updateIndicator(filters, mode);
     // Cache the reader's slice as they change it (Yorgo, 2026-11-24)
     // — including the cleared state after Clear all, which is also
     // the reader's choice and persists like any other.
@@ -3250,13 +3278,13 @@
     if (ORDER_RANK[key]) return ORDER_RANK[key][first];
     return first.toLowerCase();
   }
-  function compareTiles(a, b, key) {
+  function compareTiles(a, b, key, dir) {
     var va = sortValue(a, key), vb = sortValue(b, key);
     if (va === null && vb === null) return a._orig - b._orig;
     if (va === null) return 1;   // a missing key sorts last, either direction
     if (vb === null) return -1;
     var c = (va < vb) ? -1 : (va > vb) ? 1 : 0;
-    if (sortDir === 'desc') c = -c;
+    if (dir === 'desc') c = -c;
     return c || (a._orig - b._orig);
   }
   function isPinned(t) {
@@ -3267,7 +3295,8 @@
   }
   function applySort() {
     if (!sortSel) return;  // tile-less page: no sort control, no sort.
-    var key = sortSel.value;
+    var key = appliedState.sortKey;
+    var dir = appliedState.sortDir;
     grids.forEach(function (g) {
       var kids = Array.prototype.slice.call(g.children);
       if (key === 'panel') {
@@ -3278,7 +3307,7 @@
       var sortable = kids.filter(function (k) {
         return k.classList.contains('tile') && !isPinned(k);
       });
-      sortable.sort(function (a, b) { return compareTiles(a, b, key); });
+      sortable.sort(function (a, b) { return compareTiles(a, b, key, dir); });
       // Pinned tiles and block labels keep their positions; the sorted
       // tiles fill the remaining slots in order.
       var i = 0;
@@ -3319,12 +3348,17 @@
     if (sortSel) sortSel.value = 'panel';
     setSortDir('desc');
     syncSortDirState();
-    applySort();
     var filtersPanel = bar.querySelector('.dash-filters-panel');
     if (filtersPanel) filtersPanel.open = true;
     var sortPanel = bar.querySelector('.dash-sort-panel');
     if (sortPanel) sortPanel.open = false;
-    applyFilters();
+    // Staged like everything else (2026-12-21): the cleared
+    // state is pending until Apply. From the empty-state
+    // button outside the drawer, open the drawer so the
+    // Apply button is visible — staging invisibly would
+    // read as broken, the defect this round fixes.
+    updatePending();
+    openDrawerIfClosed();
   }
   function clearSort() {
     // Sort only: back to Panel order (and the tiles restored to
@@ -3335,27 +3369,96 @@
     sortSel.value = 'panel';
     setSortDir('desc');
     syncSortDirState();
-    applySort();
+    updatePending();
+    openDrawerIfClosed();
   }
-  selects.forEach(function (s) { s.addEventListener('change', applyFilters); });
-  checkBoxes.forEach(function (b) { b.addEventListener('change', applyFilters); });
+  var applyBtn = document.getElementById('vm-apply');
+  var pendingEl = document.getElementById('vm-pending');
+  var toastEl = document.getElementById('vm-toast');
+  // The drawer is transformed (slide-in), which would make a
+  // fixed toast position against the drawer, not the viewport
+  // — move it to <body> so it centres on screen.
+  if (toastEl && toastEl.parentNode !== document.body) document.body.appendChild(toastEl);
+  var toastTimer = null;
+  function sameValues(a, b) {
+    a = a || []; b = b || [];
+    if (a.length !== b.length) return false;
+    return a.every(function (v) { return b.indexOf(v) !== -1; });
+  }
+  function pendingDiffCount() {
+    if (!appliedState) return 0;
+    var p = pendingState();
+    var n = 0;
+    DIM_ORDER.forEach(function (dim) {
+      if (!sameValues(p.filters[dim], appliedState.filters[dim])) n++;
+    });
+    if (p.matchMode !== appliedState.matchMode) n++;
+    if (p.sortKey !== appliedState.sortKey ||
+        (p.sortKey !== 'panel' && p.sortDir !== appliedState.sortDir)) n++;
+    return n;
+  }
+  function updatePending() {
+    var n = pendingDiffCount();
+    // The cap note warns about the pending selection, before
+    // Apply — after Apply it describes the applied state,
+    // which is then the same thing.
+    var p = pendingState();
+    updateCapNote(p.filters, p.matchMode);
+    if (applyBtn) {
+      applyBtn.disabled = n === 0;
+      applyBtn.textContent = n ? 'Apply (' + n + ')' : 'Apply';
+    }
+    if (pendingEl) {
+      pendingEl.textContent = n
+        ? n + ' unapplied change' + (n === 1 ? '' : 's') +
+          ' — the page still shows the applied view.'
+        : 'No unapplied changes.';
+      pendingEl.classList.toggle('has-pending', n > 0);
+    }
+    return n;
+  }
+  function showToast(text) {
+    if (!toastEl) return;
+    toastEl.textContent = text;
+    toastEl.hidden = false;
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.hidden = true; }, 4000);
+  }
+  function openDrawerIfClosed() {
+    var drawer = document.getElementById('tools-drawer');
+    if (drawer && drawer.hidden) {
+      var btn = document.getElementById('tools-btn') ||
+                document.getElementById('hud-tools-btn');
+      if (btn) btn.click();
+    }
+  }
+  function applyPending() {
+    appliedState = pendingState();
+    applySort();
+    applyFilters();
+    updatePending();
+    var detail = countEl ? countEl.textContent.trim() : '';
+    showToast(detail ? 'Applied — ' + detail : 'Applied');
+  }
+  if (applyBtn) applyBtn.addEventListener('click', applyPending);
+  selects.forEach(function (s) { s.addEventListener('change', updatePending); });
+  checkBoxes.forEach(function (b) { b.addEventListener('change', updatePending); });
   matchRadios.forEach(function (r) {
     r.addEventListener('change', function () {
       for (var i = 0; i < matchRadios.length; i++) {
         if (matchRadios[i].checked) matchMode = matchRadios[i].value;
       }
-      saveMatchMode(matchMode);
-      applyFilters();
+      updatePending();
     });
   });
   if (sortSel) sortSel.addEventListener('change', function () {
     if (sortSel.value !== 'panel') setSortDir(SORT_DEFAULT_DIR[sortSel.value] || 'asc');
     syncSortDirState();
-    applySort();
+    updatePending();
   });
   if (sortDirBtn) sortDirBtn.addEventListener('click', function () {
     setSortDir(sortDir === 'desc' ? 'asc' : 'desc');
-    applySort();
+    updatePending();
   });
   document.querySelectorAll('[data-clear-filters]').forEach(function (btn) {
     btn.addEventListener('click', clearFilters);
@@ -3376,8 +3479,10 @@
   matchRadios.forEach(function (r) { r.checked = (r.value === matchMode); });
   restoreFilterState();
   syncSortDirState();
+  appliedState = pendingState();
   applySort();
   applyFilters();
+  updatePending();
 })();
 </script>
 
