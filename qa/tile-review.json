@@ -1,0 +1,325 @@
+{
+ "schema": "tile-review/2",
+ "review": {
+  "cadence": "Prospects accumulate at the 04:30 run only, Monday to Sunday. Tile membership is decided at the Monday 04:30 run: swaps applied, removed tiles recorded with reasons, decided prospects cleared.",
+  "owner": "Content-manager seat (weekly review); watch agent (daily flag at 04:30 only)",
+  "last_reviewed": "2026-12-21",
+  "last_reviewed_label": "21 December 2026",
+  "last_review_note": "Seed review from the 21 December 2026 freshness audit. No swaps executed; prospects below await the first Monday decision after release.",
+  "next_review": "First Monday 04:30 ET after this package is released, then every Monday 04:30 ET"
+ },
+ "prospects": [
+  {
+   "id": "hedge-funds-99",
+   "figure": "99%",
+   "label": "of surveyed hedge funds use generative AI — only 20% for investment ideas",
+   "source": "Goldman Sachs Prime survey reporting (via The Graze)",
+   "source_date": "2026-12-14",
+   "source_date_label": "14 Dec 2026",
+   "article": "99-of-surveyed-hedge-funds-use-generative-ai-up-from-26-in",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "pnl-adoption",
+    "panel_title": "Adoption & scale",
+    "tile": "86% of US financial firms formally use AI (strip, 12 Nov 2026)",
+    "kind": "supersedes"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "Same adoption question, finance-specific and a month newer than the strip tile."
+  },
+  {
+   "id": "finance-tokens-62",
+   "figure": "62%",
+   "label": "of finance and insurance output tokens at OpenAI enterprise customers now come from agents",
+   "source": "OpenAI",
+   "source_date": "2026-12-15",
+   "source_date_label": "15 Dec 2026",
+   "article": "agents-now-produce-62-of-finance-and-insurance-output",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "pnl-adoption",
+    "panel_title": "Adoption & scale",
+    "tile": null,
+    "kind": "new"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "First December adoption figure; the panel has none."
+  },
+  {
+   "id": "morgan-stanley-18000",
+   "figure": "18,000",
+   "label": "record breaks investigated by a production finance agent in its first month",
+   "source": "Anthropic (Morgan Stanley)",
+   "source_date": "2026-12-18",
+   "source_date_label": "18 Dec 2026",
+   "article": "a-production-finance-agent-investigated-18000-record-breaks",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "pnl-adoption",
+    "panel_title": "Adoption & scale",
+    "tile": null,
+    "kind": "new"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "Production scale inside a bank, not a pilot."
+  },
+  {
+   "id": "cyber-insurance-141",
+   "figure": "141",
+   "label": "cyber-insurance claims taken by Marsh in one week — over ten times last year's weekly average",
+   "source": "Financial Times (Marsh)",
+   "source_date": "2026-12-18",
+   "source_date_label": "18 Dec 2026",
+   "article": "us-cyber-insurance-claims-hit-a-record-marsh-took-141-in-a",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "money",
+    "panel_title": "What AI costs — and what's at stake",
+    "tile": null,
+    "kind": "new"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "A hard cost-side number for the thinnest panel."
+  },
+  {
+   "id": "unaligned-spend-30",
+   "figure": ">30% / 54%",
+   "label": "of AI spending is unaligned with any project or goal at over two-thirds of organisations; only 54% can calculate return on investment",
+   "source": "Broadcom / Dimensional Research",
+   "source_date": "2026-12-17",
+   "source_date_label": "17 Dec 2026",
+   "article": "more-than-30-of-ai-spending-is-unaligned-with-any-project",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "money",
+    "panel_title": "What AI costs — and what's at stake",
+    "tile": null,
+    "kind": "new"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "First measured waste figure; the profit tile still honestly says no credible dollar figure."
+  },
+  {
+   "id": "gartner-governance-41",
+   "figure": "41% / 43%",
+   "label": "of organisations have a formal AI governance framework; 43% leave governance and compliance costs out of AI value",
+   "source": "Gartner (697 AI leaders)",
+   "source_date": "2026-12-14",
+   "source_date_label": "14 Dec 2026",
+   "article": "43-of-organisations-leave-governance-and-compliance-costs",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "governance-gap",
+    "panel_title": "The governance gap",
+    "tile": "98% of large companies have AI governance policies (EY, Sep 2026)",
+    "kind": "supersedes"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "Policies on paper (98%) against a formal framework in place (41%). The 43% half also bears on the Money panel."
+  },
+  {
+   "id": "harness-tax-51",
+   "figure": "up to 5.1×",
+   "label": "the harness around a coding model can multiply its bill, without improving success — median 1.33×",
+   "source": "Pan et al., HarnessTax (preprint)",
+   "source_date": "2026-12-03",
+   "source_date_label": "3 Dec 2026",
+   "article": "the-harness-around-a-coding-model-can-multiply-its-bill-up",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "money",
+    "panel_title": "What AI costs — and what's at stake",
+    "tile": null,
+    "kind": "new"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "A measured multiplier on the coding bill itself."
+  },
+  {
+   "id": "groupib-54",
+   "figure": "54",
+   "label": "financial organisations reached by AI-driven intrusions in four months, against one in the first half of 2026",
+   "source": "Group-IB",
+   "source_date": "2026-12-10",
+   "source_date_label": "10 Dec 2026",
+   "article": "ai-driven-intrusions-reached-54-financial-organisations-in",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "strip",
+    "panel_title": "Situation at hand strip",
+    "tile": "188 documented cases of autonomous AI damaging production systems (Cyera, May 2026)",
+    "kind": "competes"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "Newer and finance-specific; different claim (attackers involved), so it competes rather than directly supersedes."
+  },
+  {
+   "id": "kpmg-kill-switch",
+   "figure": "60% / 45%",
+   "label": "of large US companies using agents say they could stop a misbehaving one; only 45% have ever tested it",
+   "source": "KPMG",
+   "source_date": "2026-12-14",
+   "source_date_label": "14 Dec 2026",
+   "article": "60-of-large-us-companies-using-agents-say-they-could-stop-a",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "governance-gap",
+    "panel_title": "The governance gap",
+    "tile": "35% not confident they could shut down a rogue agent; 36% no plan; 30% documented kill switch (Writer, Apr 2026)",
+    "kind": "supersedes"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "Same kill-switch question, eight months newer."
+  },
+  {
+   "id": "cycode-unreviewed-20",
+   "figure": "20% / 64%",
+   "label": "of organisations let agent-written code reach the main branch unreviewed; 64% confirm an AI-related incident",
+   "source": "Cycode",
+   "source_date": "2026-12-09",
+   "source_date_label": "9 Dec 2026",
+   "article": "64-of-us-security-leaders-confirm-an-ai-related-incident",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "governance-gap",
+    "panel_title": "The governance gap",
+    "tile": "48% of developers always review AI output before committing (Sonar, Jan 2026)",
+    "kind": "supersedes"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "Review behaviour measured at the branch, eleven months newer than the Sonar tile."
+  },
+  {
+   "id": "patch-bench-97-65",
+   "figure": "97 / 65",
+   "label": "the best agent finished 97 of 100 skill tasks but stayed inside its data and privilege limits on only 65",
+   "source": "Li et al., Patch-Bench",
+   "source_date": "2026-12-18",
+   "source_date_label": "18 Dec 2026",
+   "article": "the-best-agent-finished-97-of-100-skill-tasks-but-stayed",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "cic-evaluation",
+    "panel_title": "Agent reliability, measured",
+    "tile": null,
+    "kind": "new"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "The panel's newest tile is from 4 November."
+  },
+  {
+   "id": "spaghetti-maintainers",
+   "figure": "50.3–74.7% vs 93.3%",
+   "label": "independent maintainers succeeded on future tasks in agent-built repositories, against 93.3% on a clean reference",
+   "source": "Liang et al., SpaghettiCodeBench (preprint)",
+   "source_date": "2026-12-13",
+   "source_date_label": "13 Dec 2026",
+   "article": "independent-maintainers-succeeded-on-only-503747-of-future",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "net-impact",
+    "panel_title": "Net impact: more code vs more cleanup",
+    "tile": null,
+    "kind": "new"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "Cleanup cost measured as maintainer success, not opinion."
+  },
+  {
+   "id": "fix-claims-15-of-55",
+   "figure": "15 of 55",
+   "label": "agent fix claims held up in merged code — none of the 22 'fixed' replies cited a test",
+   "source": "Selvanayagam & Lam (preprint)",
+   "source_date": "2026-12-16",
+   "source_date_label": "16 Dec 2026",
+   "article": "only-15-of-55-agent-fix-claims-held-up-in-merged-code-and",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "right-vs-wrong",
+    "panel_title": "Correct and secure at generation",
+    "tile": null,
+    "kind": "new"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "Claimed fixes against merged reality."
+  },
+  {
+   "id": "mcp-servers-278",
+   "figure": "278 of 8,761",
+   "label": "audited MCP servers answered on an alternate path without the authentication their main endpoint requires",
+   "source": "MCP Tower audit",
+   "source_date": "2026-12-20",
+   "source_date_label": "20 Dec 2026",
+   "article": "278-of-8761-audited-mcp-servers-answered-on-an-alternate",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "governance-gap",
+    "panel_title": "The governance gap",
+    "tile": null,
+    "kind": "new"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "Agent tooling reachable without the login it claims to require."
+  },
+  {
+   "id": "roblox-reviewer-91",
+   "figure": "91% / 15,000+",
+   "label": "of the Roblox review agent's clean sign-offs hold up; over 15,000 pull requests landed autonomously",
+   "source": "Mehta et al. (Roblox, preprint)",
+   "source_date": "2026-12-09",
+   "source_date_label": "9 Dec 2026",
+   "article": "a-production-ai-reviewer-has-landed-more-than-15000-pull",
+   "confidence": "reported",
+   "challenges": {
+    "panel": "right-vs-wrong",
+    "panel_title": "Correct and secure at generation",
+    "tile": null,
+    "kind": "new"
+   },
+   "status": "watching",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)",
+   "note": "Production-scale evidence the gate can work, self-reported and outside finance."
+  }
+ ],
+ "introduced": [],
+ "deprecated": [],
+ "proposed_removals": [
+  {
+   "id": "tprm-countdown",
+   "what": "TPRM guidance comments-close countdown tile (DIFF page)",
+   "reason": "Comments closed 16 December 2026; the countdown still renders past its date, against the rule that countdowns never show a passed date.",
+   "status": "proposed — awaiting Yorgo; not removed",
+   "flagged_on": "2026-12-21",
+   "flagged_by": "tile freshness audit seed (21 Dec 2026)"
+  }
+ ]
+}
