@@ -505,6 +505,34 @@ change, and the DIFF feed entry says so.
 
 ## 3. Style — how it reads
 
+**Language by zoom level — "newscast" at the top (Yorgo, 2026-12-21).**
+The higher the zoom level, the more layman the language. Strip or
+paraphrase all industry lingo, technical terms, and our own made-up
+terms at the top levels; no slang — "newscast" register: plain
+broadcast-news language, short declarative sentences, no insider
+shorthand, no invented term without an immediate plain-English
+paraphrase, figures kept exact.
+
+- **The bottom line** — most layman. A reader with no software or
+  finance background must follow every sentence cold. Technical terms
+  are paraphrased, not glossed in place ("agents that act in bank
+  accounts without the customer's verifiable consent", not "agentic
+  execution without attestation").
+- **Situation at hand** — next. Tile labels and the ledger in plain
+  words; a term may appear only with its plain meaning on its face.
+- **Dashboards / Analysis** — terms may carry, with glosses
+  (dotted-underline definitions) and acronyms expanded on first use.
+- **Evidence** — source precision kept; the source's own terms stand,
+  attributed.
+
+Interactions: the CI/CII/CIC nomenclature rule and acronym-expansion
+rule still apply at every level; congruence is unchanged (figures and
+their subjects do not move when wording is paraphrased); the bottom
+line still changes only when the picture changes — a language pass
+under this rule is Yorgo-directed and recorded with its date
+(first: 2026-12-21). Meaning and figures must not change in a
+paraphrase; every claim stays linked to its evidence.
+
 **Information first, source at the end, hyperlinked — everywhere.**
 
 - Article headlines lead with the FINDING, never the source name. The
