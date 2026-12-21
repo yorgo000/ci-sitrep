@@ -436,6 +436,132 @@ signposted, not silent. Known behavior (not a bug): a tile carries
 only its single figure subject, so under a filter for its article's
 secondary domain the tile hides while the article shows.
 
+**Tile criteria and the weekly tile review (Option B, Yorgo,
+2026-12-21).** Tile membership is a decision, re-made weekly —
+not a fixture. The freshness audit of 21 December 2026 found the
+strip and panels frozen since 28 November because no criteria, no
+review step and no owner existed; this rule is the fix. Data:
+`tile-review.json` beside `dashboard.json` is the single source
+for the review (prospects, removals, review dates); the
+generators render one collapsed umbrella directly after the
+Situation at hand block — **Indicators Watch**, holding
+prospects **under watch** (flagged during the week, undecided),
+**introduced** (tiles the review put up, date and reason) and
+**deprecated** (tiles it took down — no longer shown, replaced
+by newer evidence — date, reason, replaced by what; newest
+first).
+Cadence: prospects are flagged at the **04:30 run only**,
+Monday to Sunday, and accumulate undecided; membership is
+decided at the **Monday 04:30 run** — what merits a tile is
+introduced, what it replaces is deprecated and recorded with
+reasons, decided prospects cleared, the
+review date rolled. The 08:00 catch-up does none of this (no
+flagging, no deciding). Figure values still update any day a
+headline number moves; only membership waits for Monday.
+Owner: the **content-manager seat** owns the weekly review and
+its decisions; the watch agent owns the daily flag. No swap is
+applied outside the Monday review except on Yorgo's word.
+
+A figure **earns a panel tile** when all of these hold:
+
+1. **Headline figure.** One number (or one tight pair) a reader
+   can carry away, evidencing an article in the report, with a
+   bullet mapping like every other figure. A finding without a
+   carry-away number is an article, not a tile.
+2. **Audience relevance.** It passes the §1 selection bar at
+   tile strength: it could change how a firm building critical
+   systems in finance should act, spend, or worry. Interesting
+   is not enough; the panels are the situation, not the news.
+3. **Confidence floor.** Reported (●●○○) or better. A Claimed
+   (●○○○) figure never earns a tile on its own; it waits for
+   corroboration or stays an article. Vendor-commissioned and
+   self-reported figures carry that fact on the tile.
+4. **Panel fit.** It belongs to one panel by that panel's
+   domain test and lede, and the panel still reads as one
+   argument with it in. A figure that fits no panel is a
+   signal about the panels, raised at the review — not forced
+   in.
+5. **Non-duplication.** It says something no standing tile
+   already says. A second measure of the same claim displaces
+   the weaker one or waits; it does not sit beside it. (Strip
+   tiles re-present panel figures by design — that is the one
+   sanctioned duplication.)
+6. **Recency against standing.** Newer beats older only when
+   it measures the same thing at equal or better confidence.
+   An annual survey (Sonar, Black Duck, DORA) correctly stands
+   for a year; a weaker newer number does not displace it.
+   What an old tile owes the reader is an honest date, not a
+   replacement.
+
+The **strip is the best eight**, re-ranked at the Monday
+review: eight items, domain order PNL 4 / CIC 2 / Codebase
+Assurance 1 / Incoming Code Assurance 1, each the strongest
+current figure for its slot. A prospect displaces a strip tile
+only by beating it on relevance, confidence and recency
+together — a tie keeps the standing tile, because the strip is
+the reader's stable mental map, not a news ticker. A strip
+swap normally moves the panel twin with it.
+
+**Retirement and supersession.** A tile is removed when a
+newer measure of the same claim supersedes it, when its source
+series is discontinued or its claim no longer holds, when it
+duplicates a stronger tile, or when it no longer passes the
+audience bar. Deprecation is recorded in `tile-review.json`
+(figure, panel, date, why, replaced by what — or "nothing: the
+panel shrank") and renders under Deprecated in Indicators
+Watch; introduction is recorded the same way under Introduced; the evidence
+article stays in the report. A prospect that supersedes a
+standing tile marks it as such under watch in Indicators
+Watch until
+the Monday decision; the tile itself is never silently edited
+into its successor. Countdown tiles never show a passed date:
+a deadline that lands leaves the countdown at the next run,
+and the removal is recorded the same way.
+
+**Tile text is newscast register** (the zoom rule, 2026-12-21):
+figure first, plain words, no industry lingo or invented terms
+without a gloss, scope travelling with the number. **Every tile
+carries its real source date** — at least month precision, the
+day where known; a bare year ("2026") is not a date and fails
+validation. Where the value's year differs from the report's
+(a DORA series point), the date names the value year. The
+dashboard line states both dates honestly: figures as of the
+last figure or membership change, tiles last reviewed at the
+last Monday review (or the seed review). A review that changes
+nothing still rolls the reviewed date — "reviewed, unchanged"
+must be distinguishable from "not looked at".
+
+**F-29 instruments (adopted, Yorgo, 2026-12-21).** The
+Diffusion Gauge knobs (α rail readiness, β verification tax,
+γ concentration, δ institutional lag) and the 30 P&L Heatmap
+cells recalibrate from evidence, never by hand and never
+automatically. `instruments.json` is the single source
+(schema_version; per knob/cell: evidence rule, evidence,
+confidence, observed, previous_state, change_reason, as_of).
+The 04:30 flag marks evidence bearing on a knob or cell
+(candidate stream in `tile-review-internal.json`, internal
+only — never rendered, mirrored or pushed) and the watch turns
+rule-firing candidates into **proposals** in the
+`instruments.json` inbox (target, current, proposed, evidence
+article ids/values/confidence/dates, rule fired). Proposals
+accumulate daily and are decided **Monday 04:30**, alongside
+Indicators Watch, as a checkbox batch to Yorgo — apply / hold /
+reject per proposal, with a solid reminder when proposals are
+pending; a monthly full parameter review is kept. **Yorgo
+approves every applied move; nothing auto-applies.** Applied
+moves are dated and sourced in the public Self-Audit changelog
+and in per-knob/per-cell provenance on the tool face, linking
+the evidence articles. Guardrails: **δ never moves daily or
+weekly** — unmeasured until a repeat survey (ACA/NSCP 2027,
+BCG 2027); cell moves are **single-step** (SLATE→CRIMSON→
+AMBER→EMERALD) except on **strong evidence** — Established
+(●●●●), or two or more independent Corroborated (●●●○)
+sources measuring the same claim — and a multi-step move is
+flagged exceptional in the changelog with its evidence chain.
+No knob or cell moves on a single Reported (●●○○) finding;
+Reported evidence accumulates as candidates and hold/confirm
+proposals.
+
 **Panel-placement rule (2026-11-22).** Multi-domain panels dissolve
 into the domain dashboards; single-domain panels stay whole;
 net-impact is the one cross-domain panel (inside Situation at hand,
@@ -2132,3 +2258,15 @@ years change. verify.py warns when its pass count differs from
   a flag must carry suggested solutions; the team builds one
   and re-submits to QA; 3 refused loops → urgent escalation
   to Yorgo.
+- **2026-12-21** — Tile freshness Option B (Yorgo): §2 gains the
+  tile criteria and the weekly tile review. Prospects flagged at
+  the 04:30 run only, accumulating Monday to Sunday; membership
+  decided at the Monday 04:30 run (content-manager seat owns the
+  review, watch agent owns the daily flag; 08:00 catch-up does
+  neither). One collapsed Indicators Watch umbrella after Situation
+  at hand — under watch / introduced / deprecated — rendered from
+  `tile-review.json`; bare-year tile dates banned (real source
+  dates, validation-enforced); dashboard line carries figures
+  as-of plus tiles last reviewed. F-29 candidate stream captured
+  internally (`tile-review-internal.json`, never rendered or
+  pushed; no knob/cell moves, F-29 still undecided).
