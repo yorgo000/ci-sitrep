@@ -694,6 +694,8 @@ the first try. pass^k: it succeeds on all k tries. An agent can pass once by
 luck; pass^k measures whether it is reliable — the report's standard for
 judging agents.
 
+**Patch-Bench** — A benchmark of 100 skill-using coding tasks scoring utility and safety separately: whether the agent finished, and whether it used only the data and privileges the task needed (Li et al., arXiv:2612.30302, Dec 2026). The best configuration finished 97 tasks and stayed in scope on 65 (see §2.7).
+
 **Patchless window** — The interval between a security fix being committed in
 public and the advisory announcing it: attackers can read the commit and work
 out the vulnerability while the scanners defenders rely on wait for the
