@@ -86,3 +86,11 @@ The rules the report is built and maintained under. These are not aspirations �
 **Known gaps — things we are watching for that have not arrived yet:** the live list is on the report's front page, in [What we're watching](index.html#what-were-watching) — the dated events on the horizon and the open questions the report is tracking. It is maintained in the open, in the same file as the report, so it never goes stale.
 
 **How sure are we that we are not missing anything?** Honestly: not certain, and no honest report can claim otherwise. What we can say is that the daily watch runs against the four sections every morning, the review funnel above shows how much is being looked at, and the known-gaps list is maintained in the open. If a reader finds a material development we have missed, that is a defect in the report — the contact address is [ci-sitrep@confluence1.com](mailto:ci-sitrep@confluence1.com).
+
+## Instrument recalibration changelog
+
+The Diffusion Gauge knobs and P&L Heatmap cells move only on evidence, proposed daily and decided every Monday with approval. Every applied move is listed here, dated and sourced.
+
+No recalibration applied yet. The first proposal batch awaits its Monday decision.
+
+8 proposal(s) pending Monday decision.
