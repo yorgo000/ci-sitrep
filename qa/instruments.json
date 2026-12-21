@@ -1,0 +1,700 @@
+{
+ "schema_version": "instruments/1",
+ "method": "F-29 adopted 2026-12-21: evidence rules per parameter/cell, proposal inbox, Yorgo approval gate (Monday checkbox batch). Nothing auto-applies. δ never moves daily/weekly. Single-step cell moves except strong evidence (Established, or 2+ independent Corroborated), flagged exceptional.",
+ "cadence": "Candidates flagged at 04:30 daily; proposals decided Monday 04:30 alongside Indicators Watch; monthly full parameter review.",
+ "gauge": [
+  {
+   "id": "alpha",
+   "symbol": "α",
+   "name": "Rail readiness (compute)",
+   "value": 20,
+   "unit": "% ready",
+   "evidence_rule": "Compute/distribution evidence: hyperscaler capex series, cloud-region and inference-capacity findings. Moves only on Corroborated (●●●○) or better.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "20% ready (α_compute 0.80 new build); distribution readiness 92% fixed.",
+   "previous_state": null,
+   "change_reason": "Standing judgment carried into schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "beta",
+   "symbol": "β",
+   "name": "Verification tax",
+   "value": 71.4,
+   "unit": "% verification share (= 2.5× generation)",
+   "evidence_rule": "Veracode flaw-rate series plus verification-cost evidence (the ~2.5× ratio's sources). Code domain only. Moves only on Corroborated (●●●○) or better; Reported cost multipliers accumulate as candidates.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "β ≈ 2.5×, single vendor-commissioned study (SusVibes re-run), Reported.",
+   "previous_state": null,
+   "change_reason": "Standing judgment carried into schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "gamma",
+   "symbol": "γ",
+   "name": "Concentration",
+   "value": 58,
+   "unit": "% vendor concentration (γ₁ accelerator HHI ~5,750)",
+   "evidence_rule": "Market-share evidence recomputed as HHI (γ₁ compute, γ₂ distribution). Moves when a share figure changes, not on commentary; a single provider's usage share is a candidate, not an HHI input.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "58% concentration judgment.",
+   "previous_state": null,
+   "change_reason": "Standing judgment carried into schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "delta",
+   "symbol": "δ",
+   "name": "Institutional lag",
+   "value": 4.5,
+   "unit": "years (working assumption 3–5, unmeasured)",
+   "evidence_rule": "No daily or weekly movement. δ stays unmeasured until a repeat survey lands (ACA/NSCP 2027, BCG 2027). Adoption/governance surveys accumulate as candidates only.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Unmeasured; working assumption 3–5 years.",
+   "previous_state": null,
+   "change_reason": "Standing assumption carried into schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  }
+ ],
+ "heatmap_cells": [
+  {
+   "id": "L1_G5",
+   "layer": "Compute & Cloud",
+   "gate": "Net P&L Expansion",
+   "state": "EMERALD",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about compute & cloud at the net p&l expansion gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Hyperscalers capturing infrastructure rents; CapEx $376.1bn (2025) with $720–745bn guidance (2026).",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L2_G5",
+   "layer": "Foundation Models",
+   "gate": "Net P&L Expansion",
+   "state": "AMBER",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about foundation models at the net p&l expansion gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Severe inference price compression; foundation models drifting toward utility margins.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L3_G5",
+   "layer": "Data & Context",
+   "gate": "Net P&L Expansion",
+   "state": "SLATE",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about data & context at the net p&l expansion gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Enterprise data plumbing still budgeted as a CapEx/OpEx cost center rather than direct margin.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L4_G5",
+   "layer": "Agentic Execution",
+   "gate": "Net P&L Expansion",
+   "state": "CRIMSON",
+   "no_data": true,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about agentic execution at the net p&l expansion gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Pilot purgatory; no credible net return-on-investment figure published — profitability gained is a no-data gap in the evidence base",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L5_G5",
+   "layer": "Governance & Verification",
+   "gate": "Net P&L Expansion",
+   "state": "AMBER",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about governance & verification at the net p&l expansion gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "High-margin emerging niche for automated verification, scanning, and audit control planes.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L6_G5",
+   "layer": "Workflow P&L",
+   "gate": "Net P&L Expansion",
+   "state": "CRIMSON",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about workflow p&l at the net p&l expansion gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Solow productivity lag: aggregate TFP +0.8% in 2025, down from +1.5%; legacy workflows un-redesigned.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L1_G4",
+   "layer": "Compute & Cloud",
+   "gate": "Org Absorption",
+   "state": "EMERALD",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about compute & cloud at the org absorption gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Cloud and accelerator procurement workflows are standardized across enterprises.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L2_G4",
+   "layer": "Foundation Models",
+   "gate": "Org Absorption",
+   "state": "EMERALD",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about foundation models at the org absorption gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Model API consumption is culturally accepted across engineering and business units.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L3_G4",
+   "layer": "Data & Context",
+   "gate": "Org Absorption",
+   "state": "AMBER",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about data & context at the org absorption gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Cross-silo data ownership and stewardship are slowly consolidating.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L4_G4",
+   "layer": "Agentic Execution",
+   "gate": "Org Absorption",
+   "state": "CRIMSON",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about agentic execution at the org absorption gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "73% of systemically important banks permit agents in production, only 8% monitor them comprehensively (BCG, Nov 2026); 38% of organizations authorise agents to approve or reject transactions (Optro, Oct 2026)",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L5_G4",
+   "layer": "Governance & Verification",
+   "gate": "Org Absorption",
+   "state": "CRIMSON",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about governance & verification at the org absorption gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Security and compliance review backlogs are expanding faster than manual audit capacity.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L6_G4",
+   "layer": "Workflow P&L",
+   "gate": "Org Absorption",
+   "state": "SLATE",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about workflow p&l at the org absorption gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Optro finds only 9% of enterprises have redesigned core workflows around Created Intelligence.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L1_G3",
+   "layer": "Compute & Cloud",
+   "gate": "Verification & Risk Control",
+   "state": "EMERALD",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about compute & cloud at the verification & risk control gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "SOC2/ISO cloud infrastructure security and isolation controls are mature.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L2_G3",
+   "layer": "Foundation Models",
+   "gate": "Verification & Risk Control",
+   "state": "AMBER",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about foundation models at the verification & risk control gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Model-level guardrails are improving but remain probabilistic rather than deterministic.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L3_G3",
+   "layer": "Data & Context",
+   "gate": "Verification & Risk Control",
+   "state": "AMBER",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about data & context at the verification & risk control gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Data lineage, entitlement, and retrieval access controls are maturing.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L4_G3",
+   "layer": "Agentic Execution",
+   "gate": "Verification & Risk Control",
+   "state": "CRIMSON",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about agentic execution at the verification & risk control gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Ungoverned autonomy: ~38% AI code flaw rate (Veracode, Fall 2026); Writer reports 23% never tested the termination capability.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L5_G3",
+   "layer": "Governance & Verification",
+   "gate": "Verification & Risk Control",
+   "state": "AMBER",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about governance & verification at the verification & risk control gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Inflection cusp: automated code/output verification scaling ($2.50 verification per $1 generation — code domain only; single vendor-commissioned study, SusVibes re-run via Checkmarx, ●●○○ Reported; review lifts working-and-secure output to 47–56%, still leaving ~half insecure; fully-verified β unmeasured; no β exists outside code — Source: WP-03 §II.5.2).",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L6_G3",
+   "layer": "Workflow P&L",
+   "gate": "Verification & Risk Control",
+   "state": "SLATE",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about workflow p&l at the verification & risk control gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "End-to-end P&L auditability and liability attribution remain unproven.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L1_G2",
+   "layer": "Compute & Cloud",
+   "gate": "Infra Complementarity",
+   "state": "EMERALD",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about compute & cloud at the infra complementarity gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Global cloud regions and fiber rails operational, though power/compute buildout remains 80% greenfield.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L2_G2",
+   "layer": "Foundation Models",
+   "gate": "Infra Complementarity",
+   "state": "EMERALD",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about foundation models at the infra complementarity gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Standardized REST and tool-calling model interfaces are widely deployed.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L3_G2",
+   "layer": "Data & Context",
+   "gate": "Infra Complementarity",
+   "state": "CRIMSON",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about data & context at the infra complementarity gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Fragmented legacy data silos block clean semantic context across business units.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L4_G2",
+   "layer": "Agentic Execution",
+   "gate": "Infra Complementarity",
+   "state": "AMBER",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about agentic execution at the infra complementarity gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Agent orchestration and tool-use protocols are converging rapidly.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L5_G2",
+   "layer": "Governance & Verification",
+   "gate": "Infra Complementarity",
+   "state": "AMBER",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about governance & verification at the infra complementarity gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "CI/CD automated scanning and deterministic policy hooks are actively integrating.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L6_G2",
+   "layer": "Workflow P&L",
+   "gate": "Infra Complementarity",
+   "state": "SLATE",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about workflow p&l at the infra complementarity gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Core ERP, ledger, and legacy operational system hooks remain rigid.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L1_G1",
+   "layer": "Compute & Cloud",
+   "gate": "Tech Feasibility",
+   "state": "EMERALD",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about compute & cloud at the tech feasibility gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Accelerator clusters and inference serving proven at hyperscale.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L2_G1",
+   "layer": "Foundation Models",
+   "gate": "Tech Feasibility",
+   "state": "EMERALD",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about foundation models at the tech feasibility gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Frontier reasoning capabilities proven; per-token inference cost declining.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L3_G1",
+   "layer": "Data & Context",
+   "gate": "Tech Feasibility",
+   "state": "EMERALD",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about data & context at the tech feasibility gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Vector, graph, and lakehouse storage/retrieval engines are technically mature.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L4_G1",
+   "layer": "Agentic Execution",
+   "gate": "Tech Feasibility",
+   "state": "AMBER",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about agentic execution at the tech feasibility gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Multi-step agentic reliability improving rapidly but still sensitive to edge cases.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L5_G1",
+   "layer": "Governance & Verification",
+   "gate": "Tech Feasibility",
+   "state": "AMBER",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about governance & verification at the tech feasibility gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Deterministic policy engines and formal verification tooling emerging.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  },
+  {
+   "id": "L6_G1",
+   "layer": "Workflow P&L",
+   "gate": "Tech Feasibility",
+   "state": "SLATE",
+   "no_data": false,
+   "evidence_rule": "Moves one step only on Corroborated (●●●○) or better evidence about workflow p&l at the tech feasibility gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "evidence": [],
+   "confidence": null,
+   "observed": "Autonomous end-to-end P&L workflow optimization remains experimental.",
+   "previous_state": null,
+   "change_reason": "Q4 2026 baseline (WP-04 Part III), carried into the recalibration schema 21 Dec 2026; no move yet.",
+   "as_of": "2026-12-21"
+  }
+ ],
+ "proposals": [
+  {
+   "id": "P-2026-12-21-01",
+   "target": "gauge:beta",
+   "kind": "hold",
+   "current": "71.4% share (β ≈ 2.5×)",
+   "proposed": "71.4% share (β ≈ 2.5×) — hold",
+   "steps": 0,
+   "evidence": [
+    {
+     "article": "the-harness-around-a-coding-model-can-multiply-its-bill-up",
+     "value": "harness multiplies bill up to 5.1×, median 1.33×",
+     "confidence": "reported",
+     "source_date": "2026-12-03"
+    },
+    {
+     "article": "independent-maintainers-succeeded-on-only-503747-of-future",
+     "value": "maintainer success 50.3–74.7% vs 93.3% clean",
+     "confidence": "reported",
+     "source_date": "2026-12-13"
+    },
+    {
+     "article": "only-15-of-55-agent-fix-claims-held-up-in-merged-code-and",
+     "value": "15 of 55 fix claims held up",
+     "confidence": "reported",
+     "source_date": "2026-12-16"
+    },
+    {
+     "article": "a-production-ai-reviewer-has-landed-more-than-15000-pull",
+     "value": "91% clean sign-offs hold, 15,000+ PRs landed",
+     "confidence": "reported",
+     "source_date": "2026-12-09"
+    }
+   ],
+   "rule": "β moves only on Corroborated or better; all four December inputs are Reported and pull both ways (cost up, verification working at scale).",
+   "status": "pending",
+   "flagged_on": "2026-12-21"
+  },
+  {
+   "id": "P-2026-12-21-02",
+   "target": "gauge:gamma",
+   "kind": "hold",
+   "current": "58%",
+   "proposed": "58% — hold",
+   "steps": 0,
+   "evidence": [
+    {
+     "article": "agents-now-produce-62-of-finance-and-insurance-output",
+     "value": "62% of finance/insurance output tokens at one provider's enterprise customers",
+     "confidence": "reported",
+     "source_date": "2026-12-15"
+    }
+   ],
+   "rule": "γ moves on recomputed HHI from market shares; a single provider's token share is concentration evidence, not an HHI input.",
+   "status": "pending",
+   "flagged_on": "2026-12-21"
+  },
+  {
+   "id": "P-2026-12-21-03",
+   "target": "gauge:delta",
+   "kind": "hold",
+   "current": "4.5 years (unmeasured)",
+   "proposed": "4.5 years (unmeasured) — hold by rule",
+   "steps": 0,
+   "evidence": [
+    {
+     "article": "99-of-surveyed-hedge-funds-use-generative-ai-up-from-26-in",
+     "value": "99% hedge funds use generative AI, 20% for investment ideas",
+     "confidence": "reported",
+     "source_date": "2026-12-14"
+    },
+    {
+     "article": "43-of-organisations-leave-governance-and-compliance-costs",
+     "value": "41% formal governance framework",
+     "confidence": "reported",
+     "source_date": "2026-12-14"
+    },
+    {
+     "article": "60-of-large-us-companies-using-agents-say-they-could-stop-a",
+     "value": "60% could stop a misbehaving agent, 45% tested",
+     "confidence": "reported",
+     "source_date": "2026-12-14"
+    }
+   ],
+   "rule": "δ never moves daily or weekly; unmeasured until a repeat survey (ACA/NSCP 2027, BCG 2027). Candidates accumulate for the monthly review.",
+   "status": "pending",
+   "flagged_on": "2026-12-21"
+  },
+  {
+   "id": "P-2026-12-21-04",
+   "target": "gauge:alpha",
+   "kind": "hold",
+   "current": "20% ready",
+   "proposed": "20% ready — hold",
+   "steps": 0,
+   "evidence": [
+    {
+     "article": "a-production-finance-agent-investigated-18000-record-breaks",
+     "value": "production finance agent, 18,000 record breaks in first month",
+     "confidence": "reported",
+     "source_date": "2026-12-18"
+    }
+   ],
+   "rule": "α moves only on Corroborated or better compute/distribution evidence; production-agent scale is usage evidence, not rail readiness.",
+   "status": "pending",
+   "flagged_on": "2026-12-21"
+  },
+  {
+   "id": "P-2026-12-21-05",
+   "target": "heatmap:L4_G5",
+   "kind": "confirm",
+   "current": "CRIMSON, no data",
+   "proposed": "CRIMSON, no data — confirm",
+   "steps": 0,
+   "evidence": [
+    {
+     "article": "more-than-30-of-ai-spending-is-unaligned-with-any-project",
+     "value": ">30% spending unaligned; only 54% can calculate ROI",
+     "confidence": "reported",
+     "source_date": "2026-12-17"
+    },
+    {
+     "article": "43-of-organisations-leave-governance-and-compliance-costs",
+     "value": "43% omit governance costs from AI value",
+     "confidence": "reported",
+     "source_date": "2026-12-14"
+    }
+   ],
+   "rule": "Cell leaves no-data only on a credible measured net ROI figure; December evidence confirms none exists yet.",
+   "status": "pending",
+   "flagged_on": "2026-12-21"
+  },
+  {
+   "id": "P-2026-12-21-06",
+   "target": "heatmap:L5_G3",
+   "kind": "hold",
+   "current": "AMBER",
+   "proposed": "AMBER — hold, evidence toward EMERALD accumulating",
+   "steps": 0,
+   "evidence": [
+    {
+     "article": "a-production-ai-reviewer-has-landed-more-than-15000-pull",
+     "value": "91% clean sign-offs hold at production scale",
+     "confidence": "reported",
+     "source_date": "2026-12-09"
+    },
+    {
+     "article": "the-best-agent-finished-97-of-100-skill-tasks-but-stayed",
+     "value": "97/100 tasks, inside limits on 65",
+     "confidence": "reported",
+     "source_date": "2026-12-18"
+    }
+   ],
+   "rule": "Cell moves one step only on Corroborated or better; both inputs Reported, one self-reported outside finance.",
+   "status": "pending",
+   "flagged_on": "2026-12-21"
+  },
+  {
+   "id": "P-2026-12-21-07",
+   "target": "heatmap:L4_G3",
+   "kind": "confirm",
+   "current": "CRIMSON",
+   "proposed": "CRIMSON — confirm",
+   "steps": 0,
+   "evidence": [
+    {
+     "article": "60-of-large-us-companies-using-agents-say-they-could-stop-a",
+     "value": "45% have tested stopping a misbehaving agent",
+     "confidence": "reported",
+     "source_date": "2026-12-14"
+    },
+    {
+     "article": "64-of-us-security-leaders-confirm-an-ai-related-incident",
+     "value": "20% unreviewed to main branch; 64% AI incident",
+     "confidence": "reported",
+     "source_date": "2026-12-09"
+    },
+    {
+     "article": "278-of-8761-audited-mcp-servers-answered-on-an-alternate",
+     "value": "278 of 8,761 MCP servers answer unauthenticated",
+     "confidence": "reported",
+     "source_date": "2026-12-20"
+    }
+   ],
+   "rule": "Ungoverned-autonomy cell; December evidence reinforces CRIMSON, nothing corroborated pulls it up.",
+   "status": "pending",
+   "flagged_on": "2026-12-21"
+  },
+  {
+   "id": "P-2026-12-21-08",
+   "target": "heatmap:L6_G5",
+   "kind": "confirm",
+   "current": "CRIMSON",
+   "proposed": "CRIMSON — confirm",
+   "steps": 0,
+   "evidence": [
+    {
+     "article": "more-than-30-of-ai-spending-is-unaligned-with-any-project",
+     "value": ">30% of AI spending unaligned",
+     "confidence": "reported",
+     "source_date": "2026-12-17"
+    },
+    {
+     "article": "us-cyber-insurance-claims-hit-a-record-marsh-took-141-in-a",
+     "value": "141 cyber-insurance claims in a week",
+     "confidence": "reported",
+     "source_date": "2026-12-18"
+    }
+   ],
+   "rule": "Workflow P&L expansion cell; cost-side evidence reinforces CRIMSON.",
+   "status": "pending",
+   "flagged_on": "2026-12-21"
+  }
+ ],
+ "changelog": []
+}
