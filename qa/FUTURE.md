@@ -485,8 +485,9 @@ didn't keep them, so we won't reconstruct them."
 
 ## F-29 — Data-driven instruments with reader-facing provenance
 
-**Status:** Proposed
+**Status:** Adopted 2026-12-21 (Yorgo) — in build in QA package
 **Proposed:** 2026-11-27 (Yorgo)
+**Decisions (2026-12-21):** method adopted (evidence rules + proposal inbox + approval gate) with Monday checkbox batch and solid reminder; cadence aligned with Indicators Watch (candidates daily 04:30, decided Monday 04:30, monthly full review); changelog public on Self-Audit with per-knob/per-cell provenance on the tool face. Guardrails: δ never moves daily/weekly, unmeasured until repeat survey; single-step cell moves except strong evidence (Established, or 2+ independent Corroborated), flagged exceptional; Yorgo approves every applied move, nothing auto-applies.
 
 Get to where the data we collect drives where the tools sit — the
 Diffusion Gauge's knobs and the P&L Heatmap's cells set by the
@@ -500,9 +501,7 @@ dated, sourced change). F-29 adds the display layer: per-knob/per-cell
 provenance on the tool face linking into the report's evidence.
 
 **Notes / open questions:**
-- Size L, Priority P2. Not started.
-- Three decisions are Yorgo's: adopt the method? cadence (daily
-  propose / weekly batch / monthly review)? public changelog?
+- Size L, Priority P2. In build (QA): instruments.json schema, evidence rules α/β/γ/δ + 30 cells, proposal inbox, Monday checkbox batch, provenance + public changelog.
 
 ---
 
