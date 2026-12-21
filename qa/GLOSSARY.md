@@ -135,6 +135,7 @@ documented a China-nexus campaign using it to breach 10 of 19 targeted
 organisations in August–September 2026; the same tooling's signature showed
 up in the Microsoft agent-framework PyPI compromise.
 
+
 **canary token** — A fake secret (a URL, an AWS key, a login) that exists in
 only one place — inside a prompt, a file, or a system. If anyone ever uses
 it, that place has been exposed. Dragos seeded ~2M canary-laced prompts in
@@ -699,6 +700,8 @@ the name the code actually loads collides on purpose. See §3.3.
 the first try. pass^k: it succeeds on all k tries. An agent can pass once by
 luck; pass^k measures whether it is reliable — the report's standard for
 judging agents.
+
+**Patch-Bench** — A benchmark of 100 skill-using coding tasks scoring utility and safety separately: whether the agent finished, and whether it used only the data and privileges the task needed (Li et al., arXiv:2612.30302, Dec 2026). The best configuration finished 97 tasks and stayed in scope on 65 (see §2.7).
 
 **Patchless window** — The interval between a security fix being committed in
 public and the advisory announcing it: attackers can read the commit and work
