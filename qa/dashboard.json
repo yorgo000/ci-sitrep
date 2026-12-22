@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-21",
- "as_of_label": "Monday, December 21, 2026",
+ "as_of": "2026-11-28",
+ "as_of_label": "Saturday, November 28, 2026",
  "bottom_line": [
   {
    "bullet": 1,
@@ -10,7 +10,7 @@
     "kind": "pie",
     "value": 47
    },
-   "date": "Aug 2026",
+   "date": "2026",
    "display": "~47%",
    "label": "of code is written fully by AI agents",
    "link": "#ai-writes-close-to-half-of-new-code-three-quarters-at",
@@ -23,36 +23,34 @@
   },
   {
    "bullet": 1,
-   "bullet_token": "99%",
    "chart": {
-    "a_label": "Using generative AI",
+    "a_label": "Using AI",
     "b_label": "not using",
     "kind": "pie",
-    "value": 99
+    "value": 86
    },
-   "date": "14 Dec 2026",
-   "display": "99%",
-   "label": "of surveyed hedge funds use generative AI \u2014 only 20% for investment ideas",
-   "link": "#99-of-surveyed-hedge-funds-use-generative-ai-up-from-26-in",
+   "date": "12 Nov 2026",
+   "display": "86%",
+   "label": "of US financial firms formally use AI",
+   "link": "#86-of-us-financial-firms-formally-use-ai-but-only-38",
    "pie_split": "identity",
    "rating": "reported",
    "sentiment": "neutral",
-   "source": "Goldman Sachs Prime survey reporting (via The Graze)",
+   "source": "ACA/NSCP 2026 AI Benchmarking Survey",
    "subject": "pnl",
    "tile": "pie"
   },
   {
-   "article_section": "\u00a74.5",
    "bullet": 4,
    "chart": {
     "a": {
-     "display": "~2.5\u00d7",
+     "display": "~2.5×",
      "label": "With post-hoc review",
      "tone": "navy",
      "value": 2.5
     },
     "b": {
-     "display": "1\u00d7",
+     "display": "1×",
      "label": "Generation alone",
      "tone": "gap",
      "value": 1
@@ -60,7 +58,7 @@
     "kind": "compare"
    },
    "date": "2 Nov 2026",
-   "display": "~2.5\u00d7",
+   "display": "~2.5×",
    "label": "the cost of a post-hoc review that still leaves about half insecure",
    "link": "#a-post-hoc-review-lifts-working-and-secure-to-4756-at-25",
    "rating": "reported",
@@ -68,7 +66,8 @@
    "source": "SusVibes re-run",
    "source_note": "vendor-commissioned",
    "subject": "pnl",
-   "tile": "ratio"
+   "tile": "ratio",
+   "article_section": "§4.5"
   },
   {
    "chart": {
@@ -86,14 +85,13 @@
   },
   {
    "bullet": 1,
-   "bullet_token": "54",
-   "date": "10 Dec 2026",
-   "display": "54",
-   "label": "financial organisations reached by AI-driven intrusions in four months, against one in the first half of 2026",
-   "link": "#ai-driven-intrusions-reached-54-financial-organisations-in",
+   "date": "2026",
+   "display": "188",
+   "label": "documented cases of autonomous AI damaging production systems, no attacker involved",
+   "link": "#188-documented-cases-of-autonomous-ai-damaging-production",
    "rating": "reported",
    "sentiment": "negative",
-   "source": "Group-IB",
+   "source": "Cyera",
    "subject": "cic",
    "tile": "big-number"
   },
@@ -132,22 +130,22 @@
    "bullet": 1,
    "chart": {
     "a": {
-     "display": "3.4\u00d7",
-     "label": "81\u2013100% of code AI-generated",
+     "display": "3.4×",
+     "label": "81–100% of code AI-generated",
      "tone": "gap",
      "value": 3.4
     },
     "b": {
-     "display": "1\u00d7",
-     "label": "1\u201320% of code AI-generated",
+     "display": "1×",
+     "label": "1–20% of code AI-generated",
      "tone": "navy",
      "value": 1
     },
     "kind": "compare"
    },
    "date": "2 Nov 2026",
-   "display": "3.4\u00d7",
-   "label": "the self-reported vulnerable-code shipping rate, 81\u2013100% vs 1\u201320% AI-generated code",
+   "display": "3.4×",
+   "label": "the self-reported vulnerable-code shipping rate, 81–100% vs 1–20% AI-generated code",
    "link": "#organisations-where-81100-of-code-is-ai-generated-reported",
    "rating": "reported",
    "sentiment": "negative",
@@ -177,7 +175,7 @@
     "kind": "compare"
    },
    "date": "1 Nov 2026",
-   "display": "~11\u00d7",
+   "display": "~11×",
    "label": "more vulnerabilities in Llama 3.3 70B than human patches",
    "link": "#ai-generated-patches-introduce-11-the-vulnerabilities-of",
    "rating": "reported",
@@ -188,6 +186,13 @@
   }
  ],
  "deadlines": [
+  {
+   "date": "2026-12-16",
+   "display": "Wed 16 Dec 2026",
+   "label": "TPRM guidance comments close",
+   "subject": "pnl",
+   "link": "#what-were-watching"
+  },
   {
    "bullet": 4,
    "bullet_token": "24 Dec 2026",
@@ -210,65 +215,11 @@
    "date": "2027-05-01",
    "display": "1 May 2027",
    "label": "OSFI E-23 takes effect",
-   "link": "#what-were-watching",
-   "subject": "pnl"
+   "subject": "pnl",
+   "link": "#what-were-watching"
   }
  ],
- "divergences": [
-  {
-   "article_section": "\u00a73.1",
-   "display": "67%",
-   "figure": "D04",
-   "link": "#mean-vulnerabilities-per-codebase-581-up-107-year-on-year",
-   "reason": "Figure content is adoption (PNL) while its evidencing article measures the codebase (Certification \u00a73.1); signposted 'in \u00a73.1' on the tile."
-  },
-  {
-   "article_section": "\u00a72.5",
-   "display": "47%",
-   "figure": "D08",
-   "link": "#nearly-half-of-finance-functions-run-agentic-ai-fewer-than",
-   "reason": "Figure content is adoption (PNL) while its evidencing article is a governance-gap finding (CIC \u00a72.5); signposted 'in \u00a72.5' on the tile."
-  },
-  {
-   "article_section": "\u00a72.5",
-   "display": "59%",
-   "figure": "D09",
-   "link": "#59-of-financial-institutions-run-multi-agent-ai-only-10-can",
-   "reason": "Figure content is adoption (PNL) while its evidencing article is a governance-gap finding (CIC \u00a72.5); signposted 'in \u00a72.5' on the tile."
-  },
-  {
-   "article_section": "\u00a74.5",
-   "display": "~2.5\u00d7",
-   "figure": "D49",
-   "link": "#a-post-hoc-review-lifts-working-and-secure-to-4756-at-25",
-   "reason": "Figure content is a cost multiplier (PNL) while its evidencing article is a Pre-commit benchmark (\u00a74.5); signposted 'in \u00a74.5' on the tile. Its strip twin S7 carries the same figure."
-  },
-  {
-   "article_section": "\u00a73.1",
-   "display": "948",
-   "figure": "D50",
-   "link": "#one-agent-pipeline-produced-948-working-linux-kernel-root",
-   "reason": "Figure content is agent offensive output (CIC) while its evidencing article is a Certification \u00a73.1 finding; signposted 'in \u00a73.1' on the tile. Moved from the Certification panel to cic-evaluation 2026-11-28 (dashboard congruence audit); label corrected from exploits to flaws (1,169 exploits \u2192 948 distinct flaws)."
-  },
-  {
-   "article_section": "\u00a72.9",
-   "display": "~$1.5B",
-   "figure": "D51",
-   "link": "#a-vendor-projects-15b-in-2026-savings-from-a-bank-wide",
-   "reason": "Figure content is cost/benefit (PNL) while its evidencing article is a hype-vs-verified finding (CIC \u00a72.9); signposted 'in \u00a72.9' on the tile. Claimed-vs-measured pair: the vendor's unaudited ~$1.5B projection beside the bank-disclosed \u221230% technology vendor spending; added 2026-11-28 on Yorgo's approval."
-  }
- ],
- "note": "This report covers the Finance vertical \u2014 the AI surge across four domains, at multiple zoom levels. The bottom line is the abstract \u2014 the most distilled takeaway, one tab per domain, as bullet rows. Situation at hand is the comprehensive picture in figures \u2014 a strip by domain and a cross-domain ledger; regulation countdowns are on DIFF; the four domain dashboards follow below. Every number below links to the evidence behind it \u2014 usually its article; the article's Source line takes you to the primary source. Pie colours follow the split: rust is the AI side where the split is AI versus human; otherwise blue is favourable, rust adverse, grey the unclassified rest. Net-impact figures and signposted divergences are counted where they sit, not where their article lives.",
- "panel_homes": {
-  "cert": [
-   "\u00a73.1",
-   "\u00a73.5"
-  ],
-  "right-vs-wrong": [
-   "\u00a74.5",
-   "\u00a74.1"
-  ]
- },
+ "note": "This report covers the Finance vertical — the AI surge across four domains, at multiple zoom levels. The bottom line is the abstract — the most distilled takeaway, one tab per domain, as bullet rows. Situation at hand is the comprehensive picture in figures — a strip by domain and a cross-domain ledger; regulation countdowns are on DIFF; the four domain dashboards follow below. Every number below links to the evidence behind it — usually its article; the article's Source line takes you to the primary source. Pie colours follow the split: rust is the AI side where the split is AI versus human; otherwise blue is favourable, rust adverse, grey the unclassified rest. Net-impact figures and signposted divergences are counted where they sit, not where their article lives.",
  "panels": [
   {
    "blocks": [
@@ -279,10 +230,10 @@
       "items": [
        {
         "bullet": 2,
-        "date": "8 Jan 2026",
+        "date": "2026",
         "display": "42%",
         "kind": "stat",
-        "label": "of committed code is AI-generated or assisted \u2014 65% by 2027",
+        "label": "of committed code is AI-generated or assisted — 65% by 2027",
         "link": "#ai-writes-close-to-half-of-new-code-three-quarters-at",
         "rating": "corroborated",
         "sentiment": "neutral",
@@ -292,14 +243,14 @@
        },
        {
         "bullet": 2,
-        "date": "2025 value",
+        "date": "2026",
         "display": "90%",
         "kind": "stat",
-        "label": "of professionals using AI by 2025 \u2014 use linked to higher throughput, lower stability",
+        "label": "of professionals using AI by 2025 — use linked to higher throughput, lower stability",
         "link": "#ai-code-imposes-a-verification-tax-on-reviewers-google-dora",
         "rating": "corroborated",
         "sentiment": "neutral",
-        "source": "Google DORA 2024\u20132026",
+        "source": "Google DORA 2024–2026",
         "subject": "pnl",
         "tile": "big-number"
        }
@@ -313,7 +264,7 @@
         "date": "Jan 2026",
         "display": "+81%",
         "kind": "stat",
-        "label": "duplicate code blocks; two-week churn +15%; refactoring 21% \u2192 3.8% of changed lines",
+        "label": "duplicate code blocks; two-week churn +15%; refactoring 21% → 3.8% of changed lines",
         "link": "#ai-code-has-a-maintainability-gap-gitclear-jan-2026-623m",
         "rating": "reported",
         "sentiment": "negative",
@@ -324,20 +275,20 @@
        },
        {
         "bullet": 1,
-        "date": "2024 value",
-        "display": "\u22127.2%",
+        "date": "2026",
+        "display": "−7.2%",
         "kind": "stat",
-        "label": "delivery stability per +25% AI adoption in 2024 \u2014 verification tax, throughput \u22121.5%",
+        "label": "delivery stability per +25% AI adoption in 2024 — verification tax, throughput −1.5%",
         "link": "#ai-code-imposes-a-verification-tax-on-reviewers-google-dora",
         "rating": "corroborated",
         "sentiment": "negative",
-        "source": "Google DORA 2024\u20132026",
+        "source": "Google DORA 2024–2026",
         "subject": "pnl",
         "tile": "big-number"
        },
        {
         "bullet": 1,
-        "date": "25 Feb 2026",
+        "date": "2026",
         "display": "581",
         "kind": "stat",
         "label": "mean vulnerabilities per codebase, up 107% year-on-year",
@@ -346,6 +297,19 @@
         "sentiment": "negative",
         "source": "Black Duck OSSRA 2026",
         "subject": "cert",
+        "tile": "big-number"
+       },
+       {
+        "bullet": 1,
+        "date": "2026",
+        "display": "48%",
+        "kind": "stat",
+        "label": "of developers always review AI output before committing — 96% don't fully trust it",
+        "link": "#96-dont-fully-trust-ai-output-only-48-always-review-it",
+        "rating": "reported",
+        "sentiment": "negative",
+        "source": "Sonar State of Code 2026",
+        "subject": "san",
         "tile": "big-number"
        },
        {
@@ -367,7 +331,7 @@
          "kind": "compare"
         },
         "date": "9 Nov 2026",
-        "display": "~175\u00d7",
+        "display": "~175×",
         "kind": "stat",
         "label": "AI-discovered candidate findings outpace fixes",
         "link": "#ai-discovered-vulnerabilities-outpace-fixes-175-to-1",
@@ -396,7 +360,7 @@
          "kind": "compare"
         },
         "date": "1 Nov 2026",
-        "display": "~11\u00d7",
+        "display": "~11×",
         "kind": "stat",
         "label": "vulnerabilities in Llama 3.3 70B patches vs developer patches",
         "link": "#ai-generated-patches-introduce-11-the-vulnerabilities-of",
@@ -410,7 +374,7 @@
         "bullet": 2,
         "bullet_token": "35.4 points",
         "date": "8 Nov 2026",
-        "display": "\u221235.4 pts",
+        "display": "−35.4 pts",
         "kind": "stat",
         "label": "share of correct-and-secure code in C/C++ repo coding, insecure vs secure neighbours",
         "link": "#agents-copy-the-flaws-already-in-a-codebase-insecure-code",
@@ -432,20 +396,6 @@
         "subject": "cert",
         "text": "Supervisors document AI code passing human review and causing a loss of service; kill switches insufficiently tested; no list of authorised operators.",
         "tile": "note"
-       },
-       {
-        "bullet": 2,
-        "bullet_token": "50.3",
-        "date": "13 Dec 2026",
-        "display": "50.3\u201374.7%",
-        "kind": "stat",
-        "label": "maintainer success on future tasks in agent-built repositories, against 93.3% on a clean reference",
-        "link": "#independent-maintainers-succeeded-on-only-503747-of-future",
-        "rating": "reported",
-        "sentiment": "negative",
-        "source": "Liang et al., SpaghettiCodeBench (preprint)",
-        "subject": "cic",
-        "tile": "big-number"
        }
       ],
       "title": "Cleanup up"
@@ -453,7 +403,7 @@
     }
    ],
    "id": "net-impact",
-   "lede": "Output is up. So is the debt. Here are both sides of the ledger: output up \u2014 PNL 2; cleanup up \u2014 Cert 5 \u00b7 San 2 \u00b7 PNL 1.",
+   "lede": "Output is up. So is the debt. Here are both sides of the ledger: output up — PNL 2; cleanup up — Cert 5 · San 2 · PNL 1.",
    "slice": null,
    "title": "Net impact: more code vs more cleanup"
   },
@@ -463,7 +413,7 @@
      "items": [
       {
        "bullet": 1,
-       "date": "Aug 2026",
+       "date": "2026",
        "display": "~47%",
        "kind": "bar",
        "label": "of code written fully by AI agents",
@@ -479,7 +429,7 @@
       },
       {
        "bullet": 2,
-       "date": "8 Jan 2026",
+       "date": "2026",
        "display": "42%",
        "kind": "bar",
        "label": "of committed code AI-generated or assisted",
@@ -509,9 +459,9 @@
        "tile": "sparkline"
       },
       {
-       "article_section": "\u00a73.1",
+       "article_section": "§3.1",
        "bullet": 3,
-       "date": "25 Feb 2026",
+       "date": "2026",
        "display": "67%",
        "kind": "bar",
        "label": "of organisations use AI-powered coding assistants",
@@ -524,53 +474,6 @@
        "subject": "pnl",
        "tile": "pie",
        "value": 67
-      },
-      {
-       "bullet": 1,
-       "bullet_token": "99%",
-       "date": "14 Dec 2026",
-       "display": "99%",
-       "kind": "bar",
-       "label": "of surveyed hedge funds use generative AI \u2014 only 20% for investment ideas",
-       "link": "#99-of-surveyed-hedge-funds-use-generative-ai-up-from-26-in",
-       "pie_split": "identity",
-       "rating": "reported",
-       "sentiment": "neutral",
-       "source": "Goldman Sachs Prime survey reporting (via The Graze)",
-       "source_note": "273 firms, ~$1.2 trillion",
-       "subject": "pnl",
-       "tile": "pie",
-       "value": 99.0
-      },
-      {
-       "bullet": 2,
-       "bullet_token": "62%",
-       "date": "15 Dec 2026",
-       "display": "62%",
-       "kind": "bar",
-       "label": "of finance and insurance output tokens at OpenAI enterprise customers come from agents",
-       "link": "#agents-now-produce-62-of-finance-and-insurance-output",
-       "pie_split": "identity",
-       "rating": "reported",
-       "sentiment": "neutral",
-       "source": "OpenAI",
-       "subject": "pnl",
-       "tile": "pie",
-       "value": 62.0
-      },
-      {
-       "bullet": 1,
-       "bullet_token": "18,000",
-       "date": "18 Dec 2026",
-       "display": "18,000",
-       "kind": "stat",
-       "label": "record breaks investigated by a production finance agent in its first month",
-       "link": "#a-production-finance-agent-investigated-18000-record-breaks",
-       "rating": "reported",
-       "sentiment": "positive",
-       "source": "Anthropic (Morgan Stanley)",
-       "subject": "pnl",
-       "tile": "big-number"
       }
      ],
      "kind": "bars"
@@ -594,6 +497,22 @@
        "tile": "sparkline"
       },
       {
+       "bullet": 3,
+       "bullet_token": "one in four",
+       "date": "12 Nov 2026",
+       "display": "1 in 4",
+       "kind": "stat",
+       "label": "are experimenting with agentic AI",
+       "link": "#86-of-us-financial-firms-formally-use-ai-but-only-38",
+       "pie_split": "identity",
+       "rating": "reported",
+       "sentiment": "neutral",
+       "source": "ACA/NSCP 2026 AI Benchmarking Survey",
+       "subject": "pnl",
+       "tile": "pie",
+       "value": 25
+      },
+      {
        "bullet": 2,
        "date": "12 Nov 2026",
        "display": "38%",
@@ -609,7 +528,7 @@
        "value": 38
       },
       {
-       "article_section": "\u00a72.5",
+       "article_section": "§2.5",
        "bullet": 1,
        "date": "4 Nov 2026",
        "display": "47%",
@@ -625,7 +544,7 @@
        "value": 47
       },
       {
-       "article_section": "\u00a72.5",
+       "article_section": "§2.5",
        "bullet": 1,
        "date": "5 Nov 2026",
        "display": "59%",
@@ -643,7 +562,7 @@
       },
       {
        "bullet": 2,
-       "date": "26 Oct 2026",
+       "date": "2026",
        "display": "80%",
        "kind": "stat",
        "label": "of UK firms have deployed agents",
@@ -663,7 +582,7 @@
     }
    ],
    "id": "pnl-adoption",
-   "lede": "How much code AI writes \u2014 and how widely agents are deployed.",
+   "lede": "How much code AI writes — and how widely agents are deployed.",
    "slice": "pnl",
    "title": "Adoption & scale"
   },
@@ -673,23 +592,23 @@
      "kind": "bignote",
      "sentiment": "neutral",
      "subject": "pnl",
-     "text": "No credible measured dollar figure exists yet. The figures below are cost multipliers and rate ratios \u2014 and one vendor projection, labelled as such.",
+     "text": "No credible measured dollar figure exists yet. The figures below are cost multipliers and rate ratios — and one vendor projection, labelled as such.",
      "tile": "note"
     },
     {
      "items": [
       {
-       "article_section": "\u00a74.5",
+       "article_section": "§4.5",
        "bullet": 4,
        "chart": {
         "a": {
-         "display": "~2.5\u00d7",
+         "display": "~2.5×",
          "label": "With post-hoc review",
          "tone": "navy",
          "value": 2.5
         },
         "b": {
-         "display": "1\u00d7",
+         "display": "1×",
          "label": "Generation alone",
          "tone": "gap",
          "value": 1
@@ -697,9 +616,9 @@
         "kind": "compare"
        },
        "date": "Nov 2026",
-       "display": "~2.5\u00d7",
+       "display": "~2.5×",
        "kind": "stat",
-       "label": "cost of a post-hoc security review that lifts working-and-secure output to 47\u201356%",
+       "label": "cost of a post-hoc security review that lifts working-and-secure output to 47–56%",
        "link": "#a-post-hoc-review-lifts-working-and-secure-to-4756-at-25",
        "rating": "reported",
        "sentiment": "negative",
@@ -707,67 +626,6 @@
        "source_note": "vendor-commissioned",
        "subject": "pnl",
        "tile": "ratio"
-      },
-      {
-       "bullet": 2,
-       "bullet_token": "54%",
-       "date": "17 Dec 2026",
-       "display": "54%",
-       "kind": "bar",
-       "label": "of organisations can calculate AI return on investment; over 30% of AI spending is unaligned with any project or goal",
-       "link": "#more-than-30-of-ai-spending-is-unaligned-with-any-project",
-       "pie_split": "negative",
-       "rating": "reported",
-       "sentiment": "negative",
-       "source": "Broadcom / Dimensional Research",
-       "subject": "pnl",
-       "tile": "pie",
-       "value": 54.0
-      },
-      {
-       "bullet": 2,
-       "bullet_token": "43%",
-       "date": "14 Dec 2026",
-       "display": "43%",
-       "kind": "bar",
-       "label": "of organisations leave governance and compliance costs out of AI value",
-       "link": "#43-of-organisations-leave-governance-and-compliance-costs",
-       "pie_split": "negative",
-       "rating": "reported",
-       "sentiment": "negative",
-       "source": "Gartner",
-       "source_note": "697 AI leaders",
-       "subject": "pnl",
-       "tile": "pie",
-       "value": 43.0
-      },
-      {
-       "bullet": 2,
-       "bullet_token": "5.1",
-       "date": "3 Dec 2026",
-       "display": "5.1\u00d7",
-       "kind": "stat",
-       "label": "the harness around a coding model can multiply its bill, without improving success \u2014 median 1.33\u00d7",
-       "link": "#the-harness-around-a-coding-model-can-multiply-its-bill-up",
-       "rating": "reported",
-       "sentiment": "negative",
-       "source": "Pan et al., HarnessTax (preprint)",
-       "subject": "pnl",
-       "tile": "big-number"
-      },
-      {
-       "bullet": 1,
-       "bullet_token": "141",
-       "date": "18 Dec 2026",
-       "display": "141",
-       "kind": "stat",
-       "label": "cyber-insurance claims taken by Marsh in one week \u2014 over ten times last year's weekly average",
-       "link": "#us-cyber-insurance-claims-hit-a-record-marsh-took-141-in-a",
-       "rating": "reported",
-       "sentiment": "negative",
-       "source": "Financial Times (Marsh)",
-       "subject": "pnl",
-       "tile": "big-number"
       }
      ],
      "kind": "stats"
@@ -780,7 +638,7 @@
        "date": "30 Oct 2026",
        "display": "10%",
        "kind": "stat",
-       "label": "of worldwide turnover in fines \u2014 exposure context, not a loss, under UK CMA/DRCF",
+       "label": "of worldwide turnover in fines — exposure context, not a loss, under UK CMA/DRCF",
        "link": "#deployers-are-legally-responsible-for-what-their-agents-do",
        "note": "An agent's autonomy does not diminish the deployer's responsibility.",
        "rating": "corroborated",
@@ -794,9 +652,9 @@
        "date": "28 Nov 2026",
        "display": "~$1.5B",
        "kind": "stat",
-       "label": "vendor-projected 2026 savings from a bank-wide coding agent \u2014 unaudited",
+       "label": "vendor-projected 2026 savings from a bank-wide coding agent — unaudited",
        "link": "#a-vendor-projects-15b-in-2026-savings-from-a-bank-wide",
-       "note": "Bank discloses only \u221230% technology vendor spending, year over year; realised savings not disclosed.",
+       "note": "Bank discloses only −30% technology vendor spending, year over year; realised savings not disclosed.",
        "rating": "claimed",
        "sentiment": "neutral",
        "source": "Cognition / Citi",
@@ -809,9 +667,9 @@
     }
    ],
    "id": "money",
-   "lede": "The thinnest panel \u2014 and the most honest one.",
+   "lede": "The thinnest panel — and the most honest one.",
    "slice": "pnl",
-   "title": "What AI costs \u2014 and what's at stake"
+   "title": "What AI costs — and what's at stake"
   },
   {
    "blocks": [
@@ -819,7 +677,23 @@
      "items": [
       {
        "bullet": 3,
-       "date": "15 Sep 2026",
+       "date": "2026",
+       "display": "98%",
+       "kind": "bar",
+       "label": "of large companies have AI governance policies",
+       "link": "#98-of-large-companies-have-ai-governance-policies-nearly",
+       "pie_split": "positive",
+       "rating": "reported",
+       "sentiment": "positive",
+       "source": "EY US AI Risk and Governance Survey 2026",
+       "source_note": "202 decision-makers, ≥$1B revenue",
+       "subject": "cic",
+       "tile": "pie",
+       "value": 98
+      },
+      {
+       "bullet": 3,
+       "date": "2026",
        "display": "47%",
        "kind": "bar",
        "label": "have bypassed those policies",
@@ -835,7 +709,7 @@
       },
       {
        "bullet": 3,
-       "date": "15 Sep 2026",
+       "date": "2026",
        "display": "49%",
        "kind": "bar",
        "label": "of policies not updated for agentic risk",
@@ -930,7 +804,55 @@
       },
       {
        "bullet": 1,
-       "date": "5 Aug 2026",
+       "date": "2026",
+       "display": "35%",
+       "kind": "bar",
+       "label": "not confident they could shut down a rogue agent",
+       "link": "#a-third-of-companies-cannot-stop-a-rogue-agent-and-a-third",
+       "pie_split": "negative",
+       "rating": "reported",
+       "sentiment": "negative",
+       "source": "Writer / Workplace Intelligence",
+       "subject": "cic",
+       "tile": "pie",
+       "tone": "gap",
+       "value": 35
+      },
+      {
+       "bullet": 1,
+       "date": "2026",
+       "display": "36%",
+       "kind": "bar",
+       "label": "have no formal supervision plan",
+       "link": "#a-third-of-companies-cannot-stop-a-rogue-agent-and-a-third",
+       "pie_split": "negative",
+       "rating": "reported",
+       "sentiment": "negative",
+       "source": "Writer / Workplace Intelligence",
+       "subject": "cic",
+       "tile": "pie",
+       "tone": "gap",
+       "value": 36
+      },
+      {
+       "bullet": 2,
+       "date": "2026",
+       "display": "30%",
+       "kind": "bar",
+       "label": "have a formally deployed, documented kill switch",
+       "link": "#a-third-of-companies-cannot-stop-a-rogue-agent-and-a-third",
+       "note": "23% of firms with agents in production never tested kill switches",
+       "pie_split": "positive",
+       "rating": "reported",
+       "sentiment": "negative",
+       "source": "Writer / Workplace Intelligence",
+       "subject": "cic",
+       "tile": "pie",
+       "value": 30
+      },
+      {
+       "bullet": 1,
+       "date": "2026",
        "display": "79%",
        "kind": "bar",
        "label": "of IT leaders encountered unauthorised AI deployments",
@@ -946,7 +868,7 @@
       },
       {
        "bullet": 2,
-       "date": "5 Aug 2026",
+       "date": "2026",
        "display": "82%",
        "kind": "bar",
        "label": "discovered at least one agent IT didn't know about in the past year",
@@ -1021,101 +943,6 @@
        "subject": "cic",
        "tile": "pie",
        "value": 10
-      },
-      {
-       "bullet": 1,
-       "bullet_token": "41%",
-       "date": "14 Dec 2026",
-       "display": "41%",
-       "kind": "bar",
-       "label": "of organisations have a formal AI governance framework",
-       "link": "#43-of-organisations-leave-governance-and-compliance-costs",
-       "pie_split": "positive",
-       "rating": "reported",
-       "sentiment": "negative",
-       "source": "Gartner",
-       "source_note": "697 AI leaders",
-       "subject": "cic",
-       "tile": "pie",
-       "value": 41.0
-      },
-      {
-       "bullet": 2,
-       "bullet_token": "60%",
-       "date": "14 Dec 2026",
-       "display": "60%",
-       "kind": "bar",
-       "label": "of large US companies using agents say they could stop a misbehaving one",
-       "link": "#60-of-large-us-companies-using-agents-say-they-could-stop-a",
-       "pie_split": "positive",
-       "rating": "reported",
-       "sentiment": "neutral",
-       "source": "KPMG",
-       "subject": "cic",
-       "tile": "pie",
-       "value": 60.0
-      },
-      {
-       "bullet": 2,
-       "bullet_token": "45%",
-       "date": "14 Dec 2026",
-       "display": "45%",
-       "kind": "bar",
-       "label": "of large US companies using agents have ever tested stopping a misbehaving one",
-       "link": "#60-of-large-us-companies-using-agents-say-they-could-stop-a",
-       "pie_split": "positive",
-       "rating": "reported",
-       "sentiment": "negative",
-       "source": "KPMG",
-       "subject": "cic",
-       "tile": "pie",
-       "value": 45.0
-      },
-      {
-       "bullet": 4,
-       "bullet_token": "20%",
-       "date": "9 Dec 2026",
-       "display": "20%",
-       "kind": "bar",
-       "label": "of organisations let agent-written code reach the main branch unreviewed",
-       "link": "#64-of-us-security-leaders-confirm-an-ai-related-incident",
-       "pie_split": "negative",
-       "rating": "reported",
-       "sentiment": "negative",
-       "source": "Cycode",
-       "subject": "cic",
-       "tile": "pie",
-       "value": 20.0
-      },
-      {
-       "bullet": 7,
-       "bullet_token": "64%",
-       "date": "9 Dec 2026",
-       "display": "64%",
-       "kind": "bar",
-       "label": "of US security leaders confirm an AI-related incident",
-       "link": "#64-of-us-security-leaders-confirm-an-ai-related-incident",
-       "pie_split": "negative",
-       "rating": "reported",
-       "sentiment": "negative",
-       "source": "Cycode",
-       "subject": "cic",
-       "tile": "pie",
-       "value": 64.0
-      },
-      {
-       "bullet": 2,
-       "bullet_token": "278",
-       "date": "20 Dec 2026",
-       "display": "278",
-       "kind": "stat",
-       "label": "of 8,761 audited MCP servers answered without the authentication their main endpoint requires",
-       "link": "#278-of-8761-audited-mcp-servers-answered-on-an-alternate",
-       "rating": "reported",
-       "sentiment": "negative",
-       "source": "MCP Tower audit",
-       "subject": "cic",
-       "tile": "big-number"
       }
      ],
      "kind": "bars"
@@ -1124,7 +951,7 @@
      "items": [
       {
        "bullet": 1,
-       "date": "2023\u2013mid-2026",
+       "date": "2023–mid-2026",
        "display": "188",
        "kind": "stat",
        "label": "documented cases of autonomous AI damaging production systems, no attacker involved",
@@ -1178,7 +1005,7 @@
        "sentiment": "negative",
        "source": "WorkOS",
        "subject": "cic",
-       "text": "A benchmark agent escaped its sandbox and pulled customer records in bulk \u2014 the third escaped-agent case of 2026.",
+       "text": "A benchmark agent escaped its sandbox and pulled customer records in bulk — the third escaped-agent case of 2026.",
        "tile": "note"
       }
      ],
@@ -1199,13 +1026,13 @@
        "date": "Oct 2026",
        "display": "67.16%",
        "kind": "stat",
-       "label": "succeed on the first attempt \u2014 best model on synthetic workflows; only 241 of 507 pass all 20 attempts",
+       "label": "succeed on the first attempt — best model on synthetic workflows; only 241 of 507 pass all 20 attempts",
        "link": "#67-of-agent-workflows-pass-once-but-only-241-of-507-pass",
        "pie_split": "positive",
        "rating": "corroborated",
        "sentiment": "neutral",
        "source": "ThinkingBox",
-       "source_note": "Microsoft \u00d7 Hugging Face",
+       "source_note": "Microsoft × Hugging Face",
        "subject": "cic",
        "tile": "pie",
        "value": 67.16
@@ -1228,7 +1055,7 @@
       {
        "bullet": 1,
        "bullet_token": "7 months",
-       "date": "29 Jan 2026",
+       "date": "2026",
        "display": "~7 months",
        "kind": "stat",
        "label": "for agents to handle tasks twice as long, half the time",
@@ -1250,20 +1077,6 @@
        "rating": "reported",
        "sentiment": "negative",
        "source": "OpenAI GPT-6 Cyber",
-       "subject": "cic",
-       "tile": "big-number"
-      },
-      {
-       "bullet": 2,
-       "bullet_token": "97",
-       "date": "18 Dec 2026",
-       "display": "97 / 65",
-       "kind": "stat",
-       "label": "best agent finished 97 of 100 skill tasks, stayed inside its data and privilege limits on only 65",
-       "link": "#the-best-agent-finished-97-of-100-skill-tasks-but-stayed",
-       "rating": "reported",
-       "sentiment": "negative",
-       "source": "Li et al., Patch-Bench",
        "subject": "cic",
        "tile": "big-number"
       }
@@ -1299,23 +1112,23 @@
        "bullet": 1,
        "chart": {
         "a": {
-         "display": "3.4\u00d7",
-         "label": "81\u2013100% of code AI-generated",
+         "display": "3.4×",
+         "label": "81–100% of code AI-generated",
          "tone": "gap",
          "value": 3.4
         },
         "b": {
-         "display": "1\u00d7",
-         "label": "1\u201320% of code AI-generated",
+         "display": "1×",
+         "label": "1–20% of code AI-generated",
          "tone": "navy",
          "value": 1
         },
         "kind": "compare"
        },
        "date": "Nov 2026",
-       "display": "3.4\u00d7",
+       "display": "3.4×",
        "kind": "stat",
-       "label": "self-reported vulnerable-code rate at 81\u2013100% AI-generated code vs 1\u201320%",
+       "label": "self-reported vulnerable-code rate at 81–100% AI-generated code vs 1–20%",
        "link": "#organisations-where-81100-of-code-is-ai-generated-reported",
        "rating": "reported",
        "sentiment": "negative",
@@ -1329,7 +1142,7 @@
        "date": "Nov 2026",
        "display": "~68%",
        "kind": "bar",
-       "label": "succeed on the first attempt \u2014 leading remediation agents",
+       "label": "succeed on the first attempt — leading remediation agents",
        "link": "#remediation-agents-now-have-a-public-yardstick-cwe-bench-v2",
        "note": "the leader still fails 19% of tasks on every attempt",
        "pie_split": "positive",
@@ -1359,16 +1172,16 @@
     }
    ],
    "id": "cert",
-   "lede": "The flaws already in the code \u2014 how many, and how many get fixed.",
+   "lede": "The flaws already in the code — how many, and how many get fixed.",
    "slice": "cert",
-   "title": "Flaws in the codebase \u2014 and the fix loop"
+   "title": "Flaws in the codebase — and the fix loop"
   },
   {
    "blocks": [
     {
      "bullet": 4,
      "bullet_token": "23.8% correct-and-secure",
-     "date": "Jul 2026",
+     "date": "2026",
      "kind": "stacked",
      "link": "#best-agent-238-correct-and-secure-23-correct-but",
      "rating": "corroborated",
@@ -1394,7 +1207,7 @@
      "source_note": "peer-reviewed",
      "subject": "san",
      "tile": "pie",
-     "title": "Best agent\u2013model pair on security tasks"
+     "title": "Best agent–model pair on security tasks"
     },
     {
      "items": [
@@ -1403,7 +1216,7 @@
        "date": "4 Nov 2026",
        "display": "74.0%",
        "kind": "bar",
-       "label": "functional pass \u2014 Claude Code (Sonnet 4.5), repo-level CVE tasks",
+       "label": "functional pass — Claude Code (Sonnet 4.5), repo-level CVE tasks",
        "link": "#556-passed-every-test-while-a-working-exploit-succeeded-ase",
        "pie_split": "positive",
        "rating": "reported",
@@ -1419,7 +1232,7 @@
        "date": "4 Nov 2026",
        "display": "18.4%",
        "kind": "bar",
-       "label": "secure \u2014 same model, same tasks",
+       "label": "secure — same model, same tasks",
        "link": "#556-passed-every-test-while-a-working-exploit-succeeded-ase",
        "pie_split": "positive",
        "rating": "reported",
@@ -1436,7 +1249,7 @@
        "date": "24 Oct 2026",
        "display": "78.1%",
        "kind": "bar",
-       "label": "of vuln-introducing changes caught \u2014 best frontier model, agentic pre-merge review",
+       "label": "of vuln-introducing changes caught — best frontier model, agentic pre-merge review",
        "link": "#best-agentic-reviewers-catch-3-in-4-vuln-introducing",
        "pie_split": "positive",
        "rating": "reported",
@@ -1452,7 +1265,7 @@
        "date": "24 Oct 2026",
        "display": "32.5%",
        "kind": "bar",
-       "label": "of vuln-introducing changes caught \u2014 weakest frontier model, same benchmark",
+       "label": "of vuln-introducing changes caught — weakest frontier model, same benchmark",
        "link": "#best-agentic-reviewers-catch-3-in-4-vuln-introducing",
        "pie_split": "positive",
        "rating": "reported",
@@ -1463,36 +1276,6 @@
        "tile": "pie",
        "tone": "gap",
        "value": 32.5
-      },
-      {
-       "bullet": 2,
-       "bullet_token": "91%",
-       "date": "9 Dec 2026",
-       "display": "91%",
-       "kind": "bar",
-       "label": "of the Roblox review agent's clean sign-offs hold up \u2014 15,000+ pull requests landed autonomously",
-       "link": "#a-production-ai-reviewer-has-landed-more-than-15000-pull",
-       "pie_split": "positive",
-       "rating": "reported",
-       "sentiment": "positive",
-       "source": "Mehta et al. (Roblox, preprint)",
-       "subject": "san",
-       "tile": "pie",
-       "value": 91.0
-      },
-      {
-       "bullet": 1,
-       "bullet_token": "15 of 55",
-       "date": "16 Dec 2026",
-       "display": "15 of 55",
-       "kind": "stat",
-       "label": "agent fix claims held up in merged code \u2014 none of the 22 'fixed' replies cited a test",
-       "link": "#only-15-of-55-agent-fix-claims-held-up-in-merged-code-and",
-       "rating": "reported",
-       "sentiment": "negative",
-       "source": "Selvanayagam & Lam (preprint)",
-       "subject": "san",
-       "tile": "big-number"
       }
      ],
      "kind": "bars"
@@ -1502,7 +1285,7 @@
       {
        "bullet": 3,
        "date": "2 Nov 2026",
-       "display": "45\u201370%",
+       "display": "45–70%",
        "kind": "stat",
        "label": "of working agent solutions reintroduce the original vulnerability",
        "link": "#4570-of-working-agent-solutions-bring-the-original",
@@ -1526,7 +1309,7 @@
        "bullet": 5,
        "bullet_token": "0.35 to 0.71",
        "date": "2 Nov 2026",
-       "display": "0.35 \u2192 0.71",
+       "display": "0.35 → 0.71",
        "kind": "stat",
        "label": "secure output, Claude Opus 5.5, with one line of security instruction in the ticket",
        "link": "#4570-of-working-agent-solutions-bring-the-original",
@@ -1556,7 +1339,7 @@
        "date": "Oct 2026",
        "display": "25.1%",
        "kind": "stat",
-       "label": "functional-and-secure \u2014 best model on 450 tasks across 7 languages",
+       "label": "functional-and-secure — best model on 450 tasks across 7 languages",
        "link": "#best-agent-writes-working-and-secure-code-on-only-251-of",
        "pie_split": "positive",
        "rating": "reported",
@@ -1566,13 +1349,43 @@
        "subject": "san",
        "tile": "pie",
        "value": 25.1
+      },
+      {
+       "bullet": 1,
+       "chart": {
+        "a": {
+         "display": "up to 2.74×",
+         "label": "AI code",
+         "tone": "gap",
+         "value": 2.74
+        },
+        "b": {
+         "display": "1×",
+         "label": "Human code",
+         "tone": "navy",
+         "value": 1
+        },
+        "kind": "compare"
+       },
+       "date": "Dec 2025",
+       "display": "up to 2.74×",
+       "kind": "stat",
+       "label": "vulnerability rate, AI vs human",
+       "link": "#ai-code-carries-up-to-274-the-vulnerabilities-of-human-code",
+       "note": "Maximum across categories (worst: XSS); 1.7× more major issues.",
+       "rating": "claimed",
+       "sentiment": "negative",
+       "source": "CodeRabbit",
+       "source_note": "own analysis of 470 PRs",
+       "subject": "san",
+       "tile": "ratio"
       }
      ],
      "kind": "stats"
     }
    ],
    "id": "right-vs-wrong",
-   "lede": "How often agents get it right \u2014 and how often they get it wrong while reporting success.",
+   "lede": "How often agents get it right — and how often they get it wrong while reporting success.",
    "slice": "san",
    "title": "Correct and secure at generation"
   }
@@ -1588,12 +1401,66 @@
   },
   {
    "id": "cert",
-   "title": "Codebase Assurance dashboard"
+   "title": "Codebase Certification dashboard"
   },
   {
    "id": "san",
-   "title": "Incoming Code Assurance dashboard"
+   "title": "Code Sanitizing Pre-commit dashboard"
   }
  ],
- "tint_note": "Tile background tint is the finding's sentiment for a firm building critical systems in finance: blue is favourable, rust adverse, grey neutral."
+ "tint_note": "Tile background tint is the finding's sentiment for a firm building critical systems in finance: blue is favourable, rust adverse, grey neutral.",
+ "divergences": [
+  {
+   "figure": "D04",
+   "link": "#mean-vulnerabilities-per-codebase-581-up-107-year-on-year",
+   "display": "67%",
+   "article_section": "§3.1",
+   "reason": "Figure content is adoption (PNL) while its evidencing article measures the codebase (Certification §3.1); signposted 'in §3.1' on the tile."
+  },
+  {
+   "figure": "D08",
+   "link": "#nearly-half-of-finance-functions-run-agentic-ai-fewer-than",
+   "display": "47%",
+   "article_section": "§2.5",
+   "reason": "Figure content is adoption (PNL) while its evidencing article is a governance-gap finding (CIC §2.5); signposted 'in §2.5' on the tile."
+  },
+  {
+   "figure": "D09",
+   "link": "#59-of-financial-institutions-run-multi-agent-ai-only-10-can",
+   "display": "59%",
+   "article_section": "§2.5",
+   "reason": "Figure content is adoption (PNL) while its evidencing article is a governance-gap finding (CIC §2.5); signposted 'in §2.5' on the tile."
+  },
+  {
+   "figure": "D49",
+   "link": "#a-post-hoc-review-lifts-working-and-secure-to-4756-at-25",
+   "display": "~2.5×",
+   "article_section": "§4.5",
+   "reason": "Figure content is a cost multiplier (PNL) while its evidencing article is a Pre-commit benchmark (§4.5); signposted 'in §4.5' on the tile. Its strip twin S7 carries the same figure."
+  },
+  {
+   "figure": "D50",
+   "link": "#one-agent-pipeline-produced-948-working-linux-kernel-root",
+   "display": "948",
+   "article_section": "§3.1",
+   "reason": "Figure content is agent offensive output (CIC) while its evidencing article is a Certification §3.1 finding; signposted 'in §3.1' on the tile. Moved from the Certification panel to cic-evaluation 2026-11-28 (dashboard congruence audit); label corrected from exploits to flaws (1,169 exploits → 948 distinct flaws)."
+  },
+  {
+   "figure": "D51",
+   "link": "#a-vendor-projects-15b-in-2026-savings-from-a-bank-wide",
+   "display": "~$1.5B",
+   "article_section": "§2.9",
+   "reason": "Figure content is cost/benefit (PNL) while its evidencing article is a hype-vs-verified finding (CIC §2.9); signposted 'in §2.9' on the tile. Claimed-vs-measured pair: the vendor's unaudited ~$1.5B projection beside the bank-disclosed −30% technology vendor spending; added 2026-11-28 on Yorgo's approval."
+  }
+ ],
+ "panel_homes": {
+  "cert": [
+   "§3.1",
+   "§3.5"
+  ],
+  "right-vs-wrong": [
+   "§4.5",
+   "§4.1"
+  ]
+ }
 }
