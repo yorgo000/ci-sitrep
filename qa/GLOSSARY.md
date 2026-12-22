@@ -135,7 +135,6 @@ documented a China-nexus campaign using it to breach 10 of 19 targeted
 organisations in August–September 2026; the same tooling's signature showed
 up in the Microsoft agent-framework PyPI compromise.
 
-
 **canary token** — A fake secret (a URL, an AWS key, a login) that exists in
 only one place — inside a prompt, a file, or a system. If anyone ever uses
 it, that place has been exposed. Dragos seeded ~2M canary-laced prompts in
@@ -211,14 +210,15 @@ victims' machines and tasked it as the infostealer. See §2.5.
 Its 2026 position: firms that deploy AI agents are liable for what the agents
 do, with fines up to 10% of worldwide turnover.
 
-**Codebase Assurance** — The third section of CI SITREP: what is already running — the code already written, shipped, or deployed, measured, verified, audit-ready, and fixed where it fails. Renamed from Codebase Certification on 18 Dec 2026. See §3.
-
-**Codebase Certification** — Former name (until 18 Dec 2026) of **Codebase Assurance**; see that entry.
-
 **Common Supervisory Action** — A coordinated examination run by ESMA with
 EU national regulators at the same time, under one framework, to test how
 firms meet existing rules. ESMA's 2027 action examines AI in investment
 services under MiFID II.
+
+**compute multiplier** — An algorithmic improvement that lets a lab train
+or run a more capable model with the same computing power; matching a
+model's ability with half the compute works like doubling the chips. See
+§2.4.
 
 **consultation paper (CP)** — A regulator's draft proposal published for public
 comment before it becomes final. FCA CP26/38 is the FCA's consultation paper on
@@ -467,8 +467,6 @@ software.
 a user reach another user's data just by changing an ID in a request (e.g.
 changing "order 123" to "order 124").
 
-**Incoming Code Assurance** — The fourth section of CI SITREP: what AI writes next — AI-generated code checked and cleaned before it can enter production. Renamed from Code Sanitizing Pre-commit (tab: Pre-commit) on 18 Dec 2026. See §4.
-
 **inference** — Running a trained AI model to produce an output — as opposed to
 training it. The "inference layer" is where a model answers in real time;
 OpenAI's Control Room kill switch works there.
@@ -529,8 +527,8 @@ changed most of a security validator's verdicts.
 
 **Landscape** — The report surface of CI SITREP:
 the full knowledge base of findings, split across the four domains —
-PNL, CIC (Agentic Staff), Codebase Assurance, Incoming Code
-Assurance. The numbers-at-a-glance surface is SITREP; the changes
+PNL, CIC (Agentic Staff), Codebase Certification, Code Sanitizing
+Pre-commit. The numbers-at-a-glance surface is SITREP; the changes
 surface is DIFF.
 
 **LeaderboardCoup** — The December 2026 campaign that flooded the
@@ -754,8 +752,6 @@ public relations.)
 regulator for banks and insurers. Co-issues UK cyber-resilience expectations
 with the Bank and the FCA.
 
-
-**Pre-commit** — Former name (until 18 Dec 2026) of **Incoming Code Assurance**; see that entry. The developer term itself means the point before a change is committed to the codebase.
 
 **pre-tool gate** — A check that runs before an agent's tool call executes and decides whether it may run. The gate is the control the report's governance pattern puts outside the model — but a Dec 2026 study found gates that crash, time out or return no verdict fail open in every harness tested, so the gate's failure behaviour is part of the control.
 **Product Liability Directive (PLD)** — Directive (EU) 2024/2853, the EU's
