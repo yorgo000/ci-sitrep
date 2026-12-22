@@ -259,6 +259,11 @@ behind them. See §1.3.
 application: probing it from the outside, the way an attacker would.
 Complements SAST, which reads the code.
 
+**Daybreak** — OpenAI's vetted-access programme for cybersecurity work:
+Blue gives approved testers general-purpose models with fewer refusals,
+Red gives approved organisations specialised cyber models, some with
+separate approval on top. See §3.4.
+
 **DBHub** — Bytebase's MCP database server: it lets an AI agent query
 databases through tools such as read-only `execute_sql`. Its read-only mode
 was bypassed twice in late 2026 by SQL parser mismatches — the checker and
@@ -527,6 +532,11 @@ the full knowledge base of findings, split across the four domains —
 PNL, CIC (Agentic Staff), Codebase Assurance, Incoming Code
 Assurance. The numbers-at-a-glance surface is SITREP; the changes
 surface is DIFF.
+
+**LeaderboardCoup** — The December 2026 campaign that flooded the
+skills.sh agent-skill directory with about 9,100 malicious skills,
+gamed its leaderboards with artificial-looking install counts, and
+dropped a Windows infostealer on install. See §3.3.
 
 **LiteLLM** — An open-source proxy/gateway that sits in front of model
 providers and MCP servers, holding provider keys and issuing per-team
@@ -860,6 +870,11 @@ legal or compliance team that an LLM judge checks each proposed agent tool
 call against — together with the user's original intent — before the call
 runs. Google's implementation (Preview, Nov 2026) enforces it at the Agent
 Gateway; the judge is probabilistic, so verdicts may vary.
+
+**Senior SWE-bench** — A benchmark of 100 senior-level coding tasks
+with underspecified instructions, graded by a verification agent that
+writes tests for each solution plus a taste judge for code quality;
+correctness and quality rankings often diverge. See §2.7.
 
 **session-start hook** — A command a coding agent runs automatically when a
 session starts in a repository — configured in a file such as
