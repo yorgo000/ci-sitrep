@@ -198,7 +198,13 @@ obvious). Marking stores the same `article:`/`tile:` seen keys as a
 "Got it" press for every unread article the tab links to; a later
 change re-lights dots as usual. Every claim in it is
 grounded in the report's own findings and traceable via an internal
-link to the section that evidences it. Revise it whenever a material
+link to the section that evidences it. **Drill-down (Yorgo,
+2026-12-21): every bottom-line claim row — bullet or dash item —
+carries an "Evidence →" link to its evidencing article (section link
+only where no single article evidences the claim), recorded in
+`bottom-line-evidence.json` (phrase → article anchor). The watch
+adds/updates the mapping in the same run it appends or revises a
+claim; a bottom-line claim without an evidence link is a defect. Revise it whenever a material
 shift lands that changes the macro picture; never let it go stale or
 contradict the sections below it. No generic marketing claims — every
 sentence must be defensible from the report. A fixed fifth paragraph
