@@ -12,7 +12,7 @@ Created Intelligence in code and finance — as of today. A living knowledge bas
 Four sections:
 1. PNL: money, adoption, liability.
 2. CIC (Agentic Staff): the agent workforce.
-3. Codebase Assurance: attesting what is already there.
-4. Incoming Code Assurance: stopping bad code getting in.
+3. Codebase Certification: attesting what is already there.
+4. Code Sanitizing Pre-commit: stopping bad code getting in.
 
 Editorial bar: an entry is added or changed only if it could change how a firm building critical systems in finance should act.
