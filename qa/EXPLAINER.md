@@ -64,7 +64,7 @@ Everything in this report sits in a three-dimensional grid — a pyramid. The na
 
 **Levels** (zoom levels) — how distilled the information is, from the base up: **Evidence** (the sourced findings in the database) → **Analysis** (our composed, distilled articles) → **Dashboards** (the figures, as tiles) → **Situation at hand** (the comprehensive situational picture in figures: the strip, the countdowns, the ledger) → **The bottom line** (the most distilled takeaway: the prose abstract — you can't get any more distilled than the bottom line) → **The heatmap** (the future top-level view).
 
-**Domains** — what you are looking at, at the various zoom levels: the areas of concern, expertise, and influence regarding the surge itself. For the CI surge: **PNL** (Profit and Loss), **CIC** (Agentic Staff), **Codebase Assurance** (what is already running, measured and verified), and **Incoming Code Assurance** (what AI writes next, checked and cleaned before it can enter production).
+**Domains** — what you are looking at, at the various zoom levels: the areas of concern, expertise, and influence regarding the surge itself. For the CI surge: **PNL** (Profit and Loss), **CIC** (Agentic Staff), **Codebase** (Certification), and **Pre-commit** (Code Sanitizing).
 
 **Verticals** — the "business end" of your life: what you studied, what you pursued in your career, what you are impacting. Finance is the current vertical; Health, Defense, and Public Sector are future verticals.
 
