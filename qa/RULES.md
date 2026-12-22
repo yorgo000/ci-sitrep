@@ -200,7 +200,7 @@ change re-lights dots as usual. Every claim in it is
 grounded in the report's own findings and traceable via an internal
 link to the section that evidences it. **Drill-down (Yorgo,
 2026-12-21): every bottom-line claim row — bullet or dash item —
-carries an "Evidence →" link to its evidencing article (section link
+carries a "More →" link (labelled "More", not "Evidence" — Yorgo, 2026-12-21) to its evidencing article (section link
 only where no single article evidences the claim), recorded in
 `bottom-line-evidence.json` (phrase → article anchor). The watch
 adds/updates the mapping in the same run it appends or revises a
