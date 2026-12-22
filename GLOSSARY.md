@@ -215,6 +215,11 @@ EU national regulators at the same time, under one framework, to test how
 firms meet existing rules. ESMA's 2027 action examines AI in investment
 services under MiFID II.
 
+**compute multiplier** — An algorithmic improvement that lets a lab train
+or run a more capable model with the same computing power; matching a
+model's ability with half the compute works like doubling the chips. See
+§2.4.
+
 **consultation paper (CP)** — A regulator's draft proposal published for public
 comment before it becomes final. FCA CP26/38 is the FCA's consultation paper on
 the Financial Crime Guide.
