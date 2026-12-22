@@ -517,7 +517,7 @@
     }
    ],
    "rule": "β moves only on Corroborated or better; all four December inputs are Reported and pull both ways (cost up, verification working at scale).",
-   "status": "pending",
+   "status": "applied",
    "flagged_on": "2026-12-21"
   },
   {
@@ -536,7 +536,7 @@
     }
    ],
    "rule": "γ moves on recomputed HHI from market shares; a single provider's token share is concentration evidence, not an HHI input.",
-   "status": "pending",
+   "status": "applied",
    "flagged_on": "2026-12-21"
   },
   {
@@ -567,7 +567,7 @@
     }
    ],
    "rule": "δ never moves daily or weekly; unmeasured until a repeat survey (ACA/NSCP 2027, BCG 2027). Candidates accumulate for the monthly review.",
-   "status": "pending",
+   "status": "applied",
    "flagged_on": "2026-12-21"
   },
   {
@@ -586,7 +586,7 @@
     }
    ],
    "rule": "α moves only on Corroborated or better compute/distribution evidence; production-agent scale is usage evidence, not rail readiness.",
-   "status": "pending",
+   "status": "applied",
    "flagged_on": "2026-12-21"
   },
   {
@@ -611,7 +611,7 @@
     }
    ],
    "rule": "Cell leaves no-data only on a credible measured net ROI figure; December evidence confirms none exists yet.",
-   "status": "pending",
+   "status": "applied",
    "flagged_on": "2026-12-21"
   },
   {
@@ -636,7 +636,7 @@
     }
    ],
    "rule": "Cell moves one step only on Corroborated or better; both inputs Reported, one self-reported outside finance.",
-   "status": "pending",
+   "status": "applied",
    "flagged_on": "2026-12-21"
   },
   {
@@ -667,7 +667,7 @@
     }
    ],
    "rule": "Ungoverned-autonomy cell; December evidence reinforces CRIMSON, nothing corroborated pulls it up.",
-   "status": "pending",
+   "status": "applied",
    "flagged_on": "2026-12-21"
   },
   {
@@ -692,9 +692,214 @@
     }
    ],
    "rule": "Workflow P&L expansion cell; cost-side evidence reinforces CRIMSON.",
-   "status": "pending",
+   "status": "applied",
    "flagged_on": "2026-12-21"
   }
  ],
- "changelog": []
+ "changelog": [
+  {
+   "date": "2026-12-21",
+   "proposal": "P-2026-12-21-01",
+   "target": "gauge:beta",
+   "verdict": "apply",
+   "current": "71.4% share (β ≈ 2.5×)",
+   "proposed": "71.4% share (β ≈ 2.5×) — hold",
+   "evidence": [
+    {
+     "article": "the-harness-around-a-coding-model-can-multiply-its-bill-up",
+     "value": "harness multiplies bill up to 5.1×, median 1.33×",
+     "confidence": "reported",
+     "source_date": "2026-12-03"
+    },
+    {
+     "article": "independent-maintainers-succeeded-on-only-503747-of-future",
+     "value": "maintainer success 50.3–74.7% vs 93.3% clean",
+     "confidence": "reported",
+     "source_date": "2026-12-13"
+    },
+    {
+     "article": "only-15-of-55-agent-fix-claims-held-up-in-merged-code-and",
+     "value": "15 of 55 fix claims held up",
+     "confidence": "reported",
+     "source_date": "2026-12-16"
+    },
+    {
+     "article": "a-production-ai-reviewer-has-landed-more-than-15000-pull",
+     "value": "91% clean sign-offs hold, 15,000+ PRs landed",
+     "confidence": "reported",
+     "source_date": "2026-12-09"
+    }
+   ],
+   "rule": "β moves only on Corroborated or better; all four December inputs are Reported and pull both ways (cost up, verification working at scale).",
+   "exceptional": false
+  },
+  {
+   "date": "2026-12-21",
+   "proposal": "P-2026-12-21-02",
+   "target": "gauge:gamma",
+   "verdict": "apply",
+   "current": "58%",
+   "proposed": "58% — hold",
+   "evidence": [
+    {
+     "article": "agents-now-produce-62-of-finance-and-insurance-output",
+     "value": "62% of finance/insurance output tokens at one provider's enterprise customers",
+     "confidence": "reported",
+     "source_date": "2026-12-15"
+    }
+   ],
+   "rule": "γ moves on recomputed HHI from market shares; a single provider's token share is concentration evidence, not an HHI input.",
+   "exceptional": false
+  },
+  {
+   "date": "2026-12-21",
+   "proposal": "P-2026-12-21-03",
+   "target": "gauge:delta",
+   "verdict": "apply",
+   "current": "4.5 years (unmeasured)",
+   "proposed": "4.5 years (unmeasured) — hold by rule",
+   "evidence": [
+    {
+     "article": "99-of-surveyed-hedge-funds-use-generative-ai-up-from-26-in",
+     "value": "99% hedge funds use generative AI, 20% for investment ideas",
+     "confidence": "reported",
+     "source_date": "2026-12-14"
+    },
+    {
+     "article": "43-of-organisations-leave-governance-and-compliance-costs",
+     "value": "41% formal governance framework",
+     "confidence": "reported",
+     "source_date": "2026-12-14"
+    },
+    {
+     "article": "60-of-large-us-companies-using-agents-say-they-could-stop-a",
+     "value": "60% could stop a misbehaving agent, 45% tested",
+     "confidence": "reported",
+     "source_date": "2026-12-14"
+    }
+   ],
+   "rule": "δ never moves daily or weekly; unmeasured until a repeat survey (ACA/NSCP 2027, BCG 2027). Candidates accumulate for the monthly review.",
+   "exceptional": false
+  },
+  {
+   "date": "2026-12-21",
+   "proposal": "P-2026-12-21-04",
+   "target": "gauge:alpha",
+   "verdict": "apply",
+   "current": "20% ready",
+   "proposed": "20% ready — hold",
+   "evidence": [
+    {
+     "article": "a-production-finance-agent-investigated-18000-record-breaks",
+     "value": "production finance agent, 18,000 record breaks in first month",
+     "confidence": "reported",
+     "source_date": "2026-12-18"
+    }
+   ],
+   "rule": "α moves only on Corroborated or better compute/distribution evidence; production-agent scale is usage evidence, not rail readiness.",
+   "exceptional": false
+  },
+  {
+   "date": "2026-12-21",
+   "proposal": "P-2026-12-21-05",
+   "target": "heatmap:L4_G5",
+   "verdict": "apply",
+   "current": "CRIMSON, no data",
+   "proposed": "CRIMSON, no data — confirm",
+   "evidence": [
+    {
+     "article": "more-than-30-of-ai-spending-is-unaligned-with-any-project",
+     "value": ">30% spending unaligned; only 54% can calculate ROI",
+     "confidence": "reported",
+     "source_date": "2026-12-17"
+    },
+    {
+     "article": "43-of-organisations-leave-governance-and-compliance-costs",
+     "value": "43% omit governance costs from AI value",
+     "confidence": "reported",
+     "source_date": "2026-12-14"
+    }
+   ],
+   "rule": "Cell leaves no-data only on a credible measured net ROI figure; December evidence confirms none exists yet.",
+   "exceptional": false
+  },
+  {
+   "date": "2026-12-21",
+   "proposal": "P-2026-12-21-06",
+   "target": "heatmap:L5_G3",
+   "verdict": "apply",
+   "current": "AMBER",
+   "proposed": "AMBER — hold, evidence toward EMERALD accumulating",
+   "evidence": [
+    {
+     "article": "a-production-ai-reviewer-has-landed-more-than-15000-pull",
+     "value": "91% clean sign-offs hold at production scale",
+     "confidence": "reported",
+     "source_date": "2026-12-09"
+    },
+    {
+     "article": "the-best-agent-finished-97-of-100-skill-tasks-but-stayed",
+     "value": "97/100 tasks, inside limits on 65",
+     "confidence": "reported",
+     "source_date": "2026-12-18"
+    }
+   ],
+   "rule": "Cell moves one step only on Corroborated or better; both inputs Reported, one self-reported outside finance.",
+   "exceptional": false
+  },
+  {
+   "date": "2026-12-21",
+   "proposal": "P-2026-12-21-07",
+   "target": "heatmap:L4_G3",
+   "verdict": "apply",
+   "current": "CRIMSON",
+   "proposed": "CRIMSON — confirm",
+   "evidence": [
+    {
+     "article": "60-of-large-us-companies-using-agents-say-they-could-stop-a",
+     "value": "45% have tested stopping a misbehaving agent",
+     "confidence": "reported",
+     "source_date": "2026-12-14"
+    },
+    {
+     "article": "64-of-us-security-leaders-confirm-an-ai-related-incident",
+     "value": "20% unreviewed to main branch; 64% AI incident",
+     "confidence": "reported",
+     "source_date": "2026-12-09"
+    },
+    {
+     "article": "278-of-8761-audited-mcp-servers-answered-on-an-alternate",
+     "value": "278 of 8,761 MCP servers answer unauthenticated",
+     "confidence": "reported",
+     "source_date": "2026-12-20"
+    }
+   ],
+   "rule": "Ungoverned-autonomy cell; December evidence reinforces CRIMSON, nothing corroborated pulls it up.",
+   "exceptional": false
+  },
+  {
+   "date": "2026-12-21",
+   "proposal": "P-2026-12-21-08",
+   "target": "heatmap:L6_G5",
+   "verdict": "apply",
+   "current": "CRIMSON",
+   "proposed": "CRIMSON — confirm",
+   "evidence": [
+    {
+     "article": "more-than-30-of-ai-spending-is-unaligned-with-any-project",
+     "value": ">30% of AI spending unaligned",
+     "confidence": "reported",
+     "source_date": "2026-12-17"
+    },
+    {
+     "article": "us-cyber-insurance-claims-hit-a-record-marsh-took-141-in-a",
+     "value": "141 cyber-insurance claims in a week",
+     "confidence": "reported",
+     "source_date": "2026-12-18"
+    }
+   ],
+   "rule": "Workflow P&L expansion cell; cost-side evidence reinforces CRIMSON.",
+   "exceptional": false
+  }
+ ]
 }
