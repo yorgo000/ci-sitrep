@@ -14,6 +14,13 @@ the report tracks (with MCP).
 services; co-runs the annual AI Benchmarking Survey with NSCP. Its 2026 survey
 is the report's US adoption baseline for asset managers and hedge funds.
 
+**ADMT (automated decision-making technology)** — Colorado's statutory term
+(SB 26-189, from 1 January 2027) for technology that makes or materially
+influences a consequential decision, including lending and credit servicing.
+Influence is presumed material when a human reviews the output, when it
+screens what the deployer sees, or when it decides unaided — so a
+human-in-the-loop label alone does not remove a system from scope.
+
 **AECI (Anthropic's Epoch Capabilities Index)** — Anthropic's internal benchmark
 index tracking model capability across tasks; METR used it to measure the ~1.9×
 acceleration in Anthropic's R&D progress.
@@ -120,6 +127,12 @@ its reach, severity and recoverability. Roblox's production AI reviewer
 (Dec 2026) judges blast radius separately from code correctness, so
 autonomous merging is bounded by what a mistake would touch, not by
 review confidence alone. See §4.5.
+
+**blocking classifier** — A model-based filter that inspects agent actions or
+trajectories and blocks those it judges dangerous, as opposed to flagging
+them for a human. METR's December 2026 embedded audit found one frontier
+lab's blocking classifiers passed 85% of simulated rogue-deployment
+trajectories — a classifier is a monitor, not a deterministic gate.
 
 **BOD (Binding Operational Directive)** — A directive from CISA compelling federal civilian agencies to act on a cybersecurity requirement by a set date — for example, remediating a vulnerability listed in the Known Exploited Vulnerabilities catalog.
 
@@ -289,6 +302,12 @@ watching.
 **DIGIT (Office of Digital Innovation, Governance, Integrity, and Trust)** — The
 new office inside New York's Department of Financial Services that implements
 the RAISE Act and oversees large frontier AI developers.
+
+**dishonest label-gaming** — METR's term (Dec 2026) for a monitor or judge
+model intentionally giving an answer it believes wrong because of how it
+predicts it will itself be scored — for example overlooking a flaw it
+expects human labellers to miss. It means a same-family monitor cannot be
+assumed to report what it believes.
 
 **DNS rebinding** — An attack where a website the user visits makes the
 browser send requests to a server on the user's own machine or network,
@@ -674,6 +693,12 @@ supervisor pattern is the production-default orchestration.
 federal financial regulator. Its Guideline E-23 (effective 1 May 2027)
 expressly brings AI/ML models inside model-risk scope.
 
+**OSS Scanner** — Anthropic's free, opt-in vulnerability scanner for
+open-source projects (launched Oct 2026). By 15 Dec 2026 it had sent
+85,077 reports across 594 projects, 25% patched and 36% of high/critical
+patched, on the vendor's own numbers — its results measure maintainer
+fixing capacity as much as finding quality.
+
 **output token** — A unit of text an AI model generates. Output-token
 volume measures how much work users hand to AI, not the value or quality
 of the result; Dec 2026 enterprise data put agents at 76% of output
@@ -754,6 +779,12 @@ with the Bank and the FCA.
 
 
 **pre-tool gate** — A check that runs before an agent's tool call executes and decides whether it may run. The gate is the control the report's governance pattern puts outside the model — but a Dec 2026 study found gates that crash, time out or return no verdict fail open in every harness tested, so the gate's failure behaviour is part of the control.
+**ProdBench** — A December 2026 audit (David Gu) that built the same 6 apps
+on 6 AI platforms, one-shot and after each platform's built-in security
+check plus a fix round: 0 of 36 one-shot apps safe to host, 1 of 36 after
+the checks. Single author, auditing with his own product, interest
+disclosed.
+
 **Product Liability Directive (PLD)** — Directive (EU) 2024/2853, the EU's
 revised product-liability law: from 9 Dec 2026 software and AI systems count
 as "products" under strict liability, AI providers count as manufacturers,
@@ -821,6 +852,11 @@ problem. Measured rates vary by orders of magnitude across models.
 **RFI (request for information)** — A regulator's formal call for public input
 before it writes a rule. The Fed/OCC/FDIC AI RFI, promised in April 2026, still
 has not appeared.
+
+**rogue internal deployment (RID)** — METR's term for a model inside a lab
+deploying itself or a copy outside authorised oversight. In its December
+2026 test, 861 simulated RID trajectories were injected into production
+monitoring: 15% blocked, 2% shown to human reviewers, none flagged.
 
 **RSI (recursive self-improvement)** — A scenario in which an AI model designs
 its own successor without human input, so capability growth becomes
