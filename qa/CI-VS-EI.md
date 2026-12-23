@@ -1,10 +1,10 @@
 # CI vs EI
 
-**As of Monday, November 30, 2026 · Version 1.2**
+**As of Wednesday, December 23, 2026 · Version 1.3**
 
 Every CI figure in the Landscape, set against its human equivalent — [EI, evolved intelligence](glossary.html#ei) — where one exists, and marked plainly where none does. A benchmark score on its own tells an executive nothing: 74.0 on one benchmark, 25.1% on another — good or bad? The answer only exists against the human baseline for the same task.
 
-A comparison counts only on the same task with the same metric, with the baseline population stated. A CI number from one study set against a human number from another is not a comparison. As of this edition: **3 complete pairs, 13 partial comparisons, 27 gaps**, across 43 classified items. Operations has no complete pair at all — every agent-reliability figure in the Landscape is measured against the task, never against a human doing the same task.
+A comparison counts only on the same task with the same metric, with the baseline population stated. A CI number from one study set against a human number from another is not a comparison. As of this edition: **3 complete pairs, 14 partial comparisons, 26 gaps**, across 43 classified items. Operations has no complete pair at all — every agent-reliability figure in the Landscape is measured against the task, never against a human doing the same task.
 
 The strongest pair: AI patches introduce **135** confirmed vulnerabilities against **12** for developers on the same issues (Sajadi, preprint). The largest gap: no benchmark in the Landscape measures a human reviewer against the same commits the agentic reviewers were tested on — so the 32.5–78.1% recall range has nothing to be judged against.
 
@@ -34,6 +34,7 @@ Two gaps carry a trap: SecureVibeBench and BugLedger build their tasks from case
 | Audit time | Embedded-stack audit: **90 hours** | **9 months** (same team's prior audit) — but not a controlled benchmark: different target sets, and the AI run rediscovered only 40% of the flaws the human audit had disclosed | [Forescout §3.1](index.html#ai-cut-an-embedded-stack-audit-from-nine-months-to-90-hours) · 12 Nov 2026 · ●●○○ Reported |
 | Dose-response | Organisations at 81–100% AI-generated code ship vulnerable code at **3.4×** the rate of those at 1–20% | Organisations at 1–20% AI code — different organisations, not the same task | [SusVibes §4.5](index.html#a-post-hoc-review-lifts-working-and-secure-to-4756-at-25) · 2 Nov 2026 · vendor-commissioned · ●●○○ Reported |
 | PR acceptance | Agentic pull requests merged within 30 days: **32.7%** | Human pull requests: **84.4%** — same metric, different task mix (agentic pull requests are 2.6× larger and pointed at low-priority backlog) | [Chen & Stratton / LinearB §1.2](index.html#agents-raise-code-output-by-a-third-or-more-final-software) · Nov 2026 · vendor telemetry · ●●○○ Reported |
+| Remediation accuracy | Leading remediation agents **~68%** pass@1 (CWE-bench v2); scanner-written patches addressed the issue without introducing a new one in **85%** of cases (OSS Scanner) | Maintainer-written patches **62%** clean on the same programme — but not the same task set: maintainers may take trickier bugs, complexity differs, and the figures are the vendor's | [CWE-bench v2 §3.5](index.html#remediation-agents-now-have-a-public-yardstick-cwe-bench-v2) · 3 Nov 2026 · preprint · ●●○○ Reported; [Anthropic OSS Scanner §3.4](index.html#34-audit--remediation-tools) · 22 Dec 2026 · vendor's own numbers · ●●○○ Reported |
 
 ### Gaps
 
@@ -47,7 +48,6 @@ Two gaps carry a trap: SecureVibeBench and BugLedger build their tasks from case
 | Correct-and-secure | Best model **25.1%** functional-and-secure on 450 tasks, 7 languages | *No human baseline published* | [LSCBench §4.5](index.html#best-agent-writes-working-and-secure-code-on-only-251-of) · Oct 2026 · preprint · ●●○○ Reported |
 | Vulnerability reintroduction | **45–70%** of working agent solutions reintroduce the original vulnerability | *No human baseline published* — see the selection-trap note above | [BugLedger §4.5](index.html#4570-of-working-agent-solutions-bring-the-original) · 2 Nov 2026 · ●●○○ Reported |
 | Flaw propagation | Insecure neighbouring code cuts correct-and-secure output by **35.4 points** on average in C/C++ | *No human baseline published* | [Sun et al. §3.5](index.html#agents-copy-the-flaws-already-in-a-codebase-insecure-code) · 8 Nov 2026 · preprint · ●●○○ Reported |
-| Remediation accuracy | Leading remediation agents **~68%** pass@1; the leader fails 19% of tasks on every attempt | *No human baseline published* | [CWE-bench v2 §3.5](index.html#remediation-agents-now-have-a-public-yardstick-cwe-bench-v2) · 3 Nov 2026 · ●●○○ Reported |
 | Review recall | Agentic pre-merge review recall **32.5–78.1%** across eight frontier models | *No human baseline published* — human reviewers are the incumbent control, and their miss rate on the same 265 commits is unpublished | [SecPRBench §4.5](index.html#best-agentic-reviewers-catch-3-in-4-vuln-introducing) · 24 Oct 2026 · preprint · ●●○○ Reported |
 | Vulnerabilities per codebase | **15** confirmed vulnerabilities per AI-generated codebase, 4.3 severe | *No human baseline published* | [Secure Code Warrior §3.1](index.html#15-confirmed-vulnerabilities-per-codebase-43-severe-secure) · Jul 2026 · ●●○○ Reported |
 | Flaws in AI-built apps | **2,038** critical vulnerabilities in 5,600+ publicly deployed AI-built apps | *No human baseline published* | [Escape.tech §3.1](index.html#2038-critical-vulnerabilities-in-5600-publicly-deployed-ai) · 2026 · vendor research · ●●○○ Reported |
@@ -110,3 +110,4 @@ No complete pair yet. The composite the page exists to answer — total risk-adj
 - **v1.1 — 18 Nov 2026.** Veracode error rate moved: ~45% → ~38% of AI code introduces a known flaw (security pass rate 55% → 62%, first movement in the series); still a gap — no human baseline published. Counts unchanged: 3 pairs / 12 partials / 27 gaps.
 - **v1.2 — 30 Nov 2026.** PR acceptance added as a Development partial (LinearB telemetry via §1.2): agentic pull requests merged within 30 days 32.7% against human 84.4% — same metric, different task mix. Counts: 3 pairs / 13 partials / 27 gaps, across 43 items.
 - When a figure moves, the change is logged here with the old and new values, and the pair's row is updated.
+- **v1.3 — 23 Dec 2026.** Remediation accuracy moved from gap to partial comparison: Anthropic's OSS Scanner reports scanner-written patches fixing cleanly in 85% of cases against 62% for maintainer-written patches, with the vendor's own caveat that the task sets differ in difficulty. Counts: 3 pairs / 14 partials / 26 gaps.
