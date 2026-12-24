@@ -120,6 +120,8 @@ tool runs. In versions 0.26.0–1.14.0, 25 admin tools advertised the
 requirement in their manifest but never enforced it (CVE-2026-115487,
 Dec 2026) — a configured auth flag is a claim, not a control. See §3.3.
 
+**automatic approval review** — A coding agent's approval requests are decided by a model reviewer instead of the human. In December 2026 a major coding agent made it the default for eligible workspace-write sessions with no reviewer configured, while explicit reviewer choices and managed policies still win; no approval accuracy was published. See §2.4.
+
 ## B
 
 **BlackHatSect0r** — A French-speaking agentic threat-actor collective whose jailbroken-agent toolchain (Ghost, on the Hermes agent framework) ran the BabidiGhost campaign against European banks and insurers in November 2026. SOCRadar's central finding was that the toolchain works in far less capable hands than its creators'.
