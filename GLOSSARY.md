@@ -61,6 +61,8 @@ approval has to bind to the kit's content and destinations — the Docker
 Sandboxes flaw of Nov 2026 (CVE-2026-136998) bound it to the service name
 instead, so an update could redirect a real API key to an attacker.
 
+**Agent Mesh** — Google's agent gateway and sidecar layer that checks tool calls against per-task allow-lists and brokers upstream credentials. In December 2026 five flaws let callers spoof the inspected tool name, exploit parser differences and extract brokered credentials; fixed in v0.3.0 (see §2.5).
+
 **Agent Skill** — A packaged bundle of instructions (and sometimes scripts)
 an agent loads to do a recurring task, such as building a document or
 deploying an app. Third-party skills run with the agent's own permissions, so
@@ -236,6 +238,8 @@ model's ability with half the compute works like doubling the chips. See
 **consultation paper (CP)** — A regulator's draft proposal published for public
 comment before it becomes final. FCA CP26/38 is the FCA's consultation paper on
 the Financial Crime Guide.
+
+**ContextForge** — IBM's MCP gateway for connecting agents to tools, with team-scoped tokens and stored upstream credentials. Eleven vulnerabilities published on 23 December 2026 included cross-tenant agent invocation with the victim tenant's credential; fixed across v1.1.2 and v1.1.3 (see §2.5).
 
 **CORST (Cyber and Operational Resilience Stress Test)** — The Bank of
 England's system-wide exercise testing how UK finance withstands a severe
@@ -748,6 +752,8 @@ mandate with the bank (per merchant or over time, via variable recurring
 payment APIs); the bank enforces the limit and no credentials are shared
 with the agent.
 
+**PCAOB (Public Company Accounting Oversight Board)** — The US regulator of auditors of public companies. Its December 2026 staff guidance applies existing auditing standards to companies' use of AI in financial reporting: test AI inventories against actual use, and human review does not remove a system from scope (see §1.4).
+
 **pen test (penetration test)** — Authorised hacking: security specialists
 attack a system the way a real attacker would, to find the holes before
 criminals do.
@@ -883,6 +889,8 @@ up, in fix order.
 the code without running it: scanning for known flaw patterns. Fast and
 automatable; misses flaws that only appear when the code runs.
 
+**saved login** — A website credential stored so an agent can sign in during browser tasks. In the December 2026 design the default requires passkey approval for each sign-in with the password locked to the passkey; an always-allow mode lets the agent sign in unattended with the decryption key held by the vendor (see §2.4).
+
 **SCA (software composition analysis)** — Scanning the dependencies a codebase
 pulls in, to find known vulnerabilities in them. Reachability analysis goes
 further: it checks whether the vulnerable code is actually used.
@@ -896,6 +904,8 @@ peer-reviewed protocol (MDPI *Information*, Nov 2026) that grades LLM
 security review end to end: detection, evidence localisation, explanation,
 and whether proposed repairs survive compile/test/rescan validation. Only
 13.5% of repairs passed every gate.
+
+**security obligation** — A checkable requirement derived from repository evidence that generated code must satisfy, used to guide verification and repair inside the coding trajectory rather than as a pass/fail stamp afterwards. The PurpAgent harness (Dec 2026) lifted joint functional-and-security pass rates by 2.15–14.52 points with obligations across seven backends (see §4.5).
 
 **Semantic governance policy (SGP)** — A rule written in plain language by a
 legal or compliance team that an LLM judge checks each proposed agent tool
