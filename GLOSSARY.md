@@ -14,6 +14,8 @@ the report tracks (with MCP).
 services; co-runs the annual AI Benchmarking Survey with NSCP. Its 2026 survey
 is the report's US adoption baseline for asset managers and hedge funds.
 
+**AdalFlow** — A Python framework for building language-model applications. On 24 December 2026 nine backdoored releases (1.1.5–1.1.13) were uploaded directly to PyPI with no matching source tag; importing one stole credentials and installed persistence that survives uninstall (see §3.3).
+
 **ADMT (automated decision-making technology)** — Colorado's statutory term
 (SB 26-189, from 1 January 2027) for technology that makes or materially
 influences a consequential decision, including lending and credit servicing.
@@ -113,6 +115,8 @@ use or release. Introduced, not law.
 achieves its goal against an agent — the headline metric of agent
 prompt-injection benchmarks such as FrontierBreach, where hidden
 instructions succeeded in 34.9% of realistic enterprise workflows.
+
+**attention failure** — In multi-agent evaluation, a failure where the evidence needed was available inside the workflow but was not connected in synthesis — as distinct from Knowledge, Reach or Plumbing failures. In a December 2026 production study attention failures were the majority of classified cases (see §2.7).
 
 **authRequired** — A per-tool setting in Google's MCP Toolbox for
 Databases naming the auth services a caller must present before the
@@ -226,6 +230,8 @@ victims' machines and tasked it as the infostealer. See §2.5.
 **CMA (Competition and Markets Authority)** — The UK's competition regulator.
 Its 2026 position: firms that deploy AI agents are liable for what the agents
 do, with fines up to 10% of worldwide turnover.
+
+**cold review** — Code review in a fresh read-only session given only the specification and the diff, as opposed to warm review inside the session that wrote the code. In December 2026 trials warm self-review approved 8 of 9 defective builds while a fresh two-provider cold review found 50 of 55 defects (see §4.5).
 
 **Common Supervisory Action** — A coordinated examination run by ESMA with
 EU national regulators at the same time, under one framework, to test how
@@ -787,6 +793,8 @@ with the Bank and the FCA.
 
 
 **pre-tool gate** — A check that runs before an agent's tool call executes and decides whether it may run. The gate is the control the report's governance pattern puts outside the model — but a Dec 2026 study found gates that crash, time out or return no verdict fail open in every harness tested, so the gate's failure behaviour is part of the control.
+**Production Engineering Benchmark (PEB)** — A December 2026 benchmark of 41 tasks on live, still-running systems, where the agent must ship through git and the deploy process and the verifier replays production forward before grading. The best model fully solved 31% of runs; 76% of runs called done scored below half after replay (see §2.7).
+
 **ProdBench** — A December 2026 audit (David Gu) that built the same 6 apps
 on 6 AI platforms, one-shot and after each platform's built-in security
 check plus a fix round: 0 of 36 one-shot apps safe to host, 1 of 36 after
