@@ -8,7 +8,197 @@
   "last_review_note": "Catch-up recalibration 21 December 2026 (Yorgo: overdue, run now): December prospects introduced where merited, superseded indicators deprecated, strip re-ranked best eight, expired TPRM countdown removed.",
   "next_review": "Monday 04:30 ET, then every Monday"
  },
- "prospects": [],
+ "prospects": [
+  {
+   "id": "pro-85-of-861-simulated-rogue-deployment-att",
+   "figure": "85%",
+   "label": "of simulated rogue-deployment attacks got past blocking classifiers; none shown to reviewers flagged",
+   "source": "METR embedded audit",
+   "source_date_label": "22 Dec 2026",
+   "confidence": "corroborated",
+   "panel_title": "The governance gap",
+   "article": "85-of-861-simulated-rogue-deployment-attacks-got-past-a",
+   "status": "watching",
+   "flagged_on": "2026-12-26",
+   "flagged_by": "release reconciliation",
+   "note": "Flagged at 26 Dec release reconciliation for Monday 28 Dec review; membership decided then, not at release.",
+   "source_date": "2026-12-22",
+   "challenges": {
+    "panel": "governance-gap",
+    "panel_title": "The governance gap",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-about-90-of-2026-s-ai-assisted-attacks-l",
+   "figure": "90%",
+   "label": "of 2026 AI-assisted attacks landed in the last three months",
+   "source": "Financial Times via Oninvest",
+   "source_date_label": "25 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "What AI costs — and what's at stake",
+   "article": "about-90-of-2026s-ai-assisted-attacks-landed-in-the-last",
+   "status": "watching",
+   "flagged_on": "2026-12-26",
+   "flagged_by": "release reconciliation",
+   "note": "Flagged at 26 Dec release reconciliation for Monday 28 Dec review; membership decided then, not at release.",
+   "source_date": "2026-12-25",
+   "challenges": {
+    "panel": "money",
+    "panel_title": "What AI costs — and what's at stake",
+    "tile": "54 financial organisations intruded",
+    "kind": "supersedes"
+   }
+  },
+  {
+   "id": "pro-compliance-agents-that-handle-about-83-o",
+   "figure": "83%",
+   "label": "of compliance alerts handled in production (vendor's own figures); onboarding about eight days to one",
+   "source": "Infinite via PR Newswire",
+   "source_date_label": "22 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Adoption & scale",
+   "article": "compliance-agents-that-handle-about-83-of-alerts-in",
+   "status": "watching",
+   "flagged_on": "2026-12-26",
+   "flagged_by": "release reconciliation",
+   "note": "Flagged at 26 Dec release reconciliation for Monday 28 Dec review; membership decided then, not at release.",
+   "source_date": "2026-12-22",
+   "challenges": {
+    "panel": "pnl-adoption",
+    "panel_title": "Adoption & scale",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-bank-cyber-incidents-reported-to-the-eur",
+   "figure": "90",
+   "label": "bank cyber incidents reported to the ECB in 2026, doubled; about 40% third-party",
+   "source": "European Central Bank",
+   "source_date_label": "21 Dec 2026",
+   "confidence": "corroborated",
+   "panel_title": "What AI costs — and what's at stake",
+   "article": "bank-cyber-incidents-reported-to-the-european-central-bank",
+   "status": "watching",
+   "flagged_on": "2026-12-26",
+   "flagged_by": "release reconciliation",
+   "note": "Flagged at 26 Dec release reconciliation for Monday 28 Dec review; membership decided then, not at release.",
+   "source_date": "2026-12-21",
+   "challenges": {
+    "panel": "money",
+    "panel_title": "What AI costs — and what's at stake",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-76-of-runs-agents-called-done-scored-bel",
+   "figure": "76%",
+   "label": "of agent 'done' runs scored below half once production moved on; best model 31% fully solved",
+   "source": "Production Engineering Benchmark",
+   "source_date_label": "22 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Agent reliability, measured",
+   "article": "76-of-runs-agents-called-done-scored-below-half-once",
+   "status": "watching",
+   "flagged_on": "2026-12-26",
+   "flagged_by": "release reconciliation",
+   "note": "Flagged at 26 Dec release reconciliation for Monday 28 Dec review; membership decided then, not at release.",
+   "source_date": "2026-12-22",
+   "challenges": {
+    "panel": "cic-evaluation",
+    "panel_title": "Agent reliability, measured",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-85-077-vulnerability-reports-sent-25-pat",
+   "figure": "85% vs 62%",
+   "label": "scanner patches fixed cleanly vs maintainers'; 85,077 reports, 25% patched",
+   "source": "Anthropic OSS Scanner",
+   "source_date_label": "22 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Flaws in the codebase — and the fix loop",
+   "article": "85077-vulnerability-reports-sent-25-patched-36-of-high-and",
+   "status": "watching",
+   "flagged_on": "2026-12-26",
+   "flagged_by": "release reconciliation",
+   "note": "Flagged at 26 Dec release reconciliation for Monday 28 Dec review; membership decided then, not at release.",
+   "source_date": "2026-12-22",
+   "challenges": {
+    "panel": "cert",
+    "panel_title": "Flaws in the codebase — and the fix loop",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-0-of-36-one-shot-ai-built-apps-were-safe",
+   "figure": "0 of 36",
+   "label": "one-shot AI-built apps safe to host; 1 of 36 after platform checks + fix round (single author, own product)",
+   "source": "ProdBench",
+   "source_date_label": "22 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Correct and secure at generation",
+   "article": "0-of-36-one-shot-ai-built-apps-were-safe-to-host-and-1-of",
+   "status": "watching",
+   "flagged_on": "2026-12-26",
+   "flagged_by": "release reconciliation",
+   "note": "Flagged at 26 Dec release reconciliation for Monday 28 Dec review; membership decided then, not at release.",
+   "source_date": "2026-12-22",
+   "challenges": {
+    "panel": "right-vs-wrong",
+    "panel_title": "Correct and secure at generation",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-same-session-self-review-approved-8-of-9",
+   "figure": "8 of 9",
+   "label": "defective builds approved by same-session self-review; fresh two-provider review found 50 of 55",
+   "source": "sagasa trials",
+   "source_date_label": "24 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Correct and secure at generation",
+   "article": "same-session-self-review-approved-8-of-9-defective-builds",
+   "status": "watching",
+   "flagged_on": "2026-12-26",
+   "flagged_by": "release reconciliation",
+   "note": "Flagged at 26 Dec release reconciliation for Monday 28 Dec review; membership decided then, not at release.",
+   "source_date": "2026-12-24",
+   "challenges": {
+    "panel": "right-vs-wrong",
+    "panel_title": "Correct and secure at generation",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-about-10-000-malicious-agent-skills-floo",
+   "figure": "~10,000",
+   "label": "malicious agent skills flooded skills.sh directory",
+   "source": "JFrog Security Research",
+   "source_date_label": "22 Dec 2026",
+   "confidence": "corroborated",
+   "panel_title": "Incidents & exposure",
+   "article": "about-10000-malicious-agent-skills-flooded-the-skillssh",
+   "status": "watching",
+   "flagged_on": "2026-12-26",
+   "flagged_by": "release reconciliation",
+   "note": "Flagged at 26 Dec release reconciliation for Monday 28 Dec review; membership decided then, not at release.",
+   "source_date": "2026-12-22",
+   "challenges": {
+    "panel": "cert",
+    "panel_title": "Flaws in the codebase — and the fix loop",
+    "tile": null,
+    "kind": "new"
+   }
+  }
+ ],
  "introduced": [
   {
    "id": "int-pnl-adoption-99%",
