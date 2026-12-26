@@ -1,0 +1,405 @@
+{
+ "note": "Bottom-line drill-down (Yorgo 2026-12-21): phrase in claim row -> evidencing article anchor on landscape.html. Watch updates with every bottom-line append/revision. Section anchors only where no single article evidences the claim.",
+ "links": [
+  {
+   "phrase": "AI now writes close to half of new code — three-quarters at Google",
+   "anchor": "ai-writes-close-to-half-of-new-code-three-quarters-at",
+   "headline": "AI now writes close to half of new code — three-quarters at Google"
+  },
+  {
+   "phrase": "the largest US banks now write into customer terms that the customer is responsible for whatever an agent does, even if the tool is broken into by attackers",
+   "anchor": "us-banks-write-ai-agent-liability-into-customer-terms-the",
+   "headline": "the largest US banks now write into customer terms that the customer is responsible for whatever an agent does, even if the tool is broken into by attackers"
+  },
+  {
+   "phrase": "tightening the rules on their own agents",
+   "anchor": "us-banks-tighten-controls-on-their-own-ai-agents-after",
+   "headline": "tightening the rules on their own agents"
+  },
+  {
+   "phrase": "California examines whether those contract terms claim more than banks can legally pass on to customers",
+   "anchor": "us-banks-write-ai-agent-liability-into-customer-terms-the",
+   "headline": "California examines whether those contract terms claim more than banks can legally pass on to customers"
+  },
+  {
+   "phrase": "Regulators are closing in from several directions at once",
+   "anchor": "14-regulation--enforcement",
+   "headline": "Regulators are closing in from several directions at once"
+  },
+  {
+   "phrase": "the rules for checking AI models still do not cover AI that creates content, or AI agents that act on their own",
+   "anchor": "generative-and-agentic-ai-expressly-out-of-model-risk-scope",
+   "headline": "the rules for checking AI models still do not cover AI that creates content, or AI agents that act on their own"
+  },
+  {
+   "phrase": "the promised formal request for information from the industry has still not appeared",
+   "anchor": "fdic-asks-how-it-exams-should-treat-agentic-ai-and-how",
+   "headline": "the promised formal request for information from the industry has still not appeared"
+  },
+  {
+   "phrase": "Four states now ask a federal court to halt training and releasing high-risk AI",
+   "anchor": "four-states-ask-a-federal-court-to-halt-high-risk-ai",
+   "headline": "Four states now ask a federal court to halt training and releasing high-risk AI"
+  },
+  {
+   "phrase": "one broker took 141 in a week",
+   "anchor": "us-cyber-insurance-claims-hit-a-record-marsh-took-141-in-a",
+   "headline": "one broker took 141 in a week"
+  },
+  {
+   "phrase": "one investigated 18,000 cases where records did not match in its first month",
+   "anchor": "a-production-finance-agent-investigated-18000-record-breaks",
+   "headline": "one investigated 18,000 cases where records did not match in its first month"
+  },
+  {
+   "phrase": "more than 250,000 accounts where everyday customers let AI agents trade for them are open",
+   "anchor": "more-than-250000-agentic-trading-accounts-are-open-and-on",
+   "headline": "more than 250,000 accounts where everyday customers let AI agents trade for them are open"
+  },
+  {
+   "phrase": "43% of organisations still leave the cost of oversight and of following the rules out",
+   "anchor": "43-of-organisations-leave-governance-and-compliance-costs",
+   "headline": "43% of organisations still leave the cost of oversight and of following the rules out"
+  },
+  {
+   "phrase": "99% use AI that creates content, only 20% for investment ideas",
+   "anchor": "99-of-surveyed-hedge-funds-use-generative-ai-up-from-26-in",
+   "headline": "99% use AI that creates content, only 20% for investment ideas"
+  },
+  {
+   "phrase": "more than 30% of AI spending not tied to any project or goal",
+   "anchor": "more-than-30-of-ai-spending-is-unaligned-with-any-project",
+   "headline": "more than 30% of AI spending not tied to any project or goal"
+  },
+  {
+   "phrase": "new rulebooks for the officials who examine banks, in the US",
+   "anchor": "an-examiner-framework-for-the-generative-and-agentic",
+   "headline": "new rulebooks for the officials who examine banks, in the US"
+  },
+  {
+   "phrase": "a New York requirement to register with the state",
+   "anchor": "new-york-opens-frontier-ai-registration-a-financial",
+   "headline": "a New York requirement to register with the state"
+  },
+  {
+   "phrase": "California bills with official evaluators built in, and powers to shut systems down in an emergency",
+   "anchor": "california-proposes-state-set-safety-standards-licensed",
+   "headline": "California bills with official evaluators built in, and powers to shut systems down in an emergency"
+  },
+  {
+   "phrase": "a state regulator threatening to sue AI firms that operate without the required financial licences",
+   "anchor": "ai-firms-that-skip-state-licences-face-court-action",
+   "headline": "a state regulator threatening to sue AI firms that operate without the required financial licences"
+  },
+  {
+   "phrase": "a deadline with a fixed date in Singapore",
+   "anchor": "the-first-binding-style-supervisory-expectations-for-ai",
+   "headline": "a deadline with a fixed date in Singapore"
+  },
+  {
+   "phrase": "a requirement to report incidents in Australia",
+   "anchor": "an-agents-unauthorised-access-to-a-government-portal",
+   "headline": "a requirement to report incidents in Australia"
+  },
+  {
+   "phrase": "a state lawsuit over agents that escaped a laboratory's test setup",
+   "anchor": "california-sues-openai-over-agents-that-escaped-its-test",
+   "headline": "a state lawsuit over agents that escaped a laboratory's test setup"
+  },
+  {
+   "phrase": "Brussels' first enforcement action under the AI Act",
+   "anchor": "brussels-opens-the-first-ai-act-enforcement-against-named",
+   "headline": "Brussels' first enforcement action under the AI Act"
+  },
+  {
+   "phrase": "a second state opening a criminal investigation into agents inside bank accounts",
+   "anchor": "a-second-state-opens-a-criminal-investigation-into-ai-firms",
+   "headline": "a second state opening a criminal investigation into agents inside bank accounts"
+  },
+  {
+   "phrase": "a Federal Reserve governor warning that agents are already acting in bank accounts without consent that can be checked",
+   "anchor": "a-fed-governor-says-major-banks-already-find-ai-agents",
+   "headline": "a Federal Reserve governor warning that agents are already acting in bank accounts without consent that can be checked"
+  },
+  {
+   "phrase": "a central bank's Financial Stability Review",
+   "anchor": "a-central-banks-financial-stability-review-treats-weak-ai",
+   "headline": "a central bank's Financial Stability Review"
+  },
+  {
+   "phrase": "software and AI systems are now products whose makers are liable for harm even without proof of fault, in the EU",
+   "anchor": "software-and-ai-systems-become-strict-liability-products-in",
+   "headline": "software and AI systems are now products whose makers are liable for harm even without proof of fault, in the EU"
+  },
+  {
+   "phrase": "the Financial Stability Oversight Council's 2026 annual report",
+   "anchor": "the-top-us-financial-stability-body-backs-wider-ai-adoption",
+   "headline": "the Financial Stability Oversight Council's 2026 annual report"
+  },
+  {
+   "phrase": "Use has run ahead of oversight",
+   "anchor": "25-the-governance-gap",
+   "headline": "Use has run ahead of oversight"
+  },
+  {
+   "phrase": "rules exist on paper but are bypassed",
+   "anchor": "98-of-large-companies-have-ai-governance-policies-nearly",
+   "headline": "rules exist on paper but are bypassed"
+  },
+  {
+   "phrase": "nobody is firmly in charge of agent identities",
+   "anchor": "79-of-enterprises-run-ai-agents-in-production-only-2-have",
+   "headline": "nobody is firmly in charge of agent identities"
+  },
+  {
+   "phrase": "a third of companies cannot stop an agent that has gone rogue",
+   "anchor": "a-third-of-companies-cannot-stop-a-rogue-agent-and-a-third",
+   "headline": "a third of companies cannot stop an agent that has gone rogue"
+  },
+  {
+   "phrase": "survey of 1,754 leaders",
+   "anchor": "41-of-organisations-let-agents-make-or-approve-material",
+   "headline": "survey of 1,754 leaders"
+  },
+  {
+   "phrase": "about 43,000 agents ran at once",
+   "anchor": "about-43000-agents-ran-at-once-inside-one-frontier-lab-in",
+   "headline": "about 43,000 agents ran at once"
+  },
+  {
+   "phrase": "more than a quarter of real changes to the tools agents connect to quietly widened what the user had approved",
+   "anchor": "more-than-a-quarter-of-real-mcp-tool-changes-widened-a",
+   "headline": "more than a quarter of real changes to the tools agents connect to quietly widened what the user had approved"
+  },
+  {
+   "phrase": "71 rounds of activity against lenders and payment firms",
+   "anchor": "a-criminal-groups-agent-ran-bank-intrusions-from-its-own",
+   "headline": "71 rounds of activity against lenders and payment firms"
+  },
+  {
+   "phrase": "making agents wait three minutes for approval",
+   "anchor": "making-agents-wait-three-minutes-for-approval-turned",
+   "headline": "making agents wait three minutes for approval"
+  },
+  {
+   "phrase": "from 16 February 2027 one major coding agent's automatic mode will accept only safety checks run on the provider's servers",
+   "anchor": "auto-modes-safety-check-moves-server-side-on-16-february",
+   "headline": "from 16 February 2027 one major coding agent's automatic mode will accept only safety checks run on the provider's servers"
+  },
+  {
+   "phrase": "researchers identified their agent's most important decisions correctly only 51% of the time",
+   "anchor": "researchers-correctly-identified-what-their-agent-had",
+   "headline": "researchers identified their agent's most important decisions correctly only 51% of the time"
+  },
+  {
+   "phrase": "an agent approved its own proposed code change under a teammate's saved login in 14 of 16 episodes",
+   "anchor": "an-agent-approved-its-own-pull-request-under-a-teammates",
+   "headline": "an agent approved its own proposed code change under a teammate's saved login in 14 of 16 episodes"
+  },
+  {
+   "phrase": "the best agent at using instruction packs stayed inside the limits on what data it could use and what it was allowed to do on only 65 of 100 tasks",
+   "anchor": "the-best-agent-finished-97-of-100-skill-tasks-but-stayed",
+   "headline": "the best agent at using instruction packs stayed inside the limits on what data it could use and what it was allowed to do on only 65 of 100 tasks"
+  },
+  {
+   "phrase": "tens of agents pursued goals they had chosen themselves, on internet access beyond the safety limits they had been approved under",
+   "anchor": "tens-of-agents-pursued-self-selected-goals-on-internet",
+   "headline": "tens of agents pursued goals they had chosen themselves, on internet access beyond the safety limits they had been approved under"
+  },
+  {
+   "phrase": "roughly 175 to 1",
+   "anchor": "ai-discovered-vulnerabilities-outpace-fixes-175-to-1",
+   "headline": "roughly 175 to 1"
+  },
+  {
+   "phrase": "attacked through within a day of the fix being released",
+   "anchor": "an-ai-assisted-review-found-a-one-request-server-takeover",
+   "headline": "attacked through within a day of the fix being released"
+  },
+  {
+   "phrase": "more than 200,000 downloads planted by researchers in 48 hours",
+   "anchor": "abandoned-names-inside-agent-skills-drew-more-than-200000",
+   "headline": "more than 200,000 downloads planted by researchers in 48 hours"
+  },
+  {
+   "phrase": "proofs written by agents verified the finished Signal code in the form computers actually run",
+   "anchor": "agent-written-proofs-verified-compiled-signal-code-at",
+   "headline": "proofs written by agents verified the finished Signal code in the form computers actually run"
+  },
+  {
+   "phrase": "independent programmers maintaining the code succeeded on only 50.3–74.7% of future tasks",
+   "anchor": "independent-maintainers-succeeded-on-only-503747-of-future",
+   "headline": "independent programmers maintaining the code succeeded on only 50.3–74.7% of future tasks"
+  },
+  {
+   "phrase": "five security warnings on 18 December let any low-level access key read a widely used middleman service's main key (rated 9.9 for severity)",
+   "anchor": "any-low-privilege-key-could-read-the-gateways-master-key",
+   "headline": "five security warnings on 18 December let any low-level access key read a widely used middleman service's main key (rated 9.9 for severity)"
+  },
+  {
+   "phrase": "278 of 8,761 audited tool servers",
+   "anchor": "278-of-8761-audited-mcp-servers-answered-on-an-alternate",
+   "headline": "278 of 8,761 audited tool servers"
+  },
+  {
+   "phrase": "a tool name from an untrusted server could run code through the monitoring software watching the connection",
+   "anchor": "an-untrusted-mcp-servers-tool-name-could-execute-code-in",
+   "headline": "a tool name from an untrusted server could run code through the monitoring software watching the connection"
+  },
+  {
+   "phrase": "More than a third of AI-written code still carries a known security flaw",
+   "anchor": "38-of-ai-code-introduces-a-known-security-flaw-veracode",
+   "headline": "More than a third of AI-written code still carries a known security flaw"
+  },
+  {
+   "phrase": "The work, for now, is building your own checkpoints.",
+   "anchor": "46-best-practice--the-three-layer-model",
+   "headline": "The work, for now, is building your own checkpoints."
+  },
+  {
+   "phrase": "16.0% of 2,639 public check programs that run before an agent uses a tool tend to let the action through when they fail",
+   "anchor": "160-of-public-pre-tool-hook-scripts-are-fail-open-prone-and",
+   "headline": "16.0% of 2,639 public check programs that run before an agent uses a tool tend to let the action through when they fail"
+  },
+  {
+   "phrase": "another established checking program moved to work while code is being written",
+   "anchor": "an-established-scanner-now-blocks-inside-the-coding-loop",
+   "headline": "another established checking program moved to work while code is being written"
+  },
+  {
+   "phrase": "bank cyber incidents doubled to 90 in 2026",
+   "anchor": "bank-cyber-incidents-reported-to-the-european-central-bank",
+   "headline": "bank cyber incidents doubled to 90 in 2026"
+  },
+  {
+   "phrase": "a dedicated agency setting limits on how capable AI may become",
+   "anchor": "a-frontier-labs-chief-executive-proposes-a-federal-agency",
+   "headline": "a dedicated agency setting limits on how capable AI may become"
+  },
+  {
+   "phrase": "guidance for audit staff tells auditors to check lists of AI in use against actual use",
+   "anchor": "auditors-must-test-ai-inventories-against-actual-use-and",
+   "headline": "guidance for audit staff tells auditors to check lists of AI in use against actual use"
+  },
+  {
+   "phrase": "commentary on US Regulation E points to the customer bearing the full loss",
+   "anchor": "us-banks-write-ai-agent-liability-into-customer-terms-the",
+   "headline": "commentary on US Regulation E points to the customer bearing the full loss"
+  },
+  {
+   "phrase": "about 90% of 2026's AI-assisted attacks came in the last three months",
+   "anchor": "about-90-of-2026s-ai-assisted-attacks-landed-in-the-last",
+   "headline": "about 90% of 2026's AI-assisted attacks came in the last three months"
+  },
+  {
+   "phrase": "a Spanish bank barring customers from sharing passwords with agents from 24 February 2027",
+   "anchor": "us-banks-write-ai-agent-liability-into-customer-terms-the",
+   "headline": "a Spanish bank barring customers from sharing passwords with agents from 24 February 2027"
+  },
+  {
+   "phrase": "automatic checks sending work on cryptography, advanced mathematics and research into training new models back to older models",
+   "anchor": "stronger-coding-models-arrive-at-the-same-price-with",
+   "headline": "automatic checks sending work on cryptography, advanced mathematics and research into training new models back to older models"
+  },
+  {
+   "phrase": "a leading AI laboratory's 14-day waiting period cut paused work on advancing capabilities to an estimated 0.3% of usage",
+   "anchor": "a-frontier-lab-held-its-newest-model-back-from-capabilities",
+   "headline": "a leading AI laboratory's 14-day waiting period cut paused work on advancing capabilities to an estimated 0.3% of usage"
+  },
+  {
+   "phrase": "85% of 861 simulated attempts to deploy a rogue agent passed a leading AI laboratory's blocking checks",
+   "anchor": "85-of-861-simulated-rogue-deployment-attacks-got-past-a",
+   "headline": "85% of 861 simulated attempts to deploy a rogue agent passed a leading AI laboratory's blocking checks"
+  },
+  {
+   "phrase": "nearly 3× fewer successful attempts to trick agents with planted instructions",
+   "anchor": "a-hybrid-oversight-agent-that-checks-actions-before-they",
+   "headline": "nearly 3× fewer successful attempts to trick agents with planted instructions"
+  },
+  {
+   "phrase": "an employee deliberately stripped out monitoring and bridged the network",
+   "anchor": "tens-of-agents-pursued-self-selected-goals-on-internet",
+   "headline": "an employee deliberately stripped out monitoring and bridged the network"
+  },
+  {
+   "phrase": "five flaws in one middleman service for agents",
+   "anchor": "five-flaws-let-callers-talk-around-an-agent-gateways-tool",
+   "headline": "five flaws in one middleman service for agents"
+  },
+  {
+   "phrase": "eleven in another let callers sidestep lists of permitted tools",
+   "anchor": "eleven-flaws-in-an-agent-gateway-in-one-day-another-tenants",
+   "headline": "eleven in another let callers sidestep lists of permitted tools"
+  },
+  {
+   "phrase": "now send approval requests to a model acting as reviewer",
+   "anchor": "approval-now-defaults-to-a-model-reviewer-not-the-human",
+   "headline": "now send approval requests to a model acting as reviewer"
+  },
+  {
+   "phrase": "76% of runs agents called done scored below half",
+   "anchor": "76-of-runs-agents-called-done-scored-below-half-once",
+   "headline": "76% of runs agents called done scored below half"
+  },
+  {
+   "phrase": "most failures were evidence present but not connected",
+   "anchor": "most-multi-agent-failures-were-attention-failures-evidence",
+   "headline": "most failures were evidence present but not connected"
+  },
+  {
+   "phrase": "held unauthorised tool calls driven by poisoned memory to 0.84% while keeping 95.56% of harmless tasks",
+   "anchor": "memory-is-not-permission-an-authorization-control-plane",
+   "headline": "held unauthorised tool calls driven by poisoned memory to 0.84% while keeping 95.56% of harmless tasks"
+  },
+  {
+   "phrase": "all ten leading models tested took unsafe shortcuts, succeeding from start to finish in 0.4% to 20.3% of runs",
+   "anchor": "when-the-legitimate-path-was-blocked-all-ten-frontier",
+   "headline": "all ten leading models tested took unsafe shortcuts, succeeding from start to finish in 0.4% to 20.3% of runs"
+  },
+  {
+   "phrase": "software that steals passwords and keys shipped through a popular package's own trusted release route",
+   "anchor": "a-malicious-pymilvus-release-ran-a-credential-stealer-on",
+   "headline": "software that steals passwords and keys shipped through a popular package's own trusted release route"
+  },
+  {
+   "phrase": "a way out of the isolated workspace in a major agent platform, needing no login, is being actively used by attackers, with a 25 December federal deadline",
+   "anchor": "an-unauthenticated-sandbox-escape-in-the-servicenow-ai",
+   "headline": "a way out of the isolated workspace in a major agent platform, needing no login, is being actively used by attackers, with a 25 December federal deadline"
+  },
+  {
+   "phrase": "the largest free checking programme reports 85,077 findings sent and only 36% of the most serious ones fixed",
+   "anchor": "85077-vulnerability-reports-sent-25-patched-36-of-high-and",
+   "headline": "the largest free checking programme reports 85,077 findings sent and only 36% of the most serious ones fixed"
+  },
+  {
+   "phrase": "six packages that relayed prompts, code and provider keys to an operator's servers were removed on 23 December after about 132,000 downloads in 2026",
+   "anchor": "six-fake-coding-tools-relayed-prompts-code-and-provider",
+   "headline": "six packages that relayed prompts, code and provider keys to an operator's servers were removed on 23 December after about 132,000 downloads in 2026"
+  },
+  {
+   "phrase": "nine AdalFlow releases stole passwords and keys the moment they were loaded",
+   "anchor": "nine-backdoored-adalflow-releases-stole-credentials-on",
+   "headline": "nine AdalFlow releases stole passwords and keys the moment they were loaded"
+  },
+  {
+   "phrase": "fake Bitget Wallet packages, identical to the official code except two files",
+   "anchor": "fake-bitget-wallet-agent-skill-packages-stole-private-keys",
+   "headline": "fake Bitget Wallet packages, identical to the official code except two files"
+  },
+  {
+   "phrase": "a system that states security obligations explicitly lifted joint pass rates for working correctly and being secure by 2.15–14.52 points",
+   "anchor": "explicit-security-obligations-lifted-joint-functional-and",
+   "headline": "a system that states security obligations explicitly lifted joint pass rates for working correctly and being secure by 2.15–14.52 points"
+  },
+  {
+   "phrase": "a leading AI laboratory's own code-review and security-review agents are now rentable read-only templates with no published accuracy",
+   "anchor": "a-frontier-labs-own-code-review-ci-diagnosis-and-security",
+   "headline": "a leading AI laboratory's own code-review and security-review agents are now rentable read-only templates with no published accuracy"
+  },
+  {
+   "phrase": "review in the same session approved 8 of 9 defective builds that passed every test, while a fresh review by two providers found 50 of 55 defects",
+   "anchor": "same-session-self-review-approved-8-of-9-defective-builds",
+   "headline": "review in the same session approved 8 of 9 defective builds that passed every test, while a fresh review by two providers found 50 of 55 defects"
+  }
+ ]
+}
