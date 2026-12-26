@@ -694,6 +694,60 @@
    "rule": "Workflow P&L expansion cell; cost-side evidence reinforces CRIMSON.",
    "status": "applied",
    "flagged_on": "2026-12-21"
+  },
+  {
+   "id": "P-2026-12-26-01",
+   "target": "L4_G3",
+   "kind": "confirm",
+   "current": "CRIMSON",
+   "proposed": "CRIMSON — confirm",
+   "steps": 0,
+   "evidence": [
+    {
+     "article": "85-of-861-simulated-rogue-deployment-attacks-got-past-a",
+     "value": "85% past blocking classifiers, 0 of reviewer sample flagged",
+     "confidence": "corroborated",
+     "source_date": "2026-12-22"
+    }
+   ],
+   "rule": "Moves one step only on Corroborated (●●●○) or better evidence about agentic execution at the verification & risk control gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "status": "pending"
+  },
+  {
+   "id": "P-2026-12-26-02",
+   "target": "L5_G3",
+   "kind": "confirm",
+   "current": "AMBER",
+   "proposed": "AMBER — confirm",
+   "steps": 0,
+   "evidence": [
+    {
+     "article": "five-flaws-let-callers-talk-around-an-agent-gateways-tool",
+     "value": "5 gateway flaws, allow-list bypass",
+     "confidence": "corroborated",
+     "source_date": "2026-12-23"
+    }
+   ],
+   "rule": "Moves one step only on Corroborated (●●●○) or better evidence about governance & verification at the verification & risk control gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "status": "pending"
+  },
+  {
+   "id": "P-2026-12-26-03",
+   "target": "L6_G5",
+   "kind": "confirm",
+   "current": "CRIMSON",
+   "proposed": "CRIMSON — confirm",
+   "steps": 0,
+   "evidence": [
+    {
+     "article": "bank-cyber-incidents-reported-to-the-european-central-bank",
+     "value": "ECB incidents doubled to 90, ~40% third-party",
+     "confidence": "corroborated",
+     "source_date": "2026-12-21"
+    }
+   ],
+   "rule": "Moves one step only on Corroborated (●●●○) or better evidence about workflow p&l at the net p&l expansion gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "status": "pending"
   }
  ],
  "changelog": [
