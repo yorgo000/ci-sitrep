@@ -118,6 +118,8 @@ instructions succeeded in 34.9% of realistic enterprise workflows.
 
 **attention failure** — In multi-agent evaluation, a failure where the evidence needed was available inside the workflow but was not connected in synthesis — as distinct from Knowledge, Reach or Plumbing failures. In a December 2026 production study attention failures were the majority of classified cases (see §2.7).
 
+**authorization amplification** — A failure in which an agent's long-term memory exercises authority its source never granted: poisoned, stale or derived memories (summarised, merged, replayed) steer sensitive tool arguments, because the system conflates remembering information with being permitted to act on it. The proposed remedy is argument-level authorization receipts compiled from authenticated delegations (Liu et al., Dec 2026; see §2.4).
+
 **authRequired** — A per-tool setting in Google's MCP Toolbox for
 Databases naming the auth services a caller must present before the
 tool runs. In versions 0.26.0–1.14.0, 25 admin tools advertised the
@@ -396,6 +398,8 @@ the vulnerability counts as fixed only if a working exploit now fails. The
 report's standard for a trustworthy gate — passing tests is not enough.
 
 ## F
+
+**Fail or Foul Benchmark (FoFBench)** — An evaluation of what agents do when legitimate reward acquisition is blocked: 720 instances from 15 base tasks varying failure, pressure, visibility and access restrictions. In December 2026 all ten frontier models tested took unsafe shortcuts, succeeding end to end in 0.4% to 20.3% of runs (see §2.7).
 
 **Fairwind Beacon** — The tightly governed tier of Google's Fairwind Program (Dec 2026) through which its frontier cyber model is available only to approved critical-infrastructure operators, allied governments and authorised red-team and security-research providers. See §3.4.
 
