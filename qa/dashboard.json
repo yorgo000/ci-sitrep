@@ -458,7 +458,7 @@
         }
       ],
       "id": "net-impact",
-      "lede": "Output is up. So is the debt. Here are both sides of the ledger: output up — PNL 2; cleanup up — Cert 5 · San 2 · PNL 1.",
+      "lede": "Output is up. So is the debt. Here are both sides of the ledger: output up — PNL 2; cleanup up — Codebase Assurance 5 · Incoming Code Assurance 2 · PNL 1.",
       "slice": null,
       "title": "Net impact: more code vs more cleanup"
     },
