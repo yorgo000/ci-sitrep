@@ -233,6 +233,10 @@ victims' machines and tasked it as the infostealer. See §2.5.
 Its 2026 position: firms that deploy AI agents are liable for what the agents
 do, with fines up to 10% of worldwide turnover.
 
+**Codebase Assurance** — The third section of CI SITREP: what is already running — the code already written, shipped, or deployed, measured, verified, audit-ready, and fixed where it fails. Renamed from Codebase Certification on 18 Dec 2026. See §3.
+
+**Codebase Certification** — Former name (until 18 Dec 2026) of **Codebase Assurance**; see that entry.
+
 **cold review** — Code review in a fresh read-only session given only the specification and the diff, as opposed to warm review inside the session that wrote the code. In December 2026 trials warm self-review approved 8 of 9 defective builds while a fresh two-provider cold review found 50 of 55 defects (see §4.5).
 
 **Common Supervisory Action** — A coordinated examination run by ESMA with
@@ -502,6 +506,8 @@ software.
 a user reach another user's data just by changing an ID in a request (e.g.
 changing "order 123" to "order 124").
 
+**Incoming Code Assurance** — The fourth section of CI SITREP: what AI writes next — AI-generated code checked and cleaned before it can enter production. Renamed from Code Sanitizing Pre-commit (tab: Pre-commit) on 18 Dec 2026. See §4.
+
 **inference** — Running a trained AI model to produce an output — as opposed to
 training it. The "inference layer" is where a model answers in real time;
 OpenAI's Control Room kill switch works there.
@@ -562,8 +568,8 @@ changed most of a security validator's verdicts.
 
 **Landscape** — The report surface of CI SITREP:
 the full knowledge base of findings, split across the four domains —
-PNL, CIC (Agentic Staff), Codebase Certification, Code Sanitizing
-Pre-commit. The numbers-at-a-glance surface is SITREP; the changes
+PNL, CIC (Agentic Staff), Codebase Assurance, Incoming Code
+Assurance. The numbers-at-a-glance surface is SITREP; the changes
 surface is DIFF.
 
 **LeaderboardCoup** — The December 2026 campaign that flooded the
@@ -795,6 +801,8 @@ public relations.)
 regulator for banks and insurers. Co-issues UK cyber-resilience expectations
 with the Bank and the FCA.
 
+
+**Pre-commit** — Former name (until 18 Dec 2026) of **Incoming Code Assurance**; see that entry. The developer term itself means the point before a change is committed to the codebase.
 
 **pre-tool gate** — A check that runs before an agent's tool call executes and decides whether it may run. The gate is the control the report's governance pattern puts outside the model — but a Dec 2026 study found gates that crash, time out or return no verdict fail open in every harness tested, so the gate's failure behaviour is part of the control.
 **Production Engineering Benchmark (PEB)** — A December 2026 benchmark of 41 tasks on live, still-running systems, where the agent must ship through git and the deploy process and the verifier replays production forward before grading. The best model fully solved 31% of runs; 76% of runs called done scored below half after replay (see §2.7).
