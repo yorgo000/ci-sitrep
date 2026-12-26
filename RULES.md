@@ -62,26 +62,41 @@ a "file".
    question is "how do I run this workforce, and what is it doing?"
    Incidents where the agent is the actor — or the exploited party —
    are CIC, even when the damage lands on code. **Boundary with
-   Certification:** an incident about a *poisoned artifact* (a bad
+   Codebase Assurance:** an incident about a *poisoned artifact* (a bad
    skill, a backdoored package, a CVE in shipped code) is
-   Certification; an incident about *agent behaviour* (an agent
+   Codebase Assurance; an incident about *agent behaviour* (an agent
    installing from memory, an agent exploited through its instructions,
    an agent escaping its sandbox) is CIC. When both are true, the
    primary follows the finding's lead.
-3. **Codebase Certification** — attesting what is already there:
-   measuring, attesting, and verifying the state of code already
-   written, shipped, or deployed, and the fix loop that changes that
-   state (measure → attest → fix → re-verify → re-attest). The
-   reader's question is "what is the state of my codebase, and can I
-   prove it?" The line against Pre-commit is *when* the code is judged:
-   already in the codebase (Certification) vs at generation
-   (Pre-commit).
-4. **Code Sanitizing Pre-commit** — stopping bad code getting in:
+3. **Codebase Assurance** — what is already running, measured and
+   verified: measuring, attesting, and verifying the state of code
+   already written, shipped, or deployed, audit-ready, and the fix
+   loop that changes that state where it fails (measure → attest →
+   fix → re-verify → re-attest). The reader's question is "what is
+   the state of my codebase, and can I prove it?" The line against
+   Incoming Code Assurance is *when* the code is judged: already in
+   the codebase (Codebase Assurance) vs at generation (Incoming Code
+   Assurance).
+4. **Incoming Code Assurance** — what AI writes next, checked and
+   cleaned before it can enter production:
    cleaning CI-generated code before it enters the codebase — while the
    agent writes it and at the point of commit (agent-time enforcement,
    PR/CI gates, LLM review). The reader's question is "how do I stop
    bad code getting in?" Confluence<1> builds its own tools in this
    space as well as advising on and deploying others'.
+
+**Domain rename (Yorgo, 2026-12-18).** Reader-facing names are
+**Codebase Assurance** (was Codebase Certification) and **Incoming
+Code Assurance** (was Code Sanitizing Pre-commit, tab "Pre-commit").
+The watch writes the new names everywhere reader-facing, including
+the bottom-line lead-ins (`**Codebase Assurance:**`,
+`**Incoming Code Assurance:**`) and the §3/§4 headings. Internal
+tags (`[Certification]` / `[Pre-commit]`), anchor ids
+(`#bottom-line-codebase-certification`, `#bottom-line-pre-commit`,
+and the old §3/§4 heading anchors, kept as aliases), and article
+metadata are unchanged. Historical article text and quoted
+statistics keep their original wording; the old names survive only
+as glossary alias entries.
 
 **Geography and audience focus (2026-11-15).** The report's focus is the
 US — New York City in particular — and the firms Confluence<1> serves:
@@ -157,10 +172,10 @@ first below the header, starting collapsed (§4); the dashboard
 before any content), then **Situation at hand** — the comprehensive
 situational picture in figures: the bottom-line strip (eight items in
 nine units, three full rows of three, in domain order PNL 4 / CIC 2 /
-Certification 1 / Pre-commit 1; the WHOLE strip tile is one link to
+Codebase Assurance 1 / Incoming Code Assurance 1; the WHOLE strip tile is one link to
 its evidencing article) and the net-impact ledger last; then the four
 **domain dashboards** (PNL dashboard, CIC (Agentic Staff) dashboard,
-Codebase Certification dashboard, Code Sanitizing Pre-commit
+Codebase Assurance dashboard, Incoming Code Assurance
 dashboard) in that order, every figure linked to the article that
 evidences it (§4 tile→bullet deep link). The SITREP level opens as a
 standard collapsed view: only the surface H2 starts open; The bottom
@@ -170,9 +185,41 @@ their panels all start collapsed (§4).
 **The bottom line (the abstract).** The markdown source keeps
 `## Situation at hand` as four paragraphs, one per domain in domain
 order; only the render moves it into the box labelled "The bottom
-line" (the names were inverted 2026-11-25 — §1). Every claim in it is
+line" (the names were inverted 2026-11-25 — §1). Render form
+(Yorgo, 2026-12-16, Variant B tabs + rows): the four domains sit
+behind a pill tab bar (PNL / CIC / Codebase Assurance /
+Incoming Code Assurance, changed dot on each tab); inside a tab the paragraph
+renders as bullet rows — sentences become rows, long sentences split
+at clause boundaries, a comma enumeration becomes nested dash rows
+under its lead clause. This is a deterministic render-only transform
+(`build_html.py::_bottom_line_list`): the watch still writes four
+paragraphs and the writing contract below is unchanged; words are
+preserved (list "and"s may drop where commas become bullets), splits
+never occur inside links, highlights, or strong text. Per-domain
+anchors `#bottom-line-pnl` / `-cic` / `-codebase-certification` /
+`-pre-commit` open the box and activate that tab; `#bottom-line`
+unchanged. The researcher pointer stays visible below whichever tab
+is open. Each tab carries its unread count and latest date
+("· N new · D Mon"), the collapsed summary carries the total,
+and each panel head states "N unread in linked sections · latest
+YYYY-MM-DD" (newest existing change marker among unread articles
+in the subsections the tab's rows link to — the count's scope is
+the linked sections, not the panel rows or the whole domain, and
+an article in a subsection linked from two tabs counts in both)
+or a quiet "All read", with a per-tab "Mark all as read (linked
+sections)" control (Yorgo,
+2026-12-16 — today's news versus yesterday's leftovers must be
+obvious). Marking stores the same `article:`/`tile:` seen keys as a
+"Got it" press for every unread article the tab links to; a later
+change re-lights dots as usual. Every claim in it is
 grounded in the report's own findings and traceable via an internal
-link to the section that evidences it. Revise it whenever a material
+link to the section that evidences it. **Drill-down (Yorgo,
+2026-12-21): every bottom-line claim row — bullet or dash item —
+carries a "More →" link (labelled "More", not "Evidence" — Yorgo, 2026-12-21) to its evidencing article (section link
+only where no single article evidences the claim), recorded in
+`bottom-line-evidence.json` (phrase → article anchor). The watch
+adds/updates the mapping in the same run it appends or revises a
+claim; a bottom-line claim without an evidence link is a defect. Revise it whenever a material
 shift lands that changes the macro picture; never let it go stale or
 contradict the sections below it. No generic marketing claims — every
 sentence must be defensible from the report. A fixed fifth paragraph
@@ -410,6 +457,132 @@ signposted, not silent. Known behavior (not a bug): a tile carries
 only its single figure subject, so under a filter for its article's
 secondary domain the tile hides while the article shows.
 
+**Tile criteria and the weekly tile review (Option B, Yorgo,
+2026-12-21).** Tile membership is a decision, re-made weekly —
+not a fixture. The freshness audit of 21 December 2026 found the
+strip and panels frozen since 28 November because no criteria, no
+review step and no owner existed; this rule is the fix. Data:
+`tile-review.json` beside `dashboard.json` is the single source
+for the review (prospects, removals, review dates); the
+generators render one collapsed umbrella directly after the
+Situation at hand block — **Indicators Watch**, holding
+prospects **under watch** (flagged during the week, undecided),
+**introduced** (tiles the review put up, date and reason) and
+**deprecated** (tiles it took down — no longer shown, replaced
+by newer evidence — date, reason, replaced by what; newest
+first).
+Cadence: prospects are flagged at the **04:30 run only**,
+Monday to Sunday, and accumulate undecided; membership is
+decided at the **Monday 04:30 run** — what merits a tile is
+introduced, what it replaces is deprecated and recorded with
+reasons, decided prospects cleared, the
+review date rolled. The 08:00 catch-up does none of this (no
+flagging, no deciding). Figure values still update any day a
+headline number moves; only membership waits for Monday.
+Owner: the **content-manager seat** owns the weekly review and
+its decisions; the watch agent owns the daily flag. No swap is
+applied outside the Monday review except on Yorgo's word.
+
+A figure **earns a panel tile** when all of these hold:
+
+1. **Headline figure.** One number (or one tight pair) a reader
+   can carry away, evidencing an article in the report, with a
+   bullet mapping like every other figure. A finding without a
+   carry-away number is an article, not a tile.
+2. **Audience relevance.** It passes the §1 selection bar at
+   tile strength: it could change how a firm building critical
+   systems in finance should act, spend, or worry. Interesting
+   is not enough; the panels are the situation, not the news.
+3. **Confidence floor.** Reported (●●○○) or better. A Claimed
+   (●○○○) figure never earns a tile on its own; it waits for
+   corroboration or stays an article. Vendor-commissioned and
+   self-reported figures carry that fact on the tile.
+4. **Panel fit.** It belongs to one panel by that panel's
+   domain test and lede, and the panel still reads as one
+   argument with it in. A figure that fits no panel is a
+   signal about the panels, raised at the review — not forced
+   in.
+5. **Non-duplication.** It says something no standing tile
+   already says. A second measure of the same claim displaces
+   the weaker one or waits; it does not sit beside it. (Strip
+   tiles re-present panel figures by design — that is the one
+   sanctioned duplication.)
+6. **Recency against standing.** Newer beats older only when
+   it measures the same thing at equal or better confidence.
+   An annual survey (Sonar, Black Duck, DORA) correctly stands
+   for a year; a weaker newer number does not displace it.
+   What an old tile owes the reader is an honest date, not a
+   replacement.
+
+The **strip is the best eight**, re-ranked at the Monday
+review: eight items, domain order PNL 4 / CIC 2 / Codebase
+Assurance 1 / Incoming Code Assurance 1, each the strongest
+current figure for its slot. A prospect displaces a strip tile
+only by beating it on relevance, confidence and recency
+together — a tie keeps the standing tile, because the strip is
+the reader's stable mental map, not a news ticker. A strip
+swap normally moves the panel twin with it.
+
+**Retirement and supersession.** A tile is removed when a
+newer measure of the same claim supersedes it, when its source
+series is discontinued or its claim no longer holds, when it
+duplicates a stronger tile, or when it no longer passes the
+audience bar. Deprecation is recorded in `tile-review.json`
+(figure, panel, date, why, replaced by what — or "nothing: the
+panel shrank") and renders under Deprecated in Indicators
+Watch; introduction is recorded the same way under Introduced; the evidence
+article stays in the report. A prospect that supersedes a
+standing tile marks it as such under watch in Indicators
+Watch until
+the Monday decision; the tile itself is never silently edited
+into its successor. Countdown tiles never show a passed date:
+a deadline that lands leaves the countdown at the next run,
+and the removal is recorded the same way.
+
+**Tile text is newscast register** (the zoom rule, 2026-12-21):
+figure first, plain words, no industry lingo or invented terms
+without a gloss, scope travelling with the number. **Every tile
+carries its real source date** — at least month precision, the
+day where known; a bare year ("2026") is not a date and fails
+validation. Where the value's year differs from the report's
+(a DORA series point), the date names the value year. The
+dashboard line states both dates honestly: figures as of the
+last figure or membership change, tiles last reviewed at the
+last Monday review (or the seed review). A review that changes
+nothing still rolls the reviewed date — "reviewed, unchanged"
+must be distinguishable from "not looked at".
+
+**F-29 instruments (adopted, Yorgo, 2026-12-21).** The
+Diffusion Gauge knobs (α rail readiness, β verification tax,
+γ concentration, δ institutional lag) and the 30 P&L Heatmap
+cells recalibrate from evidence, never by hand and never
+automatically. `instruments.json` is the single source
+(schema_version; per knob/cell: evidence rule, evidence,
+confidence, observed, previous_state, change_reason, as_of).
+The 04:30 flag marks evidence bearing on a knob or cell
+(candidate stream in `tile-review-internal.json`, internal
+only — never rendered, mirrored or pushed) and the watch turns
+rule-firing candidates into **proposals** in the
+`instruments.json` inbox (target, current, proposed, evidence
+article ids/values/confidence/dates, rule fired). Proposals
+accumulate daily and are decided **Monday 04:30**, alongside
+Indicators Watch, as a checkbox batch to Yorgo — apply / hold /
+reject per proposal, with a solid reminder when proposals are
+pending; a monthly full parameter review is kept. **Yorgo
+approves every applied move; nothing auto-applies.** Applied
+moves are dated and sourced in the public Self-Audit changelog
+and in per-knob/per-cell provenance on the tool face, linking
+the evidence articles. Guardrails: **δ never moves daily or
+weekly** — unmeasured until a repeat survey (ACA/NSCP 2027,
+BCG 2027); cell moves are **single-step** (SLATE→CRIMSON→
+AMBER→EMERALD) except on **strong evidence** — Established
+(●●●●), or two or more independent Corroborated (●●●○)
+sources measuring the same claim — and a multi-step move is
+flagged exceptional in the changelog with its evidence chain.
+No knob or cell moves on a single Reported (●●○○) finding;
+Reported evidence accumulates as candidates and hold/confirm
+proposals.
+
 **Panel-placement rule (2026-11-22).** Multi-domain panels dissolve
 into the domain dashboards; single-domain panels stay whole;
 net-impact is the one cross-domain panel (inside Situation at hand,
@@ -478,6 +651,34 @@ change, and the DIFF feed entry says so.
 ---
 
 ## 3. Style — how it reads
+
+**Language by zoom level — "newscast" at the top (Yorgo, 2026-12-21).**
+The higher the zoom level, the more layman the language. Strip or
+paraphrase all industry lingo, technical terms, and our own made-up
+terms at the top levels; no slang — "newscast" register: plain
+broadcast-news language, short declarative sentences, no insider
+shorthand, no invented term without an immediate plain-English
+paraphrase, figures kept exact.
+
+- **The bottom line** — most layman. A reader with no software or
+  finance background must follow every sentence cold. Technical terms
+  are paraphrased, not glossed in place ("agents that act in bank
+  accounts without the customer's verifiable consent", not "agentic
+  execution without attestation").
+- **Situation at hand** — next. Tile labels and the ledger in plain
+  words; a term may appear only with its plain meaning on its face.
+- **Dashboards / Analysis** — terms may carry, with glosses
+  (dotted-underline definitions) and acronyms expanded on first use.
+- **Evidence** — source precision kept; the source's own terms stand,
+  attributed.
+
+Interactions: the CI/CII/CIC nomenclature rule and acronym-expansion
+rule still apply at every level; congruence is unchanged (figures and
+their subjects do not move when wording is paraphrased); the bottom
+line still changes only when the picture changes — a language pass
+under this rule is Yorgo-directed and recorded with its date
+(first: 2026-12-21). Meaning and figures must not change in a
+paraphrase; every claim stays linked to its evidence.
 
 **Information first, source at the end, hyperlinked — everywhere.**
 
@@ -2078,3 +2279,32 @@ years change. verify.py warns when its pass count differs from
   a flag must carry suggested solutions; the team builds one
   and re-submits to QA; 3 refused loops → urgent escalation
   to Yorgo.
+- **2026-12-21** — Tile freshness Option B (Yorgo): §2 gains the
+  tile criteria and the weekly tile review. Prospects flagged at
+  the 04:30 run only, accumulating Monday to Sunday; membership
+  decided at the Monday 04:30 run (content-manager seat owns the
+  review, watch agent owns the daily flag; 08:00 catch-up does
+  neither). One collapsed Indicators Watch umbrella after Situation
+  at hand — under watch / introduced / deprecated — rendered from
+  `tile-review.json`; bare-year tile dates banned (real source
+  dates, validation-enforced); dashboard line carries figures
+  as-of plus tiles last reviewed. F-29 candidate stream captured
+  internally (`tile-review-internal.json`, never rendered or
+  pushed; no knob/cell moves, F-29 still undecided).
+- **2026-12-21 (later)** — F-29 adopted (Yorgo): evidence rules per
+  Diffusion Gauge parameter / P&L Heatmap cell, proposal inbox,
+  Monday checkbox approval aligned with the tile review, public
+  changelog and per-knob/per-cell provenance; δ never moves
+  daily/weekly (unmeasured until a repeat survey); single-step
+  cell moves except on strong evidence (Established, or 2+
+  independent Corroborated), flagged exceptional. First batch
+  decided 21 Dec: 8 holds/confirms, no moves. Bottom-line
+  drill-down: every claim carries a "More →" link to its
+  evidencing article (mapping in bottom-line-evidence.json).
+  Writing rule by zoom level: higher zoom = more layman,
+  newscast register, lingo stripped or paraphrased.
+- **2026-12-26** — Release (Yorgo's "go"): domain rename
+  (Codebase Assurance / Incoming Code Assurance), Quick Guide
+  restructure, newscast text, View Manager Apply, Indicators
+  Watch, F-29, catch-up recalibration shipped to prod on
+  current (26 Dec) content. Monday cadence starts 28 Dec 2026.
