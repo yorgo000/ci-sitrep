@@ -755,6 +755,8 @@ the name the code actually loads collides on purpose. See §3.3.
 
 **PairVuln** — Paired pre/post-fix vulnerability benchmarks (Lu et al., arXiv:2612.06134, Dec 2026): commit pairs before and after a security fix, used to measure both recall on vulnerable code and specificity on patched code. End-to-end agents scored 75–77% recall but only 39–43% specificity.
 
+**PaperCut NG/MF** — Self-hosted print-management software widely used in schools, government and enterprises, sitting between internal networks and the internet. In December 2026 its vendor warned of targeted AI-assisted attack chains against internet-reachable servers, with the fix scheduled days later and no flaw numbers published in between (see §3.3).
+
 **pass@1 and pass^k** — Two ways of scoring an agent. pass@1: it succeeds on
 the first try. pass^k: it succeeds on all k tries. An agent can pass once by
 luck; pass^k measures whether it is reliable — the report's standard for
@@ -1039,6 +1041,10 @@ token from the CI platform (an OIDC token) instead of a long-lived API key —
 so whoever controls the CI job can publish. The prize at the end of Depi's
 Codex chain (Nov 2026): a GitHub-signed token npm would have accepted for
 @openai/codex.
+
+## U
+
+**UI-TARS-desktop** — ByteDance's open-source desktop agent project, archived in October 2026. Its `@agent-infra` agent servers carried a maximum-severity flaw (CVE-2026-81735): started with a port setting they listened on every network interface with no authentication, and the July 2026 source fix was never published to the npm package registry (see §3.3).
 
 ## V
 
