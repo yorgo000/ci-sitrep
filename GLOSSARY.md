@@ -118,6 +118,8 @@ instructions succeeded in 34.9% of realistic enterprise workflows.
 
 **attention failure** — In multi-agent evaluation, a failure where the evidence needed was available inside the workflow but was not connected in synthesis — as distinct from Knowledge, Reach or Plumbing failures. In a December 2026 production study attention failures were the majority of classified cases (see §2.7).
 
+**audit starvation** — When a limited human-audit budget, spent on the agent actions a monitor scores as most suspicious, systematically misses a whole type of violation — caught less often than random auditing would catch it — while aggregate recall looks healthy (Fakhreddine, arXiv:2612.41276, Dec 2026). See §2.7.
+
 **authorization amplification** — A failure in which an agent's long-term memory exercises authority its source never granted: poisoned, stale or derived memories (summarised, merged, replayed) steer sensitive tool arguments, because the system conflates remembering information with being permitted to act on it. The proposed remedy is argument-level authorization receipts compiled from authenticated delegations (Liu et al., Dec 2026; see §2.4).
 
 **authRequired** — A per-tool setting in Google's MCP Toolbox for
@@ -387,6 +389,8 @@ bucket the customer or the product builder owns, neither Anthropic nor the
 cloud provider keeps a copy or reviews content by hand, and flagged risks
 arrive as Safety Cases for the storage owner to review. Public beta for
 builders' eligible customers from 17 Dec 2026. See §2.4.
+
+**ephemeral software** — Code an AI coding agent writes or fetches, runs, and leaves out of what it submits for review (Santos-Grueiro, arXiv:2612.41217, Dec 2026). It can read job secrets and send data out before a maintainer sees the patch, and review gates that read only the submitted patch never see it. See §4.5.
 
 **ESMA (European Securities and Markets Authority)** — The EU's financial
 markets regulator and supervisor. It coordinates national regulators and runs
