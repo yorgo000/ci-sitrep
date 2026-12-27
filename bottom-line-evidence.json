@@ -400,6 +400,16 @@
    "phrase": "review in the same session approved 8 of 9 defective builds that passed every test, while a fresh review by two providers found 50 of 55 defects",
    "anchor": "same-session-self-review-approved-8-of-9-defective-builds",
    "headline": "review in the same session approved 8 of 9 defective builds that passed every test, while a fresh review by two providers found 50 of 55 defects"
+  },
+  {
+   "phrase": "print servers that can be reached from the internet are under targeted attack with no fix until Monday evening",
+   "anchor": "internet-facing-print-servers-are-under-targeted-ai",
+   "headline": "print servers that can be reached from the internet are under targeted attack with no fix until Monday evening"
+  },
+  {
+   "phrase": "a maximum-severity flaw in a major technology firm's agent servers still ships in the public package registry",
+   "anchor": "a-maximum-severity-flaw-in-bytedance-agent-servers-still",
+   "headline": "a maximum-severity flaw in a major technology firm's agent servers still ships in the public package registry"
   }
  ]
 }
