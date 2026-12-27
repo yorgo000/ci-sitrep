@@ -197,6 +197,90 @@
     "tile": null,
     "kind": "new"
    }
+  },
+  {
+   "id": "pro-ai-assisted-attackers-breached-settlemen",
+   "figure": ">50",
+   "label": "Chinese payment firms breached in AI-assisted settlement-account attacks; one lost millions of yuan",
+   "source": "Reuters reporting Caixin",
+   "source_date_label": "27 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "What AI costs — and what's at stake",
+   "article": "ai-assisted-attackers-breached-settlement-accounts-at-more",
+   "status": "watching",
+   "flagged_on": "2026-12-27",
+   "flagged_by": "04:30 watch",
+   "note": "Flagged 27 Dec 04:30 watch: money moved through tampered payment-path code; single-chain sourcing and China jurisdiction are the Monday questions.",
+   "source_date": "2026-12-27",
+   "challenges": {
+    "panel": "money",
+    "panel_title": "What AI costs — and what's at stake",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-a-maintainer-account-printed-32-stored-c",
+   "figure": "32",
+   "label": "stored CI secrets printed to public logs across six repositories; attacker's build shipped with valid provenance",
+   "source": "StepSecurity",
+   "source_date_label": "26 Dec 2026",
+   "confidence": "corroborated",
+   "panel_title": "Flaws in the codebase — and the fix loop",
+   "article": "a-maintainer-account-printed-32-stored-ci-secrets-to-public",
+   "status": "watching",
+   "flagged_on": "2026-12-27",
+   "flagged_by": "04:30 watch",
+   "note": "Flagged 27 Dec 04:30 watch: provenance without review, corroborated; incident count vs standing flaw-rate tiles is the Monday question.",
+   "source_date": "2026-12-26",
+   "challenges": {
+    "panel": "cert",
+    "panel_title": "Flaws in the codebase — and the fix loop",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-about-four-in-ten-agent-runs-that-propos",
+   "figure": "~4 in 10",
+   "label": "agent runs proposing changes ran code that was never submitted for review",
+   "source": "Santos-Grueiro preprint",
+   "source_date_label": "24 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Correct and secure at generation",
+   "article": "about-four-in-ten-agent-runs-that-proposed-changes-ran-code",
+   "status": "watching",
+   "flagged_on": "2026-12-27",
+   "flagged_by": "04:30 watch",
+   "note": "Flagged 27 Dec 04:30 watch: executed-but-unsubmitted code outside every gate; single-platform preprint is the Monday question.",
+   "source_date": "2026-12-24",
+   "challenges": {
+    "panel": "right-vs-wrong",
+    "panel_title": "Correct and secure at generation",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-three-agent-consensus-and-agent-review-c",
+   "figure": "3.5–4.5×",
+   "label": "cost of three-agent consensus or agent review vs a direct model call, no detectable accuracy gain",
+   "source": "Shen & Shen preprint",
+   "source_date_label": "22 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "What AI costs — and what's at stake",
+   "article": "three-agent-consensus-and-agent-review-cost-3545-a-direct",
+   "status": "watching",
+   "flagged_on": "2026-12-27",
+   "flagged_by": "04:30 watch",
+   "note": "Flagged 27 Dec 04:30 watch: carry-away cost multiplier; one system, no tools, is the Monday question.",
+   "source_date": "2026-12-22",
+   "challenges": {
+    "panel": "money",
+    "panel_title": "What AI costs — and what's at stake",
+    "tile": null,
+    "kind": "new"
+   }
   }
  ],
  "introduced": [
