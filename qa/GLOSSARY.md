@@ -492,6 +492,8 @@ heavier coding-agent harness at similar success rates (median 1.33×,
 up to 5.1× in HarnessTax, Dec 2026), traced to system prompts, tool
 definitions and context re-sent on every call.
 
+**Heleket** — A crypto payment processor sanctioned by the UK in October 2026 and banned for EU transactions from 18 December 2026; in December 2026 its name was impersonated by 24 packages and eleven agent tool servers funnelling users to a fake invoice gateway (see §3.3).
+
 **HHI (Herfindahl-Hirschman Index)** — A concentration measure: the sum of
 squared market shares, on a 0–10,000 scale; above ~2,500 counts as highly
 concentrated. Used in the Diffusion Gauge for γ, the concentration of the
@@ -1037,6 +1039,8 @@ vulnerabilities" finding.
 **team scaling factor** — How much faster a larger agent team reaches a given result than a smaller one: a factor of 1 means twice the agents finish in half the time, 0 means added agents add nothing. Measured inside one frontier lab in Dec 2026, bigger teams bought speed rather than final quality; see §2.3.
 
 **ThinkingBox** — A Microsoft / Hugging Face benchmark of 507 stateful business workflows, each run 20 times: it measures whether an agent completes work reliably on every attempt (pass^k), not just once (pass@1). Its headline finding is that 67% of failures terminate cleanly with no tool error, and the agent then reports done.
+
+**token-approval phishing** — Tricking a wallet holder into signing a token approval, which lets another address spend tokens from the wallet without ever asking for the seed phrase; the December 2026 Heleket-impersonating packages used it behind a reassurance that no seed phrase was requested (see §3.3).
 
 **TPRM (third-party risk management)** — Managing the risk of outside vendors:
 the firms whose software, data, or services you depend on. The proposed
