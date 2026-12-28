@@ -304,9 +304,18 @@ the database read the same string differently.
 
 **DCR (Dynamic Client Registration)** — The OAuth 2.0 extension (RFC 7591) that lets a client register itself through an API call and receive a client_id without manual approval. MCP servers use it so any AI client can connect in one step — but the client chooses its own name and redirect URI, so a successful registration proves nothing about trust. See §2.5.
 
+
 **dependency** — A piece of someone else's code your code relies on: a library
 or package pulled in to do a job (handle dates, talk to a database).
 Dependencies are where most supply-chain risk enters a codebase.
+
+
+**Dependency confusion** — Publishing a malicious package under a name or scope
+that looks internal to a target organisation, so a build that resolves names
+from a public registry installs the attacker's package instead of — or in the
+absence of — the internal one. A scope name is not provenance; internal-scope
+packages should resolve only from the organisation's own registry mirror. See
+§3.3.
 
 **derived record** — Under the SEC's December 2026 recordkeeping proposal, a record an adviser assembles from underlying data into a true, accurate, current, human-readable format and produces promptly on request, instead of storing the finished record in advance. See §1.4.
 
