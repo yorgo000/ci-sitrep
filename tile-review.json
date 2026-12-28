@@ -281,6 +281,48 @@
     "tile": null,
     "kind": "new"
    }
+  },
+  {
+   "id": "pro-permissions-held-outside-the-agent-block",
+   "figure": "143 of 144 → 0",
+   "label": "injected banking goals reached without external permission checks; none with them (synthetic enterprises)",
+   "source": "Ma et al., arXiv:2612.27320",
+   "source_date_label": "16 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "The governance gap",
+   "article": "permissions-held-outside-the-agent-blocked-every-injected",
+   "status": "watching",
+   "flagged_on": "2026-12-28",
+   "flagged_by": "04:30 watch",
+   "note": "Head-to-head control-pattern measurement; preprint with simulated users, so tile strength is the question for Monday review.",
+   "source_date": "2026-12-16",
+   "challenges": {
+    "panel": "governance-gap",
+    "panel_title": "The governance gap",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-the-best-frontier-model-verified-617-of-",
+   "figure": "61.7% / 37.2%",
+   "label": "of planted flaws verified by the best frontier model — all flaws / web-application flaws (90 real projects)",
+   "source": "Chen et al., arXiv:2612.18102",
+   "source_date_label": "11 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Flaws in the codebase — and the fix loop",
+   "article": "the-best-frontier-model-verified-617-of-planted-flaws-in",
+   "status": "watching",
+   "flagged_on": "2026-12-28",
+   "flagged_by": "04:30 watch",
+   "note": "Audit-recall ceiling with web-flaw split; planted flaws, preprint — Monday review judges tile strength.",
+   "source_date": "2026-12-11",
+   "challenges": {
+    "panel": "cert",
+    "panel_title": "Flaws in the codebase — and the fix loop",
+    "tile": null,
+    "kind": "new"
+   }
   }
  ],
  "introduced": [
