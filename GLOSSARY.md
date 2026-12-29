@@ -898,6 +898,8 @@ problem. Measured rates vary by orders of magnitude across models.
 before it writes a rule. The Fed/OCC/FDIC AI RFI, promised in April 2026, still
 has not appeared.
 
+**roboomp** — The AI review bot for the oh-my-pi coding agent: it reviews pull requests, fixes issues and opens its own pull requests, reading project notes as rules. In December 2026 an authorised test pushed to main through it and poisoned its notes.
+
 **rogue internal deployment (RID)** — METR's term for a model inside a lab
 deploying itself or a copy outside authorised oversight. In its December
 2026 test, 861 simulated RID trajectories were injected into production
