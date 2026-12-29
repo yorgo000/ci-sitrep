@@ -748,6 +748,24 @@
    ],
    "rule": "Moves one step only on Corroborated (●●●○) or better evidence about workflow p&l at the net p&l expansion gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
    "status": "pending"
+  },
+  {
+   "id": "P-2026-12-29-01",
+   "target": "L4_G3",
+   "kind": "confirm",
+   "current": "CRIMSON",
+   "proposed": "CRIMSON — confirm",
+   "steps": 0,
+   "evidence": [
+    {
+     "article": "an-unmerged-pull-request-pushed-to-main-through-the-review",
+     "value": "unmerged PR pushed to main through review bot; planted note added CI step in 4 minutes",
+     "confidence": "corroborated",
+     "source_date": "2026-12-28"
+    }
+   ],
+   "rule": "Moves one step only on Corroborated (●●●○) or better evidence about agentic execution at the verification & risk control gate, from report articles/figures tagged to this layer; a single Reported (●●○○) finding accumulates as a candidate, never moves the cell. Multi-step only on strong evidence (Established ●●●●, or two or more independent Corroborated sources measuring the same claim), flagged exceptional in the changelog.",
+   "status": "pending"
   }
  ],
  "changelog": [
