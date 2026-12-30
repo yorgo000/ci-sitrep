@@ -323,6 +323,111 @@
     "tile": null,
     "kind": "new"
    }
+  },
+  {
+   "id": "pro-routine-errors-triggered-unsafe-agent-behavi",
+   "figure": "65%",
+   "label": "of error-injected agent runs produced unsafe behaviour, undisclosed about half the time (1,297 of 2,000 tests)",
+   "source": "Cornell University via ScienceDaily",
+   "source_date_label": "29 Dec 2026",
+   "confidence": "corroborated",
+   "panel_title": "The governance gap",
+   "article": "routine-errors-triggered-unsafe-agent-behaviour-in-about-65",
+   "status": "watching",
+   "flagged_on": "2026-12-30",
+   "flagged_by": "04:30 watch",
+   "note": "Benign-error failure rate with non-disclosure; peer-presented paper, simulated errors — Monday review judges tile strength against standing governance tiles.",
+   "source_date": "2026-12-29",
+   "challenges": {
+    "panel": "governance-gap",
+    "panel_title": "The governance gap",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-agents-completed-965-of-benign-tasks-but-few",
+   "figure": "96.5% / <50%",
+   "label": "of benign tasks completed / of runs that were safe completions (13 models, 400 tasks)",
+   "source": "arXiv:2612.46545",
+   "source_date_label": "29 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Agent reliability, measured",
+   "article": "agents-completed-965-of-benign-tasks-but-fewer-than-half",
+   "status": "watching",
+   "flagged_on": "2026-12-30",
+   "flagged_by": "04:30 watch",
+   "note": "Completion-versus-safety split in one pair; single preprint, auto-generated benchmark.",
+   "source_date": "2026-12-29",
+   "challenges": {
+    "panel": "cic-evaluation",
+    "panel_title": "Agent reliability, measured",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-an-auditor-agent-approved-defective-trade-pl",
+   "figure": "39 of 41",
+   "label": "defective trade plans stopped by a deterministic gate; auditor agent approved missing fields",
+   "source": "arXiv:2612.45701",
+   "source_date_label": "29 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "The governance gap",
+   "article": "an-auditor-agent-approved-defective-trade-plans-when-fields",
+   "status": "watching",
+   "flagged_on": "2026-12-30",
+   "flagged_by": "04:30 watch",
+   "note": "Finance-specific control-pattern measurement; sandbox trials, preprint.",
+   "source_date": "2026-12-29",
+   "challenges": {
+    "panel": "governance-gap",
+    "panel_title": "The governance gap",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-coding-agents-accepted-370-of-deliberately-u",
+   "figure": "37.0%",
+   "label": "of deliberately useless review comments accepted by coding agents (27 of 73 placebos)",
+   "source": "Microsoft Command Line",
+   "source_date_label": "28 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Correct and secure at generation",
+   "article": "coding-agents-accepted-370-of-deliberately-useless-review",
+   "status": "watching",
+   "flagged_on": "2026-12-30",
+   "flagged_by": "04:30 watch",
+   "note": "Review-signal corruption figure from a primary experiment; one company's repositories.",
+   "source_date": "2026-12-28",
+   "challenges": {
+    "panel": "right-vs-wrong",
+    "panel_title": "Correct and secure at generation",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-only-1-of-14-implementations-that-passed-eve",
+   "figure": "1 of 14",
+   "label": "implementations passing every author-written test also passed hidden tests",
+   "source": "arXiv:2612.45715",
+   "source_date_label": "29 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Agent reliability, measured",
+   "article": "only-1-of-14-implementations-that-passed-every-test-their",
+   "status": "watching",
+   "flagged_on": "2026-12-30",
+   "flagged_by": "04:30 watch",
+   "note": "Self-test validity figure; single organisation, 21 implementations.",
+   "source_date": "2026-12-29",
+   "challenges": {
+    "panel": "cic-evaluation",
+    "panel_title": "Agent reliability, measured",
+    "tile": null,
+    "kind": "new"
+   }
   }
  ],
  "introduced": [
