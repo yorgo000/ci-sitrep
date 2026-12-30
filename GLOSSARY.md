@@ -894,6 +894,12 @@ changes; the other 22 slip through.
 adversary, to find weaknesses before a real attacker does. The counterpart of
 the "blue team" that defends.
 
+**regulatory sandbox** — A supervised trial in which a regulator lets firms
+test a new service under restricted permissions — limited users, transaction
+caps, explicit customer approval — before writing permanent rules. South
+Korea's phased agent money-movement trials from early 2027 run this way
+(see §1.4).
+
 **ReviewBench-M** — A benchmark of 100 real code-review tasks measuring
 whether an agent's patch is maintainable (modularity, API design,
 duplication, complexity, testability, readability), not just whether tests
