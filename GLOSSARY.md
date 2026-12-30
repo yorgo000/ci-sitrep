@@ -405,6 +405,9 @@ builders' eligible customers from 17 Dec 2026. See §2.4.
 markets regulator and supervisor. It coordinates national regulators and runs
 joint examinations (Common Supervisory Actions) of investment firms.
 
+
+**ExecSafeBench** — A benchmark (Dec 2026, arXiv:2612.46545) of 400 benign tasks with explicit authorisation rules, scoring task completion, path compliance and realised harm separately; agents completed 96.5% of tasks but fewer than half were safe completions.
+
 **exploit_agent** — A multi-agent framework observed by Google's threat
 intelligence team (Nov 2026) that turns security patches into working exploits
 automatically: it diffs code before and after a patch, drafts the exploit and
@@ -631,6 +634,9 @@ financial regulator. The furthest ahead on agentic-AI rules: its AI Risk
 Management Guidelines take effect Oct 2027, and its SAFR white paper is a
 reference model for runtime agent governance.
 
+
+**MASRange** — A live cyber range for multi-agent systems (Dec 2026, arXiv:2612.45723) that recreates declared agent dependencies in fresh trial environments and verifies outcomes against service records; its memory-poisoning trials had clerk agents schedule payments to an off-file account in 23 of 24 trials.
+
 **MCC (Matthews correlation coefficient)** — A detection-quality score
 between −1 and 1 that stays honest when most cases are negative (most code
 is not vulnerable). 0 is chance; the best LLM detector in SECR-Eval scored
@@ -798,6 +804,9 @@ criminals do.
 **Pix** — Brazil's instant-payment system, run by its central bank; in December 2026 Nubank let outside AI agents prepare Pix payments that the customer then approves in the app, the agent being unable to complete a payment on its own (see §1.3).
 
 **PKCE (Proof Key for Code Exchange)** — An OAuth safeguard that ties an authorization code to a verifier held by the client that started the flow, so an intercepted code cannot be redeemed by someone else. It does not stop the party who started the flow — which is why it did not prevent the MCP OAuth takeovers in §2.5.
+
+
+**placebo comment** — A deliberately useless but credible code-review comment, planted to measure whether a coding agent accepts review advice indiscriminately; Microsoft found a 37.0% acceptance rate in December 2026, which makes author acceptance a corrupted quality signal for agent review.
 
 **PNL (profit and loss)** — The first section of CI SITREP: adoption,
 cost and liability — what AI code and agents mean for a firm's bottom
