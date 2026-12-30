@@ -162,8 +162,8 @@ def hud_group_children(tree, group):
 # --- Variant checks -------------------------------------------------------
 
 def check_census(md_path, pages, data):
-    """Census preserved: 294 articles / 66 feed / 63 figures / 8 strip /
-    4 countdowns, plus the live domain-heading counts (panel figures per
+    """Census preserved: 342 articles / 71 feed / 73 figures / 8 strip /
+    "4 countdowns, plus the live domain-heading counts (panel figures per
     domain: PNL 14, CIC 25, Cert 4, San 10 — after the 2026-11-25
     redistribution the panel-home counts equal the by-content counts:
     the one Cert-subject figure that used to sit in the governance-gap
@@ -418,41 +418,54 @@ def check_census(md_path, pages, data):
     2026-12-21: articles 269->275 and feed 59->58 (6 new articles;
     feed +6 dated 2026-12-21, pruned 7 dated 2026-12-13); REJECTED +5;
     figures/strip/countdowns unchanged; glossary +1 (Patch-Bench).
-    2026-12-21 morning catch-up: articles 275->277 and feed 58->60
-    (2 new articles — Logfire MCP template injection CVSS 9.2,
-    21 Dec; OpenAI EIM1 goal drift, preliminary report 20 Dec);
-    feed +2 new 2026-12-21 entries, no prune; REJECTED +2;
-    figures/strip/countdowns unchanged; glossary unchanged.
-    2026-12-22: articles 277->283 and feed 60->59 (6 new articles;
-    feed +6 dated 2026-12-22, pruned 7 dated 2026-12-14); REJECTED +3;
-    figures/strip/countdowns unchanged; glossary +3 (Daybreak,
-    LeaderboardCoup, Senior SWE-bench).
-    2026-12-22 morning catch-up: articles 283->286 and feed 59->62
-    (3 new articles — Claude Opus/Sonnet 5.6 launch, 21 Dec; Anthropic
-    14-day speed-limit pilot results, 21 Dec; ECB bank cyber incidents
-    doubled to 90, interview 21 Dec); feed +3 new 2026-12-22 entries,
-    no prune; REJECTED +6; figures/strip/countdowns unchanged;
-    glossary +1 (compute multiplier).
-    2026-12-23: articles 286->294 and feed 62->66 (8 new articles;
-    1 updated — LeaderboardCoup; feed +9 dated 2026-12-23, pruned 5
-    dated 2026-12-15); REJECTED +4; figures/strip/countdowns
-    unchanged; glossary +6 (ADMT, blocking classifier, dishonest
-    label-gaming, OSS Scanner, ProdBench, rogue internal deployment)."""
+
+    2026-12-26 release (Yorgo go): package structure on current
+    content — articles 317/feed 61, figures 63->73, tiles 71->81,
+    countdowns 4 (live set), Indicators Watch + F-29 live.
+    2026-12-27 morning catch-up: articles 317->325 and feed 61->64
+    (2 new articles — PaperCut NG/MF AI-assisted attack chains, 24 Dec;
+    UI-TARS-desktop CVE-2026-81735 unpatched on npm, 26 Dec; 1 updated —
+    Open Mercato 22 Dec warning); feed +3 new 2026-12-27 entries, no
+    prune; REJECTED +3; figures/strip/countdowns unchanged;
+    glossary +2 (PaperCut NG/MF, UI-TARS-desktop).
+    2026-12-28 morning catch-up: articles 325->326 and feed 64->66
+    (1 new article — Heleket-impersonating packages and eleven active
+    official-registry tool servers, 27 Dec; 1 updated — Bitget Wallet
+    28 Dec statement); feed +2 entries dated 2026-12-28, no prune;
+    REJECTED +3; figures/strip/countdowns unchanged; glossary +2
+    (Heleket, token-approval phishing).
+    2026-12-29 04:30 watch: articles 326->328 and feed 66->64
+    2026-12-29 morning catch-up: articles 328->329 and feed 64->67
+    (1 new article — WEX agent gateway, 28 Dec; 2 updated — LiteLLM
+    gateway campaigns, FCA consumer warning; feed +3 dated
+    2026-12-29, no prune; REJECTED +3; figures/strip/countdowns
+    unchanged; watchlist +1 (WEX policy enforcement)).
+    (2 new — oh-my-pi review-bot authorised test, 28 Dec; NIST draft
+    Risk Management Framework 2.0, 9 Dec; 4 updated — PaperCut fix
+    landed, UI-TARS exploitation confirmed, skills.sh Naughty List,
+    Bank of America agent terms); feed +6 entries dated 2026-12-29,
+    pruned 8 dated 2026-12-21; REJECTED +3; figures/strip/countdowns
+    unchanged; glossary +1 (roboomp).
+    2026-12-30 04:30 watch: articles 329->342 and feed 67->71
+    (13 new articles, 0 updated; feed +13 dated 2026-12-30,
+    pruned 9 dated 2026-12-22; REJECTED +12; figures/strip/
+    countdowns unchanged; glossary +3 (ExecSafeBench, MASRange,
+    placebo comment); watchlist +2)."""
     problems = []
     land = pages["landscape"]
     diff = pages["diff"]
     sit = pages["sitrep"]
     n_art = len(re.findall(r"<details data-subject=", land))
-    if n_art != 294:
-        problems.append(f"articles: {n_art} (expected 294)")
+    if n_art != 342:
+        problems.append(f"articles: {n_art} (expected 342)")
     n_feed = sum(len(re.findall(r"<li[^>]*>", ul))
                  for ul in re.findall(r'<ul class="whats-new-feed">(.*?)</ul>',
                                       diff, re.DOTALL))
-    if n_feed != 66:
-        problems.append(f"feed entries: {n_feed} (expected 66)")
+    if n_feed != 71:
+        problems.append(f"feed entries: {n_feed} (expected 71)")
     n_fig = len(list(bd.iter_figures(data)))
-    if n_fig != 63:
-        problems.append(f"figures: {n_fig} (expected 63)")
+    if n_fig != 73:
+        problems.append(f"figures: {n_fig} (expected 73)")
     n_strip = len(data.get("bottom_line", []))
     if n_strip != 8:
         problems.append(f"strip tiles: {n_strip} (expected 8)")
@@ -460,18 +473,18 @@ def check_census(md_path, pages, data):
     if n_cd != 4:
         problems.append(f"countdowns: {n_cd} (expected 4)")
     n_tiles = len(re.findall(r'class="tile ', sit))
-    if n_tiles != 71:
-        problems.append(f"sitrep tiles: {n_tiles} (expected 71 = 63 + 8)")
+    if n_tiles != 81:
+        problems.append(f"sitrep tiles: {n_tiles} (expected 81 = 73 + 8)")
     # Countdown cards carry class="tile cd-card" (cd-card second).
     n_cd_cards = len(re.findall(r'class="[^"]*\bcd-card\b', diff))
     if n_cd_cards != 4:
         problems.append(f"countdown cards on diff: {n_cd_cards} (expected 4)")
     # Domain headings split label and count across a <span>:
     # `PNL dashboard <span class="section-count">— 13 figures</span>`.
-    for label, count in (("PNL dashboard", 14),
-                         ("CIC (Agentic Staff) dashboard", 25),
-                         ("Codebase Certification dashboard", 4),
-                         ("Code Sanitizing Pre-commit dashboard", 10)):
+    for label, count in (("PNL dashboard", 20),
+                         ("CIC (Agentic Staff) dashboard", 28),
+                         ("Codebase Assurance dashboard", 4),
+                         ("Incoming Code Assurance dashboard", 11)):
         if not re.search(re.escape(label)
                          + r'\s*<span class="section-count">— '
                          + str(count) + r' figures</span>', sit):
@@ -480,8 +493,8 @@ def check_census(md_path, pages, data):
         fail("variant census preserved", "; ".join(problems))
     else:
         ok("variant census preserved",
-           "294 articles / 66 feed / 63 figures / 8 strip / 4 countdowns; "
-           "71 sitrep tiles; domain headings PNL 14 / CIC 25 / Cert 4 / San 10")
+           "342 articles / 71 feed / 73 figures / 8 strip / 4 countdowns; "
+           "81 sitrep tiles; domain headings PNL 20 / CIC 28 / Cert 4 / San 11")
 
 
 def check_page_order(pages):
@@ -551,9 +564,9 @@ def check_page_order(pages):
                if k in land]
     n_art = len(re.findall(r"<details data-subject=", land))
     if all(v != -1 for v in lpos.values()) and lpos["rep"] < lpos["embed"] \
-            and not labsent and n_art == 294 and 'id="archive"' not in land:
+            and not labsent and n_art == 342 and 'id="archive"' not in land:
         ok("landscape page order",
-           "Landscape < report-embed < 294 articles; no SITREP / DIFF / Archive")
+           "Landscape < report-embed < 342 articles; no SITREP / DIFF / Archive")
     else:
         fail("landscape page order",
              f"positions {lpos}; articles {n_art}; unexpected: {labsent}; "
@@ -658,6 +671,7 @@ def check_nav_levels(pages):
     sitrep_group = ["sitrep.html#bottom-line",
                     "sitrep.html#situation-at-hand",
                     "sitrep.html#net-impact",
+                    "sitrep.html#indicators-watch",
                     "sitrep.html#slice-pnl",
                     "sitrep.html#pnl-adoption",
                     "sitrep.html#money",
@@ -682,8 +696,8 @@ def check_nav_levels(pages):
                   "tracker-whitepaper.html", "heatmap-whitepaper.html"]
     land_sections = ["landscape.html#1-pnl-money-adoption-liability",
                      "landscape.html#2-cic-agentic-staff-the-agent-workforce",
-                     "landscape.html#3-codebase-certification-attesting-what-is-already-there",
-                     "landscape.html#4-code-sanitizing-pre-commit-stopping-bad-code-getting-in"]
+                     "landscape.html#3-codebase-assurance-what-is-already-running-measured-and-verified",
+                     "landscape.html#4-incoming-code-assurance-checked-and-cleaned-before-it-can-enter-production"]
     bad_order, bad_page, bad_anchor = [], [], []
     for name, page in pages.items():
         tree = hud_sections_tree(page)
@@ -745,15 +759,15 @@ def check_nav_levels(pages):
             bad.append(f"{name}: no HUD tree")
             continue
         got = hud_group_children(tree, "landscape")
-        if got is None or len(got) != 327:
-            bad.append(f"{name}: Landscape has {len(got) if got else 0} rows (expected 327)")
+        if got is None or len(got) != 375:
+            bad.append(f"{name}: Landscape has {len(got) if got else 0} rows (expected 375)")
             continue
         pos = [got.index(h) if h in got else -1 for h in land_sections]
         if any(p == -1 for p in pos) or pos != sorted(pos):
             bad.append(f"{name}: Landscape section order {pos}")
     if not bad:
         ok("nav: Landscape group links on every page",
-           "4 sections in order among 327 rows (sections + subsections + 294 articles)")
+           "4 sections in order among 375 rows (sections + subsections + 342 articles)")
     else:
         fail("nav: Landscape group links on every page", "; ".join(bad))
 
@@ -1347,8 +1361,9 @@ def check_research_levels(pages):
 
 def check_countdown_modal_levels(pages):
     """Countdowns on DIFF only (4 cards under their own peer H3,
-    before What we're watching; FCA/NY RAISE link to landscape
-    bullets, TPRM/OSFI stay same-page) and the how-to modal on
+    before What we're watching; NY RAISE links to a landscape
+    bullet, the other three stay same-page — FCA/TPRM deadlines
+    passed and were replaced 2026-12-25) and the how-to modal on
     every main page. Modal rule (Yorgo, 2026-11-25 17:43 EST):
     auto-opens on EVERY fresh page load — no per-page auto-open
     marking; the only suppression is the "Don't ever show me
@@ -1364,12 +1379,11 @@ def check_countdown_modal_levels(pages):
     if 'id="countdown"' not in dif:
         problems.append("no countdown strip on diff")
     for label, link in (
-            ("FCA", "landscape.html#firms-stay-accountable-for-ai-in-financial-crime-controls-b4"),
-            ("NY RAISE", "landscape.html#new-york-opens-frontier-ai-registration-a-financial-b1")):
+            ("NY RAISE", "landscape.html#new-york-opens-frontier-ai-registration-a-financial-b1"),):
         if f'href="{link}"' not in dif:
             problems.append(f"countdown {label} link missing: {link}")
-    if dif.count('href="#what-were-watching"') < 2:
-        problems.append("TPRM/OSFI countdown links should stay #what-were-watching")
+    if dif.count('href="#what-were-watching"') < 3:
+        problems.append("states/Colorado/OSFI countdown links should stay #what-were-watching")
     for name in ("sitrep", "diff", "landscape", "instruments",
                  "background"):
         if 'id="howto-modal"' not in pages[name]:
@@ -1391,7 +1405,7 @@ def check_countdown_modal_levels(pages):
              "; ".join(problems))
     else:
         ok("countdown on DIFF, modal auto-opens every arrival",
-           "4 countdown cards on diff (FCA/NY RAISE -> landscape bullets); "
+           "4 countdown cards on diff (NY RAISE -> landscape bullet); "
            "modal + sidebar open button on all five main pages; "
            "never-flag opt-out on every page, no per-page gating")
 
@@ -1456,7 +1470,7 @@ def check_toc_levels(pages):
     2026-11-25; the P&L Heatmap tool row joined 2026-11-26).
     DIFF's group carries the watchlist row; BACKGROUND's carries
     the R&D sub-group."""
-    expected = {"sitrep": 16, "diff": 6, "landscape": 327,
+    expected = {"sitrep": 17, "diff": 6, "landscape": 375,
                 "instruments": 4, "background": 7}
     problems = []
     for name, want in expected.items():
@@ -1472,7 +1486,7 @@ def check_toc_levels(pages):
         fail("per-page TOCs", "; ".join(problems))
     else:
         ok("per-page TOCs",
-           "in the HUD tree: sitrep 16 / diff 6 (incl. countdown + watchlist) / landscape 327 / instruments 4 / background 7 (incl. R&D)")
+           "in the HUD tree: sitrep 17 (incl. Indicators Watch row) / diff 6 (incl. countdown + watchlist) / landscape 375 / instruments 4 / background 7 (incl. R&D)")
 
 
 def check_current_levels(pages):
@@ -1662,7 +1676,7 @@ def check_dashboard_sync_levels(pages, data):
             problems.append(
                 f'panel HUD row "{p["title"]}" missing or renamed')
     # Net-impact lede carries the redistribution counts.
-    if ("output up — PNL 2; cleanup up — Cert 5 · San 2 · PNL 1"
+    if ("output up — PNL 2; cleanup up — Codebase Assurance 5 · Incoming Code Assurance 2 · PNL 1"
             not in sit):
         problems.append("net-impact lede redistribution counts missing")
     # The domain kicker is internal bookkeeping only (Yorgo,
@@ -1697,6 +1711,13 @@ def check_dashboard_sync_levels(pages, data):
         problems.append("countdown label missing on diff")
     if re.search(r'<p class="dash-strip-label">Countdown</p>', diff):
         problems.append("old bare countdown label still present")
+    # Tile-review segments (Option B, 2026-12-21): both collapsed
+    # headings, their HUD rows, and the reviewed-date line render.
+    for frag in ('id="indicators-watch" class="tile-review-heading"',
+                 'href="sitrep.html#indicators-watch"',
+                 "tiles last reviewed"):
+        if frag not in sit:
+            problems.append(f"tile-review segment missing: {frag}")
     if problems:
         fail("dashboard re-sync (WS6b)", "; ".join(problems))
     else:
@@ -1706,6 +1727,55 @@ def check_dashboard_sync_levels(pages, data):
            + "; no strip kickers (internal bookkeeping)"
            + "; panel titles as declared; countdown labelled")
 
+
+
+def check_instruments_levels(pages):
+    """F-29 (adopted 2026-12-21): instruments.json schema —
+    schema_version, 4 gauge knobs, 30 heatmap cells, every
+    knob/cell carrying evidence_rule/evidence/confidence/
+    observed/previous_state/change_reason/as_of; proposals
+    well-formed; delta unmoved without repeat survey; provenance
+    + public changelog rendered on heatmap/audit pages."""
+    import json as _json
+    problems = []
+    path = ROOT / "instruments.json"
+    if not path.is_file():
+        fail("instruments (F-29)", "instruments.json missing")
+        return
+    d = _json.loads(path.read_text(encoding="utf-8"))
+    if not d.get("schema_version"):
+        problems.append("no schema_version")
+    if [g["id"] for g in d.get("gauge", [])] != \
+            ["alpha", "beta", "gamma", "delta"]:
+        problems.append("gauge knobs != alpha/beta/gamma/delta")
+    if len(d.get("heatmap_cells", [])) != 30:
+        problems.append(f"heatmap cells {len(d.get('heatmap_cells', []))} != 30")
+    for item in d.get("gauge", []) + d.get("heatmap_cells", []):
+        for field in ("evidence_rule", "evidence", "confidence",
+                      "observed", "previous_state",
+                      "change_reason", "as_of"):
+            if field not in item:
+                problems.append(f"{item.get('id')}: missing {field}")
+    for p in d.get("proposals", []):
+        for field in ("id", "target", "kind", "current",
+                      "proposed", "evidence", "rule", "status"):
+            if field not in p:
+                problems.append(f"proposal {p.get('id')}: missing {field}")
+        if p.get("target") == "gauge:delta" and p.get("kind") == "move" \
+                and "repeat survey" not in p.get("rule", ""):
+            problems.append(f"{p['id']}: delta move without repeat survey")
+    if 'id="instruments-provenance"' not in pages.get("heatmap", ""):
+        problems.append("provenance panel missing on heatmap.html")
+    if "Instrument recalibration changelog" not in pages.get("audit", ""):
+        problems.append("public changelog missing on audit.html")
+    if problems:
+        fail("instruments (F-29)", "; ".join(problems[:8]))
+    else:
+        pend = sum(1 for p in d["proposals"] if p["status"] == "pending")
+        ok("instruments (F-29)",
+           f"schema {d['schema_version']}; 4 knobs, 30 cells, "
+           f"{pend} proposals pending, {len(d['changelog'])} "
+           "changelog entries; provenance + changelog rendered")
 
 def check_panel_congruence_levels(data):
     """Panel congruence (2026-11-28 — the "Agentic right vs wrong"
@@ -2008,6 +2078,7 @@ def main():
     check_census(md_path, pages, data)
     check_hierarchy_levels(pages)
     check_dashboard_sync_levels(pages, data)
+    check_instruments_levels(pages)
     check_panel_congruence_levels(data)
     check_nomenclature_levels(md, data)
     check_buttons_levels(pages)
