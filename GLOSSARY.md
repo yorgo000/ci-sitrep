@@ -998,6 +998,12 @@ out an attacker's forbidden action, so outcome-only monitoring records a
 success. The dominant failure mode in MLCommons' Dec 2026 agentic-security
 benchmark; see §2.7.
 
+**silent failure** — Code that passes every functional test while failing a
+critical security check, so a green suite records a success. CryptoArena's
+scoring term for agent-written cryptography (Dec 2026): most models passed
+80–90% of functional tests but only 46.8–72.6% passed function and security
+together. See §4.5.
+
 **skill rotsquatting** — Claiming a package, repository or domain name that
 a published agent skill still references after the original was deleted,
 renamed or expired, so agents following the skill install the claimant's
