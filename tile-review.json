@@ -428,6 +428,48 @@
     "tile": null,
     "kind": "new"
    }
+  },
+  {
+   "id": "pro-a-single-before-and-after-test-called-52",
+   "figure": "52–73%",
+   "label": "of do-nothing agent changes called a gain or a loss by a single before-and-after test",
+   "source": "Kansal, arXiv:2612.45641",
+   "source_date_label": "28 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Agent reliability, measured",
+   "article": "a-single-before-and-after-test-called-5273-of-do-nothing",
+   "status": "watching",
+   "flagged_on": "2026-12-31",
+   "flagged_by": "04:30 watch",
+   "note": "One benchmark domain, two models, preprint; the unchanged-copy control makes the noise measurable.",
+   "source_date": "2026-12-28",
+   "challenges": {
+    "panel": "cic-evaluation",
+    "panel_title": "Agent reliability, measured",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-coding-agents-passed-8090-of-cryptograph",
+   "figure": "46.8–72.6%",
+   "label": "complete pass rate on cryptography tasks, against 80–90% passing functional tests alone",
+   "source": "Zhu et al., arXiv:2612.47960",
+   "source_date_label": "30 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Correct and secure at generation",
+   "article": "coding-agents-passed-8090-of-cryptography-functional-tests",
+   "status": "watching",
+   "flagged_on": "2026-12-31",
+   "flagged_by": "04:30 watch",
+   "note": "62 cryptography tasks, nine models, preprint; silent failures are the finding.",
+   "source_date": "2026-12-30",
+   "challenges": {
+    "panel": "right-vs-wrong",
+    "panel_title": "Correct and secure at generation",
+    "tile": null,
+    "kind": "new"
+   }
   }
  ],
  "introduced": [
