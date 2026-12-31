@@ -677,6 +677,12 @@ agentic AI currently sit outside the US federal one.
 
 **MOSAIC-Bench** — A benchmark (Steinberg & Gal, arXiv:2605.03952) of compositional vulnerability induction: a malicious end-state split into three routine-looking engineering tickets, each harmless alone, that compose into exploitable code. Production coding agents composed the tickets at 53–86% success; reviewer agents approved about a quarter of the vulnerable cumulative diffs.
 
+**multiparty session types** — A formal notation for specifying how
+several parties must interact: who sends what to whom, in what order.
+Its rules can be machine-checked, guaranteeing communication safety and
+progress (no deadlock) for a protocol that passes. ProtoGuard (Dec 2026)
+uses it to govern agent teams; see §2.4.
+
 ## N
 
 **mutation testing** — Checking a test suite by deliberately introducing small code edits (mutants, such as flipping less-than to less-than-or-equal) and seeing whether the tests catch them. Surviving mutants mark weak tests; Google Cloud wired mutation gates into its coding-agent loop in Dec 2026 and fed survivors back as a repair list. See §2.7.
