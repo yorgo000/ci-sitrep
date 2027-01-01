@@ -760,6 +760,8 @@ gateway judges the call by name and arguments; the backend resolves
 related objects the policy never saw. The fix the study supports is
 enforcing the grant where objects are resolved, not only at the gateway.
 
+**over-refusal** — An agent gate or filter blocking legitimate, authorised work because it superficially resembles an attack; the mirror failure to letting an attack through. Measured on matched pairs (TrustContrast, 31 Dec 2026), keyword filters got no pair wholly right.
+
 **OWASP (Open Web Application Security Project)** — An open community that
 publishes the standard lists of web and AI security risks (the OWASP Top 10).
 
