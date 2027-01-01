@@ -132,3 +132,8 @@ The original version of the report (9 November 2026, plus the 10 and 11 November
 
 - **Old text (§3.3, 31 Dec 04:30 watch):** "Four fake wallet tool servers stole keys and cloud logins on install or import — the second fake-server wave in two days, install count unknown" (Cycode, 30 Dec 2026), covering `metamask-mcp`, `phantom-mcp`, `okx-mcp` and `rabby-mcp`.
 - **Superseded by:** SafeDep and Corgea analyses published 31 December 2026 showing those four were wave one of four — 15 packages and 25 releases overnight, later waves delaying two days, skipping sandboxes and taking target lists from the operator. Current entry lives in [SYNTHESIZED.md §3.3](../SYNTHESIZED.md#33-incidents--exposure).
+
+### 2027-01-01 — FDIC IT-examination comment deadline, 15 Jan 2027 (superseded by extension, morning catch-up)
+
+- **Old text (§1.4, FDIC article, and What we're watching):** "comments close 15 Jan 2027, 45 days after Federal Register publication on 1 Dec 2026" — carried as the closing date in the article, the watchlist and the open-questions list.
+- **Superseded by:** the FDIC's 28 December 2026 announcement extending the comment period by 30 days, to 16 February 2027 (Federal Register notice 29 Dec 2026, RIN 3064-ZA56). Current entry lives in [SYNTHESIZED.md §1.4](../SYNTHESIZED.md#14-regulation--enforcement).
