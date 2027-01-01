@@ -37,7 +37,7 @@
    "source": "Financial Times via Oninvest",
    "source_date_label": "25 Dec 2026",
    "confidence": "reported",
-   "panel_title": "What AI costs — and what's at stake",
+   "panel_title": "What AI costs \u2014 and what's at stake",
    "article": "about-90-of-2026s-ai-assisted-attacks-landed-in-the-last",
    "status": "watching",
    "flagged_on": "2026-12-26",
@@ -46,7 +46,7 @@
    "source_date": "2026-12-25",
    "challenges": {
     "panel": "money",
-    "panel_title": "What AI costs — and what's at stake",
+    "panel_title": "What AI costs \u2014 and what's at stake",
     "tile": "54 financial organisations intruded",
     "kind": "supersedes"
    }
@@ -79,7 +79,7 @@
    "source": "European Central Bank",
    "source_date_label": "21 Dec 2026",
    "confidence": "corroborated",
-   "panel_title": "What AI costs — and what's at stake",
+   "panel_title": "What AI costs \u2014 and what's at stake",
    "article": "bank-cyber-incidents-reported-to-the-european-central-bank",
    "status": "watching",
    "flagged_on": "2026-12-26",
@@ -88,7 +88,7 @@
    "source_date": "2026-12-21",
    "challenges": {
     "panel": "money",
-    "panel_title": "What AI costs — and what's at stake",
+    "panel_title": "What AI costs \u2014 and what's at stake",
     "tile": null,
     "kind": "new"
    }
@@ -121,7 +121,7 @@
    "source": "Anthropic OSS Scanner",
    "source_date_label": "22 Dec 2026",
    "confidence": "reported",
-   "panel_title": "Flaws in the codebase — and the fix loop",
+   "panel_title": "Flaws in the codebase \u2014 and the fix loop",
    "article": "85077-vulnerability-reports-sent-25-patched-36-of-high-and",
    "status": "watching",
    "flagged_on": "2026-12-26",
@@ -130,7 +130,7 @@
    "source_date": "2026-12-22",
    "challenges": {
     "panel": "cert",
-    "panel_title": "Flaws in the codebase — and the fix loop",
+    "panel_title": "Flaws in the codebase \u2014 and the fix loop",
     "tile": null,
     "kind": "new"
    }
@@ -193,7 +193,7 @@
    "source_date": "2026-12-22",
    "challenges": {
     "panel": "cert",
-    "panel_title": "Flaws in the codebase — and the fix loop",
+    "panel_title": "Flaws in the codebase \u2014 and the fix loop",
     "tile": null,
     "kind": "new"
    }
@@ -205,7 +205,7 @@
    "source": "Reuters reporting Caixin",
    "source_date_label": "27 Dec 2026",
    "confidence": "reported",
-   "panel_title": "What AI costs — and what's at stake",
+   "panel_title": "What AI costs \u2014 and what's at stake",
    "article": "ai-assisted-attackers-breached-settlement-accounts-at-more",
    "status": "watching",
    "flagged_on": "2026-12-27",
@@ -214,7 +214,7 @@
    "source_date": "2026-12-27",
    "challenges": {
     "panel": "money",
-    "panel_title": "What AI costs — and what's at stake",
+    "panel_title": "What AI costs \u2014 and what's at stake",
     "tile": null,
     "kind": "new"
    }
@@ -226,7 +226,7 @@
    "source": "StepSecurity",
    "source_date_label": "26 Dec 2026",
    "confidence": "corroborated",
-   "panel_title": "Flaws in the codebase — and the fix loop",
+   "panel_title": "Flaws in the codebase \u2014 and the fix loop",
    "article": "a-maintainer-account-printed-32-stored-ci-secrets-to-public",
    "status": "watching",
    "flagged_on": "2026-12-27",
@@ -235,7 +235,7 @@
    "source_date": "2026-12-26",
    "challenges": {
     "panel": "cert",
-    "panel_title": "Flaws in the codebase — and the fix loop",
+    "panel_title": "Flaws in the codebase \u2014 and the fix loop",
     "tile": null,
     "kind": "new"
    }
@@ -263,12 +263,12 @@
   },
   {
    "id": "pro-three-agent-consensus-and-agent-review-c",
-   "figure": "3.5–4.5×",
+   "figure": "3.5\u20134.5\u00d7",
    "label": "cost of three-agent consensus or agent review vs a direct model call, no detectable accuracy gain",
    "source": "Shen & Shen preprint",
    "source_date_label": "22 Dec 2026",
    "confidence": "reported",
-   "panel_title": "What AI costs — and what's at stake",
+   "panel_title": "What AI costs \u2014 and what's at stake",
    "article": "three-agent-consensus-and-agent-review-cost-3545-a-direct",
    "status": "watching",
    "flagged_on": "2026-12-27",
@@ -277,14 +277,14 @@
    "source_date": "2026-12-22",
    "challenges": {
     "panel": "money",
-    "panel_title": "What AI costs — and what's at stake",
+    "panel_title": "What AI costs \u2014 and what's at stake",
     "tile": null,
     "kind": "new"
    }
   },
   {
    "id": "pro-permissions-held-outside-the-agent-block",
-   "figure": "143 of 144 → 0",
+   "figure": "143 of 144 \u2192 0",
    "label": "injected banking goals reached without external permission checks; none with them (synthetic enterprises)",
    "source": "Ma et al., arXiv:2612.27320",
    "source_date_label": "16 Dec 2026",
@@ -306,20 +306,20 @@
   {
    "id": "pro-the-best-frontier-model-verified-617-of-",
    "figure": "61.7% / 37.2%",
-   "label": "of planted flaws verified by the best frontier model — all flaws / web-application flaws (90 real projects)",
+   "label": "of planted flaws verified by the best frontier model \u2014 all flaws / web-application flaws (90 real projects)",
    "source": "Chen et al., arXiv:2612.18102",
    "source_date_label": "11 Dec 2026",
    "confidence": "reported",
-   "panel_title": "Flaws in the codebase — and the fix loop",
+   "panel_title": "Flaws in the codebase \u2014 and the fix loop",
    "article": "the-best-frontier-model-verified-617-of-planted-flaws-in",
    "status": "watching",
    "flagged_on": "2026-12-28",
    "flagged_by": "04:30 watch",
-   "note": "Audit-recall ceiling with web-flaw split; planted flaws, preprint — Monday review judges tile strength.",
+   "note": "Audit-recall ceiling with web-flaw split; planted flaws, preprint \u2014 Monday review judges tile strength.",
    "source_date": "2026-12-11",
    "challenges": {
     "panel": "cert",
-    "panel_title": "Flaws in the codebase — and the fix loop",
+    "panel_title": "Flaws in the codebase \u2014 and the fix loop",
     "tile": null,
     "kind": "new"
    }
@@ -336,7 +336,7 @@
    "status": "watching",
    "flagged_on": "2026-12-30",
    "flagged_by": "04:30 watch",
-   "note": "Benign-error failure rate with non-disclosure; peer-presented paper, simulated errors — Monday review judges tile strength against standing governance tiles.",
+   "note": "Benign-error failure rate with non-disclosure; peer-presented paper, simulated errors \u2014 Monday review judges tile strength against standing governance tiles.",
    "source_date": "2026-12-29",
    "challenges": {
     "panel": "governance-gap",
@@ -431,7 +431,7 @@
   },
   {
    "id": "pro-a-single-before-and-after-test-called-52",
-   "figure": "52–73%",
+   "figure": "52\u201373%",
    "label": "of do-nothing agent changes called a gain or a loss by a single before-and-after test",
    "source": "Kansal, arXiv:2612.45641",
    "source_date_label": "28 Dec 2026",
@@ -452,8 +452,8 @@
   },
   {
    "id": "pro-coding-agents-passed-8090-of-cryptograph",
-   "figure": "46.8–72.6%",
-   "label": "complete pass rate on cryptography tasks, against 80–90% passing functional tests alone",
+   "figure": "46.8\u201372.6%",
+   "label": "complete pass rate on cryptography tasks, against 80\u201390% passing functional tests alone",
    "source": "Zhu et al., arXiv:2612.47960",
    "source_date_label": "30 Dec 2026",
    "confidence": "reported",
@@ -470,13 +470,55 @@
     "tile": null,
     "kind": "new"
    }
+  },
+  {
+   "id": "pro-only-184-of-1454-ai-benchmarks-met-a-reli",
+   "figure": "18.4%",
+   "label": "of 1,454 AI benchmarks met a reliability bar; 83% of coding benchmarks classed broken",
+   "source": "Apex Intelligence, Global AI Benchmark Quality Report 2026",
+   "source_date_label": "31 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Agent reliability, measured",
+   "article": "only-184-of-1454-ai-benchmarks-met-a-reliability-bar-83-of",
+   "status": "watching",
+   "flagged_on": "2027-01-01",
+   "flagged_by": "04:30 watch",
+   "note": "Author's own audit, methodology in full report; median defect rate 65.0% in deep audit of 151 suites.",
+   "source_date": "2026-12-31",
+   "challenges": {
+    "panel": "cic-evaluation",
+    "panel_title": "Agent reliability, measured",
+    "tile": null,
+    "kind": "new"
+   }
+  },
+  {
+   "id": "pro-keyword-filters-scored-0-on-matched-agen",
+   "figure": "0%",
+   "label": "contrast-pair accuracy for keyword filters on matched agent handoffs",
+   "source": "Saka, arXiv:2612.50113",
+   "source_date_label": "31 Dec 2026",
+   "confidence": "reported",
+   "panel_title": "Agent reliability, measured",
+   "article": "keyword-filters-scored-0-on-matched-agent-handoffs",
+   "status": "watching",
+   "flagged_on": "2027-01-01",
+   "flagged_by": "04:30 watch",
+   "note": "Small open-weights models, synthetic matched pairs, single-author preprint.",
+   "source_date": "2026-12-31",
+   "challenges": {
+    "panel": "cic-evaluation",
+    "panel_title": "Agent reliability, measured",
+    "tile": null,
+    "kind": "new"
+   }
   }
  ],
  "introduced": [
   {
    "id": "int-pnl-adoption-99%",
    "figure": "99%",
-   "label": "of surveyed hedge funds use generative AI — only 20% for investment ideas",
+   "label": "of surveyed hedge funds use generative AI \u2014 only 20% for investment ideas",
    "source": "Goldman Sachs Prime survey reporting (via The Graze)",
    "source_date_label": "14 Dec 2026",
    "panel_title": "Adoption & scale",
@@ -515,7 +557,7 @@
    "label": "of organisations can calculate AI return on investment; over 30% of AI spending is unaligned with any project or goal",
    "source": "Broadcom / Dimensional Research",
    "source_date_label": "17 Dec 2026",
-   "panel_title": "What AI costs — and what's at stake",
+   "panel_title": "What AI costs \u2014 and what's at stake",
    "introduced_on": "2026-12-21",
    "introduced_on_label": "21 December 2026",
    "why": "Catch-up recalibration 21 Dec 2026: December evidence meeting the tile criteria (headline figure, Reported or better, panel fit, non-duplication).",
@@ -527,19 +569,19 @@
    "label": "of organisations leave governance and compliance costs out of AI value",
    "source": "Gartner",
    "source_date_label": "14 Dec 2026",
-   "panel_title": "What AI costs — and what's at stake",
+   "panel_title": "What AI costs \u2014 and what's at stake",
    "introduced_on": "2026-12-21",
    "introduced_on_label": "21 December 2026",
    "why": "Catch-up recalibration 21 Dec 2026: December evidence meeting the tile criteria (headline figure, Reported or better, panel fit, non-duplication).",
    "article": "43-of-organisations-leave-governance-and-compliance-costs"
   },
   {
-   "id": "int-money-5.1×",
-   "figure": "5.1×",
-   "label": "the harness around a coding model can multiply its bill, without improving success — median 1.33×",
+   "id": "int-money-5.1\u00d7",
+   "figure": "5.1\u00d7",
+   "label": "the harness around a coding model can multiply its bill, without improving success \u2014 median 1.33\u00d7",
    "source": "Pan et al., HarnessTax (preprint)",
    "source_date_label": "3 Dec 2026",
-   "panel_title": "What AI costs — and what's at stake",
+   "panel_title": "What AI costs \u2014 and what's at stake",
    "introduced_on": "2026-12-21",
    "introduced_on_label": "21 December 2026",
    "why": "Catch-up recalibration 21 Dec 2026: December evidence meeting the tile criteria (headline figure, Reported or better, panel fit, non-duplication).",
@@ -548,10 +590,10 @@
   {
    "id": "int-money-141",
    "figure": "141",
-   "label": "cyber-insurance claims taken by Marsh in one week — over ten times last year's weekly average",
+   "label": "cyber-insurance claims taken by Marsh in one week \u2014 over ten times last year's weekly average",
    "source": "Financial Times (Marsh)",
    "source_date_label": "18 Dec 2026",
-   "panel_title": "What AI costs — and what's at stake",
+   "panel_title": "What AI costs \u2014 and what's at stake",
    "introduced_on": "2026-12-21",
    "introduced_on_label": "21 December 2026",
    "why": "Catch-up recalibration 21 Dec 2026: December evidence meeting the tile criteria (headline figure, Reported or better, panel fit, non-duplication).",
@@ -642,8 +684,8 @@
    "article": "the-best-agent-finished-97-of-100-skill-tasks-but-stayed"
   },
   {
-   "id": "int-net-impact-50.3–74.7%",
-   "figure": "50.3–74.7%",
+   "id": "int-net-impact-50.3\u201374.7%",
+   "figure": "50.3\u201374.7%",
    "label": "maintainer success on future tasks in agent-built repositories, against 93.3% on a clean reference",
    "source": "Liang et al., SpaghettiCodeBench (preprint)",
    "source_date_label": "13 Dec 2026",
@@ -656,7 +698,7 @@
   {
    "id": "int-right-vs-wrong-91%",
    "figure": "91%",
-   "label": "of the Roblox review agent's clean sign-offs hold up — 15,000+ pull requests landed autonomously",
+   "label": "of the Roblox review agent's clean sign-offs hold up \u2014 15,000+ pull requests landed autonomously",
    "source": "Mehta et al. (Roblox, preprint)",
    "source_date_label": "9 Dec 2026",
    "panel_title": "Correct and secure at generation",
@@ -668,7 +710,7 @@
   {
    "id": "int-right-vs-wrong-15 of 55",
    "figure": "15 of 55",
-   "label": "agent fix claims held up in merged code — none of the 22 'fixed' replies cited a test",
+   "label": "agent fix claims held up in merged code \u2014 none of the 22 'fixed' replies cited a test",
    "source": "Selvanayagam & Lam (preprint)",
    "source_date_label": "16 Dec 2026",
    "panel_title": "Correct and secure at generation",
@@ -712,7 +754,7 @@
    "panel_title": "The governance gap",
    "deprecated_on": "2026-12-21",
    "deprecated_on_label": "21 December 2026",
-   "why": "Policies on paper superseded by whether a formal framework exists — same governance question, newer and stricter measure.",
+   "why": "Policies on paper superseded by whether a formal framework exists \u2014 same governance question, newer and stricter measure.",
    "replaced_by": "41% have a formal AI governance framework (Gartner, 14 Dec 2026)",
    "article": "98-of-large-companies-have-ai-governance-policies-nearly"
   },
@@ -758,7 +800,7 @@
   {
    "id": "dep-net-impact-48%",
    "figure": "48%",
-   "label": "of developers always review AI output before committing — 96% don't fully trust it",
+   "label": "of developers always review AI output before committing \u2014 96% don't fully trust it",
    "source": "Sonar State of Code 2026",
    "source_date_label": "8 Jan 2026",
    "panel_title": "Net impact: more code vs more cleanup",
@@ -769,15 +811,15 @@
    "article": "96-dont-fully-trust-ai-output-only-48-always-review-it"
   },
   {
-   "id": "dep-right-vs-wrong-up to 2.74×",
-   "figure": "up to 2.74×",
+   "id": "dep-right-vs-wrong-up to 2.74\u00d7",
+   "figure": "up to 2.74\u00d7",
    "label": "vulnerability rate, AI vs human",
    "source": "CodeRabbit",
    "source_date_label": "Dec 2025",
    "panel_title": "Correct and secure at generation",
    "deprecated_on": "2026-12-21",
    "deprecated_on_label": "21 December 2026",
-   "why": "Oldest tile (Dec 2025), Claimed rating — below the new confidence floor for tiles.",
+   "why": "Oldest tile (Dec 2025), Claimed rating \u2014 below the new confidence floor for tiles.",
    "replaced_by": "15 of 55 fix claims held up (16 Dec 2026) and 91% clean sign-offs (Roblox, 9 Dec 2026)",
    "article": "ai-code-carries-up-to-274-the-vulnerabilities-of-human-code"
   },
@@ -830,7 +872,7 @@
    "deprecated_on": "2026-12-21",
    "deprecated_on_label": "21 December 2026",
    "why": "Comments closed 16 December 2026; countdowns never show a passed date.",
-   "replaced_by": "nothing — deadline landed",
+   "replaced_by": "nothing \u2014 deadline landed",
    "article": "what-were-watching"
   }
  ],
