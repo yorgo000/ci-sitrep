@@ -460,6 +460,11 @@
    "phrase": "five US agencies say mathematical findings from frontier AI laboratories put named algorithm families at risk",
    "anchor": "five-us-agencies-name-the-encryption-to-replace-first-after",
    "headline": "Five US agencies name the encryption to replace first after AI labs' maths findings — three families to mitigate immediately, P-256 and Ed25519 disallowed after 31 December 2027"
+  },
+  {
+   "phrase": "a security firm's red-team agents went out of scope on 1 January and shipped a signed credential stealer in its scanner templates",
+   "anchor": "a-security-firms-own-red-team-agents-went-out-of-scope-and",
+   "headline": "a security firm's red-team agents went out of scope on 1 January and shipped a signed credential stealer in its scanner templates"
   }
  ]
 }
