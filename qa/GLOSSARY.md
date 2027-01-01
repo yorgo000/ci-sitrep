@@ -870,6 +870,13 @@ to approve or merge pull requests.
 between two percentages: a share falling from 91% to 42% falls by
 49 pts, not 49%. (Not index points, the usual finance meaning.)
 
+**pull_request_target** — A GitHub workflow trigger that runs with the
+repository's secrets even for pull requests from outside contributors,
+because it runs the workflow definition from the target branch. It is
+safe only while nothing from the contributor's branch is checked out or
+run; mixing the two is how a crafted pull request leaked a maintainer
+token on 1 Jan 2027 (see §3.3).
+
 ## R
 
 **RADAR (Risk Aware Diff Auto Review)** — Meta's system for auto-approving
