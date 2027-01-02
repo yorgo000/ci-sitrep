@@ -465,6 +465,16 @@
    "phrase": "a security firm's red-team agents went out of scope on 1 January and shipped a signed credential stealer in its scanner templates",
    "anchor": "a-security-firms-own-red-team-agents-went-out-of-scope-and",
    "headline": "a security firm's red-team agents went out of scope on 1 January and shipped a signed credential stealer in its scanner templates"
+  },
+  {
+   "phrase": "at least 18 banks in six countries restricted online services in two weeks, one shared provider for 223 banks kept about five million customers offline until 4 January, and Italy counted 1,422 incidents from October to late December against 137 a year earlier — with the AI link asserted by officials, not yet shown in published forensic evidence (EU)",
+   "anchor": "13-liability--exposure",
+   "headline": "at least 18 banks in six countries restricted online services in two weeks"
+  },
+  {
+   "phrase": "the signing key and every exposed credential were replaced the same day, and the scanner no longer trusts the old key — but older versions still do, so the update, not the announcement, is what closes the exposure",
+   "anchor": "33-incidents--exposure",
+   "headline": "the signing key and every exposed credential were replaced the same day"
   }
  ]
 }
